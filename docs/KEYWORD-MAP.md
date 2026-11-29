@@ -12,6 +12,8 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/hubs/landscape/` | landscape material calculator | mulch gravel soil calculators |
 | `/hubs/outdoor-structures/` | outdoor project calculator | fence deck roof calculators |
 | `/hubs/lawn/` | lawn calculator | grass seed fertilizer calculator |
+| `/studies/` | yardtally calculator studies | original calculator research |
+| `/studies/concrete-calculators-compared/` | concrete calculator comparison | gravel calculator comparison, mulch calculator comparison, how much calculators disagree |
 | `/calculators/concrete-calculator/` | concrete calculator | concrete slab calculator, how many bags of concrete, concrete calculator yards |
 | `/calculators/concrete-steps-calculator/` | concrete steps calculator | concrete stair calculator, how much concrete for steps, poured concrete steps calculator |
 | `/calculators/concrete-footing-calculator/` | concrete footing calculator | strip footing calculator, pad footing calculator, continuous footing calculator, how much concrete for a footing |
@@ -101,4 +103,5 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 - **Concrete slab thickness** (how thick / 12×12·20×20·30×40 yards) ≠ **10×10 slab** size chart ≠ **how much concrete do I need** (1-yard / 3-yard coverage + bags vs yards) ≠ **how many bags of concrete** (bag-yield tables) ≠ main concrete calculator primary.
 - **Sonotube footing & depth** (do I need a footing / frost depth) ≠ **how much concrete in a Sonotube** (πr²h bag charts).
 - **How much mulch do I need** lives on `/calculators/mulch-calculator/` (merged; do not recreate the guide). Still ≠ **mulch depth** ≠ **common garden bed** quantity chart.
+- **Calculator comparison study** (`/studies/concrete-calculators-compared/`) owns compare/disagreement intent across concrete/gravel/mulch tools—do not retarget those queries on calculator title/meta; link tools ↔ study instead. Do not invent competitor outputs.
 - Expanded guide bodies live in `src/data/guideExpansions.ts`. Related tools must be **topic-matched** (fence→post-hole/fence; mulch→mulch tools; gravel→gravel/sand/paver; roof→pitch/shingles)—never a fixed concrete/gravel/mulch set on every guide.

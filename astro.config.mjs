@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { siteConfig } from './src/config/site.ts';
 import { tools, categories } from './src/data/tools.ts';
 import { guides } from './src/data/guides.ts';
+import { studies } from './src/data/studies.ts';
 
 /** Per-URL lastmod from content registries (falls back to site-wide stamp). */
 function lastmodForPathname(pathname) {
@@ -15,6 +16,12 @@ function lastmodForPathname(pathname) {
 
   const guide = guides.find((g) => path === `/guides/${g.slug}/`);
   if (guide) return guide.dateModified;
+
+  const study = studies.find((s) => path === `/studies/${s.slug}/`);
+  if (study) return study.dateModified;
+  if (path === '/studies/') {
+    return studies.reduce((max, s) => (s.dateModified > max ? s.dateModified : max), siteConfig.contentUpdated);
+  }
 
   const hub = Object.values(categories).find((c) => path === `/hubs/${c.slug}/`);
   if (hub) return siteConfig.contentUpdated;

@@ -1,0 +1,454 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { siteConfig } from '../../config/site';
+import { absoluteUrl, getTool } from '../../data/tools';
+import { getGuide } from '../../data/guides';
+import { getStudy, studies } from '../../data/studies';
+import { personRef } from '../../lib/schema';
+import { formatPageTitle } from '../../lib/seo';
+
+export function getStaticPaths() {
+  return studies.map((s) => ({ params: { slug: s.slug } }));
+}
+
+const study = getStudy(Astro.params.slug!);
+if (!study) throw new Error('Unknown study');
+
+const relatedTools = study.relatedToolSlugs.map((s) => getTool(s)).filter(Boolean);
+const relatedGuides = study.relatedGuideSlugs.map((s) => getGuide(s)).filter(Boolean);
+const faqs = study.faq || [];
+const pending = study.competitorDataStatus !== 'complete';
+const pagePath = `/studies/${study.slug}/`;
+const citeUrl = absoluteUrl(pagePath);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+      { '@type': 'ListItem', position: 2, name: 'Studies', item: absoluteUrl('/studies/') },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: study.h1,
+        item: citeUrl,
+      },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: study.h1,
+    description: study.description,
+    datePublished: `${study.datePublished}T00:00:00+05:00`,
+    dateModified: `${study.dateModified}T00:00:00+05:00`,
+    author: [personRef()],
+    publisher: {
+      '@type': 'Organization',
+      name: siteConfig.name,
+      url: `${siteConfig.siteUrl}/`,
+      logo: {
+        '@type': 'ImageObject',
+        url: new URL(siteConfig.logoPath, `${siteConfig.siteUrl}/`).toString(),
+        width: 512,
+        height: 512,
+      },
+    },
+    mainEntityOfPage: citeUrl,
+  },
+];
+
+if (faqs.length) {
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  });
+}
+
+const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.name}, ${study.dateModified}. ${citeUrl}`;
+---
+
+<BaseLayout
+  title={formatPageTitle(study.title)}
+  description={study.description}
+  canonicalPath={pagePath}
+  ogType="article"
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs
+    items={[
+      { name: 'Home', href: '/' },
+      { name: 'Studies', href: '/studies/' },
+      { name: study.title },
+    ]}
+  />
+  <article class="container prose panel" style="margin:1rem auto 3rem;max-width:860px">
+    <h1>{study.h1}</h1>
+    <p class="answer-first">{study.answerFirst}</p>
+    <p class="meta-row">
+      Reviewed by {siteConfig.author.name} · Last updated {study.dateModified} ·
+      <a href="/methodology/">Methodology</a>
+    </p>
+
+    {
+      pending && (
+        <p class="takeaway" role="status">
+          <strong>Competitor outputs pending.</strong> Baseline volumes and cited bag yields below are final.
+          Comparison tables show placeholders until a verified observation file is merged. We do not invent
+          third-party numbers.
+        </p>
+      )
+    }
+
+    <h2>What we locked in as “correct”</h2>
+    <p>
+      Volume for a rectangular pad is length × width × depth (depth in feet). Bag counts for standard bagged
+      concrete use published manufacturer yields—about <strong>0.45 cu ft per 60 lb</strong> and{' '}
+      <strong>0.60 cu ft per 80 lb</strong> for QUIKRETE Concrete Mix No. 1101 and Sakrete High-Strength TDS—then
+      round up to whole bags. Waste is a separate choice; we show both 0% and 10% where it applies.
+    </p>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Formula result</th>
+            <th>Before waste</th>
+            <th>With 10% waste</th>
+            <th>YardTally tool</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            study.scenarios.map((s) => (
+              <tr>
+                <td>
+                  <strong>{s.label}</strong>
+                  <br />
+                  <span class="meta-row">{s.dimensions}</span>
+                </td>
+                <td>
+                  <code>{s.formula}</code>
+                </td>
+                <td>
+                  {s.baseline.volumeCuFt} cu ft · {s.baseline.volumeCuYd} cu yd
+                  {s.baseline.bags80 != null && (
+                    <>
+                      <br />
+                      {s.baseline.bags80} × 80 lb · {s.baseline.bags60} × 60 lb
+                    </>
+                  )}
+                  {s.baseline.bags2CuFt != null && (
+                    <>
+                      <br />
+                      {s.baseline.bags2CuFt} × 2 cu ft · {s.baseline.bags3CuFt} × 3 cu ft
+                    </>
+                  )}
+                  {s.baseline.tonsAtDensity != null && (
+                    <>
+                      <br />≈ {s.baseline.tonsAtDensity} tons ({s.baseline.densityNote})
+                    </>
+                  )}
+                </td>
+                <td>
+                  {s.withWaste ? (
+                    <>
+                      {s.withWaste.volumeCuFt} cu ft · {s.withWaste.volumeCuYd} cu yd
+                      {s.withWaste.bags80 != null && (
+                        <>
+                          <br />
+                          {s.withWaste.bags80} × 80 lb · {s.withWaste.bags60} × 60 lb
+                        </>
+                      )}
+                      {s.withWaste.tonsAtDensity != null && (
+                        <>
+                          <br />≈ {s.withWaste.tonsAtDensity} tons
+                        </>
+                      )}
+                    </>
+                  ) : (
+                    <em>n/a (no default waste on this material)</em>
+                  )}
+                </td>
+                <td>
+                  <a href={s.yardtallyPath}>{s.yardtallyPath}</a>
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How we test (methodology)</h2>
+    <ol>
+      <li>Fix the four scenarios above. No mid-run dimension changes.</li>
+      <li>Compute the baseline with the formulas in code (same math as YardTally Vitest coverage).</li>
+      <li>
+        Cite bag yields from manufacturer TDS links in Sources—not from another blog’s chart.
+      </li>
+      <li>
+        Run each listed calculator (or exclude it with a reason). Record the exact on-screen output, waste note,
+        rounding, URL, and date.
+      </li>
+      <li>Compare fairly: defaults left as loaded unless noted; no invented competitor figures.</li>
+    </ol>
+
+    <h2>Calculators in the panel</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Calculator</th>
+            <th>Materials</th>
+            <th>Status</th>
+            <th>URL</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            study.calculators.map((c) => (
+              <tr>
+                <td>{c.name}</td>
+                <td>{c.materials.join(', ')}</td>
+                <td>
+                  {c.status === 'pending' && <em>PENDING — awaiting verified run</em>}
+                  {c.status === 'recorded' && 'Recorded'}
+                  {c.status === 'excluded' && <>Excluded: {c.excludeReason}</>}
+                </td>
+                <td>
+                  {c.url.startsWith('/') ? (
+                    <a href={c.url}>{c.url}</a>
+                  ) : (
+                    <a href={c.url} rel="noopener noreferrer">
+                      {c.url}
+                    </a>
+                  )}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="comparison">Comparison tables</h2>
+    {
+      study.scenarios.map((s) => (
+        <section>
+          <h3>{s.label}</h3>
+          <p>
+            Baseline before waste: <strong>{s.baseline.volumeCuFt} cu ft</strong> (
+            {s.baseline.volumeCuYd} cu yd)
+            {s.baseline.bags80 != null && (
+              <>
+                ; bags at manufacturer yield:{' '}
+                <strong>
+                  {s.baseline.bags80} × 80 lb / {s.baseline.bags60} × 60 lb
+                </strong>
+              </>
+            )}
+            .
+          </p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Calculator</th>
+                  <th>Primary output</th>
+                  <th>Volume</th>
+                  <th>Bags / tons</th>
+                  <th>Waste noted</th>
+                  <th>Rounding</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody>
+                {study.calculators
+                  .filter(
+                    (c) =>
+                      c.materials.includes(s.material) ||
+                      (s.material === 'soil' && c.materials.includes('mulch')),
+                  )
+                  .map((c) => {
+                    const obs = study.observations.find(
+                      (o) => o.calculatorId === c.id && o.scenarioId === s.id,
+                    );
+                    if (!obs) {
+                      return (
+                        <tr>
+                          <td>{c.name}</td>
+                          <td colspan="6">
+                            <em>PENDING — placeholder until owner observation file</em>
+                          </td>
+                        </tr>
+                      );
+                    }
+                    return (
+                      <tr>
+                        <td>{c.name}</td>
+                        <td>{obs.rawPrimaryOutput}</td>
+                        <td>
+                          {obs.volumeCuFt != null ? `${obs.volumeCuFt} cu ft` : '—'}
+                          {obs.volumeCuYd != null ? ` / ${obs.volumeCuYd} cu yd` : ''}
+                        </td>
+                        <td>
+                          {obs.bags80 != null && <>{obs.bags80} × 80 lb </>}
+                          {obs.bags60 != null && <>{obs.bags60} × 60 lb </>}
+                          {obs.bags2CuFt != null && <>{obs.bags2CuFt} × 2 cu ft </>}
+                          {obs.tons != null && <>{obs.tons} tons</>}
+                          {obs.bags80 == null &&
+                            obs.bags60 == null &&
+                            obs.bags2CuFt == null &&
+                            obs.tons == null &&
+                            '—'}
+                        </td>
+                        <td>{obs.wasteFactorNoted}</td>
+                        <td>{obs.roundingNoted}</td>
+                        <td>{obs.dateChecked}</td>
+                      </tr>
+                    );
+                  })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))
+    }
+
+    <h2>Spread (min / max / %)</h2>
+    <p>
+      {
+        pending ? (
+          <>
+            <em>PENDING.</em> Once observations land, this section will report min, max, and percent spread for
+            the primary comparable metric on each scenario (typically 80 lb bags for the slab; cubic yards for
+            gravel and mulch).
+          </>
+        ) : (
+          <>Spread statistics will be computed from recorded observations only.</>
+        )
+      }
+    </p>
+
+    <h2>Key findings</h2>
+    <ul>
+      <li>
+        Baseline math is not in dispute: the 10×10×4″ slab is 33.33 cu ft / 1.235 cu yd; at 0.60 cu ft per 80 lb
+        bag that is <strong>56 bags</strong> before waste and <strong>62 bags</strong> after 10%.
+      </li>
+      <li>
+        The gravel driveway (12×20×4″) is <strong>2.963 cu yd</strong> before waste (~4.0 tons at 2,700 lb/yd³);
+        with 10% allowance, <strong>3.259 cu yd</strong> (~4.4 tons).
+      </li>
+      <li>
+        Mulch at 200 sq ft × 3 in is <strong>50 cu ft / 1.852 cu yd</strong> — 25 of the 2 cu ft bags or 17 of the
+        3 cu ft bags.
+      </li>
+      <li>
+        A 4×8 raised bed 12 in deep needs <strong>32 cu ft (~1.185 cu yd)</strong> of soil fill—separate from
+        surface mulch.
+      </li>
+      <li>
+        {pending ? (
+          <em>Competitor disagreement stats: pending verified runs.</em>
+        ) : (
+          'See comparison tables for recorded spreads.'
+        )}
+      </li>
+    </ul>
+
+    <h2>What to buy (planning guidance)</h2>
+    <p>
+      For the slab, buy from the <strong>with-waste</strong> column unless your forms and base are unusually
+      tight—62 of the 80 lb bags (or 82 of the 60 lb) matches a 10% cushion on the manufacturer yield path. For
+      gravel, order closer to the with-waste yards if the stone yard tickets by loose volume. For mulch, the
+      no-waste bag count is fine for flat beds; add a bag or two if edges are irregular. Always confirm the yield
+      or density printed on the product you actually load.
+    </p>
+    <p>
+      Run the live tools:{' '}
+      <a href="/calculators/concrete-calculator/">concrete calculator</a>,{' '}
+      <a href="/calculators/gravel-calculator/">gravel calculator</a>,{' '}
+      <a href="/calculators/mulch-calculator/">mulch calculator</a>,{' '}
+      <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a>.
+    </p>
+
+    <h2 id="cite">Cite this study</h2>
+    <blockquote>
+      <p>{citeText}</p>
+    </blockquote>
+    <p>
+      Canonical URL: <a href={pagePath}>{citeUrl}</a>
+    </p>
+
+    <h2>FAQ</h2>
+    {
+      faqs.map((item) => (
+        <section>
+          <h3>{item.question}</h3>
+          <p>{item.answer}</p>
+        </section>
+      ))
+    }
+
+    <h2>Sources</h2>
+    <ul>
+      {
+        study.sources.map((src) => (
+          <li>
+            {src.href.startsWith('/') ? (
+              <a href={src.href}>{src.label}</a>
+            ) : (
+              <a href={src.href} rel="noopener noreferrer">
+                {src.label}
+              </a>
+            )}{' '}
+            — {src.usedFor} (checked {src.checked})
+          </li>
+        ))
+      }
+    </ul>
+
+    {
+      (relatedTools.length > 0 || relatedGuides.length > 0) && (
+        <h2>Related YardTally pages</h2>
+      )
+    }
+    {
+      relatedTools.length > 0 && (
+        <ul>
+          {relatedTools.map((t) => (
+            <li>
+              <a href={`/calculators/${t!.slug}/`}>{t!.h1}</a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    {
+      relatedGuides.length > 0 && (
+        <ul>
+          {relatedGuides.map((g) => (
+            <li>
+              <a href={`/guides/${g!.slug}/`}>{g!.h1}</a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <p>
+      <a href="/about/#maintainer">About the maintainer</a> · <a href="/methodology/">Methodology</a> ·{' '}
+      <a href="/studies/">All studies</a>
+    </p>
+  </article>
+</BaseLayout>

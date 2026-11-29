@@ -1,6 +1,6 @@
 # Growth / SEO status (living)
 
-**Last updated:** 2026-11-29 (analytics + content depth + size guides + shed)
+**Last updated:** 2026-11-29 (calculator disagreement study scaffold — awaiting owner data)
 
 Read this before planning growth, SEO, or content work. Update it in the **same PR** when you complete, start, or add an item. Do **not** invent metrics, directory confirmations, or off-repo actions — only record owner-confirmed facts.
 
@@ -28,11 +28,11 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Done
 
-- **2026-11-29 — this PR (analytics + content depth + size guides + shed):**
+- **2026-11-29 — calculator disagreement study scaffold (this PR, awaiting owner data):** Added `/studies/` index + `/studies/concrete-calculators-compared/` with fixed scenarios (10×10×4″ slab, 4×8×12″ raised bed, 12×20×4″ gravel, 200 sq ft × 3″ mulch), cited QUIKRETE/Sakrete baseline bag math, methodology/FAQ/cite block/Article+FAQ schema, sitemap + indexing audit + Vitest coverage. Competitor comparison cells are **explicit PENDING placeholders** — observation file format in `docs/studies/calculator-disagreement-DATA.md`. Minimal inbound links (home, methodology, footer, contact, llms). **No IndexNow.**
+- **2026-11-29 — analytics + content depth + size guides + shed (#58):**
   - **Analytics:** Verified `history.replaceState` on every auto-calc polluted GA4 landings (Enhanced Measurement history page_views). Query strings now write **only on Share**; `gtag` `page_path` / Accept `page_view` use pathname only. Fixed `calculation_run` (was referencing undeclared `calculatorId` → now `id` from `data-calculator`). Added `result_copy` / `result_share` / `result_print` via existing `track()` helper.
   - **Content depth:** Slab-cost $/sq ft-by-thickness + quote methodology (no invented regional averages); paint sq-ft/gal + one-wall / one-bedroom sections + metric L/m² coverage; lumber weight-per-foot / Sonotube sizes / roof shingle-square examples already present—paint guide + slab-cost bodies expanded.
   - **New URLs:** deck lists `10x10`, `12x12`, `12x20`, `16x16`; raised-bed mixes `4x4`, `3x6`, `4x12`; `/calculators/shed-materials-calculator/` (studs, plates, 4×8 sheathing + pitch factor). KEYWORD-MAP + llms + hub links. Metric: paint liters-first + m²/L coverage; bulk/mulch area shows m².
-  - **No IndexNow pre-deploy.**
 - **2026-11-27 — this PR (sitemap + slab-cost SEO):** Verified live `/sitemap-index.xml` → `sitemap-0.xml` already lists every calculator (incl. `/calculators/concrete-calculator/` and `/calculators/concrete-slab-cost-calculator/`) with apex HTTPS + trailing slash matching page canonicals; `robots.txt` already points at the index. Hardened `audit:indexing` to fail on any missing calculator/guide/hub/static indexable route, missing `lastmod`, or wrong robots Sitemap line; added `tests/sitemap-coverage.test.ts`; wired `npm run audit:indexing` into PR CI after build. Tightened slab-cost title/H1/meta to exact primary query; reciprocal internal links with concrete steps. GSC URL Inspection (2026-11-27): both concrete pages **Submitted and indexed**; resubmitted sitemap-index so Google re-fetches. **No IndexNow from this agent (pre-deploy).**
 - **2026-11-27 — SEO page fixes (#56):** Concrete slab cost title/H1/meta + numeric answerFirst; concrete calculator title “Slab Yards & Bags”; lumber meta + KEYWORD-MAP settle weight-per-foot on chart guide; brick mortar bags (QUIKRETE 1102: 37 bricks / 13 blocks per 80 lb) + retitle; mulch-depth duplicate takeaway removed; how-many-bags → slab-cost link. **No IndexNow.**
 - **2026-11-27 — Worker `/404/` body (#55):** Live `/404/` returned empty body + `Location: /404/` because the Worker fetched `/404.html` and Assets `force-trailing-slash` 307’d it. Now fetches ASSETS `/404/`, strips Location, forces status 404 (also covers `/404.html`).
@@ -82,24 +82,25 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Remaining / risks
 
-1. **After deploy (this PR — do not run IndexNow pre-deploy):** `npm run indexnow` (all `dist/` sitemap URLs including new deck/raised-bed guides + redirect targets; **do not change the IndexNow key**) **and** GSC URL Inspection → Request indexing for the seven new guide URLs + changed siblings; validate sitemap “indexed” count / discovered-not-indexed / redirect / noindex buckets.
-2. **After deploy (Agathox):** confirm Agathox can read the meta tag and/or `/.well-known/agathox-verification.txt` (200, no slash redirect); record listing URL here only when owner-confirmed.
-3. **Optional `sameAs` enrichment:** LinkedIn / X / Product Hunt URLs only when real — set via `PUBLIC_AUTHOR_SAME_AS` / `PUBLIC_ORG_SAME_AS` (GitHub default already ships). Do not invent profiles.
-4. **`PUBLIC_BING_SITE_VERIFICATION` unset** in Workers Builds — Bing HTML meta tag not emitted until set (Bing Webmaster itself was previously verified; confirm if meta tag is still desired).
-5. **Editorial backlinks** — essentially none yet; embed outreach + directories still open.
-6. **Reddit promotion paused (2026-11-19, owner decision).** Build karma with plain, **link-free** helpful comments before posting again. Do **not** mark the YardTally `r/SideProject` post as removed unless verified.
-7. Free-tool / calculator **directory submissions** beyond TinyLaunch (Agathox ownership tokens shipped 2026-11-20; listing URL unconfirmed until Agathox accepts).
-8. **Embed-widget outreach** to DIY / landscaping bloggers.
-9. Further impression-adjacent variants still open (e.g. stair **stringer**, not poured-step volume)—see `docs/ideas/README.md`. Avoid lumber-weight or CMU split URLs.
-10. **Weekly GSC check** and refresh baseline metrics in this file.
-11. **AdSense:** keep publishing on schedule; expect review ~3–4 weeks from application (Nov 2026).
-12. **TinyLaunch launch day 2026-12-07** — prepare listing assets; badge already via `PUBLIC_DIRECTORY_BADGES`.
-13. **CI follow-up (optional, off-repo):** if Workers Builds install still dominates, tune dashboard Node/cache settings (not expressible in-repo beyond `.npmrc`).
-14. **Re-run `npm run audit:ai-detect`** after future guide/tool body rewrites; keep [`docs/ai-detect-scores.md`](ai-detect-scores.md) in sync.
+1. **Calculator disagreement study:** merge verified competitor observations into `src/data/studies.ts`, set `competitorDataStatus: complete`, then open PR (not before). After deploy: IndexNow + GSC Request indexing for `/studies/` + `/studies/concrete-calculators-compared/`.
+2. **After deploy (#58 analytics/content/guides/shed — do not run IndexNow pre-deploy):** `npm run indexnow` (all `dist/` sitemap URLs including new deck/raised-bed guides + redirect targets; **do not change the IndexNow key**) **and** GSC URL Inspection → Request indexing for the seven new guide URLs + changed siblings; validate sitemap “indexed” count / discovered-not-indexed / redirect / noindex buckets. Confirm GA4 landings collapse to clean calculator paths and that `calculation_run` appears after manual calc.
+3. **After deploy (Agathox):** confirm Agathox can read the meta tag and/or `/.well-known/agathox-verification.txt` (200, no slash redirect); record listing URL here only when owner-confirmed.
+4. **Optional `sameAs` enrichment:** LinkedIn / X / Product Hunt URLs only when real — set via `PUBLIC_AUTHOR_SAME_AS` / `PUBLIC_ORG_SAME_AS` (GitHub default already ships). Do not invent profiles.
+5. **`PUBLIC_BING_SITE_VERIFICATION` unset** in Workers Builds — Bing HTML meta tag not emitted until set (Bing Webmaster itself was previously verified; confirm if meta tag is still desired).
+6. **Editorial backlinks** — essentially none yet; embed outreach + directories still open.
+7. **Reddit promotion paused (2026-11-19, owner decision).** Build karma with plain, **link-free** helpful comments before posting again. Do **not** mark the YardTally `r/SideProject` post as removed unless verified.
+8. Free-tool / calculator **directory submissions** beyond TinyLaunch (Agathox ownership tokens shipped 2026-11-20; listing URL unconfirmed until Agathox accepts).
+9. **Embed-widget outreach** to DIY / landscaping bloggers.
+10. Further impression-adjacent variants still open (e.g. stair **stringer**, not poured-step volume)—see `docs/ideas/README.md`. Avoid lumber-weight or CMU split URLs.
+11. **Weekly GSC check** and refresh baseline metrics in this file.
+12. **AdSense:** keep publishing on schedule; expect review ~3–4 weeks from application (Nov 2026).
+13. **TinyLaunch launch day 2026-12-07** — prepare listing assets; badge already via `PUBLIC_DIRECTORY_BADGES`.
+14. **CI follow-up (optional, off-repo):** if Workers Builds install still dominates, tune dashboard Node/cache settings (not expressible in-repo beyond `.npmrc`).
+15. **Re-run `npm run audit:ai-detect`** after future guide/tool body rewrites; keep [`docs/ai-detect-scores.md`](ai-detect-scores.md) in sync.
 
 ## In progress
 
-- None for the 2026-11-27 sitemap/slab-cost PR; off-repo directory/embed/Product Hunt work remains below.
+- **2026-11-29 — calculator disagreement study:** Branch `cursor/concrete-calculators-study-5106` has page structure + baselines. Awaiting owner/assistant observation JSON (see `docs/studies/calculator-disagreement-DATA.md`) before filling tables and opening a PR.
 
 ## Off-repo work
 

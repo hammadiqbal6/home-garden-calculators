@@ -12,6 +12,7 @@ export const STATIC_INDEXABLE_PATHS = Object.freeze([
   '/methodology/',
   '/calculators/',
   '/guides/',
+  '/studies/',
 ]);
 
 /** Pathnames that must stay out of the sitemap when present as HTML. */

@@ -338,6 +338,15 @@ for (const slug of guideSlugs) {
   );
 }
 
+const studySlugs = listChildSlugs('studies');
+for (const slug of studySlugs) {
+  requireInSitemap(
+    `/studies/${slug}/`,
+    report.expectedMissingFromSitemap,
+    report.expectedMissingLastmod,
+  );
+}
+
 const hubSlugs = listChildSlugs('hubs');
 for (const slug of hubSlugs) {
   requireInSitemap(

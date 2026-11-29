@@ -14,8 +14,8 @@ Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWT
 
 ### Done (as of 2026-11-29)
 
-- **Analytics + content depth + size guides + shed (this PR):** Clean GA4 paths (Share-only query sync; `calculation_run` / copy-share-print events fixed); slab-cost + paint depth; new deck/raised-bed size guides; `/calculators/shed-materials-calculator/`; paint metric liters + m²/L.
-- Prior: Sitemap coverage + slab-cost SEO; #56; Worker `/404/` (#55); embed (#54); analytics load (#53); geo consent (#52); TinyLaunch (2026-12-07).
+- **Calculator disagreement study scaffold (this PR):** `/studies/` + `/studies/concrete-calculators-compared/` with locked scenarios, cited baseline math (QUIKRETE/Sakrete yields), methodology/FAQ/cite/schema/sitemap/tests. Competitor cells are placeholders awaiting owner observation file (`docs/studies/calculator-disagreement-DATA.md`).
+- Prior: Analytics + content depth + size guides + shed (#58); Sitemap coverage + slab-cost SEO; #56; Worker `/404/` (#55); embed (#54); analytics load (#53); geo consent (#52); TinyLaunch (2026-12-07).
 
 ## Embed this calculator
 
@@ -32,7 +32,8 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (all sitemap URLs including new guides + shed calculator) **and** GSC URL Inspection → Request indexing for new/changed URLs. IndexNow key unchanged. Confirm GA4 landings collapse to clean calculator paths and that `calculation_run` appears after manual calc.
+- **Study data handoff:** owner/assistant supplies verified competitor observation JSON → fill tables → then open PR (do not merge placeholders).
+- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (all sitemap URLs including `/studies/`, new guides + shed) **and** GSC URL Inspection → Request indexing for new/changed URLs. IndexNow key unchanged. Confirm GA4 landings collapse to clean calculator paths and that `calculation_run` appears after manual calc.
 - After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
 - **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.

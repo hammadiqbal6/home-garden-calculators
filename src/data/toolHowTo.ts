@@ -286,6 +286,27 @@ export const toolHowTo: Record<string, ToolHowTo> = {
       },
     ],
   },
+  'shed-materials-calculator': {
+    name: 'How to estimate shed studs and sheathing',
+    steps: [
+      {
+        name: 'Enter floor size and wall height',
+        text: 'Use the rectangular footprint and finished wall height to the top plate.',
+      },
+      {
+        name: 'Set stud spacing and roof pitch',
+        text: 'Common planning spacing is 16 inches on center. Pitch is inches of rise per 12 inches of run (default 4/12).',
+      },
+      {
+        name: 'Read studs, plates, and 4×8 sheets',
+        text: 'Use the planning stud count and plate linear feet for a lumber list; wall and roof sheet counts include your waste percent.',
+      },
+      {
+        name: 'Add openings, rafters, and the pad separately',
+        text: 'Sketch door and window kings/jacks, size rafters or trusses from span tables, then estimate the slab or piers with the concrete tools.',
+      },
+    ],
+  },
   'deck-footing-calculator': {
     name: 'How to estimate deck footing count and concrete',
     steps: [

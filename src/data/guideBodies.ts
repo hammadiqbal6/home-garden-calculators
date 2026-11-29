@@ -760,6 +760,7 @@ export const guideBodies: Record<string, string> = {
       <h2>How much soil for a 4×8?</h2>
       <p>Volume is length × width × depth using interior dimensions. A 4×8 ft bed 12 in deep holds 32 cu ft (about 1.19 cu yd). Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Measure inside the boards, not outside.</p>
       <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
 
       <h2>What is a good soil mix?</h2>
       <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
@@ -837,11 +838,280 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
       </ul>
   `,
+  'raised-bed-soil-mix-4x4': `      <div class="takeaway"><strong>Key takeaway:</strong> Soil volume for a raised bed is length × width × depth using interior dimensions. A 4×4 bed 12 in deep holds 16 cu ft (about 0.59 cu yd), roughly <strong>11</strong> bags at 1.5 cu ft each. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.</div>
+
+      <h2>How much soil for a 4×4 raised bed?</h2>
+      <p>Volume is length × width × depth using interior dimensions. A 4×4 ft bed 12 in deep holds 16 cu ft (about 0.59 cu yd)—about 11 of the 1.5 cu ft bags before you blend products. Measure inside the boards, not outside.</p>
+      <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
+
+      <h2>What is a good soil mix?</h2>
+      <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
+      <p>At 12 inches depth (16 cu ft total), an equal-parts mix is about 5.3 cu ft of each component. A 70/30 mix is about 11.2 cu ft topsoil and 4.8 cu ft compost. Pick one coherent recipe and stick to it rather than stacking every internet blend at once.</p>
+
+      <h2>How deep should the soil be?</h2>
+      <p>Depth depends on crops and whether roots can enter native soil below. Many vegetables grow well in about a foot of improved media. Deep-rooted crops appreciate more. If the bed sits on open ground and you loosen native soil below, a 10–12 inch fill may behave deeper than the same fill on a sealed patio.</p>
+      <p>On hardscape, plan the full root depth inside the box and favor mixes that drain freely so the bed doesn't become a stagnant tub after storms. Width matters for access: many gardeners keep beds near 3–4 ft wide so they never step on the growing media.</p>
+
+      <h2>How bed volume is calculated</h2>
+      <p><strong>Cubic feet = length (ft) × width (ft) × (depth in inches ÷ 12).</strong></p>
+      <p><strong>Cubic yards = cubic feet ÷ 27.</strong></p>
+      <p><strong>1.5 cu ft bags ≈ ceil(cubic feet ÷ 1.5).</strong></p>
+      <p>Depth is the finished soil depth you want after settling, not the board height if you leave freeboard at the top.</p>
+
+      <h2>Worked example: 4×4 bed at 12 in and 18 in</h2>
+      <p>Interior footprint = 4 × 4 = 16 sq ft.</p>
+      <p>At 12 in depth: 16 × (12÷12) = <strong>16 cu ft ≈ 0.59 cu yd</strong>. At 1.5 cu ft per bag that is about <strong>11 bags</strong> (matches raised-bed calculator output).</p>
+      <p>At 18 in depth: 16 × 1.5 = <strong>24 cu ft ≈ 0.89 cu yd</strong>, roughly <strong>16</strong> of those 1.5 cu ft bags.</p>
+
+      <h2>Volume and bag planning table</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>4×4 ft raised bed fill volumes by soil depth (interior dimensions)</caption>
+        <thead>
+          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>6"</td><td>8</td><td>0.30</td><td>6</td></tr>
+          <tr><td>8"</td><td>10.6667</td><td>0.40</td><td>8</td></tr>
+          <tr><td>12"</td><td>16</td><td>0.59</td><td>11</td></tr>
+          <tr><td>18"</td><td>24</td><td>0.89</td><td>16</td></tr>
+          <tr><td>24"</td><td>32</td><td>1.19</td><td>22</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Bulk delivery often becomes cheaper near or above one cubic yard if you can wheelbarrow from the driveway. Bagged mixes win on small top-ups and patio beds with no native soil contact.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Build or place the frame on a level, well-drained spot; confirm interior length and width with a tape.</li>
+        <li>Choose crop-appropriate depth (many gardeners start near 10–12 in of quality media).</li>
+        <li>Calculate volume with the formula or <a href="/calculators/raised-bed-soil-calculator/">raised-bed calculator</a>.</li>
+        <li>Select an Iowa-style mix (equal parts topsoil / organic matter / coarse sand, or ~70% topsoil / ~30% compost) or a reputable bagged raised-bed mix.</li>
+        <li>Remove sod if present and loosen native soil at the base when the bed sits on ground so layers don't perch water.</li>
+        <li>Add mix in lifts and incorporate into the existing soil as Iowa recommends, lightly firming without compacting like a road base.</li>
+        <li>Water to settle, top off, soil-test after settling, then mulch paths and bed surfaces as appropriate.</li>
+      </ol>
+
+      <h2>What usually bites people</h2>
+      <ul>
+        <li>Order a little extra; mixes settle and compost volume shrinks over a season.</li>
+        <li>Ask bulk yards about screening, weed seeds, and whether the “topsoil” is sandy loam or heavy clay.</li>
+        <li>Keep treated lumber ratings appropriate for garden contact if you use pressure-treated sides.</li>
+        <li>Replenish organic matter annually; beds shrink as carbon decomposes.</li>
+        <li>Use mulch to cut evaporation; see the mulch depth guide for 2–3 in bed norms.</li>
+      </ul>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li>Buying “4×4” volume using outside board dimensions.</li>
+        <li>Filling only with pure compost or pure manure.</li>
+        <li>Creating a bathtub on compacted subgrade with no drainage path.</li>
+        <li>Mixing unreliable units (inches of depth treated as feet).</li>
+        <li>Assuming every bag labeled “garden soil” matches mineral topsoil; read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
+      </ul>
+
+      <h2>Settling, top-offs, and weight</h2>
+      <p>Freshly filled beds settle as air pockets collapse and organic matter breaks down, so it's normal to top off an inch or two after the first season. Fill to just below the rim at first so water doesn't wash soil over the edge. Mix components thoroughly rather than stacking abrupt layers that can slow water movement.</p>
+      <p>Soil is heavy when wet. A full 4×4 bed is a real load for a deck or rooftop not designed for it. For deliveries near or above one cubic yard, bulk soil is typically less expensive per cubic foot than bagged product, but you need a place for the pile and a plan to move it promptly.</p>
+
+      <p>Use interior dimensions. Outside board measurements quietly inflate the soil order.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
+      </ul>
+  `,
+  'raised-bed-soil-mix-3x6': `      <div class="takeaway"><strong>Key takeaway:</strong> Soil volume for a raised bed is length × width × depth using interior dimensions. A 3×6 bed 12 in deep holds 18 cu ft (about 0.67 cu yd), roughly <strong>12</strong> bags at 1.5 cu ft each. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.</div>
+
+      <h2>How much soil for a 3×6 raised bed?</h2>
+      <p>Volume is length × width × depth using interior dimensions. A 3×6 ft bed 12 in deep holds 18 cu ft (about 0.67 cu yd)—about 12 of the 1.5 cu ft bags before you blend products. Measure inside the boards, not outside.</p>
+      <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
+
+      <h2>What is a good soil mix?</h2>
+      <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
+      <p>At 12 inches depth (18 cu ft total), an equal-parts mix is about 6.0 cu ft of each component. A 70/30 mix is about 12.6 cu ft topsoil and 5.4 cu ft compost. Pick one coherent recipe and stick to it rather than stacking every internet blend at once.</p>
+
+      <h2>How deep should the soil be?</h2>
+      <p>Depth depends on crops and whether roots can enter native soil below. Many vegetables grow well in about a foot of improved media. Deep-rooted crops appreciate more. If the bed sits on open ground and you loosen native soil below, a 10–12 inch fill may behave deeper than the same fill on a sealed patio.</p>
+      <p>On hardscape, plan the full root depth inside the box and favor mixes that drain freely so the bed doesn't become a stagnant tub after storms. Width matters for access: many gardeners keep beds near 3–4 ft wide so they never step on the growing media.</p>
+
+      <h2>How bed volume is calculated</h2>
+      <p><strong>Cubic feet = length (ft) × width (ft) × (depth in inches ÷ 12).</strong></p>
+      <p><strong>Cubic yards = cubic feet ÷ 27.</strong></p>
+      <p><strong>1.5 cu ft bags ≈ ceil(cubic feet ÷ 1.5).</strong></p>
+      <p>Depth is the finished soil depth you want after settling, not the board height if you leave freeboard at the top.</p>
+
+      <h2>Worked example: 3×6 bed at 12 in and 18 in</h2>
+      <p>Interior footprint = 3 × 6 = 18 sq ft.</p>
+      <p>At 12 in depth: 18 × (12÷12) = <strong>18 cu ft ≈ 0.67 cu yd</strong>. At 1.5 cu ft per bag that is about <strong>12 bags</strong> (matches raised-bed calculator output).</p>
+      <p>At 18 in depth: 18 × 1.5 = <strong>27 cu ft ≈ 1.00 cu yd</strong>, roughly <strong>18</strong> of those 1.5 cu ft bags.</p>
+
+      <h2>Volume and bag planning table</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>3×6 ft raised bed fill volumes by soil depth (interior dimensions)</caption>
+        <thead>
+          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>6"</td><td>9</td><td>0.33</td><td>6</td></tr>
+          <tr><td>8"</td><td>12</td><td>0.44</td><td>8</td></tr>
+          <tr><td>12"</td><td>18</td><td>0.67</td><td>12</td></tr>
+          <tr><td>18"</td><td>27</td><td>1.00</td><td>18</td></tr>
+          <tr><td>24"</td><td>36</td><td>1.33</td><td>24</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Bulk delivery often becomes cheaper near or above one cubic yard if you can wheelbarrow from the driveway. Bagged mixes win on small top-ups and patio beds with no native soil contact.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Build or place the frame on a level, well-drained spot; confirm interior length and width with a tape.</li>
+        <li>Choose crop-appropriate depth (many gardeners start near 10–12 in of quality media).</li>
+        <li>Calculate volume with the formula or <a href="/calculators/raised-bed-soil-calculator/">raised-bed calculator</a>.</li>
+        <li>Select an Iowa-style mix (equal parts topsoil / organic matter / coarse sand, or ~70% topsoil / ~30% compost) or a reputable bagged raised-bed mix.</li>
+        <li>Remove sod if present and loosen native soil at the base when the bed sits on ground so layers don't perch water.</li>
+        <li>Add mix in lifts and incorporate into the existing soil as Iowa recommends, lightly firming without compacting like a road base.</li>
+        <li>Water to settle, top off, soil-test after settling, then mulch paths and bed surfaces as appropriate.</li>
+      </ol>
+
+      <h2>What usually bites people</h2>
+      <ul>
+        <li>Order a little extra; mixes settle and compost volume shrinks over a season.</li>
+        <li>Ask bulk yards about screening, weed seeds, and whether the “topsoil” is sandy loam or heavy clay.</li>
+        <li>Keep treated lumber ratings appropriate for garden contact if you use pressure-treated sides.</li>
+        <li>Replenish organic matter annually; beds shrink as carbon decomposes.</li>
+        <li>Use mulch to cut evaporation; see the mulch depth guide for 2–3 in bed norms.</li>
+      </ul>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li>Buying “3×6” volume using outside board dimensions.</li>
+        <li>Filling only with pure compost or pure manure.</li>
+        <li>Creating a bathtub on compacted subgrade with no drainage path.</li>
+        <li>Mixing unreliable units (inches of depth treated as feet).</li>
+        <li>Assuming every bag labeled “garden soil” matches mineral topsoil; read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
+      </ul>
+
+      <h2>Settling, top-offs, and weight</h2>
+      <p>Freshly filled beds settle as air pockets collapse and organic matter breaks down, so it's normal to top off an inch or two after the first season. Fill to just below the rim at first so water doesn't wash soil over the edge. Mix components thoroughly rather than stacking abrupt layers that can slow water movement.</p>
+      <p>Soil is heavy when wet. A full 3×6 bed is a real load for a deck or rooftop not designed for it. For deliveries near or above one cubic yard, bulk soil is typically less expensive per cubic foot than bagged product, but you need a place for the pile and a plan to move it promptly.</p>
+
+      <p>Use interior dimensions. Outside board measurements quietly inflate the soil order.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
+      </ul>
+  `,
+  'raised-bed-soil-mix-4x12': `      <div class="takeaway"><strong>Key takeaway:</strong> Soil volume for a raised bed is length × width × depth using interior dimensions. A 4×12 bed 12 in deep holds 48 cu ft (about 1.78 cu yd), roughly <strong>32</strong> bags at 1.5 cu ft each. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.</div>
+
+      <h2>How much soil for a 4×12 raised bed?</h2>
+      <p>Volume is length × width × depth using interior dimensions. A 4×12 ft bed 12 in deep holds 48 cu ft (about 1.78 cu yd)—about 32 of the 1.5 cu ft bags before you blend products. Measure inside the boards, not outside.</p>
+      <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, and <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>.</p>
+
+      <h2>What is a good soil mix?</h2>
+      <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
+      <p>At 12 inches depth (48 cu ft total), an equal-parts mix is about 16.0 cu ft of each component. A 70/30 mix is about 33.6 cu ft topsoil and 14.4 cu ft compost. Pick one coherent recipe and stick to it rather than stacking every internet blend at once.</p>
+
+      <h2>How deep should the soil be?</h2>
+      <p>Depth depends on crops and whether roots can enter native soil below. Many vegetables grow well in about a foot of improved media. Deep-rooted crops appreciate more. If the bed sits on open ground and you loosen native soil below, a 10–12 inch fill may behave deeper than the same fill on a sealed patio.</p>
+      <p>On hardscape, plan the full root depth inside the box and favor mixes that drain freely so the bed doesn't become a stagnant tub after storms. Width matters for access: many gardeners keep beds near 3–4 ft wide so they never step on the growing media.</p>
+
+      <h2>How bed volume is calculated</h2>
+      <p><strong>Cubic feet = length (ft) × width (ft) × (depth in inches ÷ 12).</strong></p>
+      <p><strong>Cubic yards = cubic feet ÷ 27.</strong></p>
+      <p><strong>1.5 cu ft bags ≈ ceil(cubic feet ÷ 1.5).</strong></p>
+      <p>Depth is the finished soil depth you want after settling, not the board height if you leave freeboard at the top.</p>
+
+      <h2>Worked example: 4×12 bed at 12 in and 18 in</h2>
+      <p>Interior footprint = 4 × 12 = 48 sq ft.</p>
+      <p>At 12 in depth: 48 × (12÷12) = <strong>48 cu ft ≈ 1.78 cu yd</strong>. At 1.5 cu ft per bag that is about <strong>32 bags</strong> (matches raised-bed calculator output).</p>
+      <p>At 18 in depth: 48 × 1.5 = <strong>72 cu ft ≈ 2.67 cu yd</strong>, roughly <strong>48</strong> of those 1.5 cu ft bags.</p>
+
+      <h2>Volume and bag planning table</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>4×12 ft raised bed fill volumes by soil depth (interior dimensions)</caption>
+        <thead>
+          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>6"</td><td>24</td><td>0.89</td><td>16</td></tr>
+          <tr><td>8"</td><td>32</td><td>1.19</td><td>22</td></tr>
+          <tr><td>12"</td><td>48</td><td>1.78</td><td>32</td></tr>
+          <tr><td>18"</td><td>72</td><td>2.67</td><td>48</td></tr>
+          <tr><td>24"</td><td>96</td><td>3.56</td><td>64</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Bulk delivery often becomes cheaper near or above one cubic yard if you can wheelbarrow from the driveway. Bagged mixes win on small top-ups and patio beds with no native soil contact.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Build or place the frame on a level, well-drained spot; confirm interior length and width with a tape.</li>
+        <li>Choose crop-appropriate depth (many gardeners start near 10–12 in of quality media).</li>
+        <li>Calculate volume with the formula or <a href="/calculators/raised-bed-soil-calculator/">raised-bed calculator</a>.</li>
+        <li>Select an Iowa-style mix (equal parts topsoil / organic matter / coarse sand, or ~70% topsoil / ~30% compost) or a reputable bagged raised-bed mix.</li>
+        <li>Remove sod if present and loosen native soil at the base when the bed sits on ground so layers don't perch water.</li>
+        <li>Add mix in lifts and incorporate into the existing soil as Iowa recommends, lightly firming without compacting like a road base.</li>
+        <li>Water to settle, top off, soil-test after settling, then mulch paths and bed surfaces as appropriate.</li>
+      </ol>
+
+      <h2>What usually bites people</h2>
+      <ul>
+        <li>Order a little extra; mixes settle and compost volume shrinks over a season.</li>
+        <li>Ask bulk yards about screening, weed seeds, and whether the “topsoil” is sandy loam or heavy clay.</li>
+        <li>Keep treated lumber ratings appropriate for garden contact if you use pressure-treated sides.</li>
+        <li>Replenish organic matter annually; beds shrink as carbon decomposes.</li>
+        <li>Use mulch to cut evaporation; see the mulch depth guide for 2–3 in bed norms.</li>
+      </ul>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li>Buying “4×12” volume using outside board dimensions.</li>
+        <li>Filling only with pure compost or pure manure.</li>
+        <li>Creating a bathtub on compacted subgrade with no drainage path.</li>
+        <li>Mixing unreliable units (inches of depth treated as feet).</li>
+        <li>Assuming every bag labeled “garden soil” matches mineral topsoil; read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
+      </ul>
+
+      <h2>Settling, top-offs, and weight</h2>
+      <p>Freshly filled beds settle as air pockets collapse and organic matter breaks down, so it's normal to top off an inch or two after the first season. Fill to just below the rim at first so water doesn't wash soil over the edge. Mix components thoroughly rather than stacking abrupt layers that can slow water movement.</p>
+      <p>Soil is heavy when wet. A full 4×12 bed is a real load for a deck or rooftop not designed for it. For deliveries near or above one cubic yard, bulk soil is typically less expensive per cubic foot than bagged product, but you need a place for the pile and a plan to move it promptly.</p>
+
+      <p>Use interior dimensions. Outside board measurements quietly inflate the soil order.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
+      </ul>
+  `,
   'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Key takeaway:</strong> Estimate wall area as perimeter × ceiling height, subtract doors and windows, then divide by label coverage per coat. BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; YardTally defaults to 350. Multiply by the number of coats and read your can.</div>
 
       <h2>How many square feet does a gallon of paint cover?</h2>
       <p>BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints. YardTally defaults to 350. Rough texture, primer needs, and big color changes push you toward the low end. Read the can in your hand—not a generic blog chart.</p>
-      <p>Coverage is never a single magic number. Smooth, primed drywall often lands toward the high end of a label range. Porous new drywall, heavy texture, or a dark-to-light color change lands toward the low end and may need primer plus extra finish coats. Always use the coverage printed on the product you buy, then run the <a href="/calculators/paint-calculator/">paint calculator</a> with that number.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Square feet one gallon covers per coat (BEHR interior band; confirm your can)</caption>
+        <thead><tr><th>Surface / situation</th><th>Planning coverage</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Smooth, primed drywall</td><td>~350–400 sq ft/gal</td><td>High end of Behr’s published band</td></tr>
+          <tr><td>YardTally default</td><td>350 sq ft/gal</td><td>Mid-range until you override</td></tr>
+          <tr><td>Texture, new drywall, color change</td><td>~250–300 sq ft/gal</td><td>Low end; primer may still be required</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Coverage is never a single magic number. Always use the coverage printed on the product you buy, then run the <a href="/calculators/paint-calculator/">paint calculator</a> with that number. Metric shoppers: ~8.6 m² per liter ≈ 350 sq ft per gallon.</p>
+
+      <h2>How much paint for one wall?</h2>
+      <p>One wall is width × height, minus openings on that wall only. A 12×8 ft accent wall with no openings is 96 sq ft. At 350 sq ft/gal, two coats need about 0.55 gallons—one gallon of the same batch usually covers it with touch-up left. Measure picture windows or patio doors that sit on that wall so you don't over-subtract.</p>
+
+      <h2>How much paint for one bedroom?</h2>
+      <p>Use the full room formula: 2×(L+W)×H, subtract doors and windows, then coats ÷ coverage. A typical 12×12×8 bedroom after one door and two windows is about 334 sq ft paintable—about two gallons for two coats at 350 sq ft/gal. The 12×14 worked example below is the same method with a slightly larger footprint.</p>
 
       <h2>How much area will one gallon of paint cover?</h2>
       <p>Plan with the same 250–400 sq ft per gallon band Behr publishes for those interior lines, and treat 350 as a mid-range planning default until your can says otherwise. One gallon covers one coat on that area. Two coats roughly double the gallons. Keep ceilings, trim, and doors as separate takeoffs so wall gallons stay accurate.</p>
@@ -1040,7 +1310,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Is this a 12×16 deck plan or a material list?</h2>
       <p>It's a material-list starting point for shopping, not construction plans and not a priced BOM. Board, joist, and fastener counts help you order lumber. Verify joist and beam sizes against current AWC or DCA span tables, the decking brand, and local permits before you build.</p>
       <p>The <a href="/calculators/deck-material-calculator/">deck material calculator</a> encodes that simplified model with defaults of 5.5 in board width (dimensional 6 in decking allowance for gap), 12 ft board length, 16 in joist spacing, and about two screws per board-foot. Real decks also need beams, posts, footings, ledger details, flashing, railings, and lateral bracing. None of those are fully designed here.</p>
-      <p>For a larger sister takeoff, see the <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube concrete guide</a> when estimating footing mix. Low retaining edges beside a patio-to-deck transition are a different system; compare with the <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> guide if you're holding soil, not framing lumber.</p>
+      <p>Sister takeoffs: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and the larger <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube concrete guide</a> when estimating footing mix. Low retaining edges beside a patio-to-deck transition are a different system; compare with the <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> guide if you're holding soil, not framing lumber.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>For a rectangular deck with boards running along the length dimension:</p>
@@ -1106,7 +1376,7 @@ export const guideBodies: Record<string, string> = {
         <li>Flash ledgers properly; deck ledger failures are a known safety issue when details are skipped.</li>
         <li>Account for stair stringers and landing framing as extra takeoffs.</li>
         <li>Stain or seal according to product instructions after moisture targets are met.</li>
-        <li>Compare counts with the larger <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a> if you're sizing up later.</li>
+        <li>Compare counts with the <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or larger <a href="/guides/deck-material-list-16x24/">16×24</a> lists if you're changing footprint later.</li>
       </ul>
 
       <h2>Mistakes I see a lot</h2>
@@ -1136,7 +1406,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Is a 16×24 list the same as 12×16 scaled?</h2>
       <p>No. Same takeoff method, but you can't multiply the 12×16 counts by area and call it done. Orientation, stock splices, and joist span direction change the math, and a 16×24 usually needs a larger footing and beam plan. Use these numbers or set length = 24 and width = 16 in the deck calculator.</p>
-      <p>Compare the smaller sister takeoff in the <a href="/guides/deck-material-list-12x16/">12×16 deck material list</a> to sanity-check orientation logic, not to scale counts. Run the live tool in the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your board width or joist spacing differs from YardTally defaults.</p>
+      <p>Compare sister takeoffs for <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, and <a href="/guides/deck-material-list-16x16/">16×16</a> to sanity-check orientation logic, not to scale counts. Run the live tool in the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your board width or joist spacing differs from YardTally defaults.</p>
 
       <h2>Clear assumptions for this material list</h2>
       <ul>
@@ -1220,7 +1490,7 @@ export const guideBodies: Record<string, string> = {
         <li>Crown joists up; keep fastener rows consistent.</li>
         <li>Flash ledgers properly; ledger failures are a known safety issue when details are skipped.</li>
         <li>Account for stair stringers and landing framing as extra takeoffs.</li>
-        <li>Compare your counts against the smaller <a href="/guides/deck-material-list-12x16/">12×16 list</a> to sanity-check orientation math, not to scale the list.</li>
+        <li>Compare your counts against the <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, or <a href="/guides/deck-material-list-16x16/">16×16</a> lists to sanity-check orientation math, not to scale the list.</li>
       </ul>
 
       <h2>Mistakes I see a lot</h2>
@@ -1240,6 +1510,372 @@ export const guideBodies: Record<string, string> = {
 
       <p>Sort boards for crown before you leave the yard. A cheap board with a bad twist isn't a bargain mid-span.</p>
 
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li>Check current American Wood Council (AWC) / DCA deck span tables and your decking brand’s installation guide for joist spacing and allowable spans. YardTally’s 5.5 in face width and 16 in O.C. joist figures are calculator planning defaults, not engineered design.</li>
+      </ul>
+  `,
+  'deck-material-list-10x10': `      <div class="takeaway"><strong>Key takeaway:</strong> A 10×10 ft deck is 100 sq&nbsp;ft. With YardTally defaults (5.5&nbsp;in face width, 12&nbsp;ft stock, 16&nbsp;in O.C. joists), plan about <strong>22</strong> twelve-foot deck boards and <strong>8</strong> field joists before waste. Square footprint, so board count is the same either way. This is a shopping takeoff, not construction plans.</div>
+
+      <h2>Is this a 10×10 deck plan or a material list?</h2>
+      <p>It's a material-list starting point for shopping, not construction plans and not a priced BOM. Board, joist, and fastener counts help you order lumber. Verify joist and beam sizes against current AWC or DCA span tables, the decking brand, and local permits before you build.</p>
+      <p>The <a href="/calculators/deck-material-calculator/">deck material calculator</a> encodes that simplified model with defaults of 5.5 in board width (dimensional 6 in decking allowance for gap), 12 ft board length, 16 in joist spacing, and about two screws per board-foot. Real decks also need beams, posts, footings, ledger details, flashing, railings, and lateral bracing. None of those are fully designed here.</p>
+      <p>Compare sister takeoffs for a <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck when you're sizing up or down. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube concrete guide</a> when estimating footing mix.</p>
+
+      <h2>How a basic deck takeoff works</h2>
+      <p>For a rectangular deck with boards running along the length dimension:</p>
+      <ul>
+        <li><strong>Board rows</strong> ≈ ceil(width ÷ board face width).</li>
+        <li><strong>Boards per row</strong> ≈ ceil(length ÷ board stock length).</li>
+        <li><strong>Deck boards</strong> = rows × boards per row.</li>
+        <li><strong>Joists</strong> ≈ floor(length ÷ joist spacing) + 1 (plus separate rim/band joists in many layouts).</li>
+      </ul>
+
+      <h2>How many deck boards for a 10×10 deck?</h2>
+      <p>With YardTally defaults and either orientation on a square, plan about <strong>22</strong> twelve-foot boards before waste. Rows = ceil(10 ÷ 5.5/12) = 22; boards per row = ceil(10 ÷ 12) = 1.</p>
+      <p>Using calculator inputs length = 10 ft (board direction), width = 10 ft (across boards), 5.5 in face width, 12 ft boards, 16 in joist spacing:</p>
+      <ul>
+        <li>Area = <strong>100 sq ft</strong>.</li>
+        <li>Rows = ceil(10 ÷ 5.5/12) = <strong>22 board rows</strong>; boards per row = 1 → <strong>22 deck boards</strong>.</li>
+        <li>Board linear feet = 22 × 12 = <strong>264</strong>; screws ≈ <strong>528</strong> at two per board-foot.</li>
+      </ul>
+      <p>Add waste for bad boards, picture-frame borders, and angle cuts. Composite decking may use different widths, hidden clips, and gapping rules. Follow that brand’s installation guide rather than wood defaults.</p>
+
+      <h2>How many joists for a 10×10 deck?</h2>
+      <p>At YardTally’s 16 in on-center planning default, field joists = floor(10 ÷ 16/12) + 1 = <strong>8 joists</strong>. Rim joists are counted separately as 2 in the tool. Check current AWC or DCA tables and your decking brand—some composites require 12 in O.C.</p>
+      <p>A 10×10 sits toward the small end of backyard decks, but ledger flashing, post bases, and guards still matter when the walking surface is more than about 30 inches above grade. Don't skip those details because the board count looks simple.</p>
+
+      <h2>Planning table (YardTally defaults)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Illustrative decking counts for a 10×10 ft square (5.5 in face, 12 ft boards, 16 in O.C.)</caption>
+        <thead>
+          <tr><th>Board run direction</th><th>Deck boards</th><th>Joists (field)</th><th>Board lin ft</th><th>Screws (est.)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Along either 10 ft side</td><td>22</td><td>8</td><td>264</td><td>528</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Beyond boards: beams, posts, and footings</h2>
+      <p>A board-and-joist shopping list is only the deck skin and ribs. Beams that carry joists, posts that carry beams, and footings that carry posts must be sized for tributary load, snow load where applicable, and species/grade. Many jurisdictions require permits and inspections for elevated decks. Ledger connections to houses need correct flashing and tension hardware.</p>
+      <p>Footing volume is a concrete problem. Once you know diameter and depth (often to below frost), estimate bags or yards with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube / concrete tube calculator</a> and guides such as <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> or <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a>. Pair pier counts with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> when you're still laying out post spacing.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Confirm finished deck size (10×10), height, ledger vs freestanding, and railing needs with local code.</li>
+        <li>Choose decking direction for appearance (on a square, board count stays the same with these defaults).</li>
+        <li>Run the <a href="/calculators/deck-material-calculator/">deck material calculator</a> with your board width and joist spacing.</li>
+        <li>Size beams and posts from current AWC/DCA span tables or an engineer. Don't guess from board count alone.</li>
+        <li>Plan footings below frost where required; estimate concrete separately.</li>
+        <li>Order fasteners rated for the lumber or composite system.</li>
+        <li>Dry-fit patterns, then fasten per manufacturer spacing diagrams.</li>
+      </ol>
+
+      <h2>Tips</h2>
+      <ul>
+        <li>Treat 16 in on-center as a YardTally planning default until span tables and the decking brand say otherwise.</li>
+        <li>Crown joists up; align fastener rows for a cleaner look.</li>
+        <li>Flash ledgers properly; deck ledger failures are a known safety issue when details are skipped.</li>
+        <li>Account for stair stringers and landing framing as extra takeoffs.</li>
+        <li>Compare counts with the <a href="/guides/deck-material-list-12x12/">12×12</a> or <a href="/guides/deck-material-list-12x16/">12×16</a> lists if you're sizing up later.</li>
+      </ul>
+
+      <h2>Mistakes I see a lot</h2>
+      <ul>
+        <li>Ordering boards without deciding seam layout even on a short 10 ft run.</li>
+        <li>Using interior fasteners on exterior treated lumber.</li>
+        <li>Ignoring post-to-beam hardware and lateral load paths.</li>
+        <li>Assuming this material list replaces a permit set of drawings.</li>
+        <li>Forgetting that railings can require stronger boundary joists or blocking.</li>
+        <li>Citing a standards-organization homepage as if it were the span table you actually checked.</li>
+      </ul>
+
+      <h2>Permits, footings, and guards</h2>
+      <p>Deck projects commonly require a permit and inspections, and the rules cover items a board count can't: footing size and depth, ledger attachment, joist and beam spans, stair geometry, and guards. Model codes generally call for guards when the walking surface is more than 30 inches above the ground, but local amendments differ. Confirm with your building department before buying lumber.</p>
+
+      <p>When the math is close, I buy the extra unit. Leftover material beats a second delivery fee.</p>
+
+      <p>Count joists as span ÷ spacing + 1. Forget the +1 and you're short a stick at the lumber yard.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li>Check current American Wood Council (AWC) / DCA deck span tables and your decking brand’s installation guide for joist spacing and allowable spans. YardTally’s 5.5 in face width and 16 in O.C. joist figures are calculator planning defaults, not engineered design.</li>
+      </ul>
+  `,
+  'deck-material-list-12x12': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×12 ft deck is 144 sq&nbsp;ft. With YardTally defaults (5.5&nbsp;in face width, 12&nbsp;ft stock, 16&nbsp;in O.C. joists), plan about <strong>27</strong> twelve-foot deck boards and <strong>10</strong> field joists before waste. Square footprint keeps the board count the same either way. Shopping takeoff only—not construction plans.</div>
+
+      <h2>Is this a 12×12 deck plan or a material list?</h2>
+      <p>It's a shopping takeoff, not plans and not a priced bill of materials. Use it to ballpark boards, joists, and screws. Structural sizes still come from current AWC or DCA span tables, the decking brand, and local permits.</p>
+      <p>Run live numbers in the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your face width or joist spacing differs from YardTally defaults (5.5 in face, 12 ft stock, 16 in O.C.). Beams, posts, footings, ledgers, railings, and bracing are outside this simplified board-and-joist model.</p>
+      <p>Sibling size lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Footing mix belongs with the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube guide</a> and <a href="/guides/how-many-bags-of-concrete/">bag charts</a>.</p>
+
+      <h2>How a basic deck takeoff works</h2>
+      <p>Boards run along length; count across width:</p>
+      <ul>
+        <li><strong>Board rows</strong> ≈ ceil(width ÷ board face width).</li>
+        <li><strong>Boards per row</strong> ≈ ceil(length ÷ board stock length).</li>
+        <li><strong>Deck boards</strong> = rows × boards per row.</li>
+        <li><strong>Joists</strong> ≈ floor(length ÷ joist spacing) + 1, plus rim/band joists counted separately.</li>
+      </ul>
+
+      <h2>How many deck boards for a 12×12 deck?</h2>
+      <p>With YardTally defaults on a square, plan about <strong>27</strong> twelve-foot boards before waste. That matches length = 12 and width = 12 in the calculator.</p>
+      <p>Worked inputs: 5.5 in face, 12 ft boards, 16 in joist spacing:</p>
+      <ul>
+        <li>Area = <strong>144 sq ft</strong>.</li>
+        <li>Rows = ceil(12 ÷ 5.5/12) = <strong>27</strong>; boards per row = ceil(12 ÷ 12) = 1 → <strong>27 deck boards</strong>.</li>
+        <li>Board linear feet = 27 × 12 = <strong>324</strong>; screws ≈ <strong>648</strong> at two per board-foot.</li>
+      </ul>
+      <p>Budget waste for culls, borders, and miters. Composite systems often change face width and fastener counts—follow that brand sheet.</p>
+
+      <h2>How many joists for a 12×12 deck?</h2>
+      <p>At 16 in O.C., field joists = floor(12 ÷ 16/12) + 1 = <strong>10 joists</strong>. The tool also counts 2 rim joists. Some composites require 12 in O.C.; verify against current AWC/DCA tables and the decking brand.</p>
+      <p>A 12 ft board run with 12 ft stock means one board per row and no mid-span butt joints in that orientation. That's convenient for shopping, but you still need a beam and post plan that matches the joist spans you actually build.</p>
+
+      <h2>Planning table (YardTally defaults)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Illustrative decking counts for a 12×12 ft square (5.5 in face, 12 ft boards, 16 in O.C.)</caption>
+        <thead>
+          <tr><th>Board run direction</th><th>Deck boards</th><th>Joists (field)</th><th>Board lin ft</th><th>Screws (est.)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Along either 12 ft side</td><td>27</td><td>10</td><td>324</td><td>648</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Beyond boards: beams, posts, and footings</h2>
+      <p>Don't treat board count as a beam schedule. Size beams and posts from span tables or an engineer, then plan footings for load and frost depth. Use the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> for a spacing-grid pier count, then the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for bag totals.</p>
+      <p>Attached decks need correct ledger flashing and tension hardware. Freestanding decks need bracing against lateral movement. Neither shows up in a simple decking takeoff.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Confirm finished size (12×12), height, ledger vs freestanding, and railing needs.</li>
+        <li>Choose decking direction for look; board count stays matched on a square with these defaults.</li>
+        <li>Run the <a href="/calculators/deck-material-calculator/">deck material calculator</a> with your actual board width.</li>
+        <li>Size beams and posts from current AWC/DCA tables or an engineer.</li>
+        <li>Plan frost-depth footings; estimate concrete separately.</li>
+        <li>Order exterior-rated fasteners for the lumber or clip system.</li>
+        <li>Dry-fit, then fasten per the manufacturer diagram.</li>
+      </ol>
+
+      <h2>Tips</h2>
+      <ul>
+        <li>Keep 16 in O.C. as a wood-deck planning default until the brand or span table says otherwise.</li>
+        <li>Crown joists up; keep screw lines straight.</li>
+        <li>Flash ledgers; don't rely on caulk alone.</li>
+        <li>Stairs and landings are separate takeoffs.</li>
+        <li>Sanity-check against the <a href="/guides/deck-material-list-10x10/">10×10</a> or <a href="/guides/deck-material-list-12x16/">12×16</a> lists when comparing footprints.</li>
+      </ul>
+
+      <h2>Mistakes I see a lot</h2>
+      <ul>
+        <li>Assuming a square deck needs no orientation decision for seams and picture frames.</li>
+        <li>Interior screws on treated outdoor lumber.</li>
+        <li>Skipping post-to-beam hardware because the deck “isn't that big.”</li>
+        <li>Treating this list as a permit drawing set.</li>
+        <li>Forgetting railing blocking at the perimeter.</li>
+      </ul>
+
+      <h2>Permits, footings, and guards</h2>
+      <p>Permits and inspections still apply on a 12×12 when the deck is elevated. Guard rules often kick in above about 30 inches to grade. Footing depth must reach below local frost in cold climates. Ask the building department before you buy a truckload of lumber.</p>
+
+      <p>When the math is close, I buy the extra unit. Leftover material beats a second delivery fee.</p>
+
+      <p>Sort boards for crown at the yard. A twisted stick is worse mid-span than in the return pile.</p>
+
+
+      <h2>How this compares with nearby sizes</h2>
+      <p>A <a href="/guides/deck-material-list-10x10/">10×10</a> at the same defaults uses 22 boards and 8 joists. Stepping to 12×12 adds five board rows (27 total) and two field joists (10 total) because both covering width and span length grew. A <a href="/guides/deck-material-list-12x16/">12×16</a> with boards along 12 covering 16 needs 35 boards—same 12 ft board-run length, wider covering dimension. Use those comparisons to sanity-check orientation math, not to invent a scale factor.</p>
+      <p>If you later stretch one side toward 20 ft, jump to the <a href="/guides/deck-material-list-12x20/">12×20 list</a> instead of multiplying this page’s counts. Stock splices appear once a side exceeds your board length.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li>Check current American Wood Council (AWC) / DCA deck span tables and your decking brand’s installation guide for joist spacing and allowable spans. YardTally’s 5.5 in face width and 16 in O.C. joist figures are calculator planning defaults, not engineered design.</li>
+      </ul>
+  `,
+  'deck-material-list-12x20': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×20 ft deck is 240 sq&nbsp;ft. Board and joist counts depend on decking direction. With YardTally defaults (5.5&nbsp;in face, 12&nbsp;ft stock, 16&nbsp;in O.C.) and boards along the longer <strong>20&nbsp;ft</strong> side, plan about <strong>54</strong> deck boards and <strong>16</strong> field joists before waste. Flip orientation and you get about 44 boards and 10 joists. Takeoff only—not plans.</div>
+
+      <h2>Is a 12×20 list just a 12×16 scaled up?</h2>
+      <p>No. Same takeoff method, but you can't multiply the <a href="/guides/deck-material-list-12x16/">12×16</a> counts by area and call it done. Orientation, stock splices on a 20 ft run, and joist span direction change the math. Use these numbers or set length = 20 and width = 12 in the <a href="/calculators/deck-material-calculator/">deck material calculator</a>.</p>
+      <p>Also compare <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> when you're weighing footprints. Pier concrete still lives on the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube guide</a>.</p>
+
+      <h2>Clear assumptions for this material list</h2>
+      <ul>
+        <li><strong>Shape:</strong> simple rectangle, 12&nbsp;ft × 20&nbsp;ft finished decking (no stairs, no picture-frame border, no curves).</li>
+        <li><strong>Primary orientation:</strong> boards run the <strong>20&nbsp;ft</strong> direction; covering width is 12&nbsp;ft; effective face width 5.5&nbsp;in; stock length 12&nbsp;ft (two boards per row on the long run).</li>
+        <li><strong>Joists:</strong> YardTally planning default of 16&nbsp;in on center along the 20&nbsp;ft span direction in the simplified model; +2 rim/band joists counted separately.</li>
+        <li><strong>Not included as structural design:</strong> beam size/species, posts, ledger vs freestanding, railing, stairs, lateral bracing, or frost-depth footings.</li>
+        <li><strong>Fasteners:</strong> ~2 exterior screws per board-foot as a shopping ballpark (hidden-clip systems differ).</li>
+      </ul>
+
+      <h2>How many deck boards for a 12×20 deck?</h2>
+      <p>Primary orientation (boards along 20 ft, covering 12 ft width): about <strong>54</strong> twelve-foot boards before waste. Alternate orientation (boards along 12 ft, covering 20 ft): about <strong>44</strong> boards.</p>
+      <p>Using calculator inputs length = 20&nbsp;ft (board direction), width = 12&nbsp;ft, 5.5&nbsp;in face, 12&nbsp;ft boards, 16&nbsp;in O.C.:</p>
+      <ul>
+        <li>Area = <strong>240 sq&nbsp;ft</strong>.</li>
+        <li>Rows = ceil(12 ÷ 5.5/12) = <strong>27</strong>; boards per row = ceil(20 ÷ 12) = 2 → <strong>54 deck boards</strong>.</li>
+        <li>Board linear feet = 54 × 12 = <strong>648</strong>; screws ≈ <strong>1,296</strong> at two per board-foot.</li>
+      </ul>
+      <p>Along 12 ft covering 20 ft width: rows = 44, boards per row = 1 → <strong>44 boards</strong>, 528 lin ft, ~1,056 screws.</p>
+
+      <h2>How many joists for a 12×20 deck?</h2>
+      <p>Boards along 20 ft → field joists = floor(20 ÷ 16/12) + 1 = <strong>16 joists</strong>. Boards along 12 ft → <strong>10 joists</strong>. Verify spacing against current AWC/DCA span tables and your decking brand.</p>
+      <p>On the long run, each row needs two 12 ft sticks. Plan butt joints over joists and stagger seams so you don't create a weak line across the deck.</p>
+
+      <h2>Planning table (YardTally defaults)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Illustrative 12×20 ft decking counts (5.5&nbsp;in face, 12&nbsp;ft boards, 16&nbsp;in O.C.)</caption>
+        <thead>
+          <tr><th>Board run direction</th><th>Deck boards</th><th>Joists (field)</th><th>Board lin&nbsp;ft</th><th>Screws (est.)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Along 20&nbsp;ft (cover 12&nbsp;ft width)</td><td>54</td><td>16</td><td>648</td><td>1,296</td></tr>
+          <tr><td>Along 12&nbsp;ft (cover 20&nbsp;ft width)</td><td>44</td><td>10</td><td>528</td><td>1,056</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Beams, posts, and footings</h2>
+      <p>A 20 ft span direction usually means a more serious beam and post conversation than a short square pad. Count beam lines from your sketch, size members from span tables, and plan posts at intervals the beam can carry. Use the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> for a spacing grid, then the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for tube diameter × depth bag counts.</p>
+      <p>Worked tube charts: <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a>. Bag yield notes: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Confirm finished size (12×20), height, ledger vs freestanding, railing, and permit needs.</li>
+        <li>Choose decking direction; this page’s primary numbers assume boards along 20 ft.</li>
+        <li>Run the <a href="/calculators/deck-material-calculator/">deck material calculator</a> with your board width and stock length.</li>
+        <li>Size beams and posts from current AWC/DCA span tables or an engineer.</li>
+        <li>Plan footings below frost where required; estimate concrete with the Sonotube tools.</li>
+        <li>Order fasteners rated for the lumber or composite system.</li>
+        <li>Dry-fit patterns (especially butt joints on the 20 ft run), then fasten per the brand diagram.</li>
+      </ol>
+
+      <h2>Tips</h2>
+      <ul>
+        <li>Treat 16&nbsp;in O.C. as a wood-deck planning default; some composites require 12&nbsp;in O.C.</li>
+        <li>Stagger end joints on two-board rows so seams don't stack.</li>
+        <li>Flash ledgers properly on attached decks.</li>
+        <li>Stairs and landings are extra takeoffs.</li>
+        <li>Compare orientation math with the <a href="/guides/deck-material-list-12x16/">12×16</a> and <a href="/guides/deck-material-list-16x24/">16×24</a> lists—don't scale by area.</li>
+      </ul>
+
+      <h2>Mistakes I see a lot</h2>
+      <ul>
+        <li>Scaling a smaller list by area instead of re-running orientation math.</li>
+        <li>Ordering boards without a seam plan on the 20&nbsp;ft run.</li>
+        <li>Using interior fasteners on exterior treated lumber.</li>
+        <li>Ignoring post-to-beam hardware on a longer freestanding footprint.</li>
+        <li>Assuming this list replaces a permit set of drawings.</li>
+      </ul>
+
+      <h2>Permits, footings, and guards</h2>
+      <p>Longer decks still live under the same life-safety rules: footing depth, ledger attachment, joist and beam spans, stair geometry, and guards. Model codes generally call for guards when the walking surface is more than 30&nbsp;inches above grade. Confirm with your building department before buying lumber.</p>
+
+      <p>When the math is close, I buy the extra unit. Leftover material beats a second delivery fee.</p>
+
+      <p>Mark butt-joint locations on the joists before you start fastening. Mid-span seams without backing are a headache later.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li>Check current American Wood Council (AWC) / DCA deck span tables and your decking brand’s installation guide for joist spacing and allowable spans. YardTally’s 5.5 in face width and 16 in O.C. joist figures are calculator planning defaults, not engineered design.</li>
+      </ul>
+  `,
+  'deck-material-list-16x16': `      <div class="takeaway"><strong>Key takeaway:</strong> A 16×16 ft deck is 256 sq&nbsp;ft. With YardTally defaults (5.5&nbsp;in face, 12&nbsp;ft stock, 16&nbsp;in O.C. joists), plan about <strong>70</strong> twelve-foot deck boards and <strong>13</strong> field joists before waste. Square footprint, so board count matches either way; each row still needs two 12&nbsp;ft sticks. Shopping takeoff—not construction plans.</div>
+
+      <h2>Is this a 16×16 deck plan or a material list?</h2>
+      <p>Material-list starting point only. Board and joist counts help you shop. Beam, post, footing, ledger, railing, and bracing design still need current AWC or DCA span tables, the decking brand, and local permits.</p>
+      <p>Use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your face width or spacing differs from YardTally defaults. Sister lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
+
+      <h2>How a basic deck takeoff works</h2>
+      <p>For boards along length:</p>
+      <ul>
+        <li><strong>Board rows</strong> ≈ ceil(width ÷ board face width).</li>
+        <li><strong>Boards per row</strong> ≈ ceil(length ÷ board stock length).</li>
+        <li><strong>Deck boards</strong> = rows × boards per row.</li>
+        <li><strong>Joists</strong> ≈ floor(length ÷ joist spacing) + 1 (+ rim joists separately).</li>
+      </ul>
+
+      <h2>How many deck boards for a 16×16 deck?</h2>
+      <p>With YardTally defaults, plan about <strong>70</strong> twelve-foot boards before waste. Rows = ceil(16 ÷ 5.5/12) = 35; boards per row = ceil(16 ÷ 12) = 2.</p>
+      <p>Worked inputs length = 16 ft, width = 16 ft, 5.5 in face, 12 ft boards, 16 in O.C.:</p>
+      <ul>
+        <li>Area = <strong>256 sq ft</strong>.</li>
+        <li><strong>70 deck boards</strong> (35 rows × 2).</li>
+        <li>Board linear feet = 70 × 12 = <strong>840</strong>; screws ≈ <strong>1,680</strong> at two per board-foot.</li>
+      </ul>
+      <p>Interesting note: the 70-board count matches the primary <a href="/guides/deck-material-list-16x24/">16×24</a> orientation (boards along 24 covering 16) because both use 35 rows across a 16 ft covering width with two sticks per row. Joist counts differ because the span direction length changes.</p>
+
+      <h2>How many joists for a 16×16 deck?</h2>
+      <p>At 16 in O.C., field joists = floor(16 ÷ 16/12) + 1 = <strong>13 joists</strong>. Rim joists = 2 in the tool. Confirm spacing with AWC/DCA tables and the decking brand—some composites want 12 in O.C.</p>
+      <p>Two boards per row means staggered butt joints. Plan seams over joists and avoid stacking joints in a straight line across the deck.</p>
+
+      <h2>Planning table (YardTally defaults)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Illustrative decking counts for a 16×16 ft square (5.5 in face, 12 ft boards, 16 in O.C.)</caption>
+        <thead>
+          <tr><th>Board run direction</th><th>Deck boards</th><th>Joists (field)</th><th>Board lin ft</th><th>Screws (est.)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Along either 16 ft side</td><td>70</td><td>13</td><td>840</td><td>1,680</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Beyond boards: beams, posts, and footings</h2>
+      <p>At 256 sq ft you're past a tiny pad. Size beams and posts from span tables or an engineer, then plan footings for load and frost. Use the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> for pier count from spacing, and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> plus <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube bag charts</a> for concrete.</p>
+      <p>Odd leftover lengths convert with the <a href="/calculators/lumber-calculator/">lumber calculator</a> and the <a href="/guides/lumber-weight-chart/">lumber weight chart</a> when the yard prices by the board foot or you need truck weight ballparks.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Confirm finished size (16×16), height, ledger vs freestanding, and railing needs.</li>
+        <li>Choose decking direction for appearance; board count stays matched on a square with these defaults.</li>
+        <li>Run the <a href="/calculators/deck-material-calculator/">deck material calculator</a> with your board width.</li>
+        <li>Size beams and posts from current AWC/DCA tables or an engineer.</li>
+        <li>Plan frost-depth footings; estimate concrete separately.</li>
+        <li>Order fasteners rated for the lumber or clip system.</li>
+        <li>Dry-fit staggered seams, then fasten per the manufacturer diagram.</li>
+      </ol>
+
+      <h2>Tips</h2>
+      <ul>
+        <li>Treat 16 in O.C. as a wood planning default until the brand says otherwise.</li>
+        <li>Stagger butt joints on two-board rows.</li>
+        <li>Flash ledgers; don't skip tension hardware on attached decks.</li>
+        <li>Stairs and landings are separate takeoffs.</li>
+        <li>Compare with <a href="/guides/deck-material-list-12x16/">12×16</a> and <a href="/guides/deck-material-list-16x24/">16×24</a> for orientation logic, not area scaling.</li>
+      </ul>
+
+      <h2>Mistakes I see a lot</h2>
+      <ul>
+        <li>Assuming square means no seam layout decisions.</li>
+        <li>Interior fasteners on exterior treated lumber.</li>
+        <li>Ignoring lateral bracing on a larger freestanding square.</li>
+        <li>Treating this list as engineered drawings.</li>
+        <li>Forgetting railing posts and blocking at the perimeter.</li>
+      </ul>
+
+      <h2>Permits, footings, and guards</h2>
+      <p>Elevated 16×16 decks commonly need permits, inspections, frost-depth footings, and guards above about 30 inches to grade. Confirm local amendments before you order lumber.</p>
+
+      <p>When the math is close, I buy the extra unit. Leftover material beats a second delivery fee.</p>
+
+      <p>Count joists as span ÷ spacing + 1. Forget the +1 and you're short at the yard.</p>
+
+
+      <h2>Does a square 16×16 need a different fastener plan?</h2>
+      <p>Fastener count still tracks board linear feet. At two screws per board-foot, 840 lin ft suggests about 1,680 screws before extras for misdrives and rim boards. Hidden-clip composite systems use clip counts from the brand chart instead of that wood default. Either way, buy fasteners rated for exterior treated lumber when the framing is pressure-treated.</p>
+      <p>Picture-frame borders, diagonal decking, and inlay patterns burn more stock than the simple field count. If you want a framed look, add the perimeter board length and miter waste on top of the 70-board field takeoff rather than hoping leftover cuts cover it.</p>
+
+      <h2>How this compares with 12×16 and 16×24</h2>
+      <p>The <a href="/guides/deck-material-list-12x16/">12×16 list</a> uses a shorter covering width in one orientation and lands near 35 boards when boards run 12 ft across 16 ft. The square 16×16 doubles that to 70 because each of the 35 rows needs two 12 ft sticks. The <a href="/guides/deck-material-list-16x24/">16×24 list</a> primary orientation also shows 70 boards when covering the same 16 ft width with two sticks per row—but it needs more field joists because the board-run length is 24 ft instead of 16 ft.</p>
+      <p>That comparison is why area scaling fails. Same covering width can share a board-row count while joist counts track the other dimension. Always re-run the calculator for the footprint you will build.</p>
 
       <h2>Sources</h2>
       <ul class="sources">
@@ -1350,7 +1986,7 @@ export const guideBodies: Record<string, string> = {
       <p><strong>Topsoil</strong> in landscape yards often means screened mineral soil with some organic matter, used to fill low spots, establish lawns, or blend into beds. Quality varies: ask about texture (sandy loam vs clay), screening, weed seeds, and contaminants.</p>
       <p><strong>Garden soil</strong> on bag labels frequently denotes a blended product intended for in-ground beds, commonly topsoil plus compost or other organics. <strong>Raised-bed</strong> or <strong>potting</strong> mixes may be lighter, with bark, peat or coir, perlite, and compost, and may contain little true mineral topsoil.</p>
       <p>Extension sources stress matching the material to the job. Iowa State’s raised-bed FAQ discusses topsoil, compost, and sand combinations. Clemson HGIC’s soil-conditioning and raised-bed fact sheets discuss topsoil-plus-compost fills and warn that compost fractions that are too high or too low can cause problems.</p>
-      <p>Estimate quantities with the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, cover beds using the <a href="/calculators/mulch-calculator/">mulch calculator</a>, depth norms in the <a href="/guides/mulch-depth-guide/">mulch depth guide</a>, and size charts in <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a>. Filling boxed beds is covered in <a href="/guides/raised-bed-soil-mix-4x8/">raised bed soil mix for 4×8</a>.</p>
+      <p>Estimate quantities with the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, cover beds using the <a href="/calculators/mulch-calculator/">mulch calculator</a>, depth norms in the <a href="/guides/mulch-depth-guide/">mulch depth guide</a>, and size charts in <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a>. Filling boxed beds is covered in the <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a> raised bed soil mix guides.</p>
 
       <h2>How many cubic yards of topsoil do I need?</h2>
       <p>Multiply area in square feet by depth in feet, then divide by 27. Example: 100 sq ft at 3 inches (0.25 ft) is 25 cu ft, about 0.93 cu yd. At 2 cu ft per bag that is about thirteen bags. Bulk delivery usually wins near a yard. Lawn leveling often uses thinner lifts than deep bed fills.</p>
@@ -1423,7 +2059,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Lawn topdressing vs deep bed fills</h2>
       <p>Lawn leveling is usually a thin lift (often measured in fractions of an inch to a couple of inches) worked into existing turf after aeration or over bare patches. Burying crowns under a deep dump of new soil smothers grass. Deep vegetable or flower beds are the opposite problem: they need full volume math, often a foot or more of mix, where bagged potting soil priced per small bag becomes expensive fast.</p>
-      <p>If you're seeding bare ground after a soil job, coordinate depth with the <a href="/guides/grass-seed-per-sq-ft/">grass seed per square foot</a> guide so seed contacts firm soil without being buried too deep. For a worked 4×8 fill recipe, see <a href="/guides/raised-bed-soil-mix-4x8/">raised bed soil mix for 4×8</a>.</p>
+      <p>If you're seeding bare ground after a soil job, coordinate depth with the <a href="/guides/grass-seed-per-sq-ft/">grass seed per square foot</a> guide so seed contacts firm soil without being buried too deep. For worked fill recipes, see <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a> raised bed soil mix guides.</p>
 
       <h2>Testing and matching soil to the site</h2>
       <p>Before buying any bulk soil, a simple test pays off. State extension services and many labs offer low-cost soil tests that report pH, nutrients, and sometimes organic matter, and the results tell you whether you need lime, sulfur, or fertilizer. Ask the supplier whether the soil has been screened, how much organic material it contains, and whether it may include weed seeds. Inspect it by hand: it should crumble, not form a brick, and not smell sour.</p>
@@ -1508,7 +2144,7 @@ export const guideBodies: Record<string, string> = {
       <ul>
         <li>Buy one product line for the whole pour so color and strength stay consistent.</li>
         <li>Stage water and a mixing plan before the first bag opens. Tube pours go fast once you start.</li>
-        <li>For full deck lumber lists after the piers, see the <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>.</li>
+        <li>For full deck lumber lists after the piers, see size lists such as <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a>.</li>
       </ul>
 
       <h2>Common mistakes</h2>
@@ -1791,7 +2427,7 @@ export const guideBodies: Record<string, string> = {
       <ul>
         <li>Leave the cardboard in place when the maker allows it; stripping early can scar green concrete.</li>
         <li>Do not vibrate cardboard forms with a mechanical vibrator if the form maker forbids it—hand rod instead.</li>
-        <li>Deck lumber lists come after the piers. Pair this page with the <a href="/guides/deck-material-list-12x16/">12×16 deck material list</a> when you move above grade.</li>
+        <li>Deck lumber lists come after the piers. Pair this page with size lists such as <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, or <a href="/guides/deck-material-list-16x16/">16×16</a> when you move above grade.</li>
         <li>Dug fence holes without a tube belong on the <a href="/guides/how-much-concrete-for-fence-posts/">fence post concrete guide</a>, not here.</li>
       </ul>
 
@@ -1901,7 +2537,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Kiln-dried vs green vs pressure-treated</h2>
       <p>Water is heavy. Kiln-dried framing is dried toward a service moisture content; the 12% MC factor in the SG formula is a planning stand-in, not a moisture-meter reading of your particular stick.</p>
       <p>Green lumber hasn't been dried. Pressure-treated southern pine often leaves the plant wet with retention solution. On load-out day it can feel closer to the handbook green density (~53 lb/cu ft) than to KD southern pine (~36). It will dry and lose weight in service. Your pickup truck doesn't care about next summer—it cares about today.</p>
-      <p>If you're stacking treated posts for a fence, use the green/wet preset or a custom density, then compare with the <a href="/calculators/fence-calculator/">fence calculator</a> for post and rail counts. Deck framing takeoffs start on the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the <a href="/guides/deck-material-list-12x16/">12×16</a> / <a href="/guides/deck-material-list-16x24/">16×24</a> lists, then convert odd leftovers here.</p>
+      <p>If you're stacking treated posts for a fence, use the green/wet preset or a custom density, then compare with the <a href="/calculators/fence-calculator/">fence calculator</a> for post and rail counts. Deck framing takeoffs start on the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and size lists such as <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>, then convert odd leftovers here.</p>
 
       <h2>Worked example: wall stud package</h2>
       <p>Say you need forty kiln-dried SPF 2×4×8s for a partition. Board feet = 40 × 5.33 ≈ 213 bf. Weight ≈ 40 × 8.37 ≈ <strong>335 lb</strong>. That's one careful trip in a half-ton if the bed is otherwise empty—or a good reason to ask the yard about delivery when you also grab plates and headers.</p>

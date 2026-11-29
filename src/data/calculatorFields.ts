@@ -28,6 +28,7 @@ import {
   roofingSquares,
   roofPitch,
   sandVolume,
+  shedMaterials,
   slabVolume,
   circularBedMulch,
   concreteCostCompare,
@@ -366,6 +367,14 @@ export const ssrFields: Record<string, SsrField[]> = {
     { name: 'waste', label: 'Waste / cut %', value: '5' },
     { name: 'piece', label: 'Sq ft per roll / piece', value: '10', hint: 'supplier coverage' },
     { name: 'pallet', label: 'Sq ft per pallet', value: '450', hint: 'supplier coverage' },
+  ],
+  shed: [
+    { name: 'length', label: 'Floor length', value: '12', hint: 'feet' },
+    { name: 'width', label: 'Floor width', value: '10', hint: 'feet' },
+    { name: 'height', label: 'Wall height', value: '8', hint: 'feet' },
+    { name: 'studOC', label: 'Stud spacing', value: '16', hint: 'inches o.c.' },
+    { name: 'pitch', label: 'Roof pitch (X in 12)', value: '4', hint: 'inches rise per 12 in run' },
+    { name: 'waste', label: 'Sheathing waste %', value: '10' },
   ],
   'grass-seed': [
     { name: 'length', label: 'Lawn length', value: '50', hint: 'feet' },
@@ -716,6 +725,14 @@ const paintDefault = paintNeeded({
   coats: 2,
   coverageSqFtPerGallon: 350,
 });
+const shedDefault = shedMaterials({
+  length: 12,
+  width: 10,
+  wallHeight: 8,
+  studSpacingIn: 16,
+  roofPitchOver12: 4,
+  wastePercent: 10,
+});
 const wallDefault = retainingWallBlocks({
   wallLength: 20,
   wallHeight: 3,
@@ -924,6 +941,15 @@ export const defaultResultRows: Record<string, [string, string][]> = {
     ['Area with waste', `${sodDefault.areaWithWasteSqFt} sq ft`],
     ['Rolls / pieces', String(sodDefault.pieces)],
     ['Pallets', String(sodDefault.pallets)],
+  ],
+  shed: [
+    ['Floor area', `${shedDefault.floorAreaSqFt} sq ft (${shedDefault.floorAreaSqM} m²)`],
+    ['Perimeter', `${shedDefault.perimeterFt} ft`],
+    ['Wall studs (planning)', String(shedDefault.wallStuds)],
+    ['Plates (lin ft)', String(shedDefault.platesLinearFt)],
+    ['Wall sheathing (4×8)', String(shedDefault.wallSheathingSheets)],
+    ['Roof area', `${shedDefault.roofAreaSqFt} sq ft`],
+    ['Roof sheathing (4×8)', String(shedDefault.roofSheathingSheets)],
   ],
   'grass-seed': [
     ['Area', `${seedDefault.areaSqFt} sq ft (${seedDefault.areaSqM} m²)`],

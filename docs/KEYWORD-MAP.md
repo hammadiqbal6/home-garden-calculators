@@ -29,6 +29,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/calculators/paver-calculator/` | paver calculator | patio paver calculator, how many pavers |
 | `/calculators/fence-calculator/` | fence calculator | fence post calculator, picket fence calculator |
 | `/calculators/deck-material-calculator/` | deck material calculator | deck board calculator, deck joist calculator |
+| `/calculators/shed-materials-calculator/` | shed materials calculator | shed framing calculator, how much lumber for a shed, shed stud calculator, shed sheathing calculator |
 | `/calculators/deck-footing-calculator/` | deck footing calculator | deck pier calculator, how many footings for a deck, deck post footing calculator |
 | `/calculators/roof-pitch-calculator/` | roof pitch calculator | roof slope calculator, roof angle calculator |
 | `/calculators/roofing-shingles-calculator/` | roofing calculator | shingle estimator square feet, shingle estimator, shingle calculator, roofing squares calculator |
@@ -58,10 +59,17 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/guides/grass-seed-per-sq-ft/` | grass seed per square foot | how much grass seed per 1000 sq ft, grass seed rate per 1000 sq ft |
 | `/guides/fertilizer-nitrogen-per-1000-sq-ft/` | fertilizer nitrogen per 1000 sq ft | what does 30-0-4 mean, lawn fertilizer rate |
 | `/guides/raised-bed-soil-mix-4x8/` | raised bed soil mix 4x8 | how much soil for 4x8 raised bed, good soil mix for raised bed |
+| `/guides/raised-bed-soil-mix-4x4/` | raised bed soil mix 4x4 | how much soil for 4x4 raised bed, good soil mix for raised bed 4x4 |
+| `/guides/raised-bed-soil-mix-3x6/` | raised bed soil mix 3x6 | how much soil for 3x6 raised bed, 3x6 raised bed soil calculator |
+| `/guides/raised-bed-soil-mix-4x12/` | raised bed soil mix 4x12 | how much soil for 4x12 raised bed, 4x12 raised bed soil bags |
 | `/guides/how-much-paint-for-a-room/` | how much paint for a room | how many square feet does a gallon of paint cover, paint gallons for a room, how much paint for small bathroom, how much paint for a 12x12 room |
 | `/guides/paver-base-gravel-and-sand-depth/` | paver base gravel and sand depth | how deep should paver base gravel be, paver base thickness, bedding sand depth for pavers, how much sand under pavers |
 | `/guides/deck-material-list-12x16/` | deck material list 12x16 | 12x16 deck boards, how many joists for 12x16 deck, 12x16 deck plan vs material list |
 | `/guides/deck-material-list-16x24/` | 16x24 deck material list | 16x24 deck boards, how many joists for 16x24 deck, is 16x24 deck list same as 12x16 scaled |
+| `/guides/deck-material-list-10x10/` | deck material list 10x10 | 10x10 deck boards, how many joists for 10x10 deck, 10x10 deck plan vs material list |
+| `/guides/deck-material-list-12x12/` | deck material list 12x12 | 12x12 deck boards, how many joists for 12x12 deck, 12x12 deck lumber list |
+| `/guides/deck-material-list-12x20/` | deck material list 12x20 | 12x20 deck boards, how many joists for 12x20 deck, 12 by 20 deck lumber list |
+| `/guides/deck-material-list-16x16/` | deck material list 16x16 | 16x16 deck boards, how many joists for 16x16 deck, 16 by 16 deck lumber list |
 | `/guides/retaining-wall-blocks-and-base/` | retaining wall blocks and base | how many retaining wall blocks, retaining wall gravel base, can I use paver base under a retaining wall, typical retaining wall block dimensions |
 | `/guides/topsoil-vs-garden-soil/` | topsoil vs garden soil | garden soil vs topsoil, how many yards of topsoil, can I use topsoil in pots, is garden soil the same as topsoil |
 | `/about/` | about YardTally | maintainer Hammad Iqbal |
@@ -82,7 +90,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 - Slab **cost** (`/calculators/concrete-slab-cost-calculator/`) is separate from slab **volume** (`/calculators/concrete-calculator/`)—do not merge; cost page must use user-entered prices only (no invented market rates).
 - Rebar is a **separate intent** from concrete volume—keep `/calculators/rebar-calculator/`; do **not** launch a second slab-volume URL under a rebar slug.
 - Brick calculator owns clay brick **and** CMU/cinder-block count modes—do not split `/concrete-block-calculator/`. Segmental retaining-wall blocks stay on the retaining-wall tool.
-- Lumber calculator owns board-foot tally **and** interactive lumber weight (same URL)—do not split `/board-feet-calculator/` or `/lumber-weight-calculator/`. Weight **chart** guide (`/guides/lumber-weight-chart/`) owns know/compare **weight-per-foot** tables (2×4 lb/ft, dimensional lumber weight per foot); do not target those “per foot” chart queries on the calculator title/meta. Deck board/joist layout stays on the deck-material tool.
+- Lumber calculator owns board-foot tally **and** interactive lumber weight (same URL)—do not split `/board-feet-calculator/` or `/lumber-weight-calculator/`. Weight **chart** guide (`/guides/lumber-weight-chart/`) owns know/compare **weight-per-foot** tables (2×4 lb/ft, dimensional lumber weight per foot); do not target those “per foot” chart queries on the calculator title/meta. Deck board/joist layout stays on the deck-material tool. **Shed** studs/plates/sheathing lives on `/calculators/shed-materials-calculator/`—do not fold into deck-material or lumber titles.
 - Brick calculator owns unit counts **and** mortar-bag estimates from QUIKRETE Mortar Mix 1102 yields (37 bricks / 13 blocks per 80 lb)—do not invent other bag coverage.
 - Deck footing calculator owns **pier count + frost-depth concrete** from deck size/spacing—do not fold into deck-material or Sonotube titles; link Sonotube for known tube-only pours.
 - Tree-ring mulch ≠ bed mulch—keep separate. Mulch **depth** guide ≠ mulch **quantity** calculator (owns “how much mulch do I need” + bags vs bulk + 3-3-3) ≠ common **bed-size** chart. Legacy `/guides/how-much-mulch-do-i-need/` **301** → `/calculators/mulch-calculator/`.

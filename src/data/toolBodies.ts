@@ -580,7 +580,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> This tool does not size beams, posts, joists, lateral bracing, or footing bells. It does not replace IRC tables, AWC DCA 6 guidance, manufacturer hardware instructions, or a permit review. Check local code for frost depth, pier diameter, and embedment before you dig or pour.</p>
-      <p>Pair framing takeoffs with the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and size lists such as the <a href="/guides/deck-material-list-12x16/">12×16 deck material list</a> or <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>.</p>
+      <p>Pair framing takeoffs with the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and size lists such as <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
 
       <h2>Shopping checklist</h2>
       <ul>
@@ -592,7 +592,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
   `,
   'deck-material-calculator': `
       <h2>Simple rectangular takeoff</h2>
-      <p>It estimates deck boards and joists from footprint, board face width, and joist spacing. Orientation matters. Flip which side the boards run and the stick count changes. Pair it with the size guides for 12×16 and 16×24 takeoffs.</p>
+      <p>It estimates deck boards and joists from footprint, board face width, and joist spacing. Orientation matters. Flip which side the boards run and the stick count changes. Pair it with the size guides for 10×10, 12×12, 12×16, 12×20, 16×16, and 16×24 takeoffs.</p>
       <h2>Worked example</h2>
       <p>A 16 × 12 ft deck with 5.5" face boards needs ceil(12 ÷ (5.5/12)) ≈ 27 rows. With 12 ft boards matching the length, that is 27 deck boards, plus joists at 16" o.c. along 16 ft (13 joists) and 2 rim joists. Screw counts scale with linear feet—budget extras for leftovers and misdrives.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Enter the actual face width including gap. Using nominal 6" without the gap under-orders boards.</div>
@@ -738,12 +738,28 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
   `,
   'paint-calculator': `
       <h2>Coverage formula</h2>
-      <p>Wall area from perimeter × height, minus openings, divided by coverage per coat, times coats. YardTally defaults to about 350 sq ft/gallon based on common BEHR ranges (250–400). Dark-over-light and rough texture drink more paint.</p>
-      <h2>Worked example</h2>
-      <p>A 14 × 12 × 8 ft room has wall area 2×(14+12)×8 = 416 sq ft. Minus 2 doors and 2 windows (40+30) → 346 sq ft paintable. Two coats at 350 sq ft/gal ≈ 1.98 gallons—buy 2 gallons plus a little for touch-ups, or 3 if changing from dark to light.</p>
+      <p>Wall area from perimeter × height, minus openings, divided by coverage per coat, times coats. YardTally defaults to about 350 sq ft/gallon based on common BEHR ranges (250–400). Dark-over-light and rough texture drink more paint. Metric mode accepts coverage in m² per liter (about 8.6 m²/L ≈ 350 sq ft/gal) and leads results with liters for Canadian cans.</p>
+      <h2>Square feet per gallon (planning table)</h2>
+      <p>BEHR’s interior how-to lists about <strong>250–400 sq ft per gallon per coat</strong> for several ULTRA and PREMIUM PLUS products. Use the number on your can when it differs.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Gallons needed for 400 sq ft paintable walls by label coverage and coats</caption>
+        <thead><tr><th>Coverage (sq ft/gal)</th><th>1 coat</th><th>2 coats</th></tr></thead>
+        <tbody>
+          <tr><td>250</td><td>1.60</td><td>3.20</td></tr>
+          <tr><td>300</td><td>1.33</td><td>2.67</td></tr>
+          <tr><td>350 (YardTally default)</td><td>1.14</td><td>2.29</td></tr>
+          <tr><td>400</td><td>1.00</td><td>2.00</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h2>One wall only</h2>
+      <p>Accent or feature walls use width × height, minus openings on that wall. Example: a 12 ft wide × 8 ft tall wall with no openings is 96 sq ft. At 350 sq ft/gal, one coat ≈ 0.27 gal and two coats ≈ 0.55 gal—usually one gallon covers a same-color accent with touch-up left over. Dark-to-light still wants the lower coverage number and often a tinted primer.</p>
+      <h2>One bedroom (worked example)</h2>
+      <p>A 14 × 12 × 8 ft bedroom has wall area 2×(14+12)×8 = 416 sq ft. Minus 2 doors and 2 windows (40+30) → 346 sq ft paintable. Two coats at 350 sq ft/gal ≈ 1.98 gallons—buy 2 gallons plus a little for touch-ups, or 3 if changing from dark to light. More room sizes live in <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Coats multiply paint need linearly. Primer can reduce finish coats when covering stains or stark color shifts.</div>
       <h2>Ceilings and exteriors</h2>
-      <p>This tool focuses on four walls. Add ceiling area (L×W) separately if you are painting it. Exterior siding with texture can cut effective coverage sharply—check the can. Room-by-room examples and Behr coverage ranges are in <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>.</p>
+      <p>This tool focuses on four walls. Add ceiling area (L×W) separately if you are painting it. Exterior siding with texture can cut effective coverage sharply—check the can.</p>
       <h2>Skip these</h2>
       <ul>
         <li>Using only floor area instead of wall area.</li>
@@ -764,13 +780,13 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </div>
       <h2>Assumptions and limits</h2>
       <p>The paint calculator results are planning estimates for rectangular or cylindrical shapes with uniform depth. Real sites have slopes, voids, and product variation. Always confirm coverage with the manufacturer label and local building practices before you buy large quantities.</p>
-      <p>Unit toggles switch input labels between US imperial and metric. Shareable URLs store your inputs in the query string for convenience, while the canonical tag stays on the clean page URL so search engines don't index every parameter combination.</p>
+      <p>Unit toggles switch input labels between US imperial and metric. The Share link writes your inputs into the query string so you can send a filled-in result; everyday browsing keeps a clean path for analytics.</p>
       <h2>Load-out checklist</h2>
       <ul>
-        <li>Write down the calculator outputs (volume, bags, or piece counts) and round up for waste.</li>
-        <li>Call your supplier for density, dye lot, or delivery minimums when ordering bulk material.</li>
-        <li>Check access for trucks, wheelbarrows, and staging space before delivery day.</li>
-        <li>Photograph existing conditions so you can revisit dimensions if a helper measures differently.</li>
+        <li>Write down gallons (or liters) and round up to whole cans from one tint batch.</li>
+        <li>Confirm coverage on the can—override the 350 / 8.6 default when the label differs.</li>
+        <li>Buy primer separately when the label calls for it on stains or bare drywall.</li>
+        <li>Keep a labeled quart for touch-ups after furniture goes back in place.</li>
       </ul>
       <p>I'd rather overshoot by a little than stop mid-job for another store run.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
@@ -944,7 +960,8 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
 
       <p>If you stage soil in bulk bags, note the delivered cubic feet on the receipt and compare it with this estimate after settling.</p>
-  `,
+  
+      <p>Worked fill recipes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a> raised bed soil mix guides (Iowa State equal-parts or ~70/30).</p>`,
   'asphalt-calculator': `
       <h2>How this asphalt calculator works</h2>
       <p>Area × thickness for volume, then tons from a density your supplier confirms. Hot-mix densities vary. Don't trust a random web factor when the plant will quote you in tons anyway.</p>
@@ -1079,7 +1096,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </div>
       <div class="takeaway"><strong>Key takeaway:</strong> Board feet price the wood; actual section × density estimates what you'll lift. Use the <a href="/calculators/lumber-calculator/">lumber weight calculator</a> fields above for live numbers, and the <a href="/guides/lumber-weight-chart/">weight chart</a> for SPF / Doug fir / southern pine tables.</div>
       <h2>Deck projects vs general takeoffs</h2>
-      <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-12x16/">12×16 deck</a> or <a href="/guides/deck-material-list-16x24/">16×24 deck</a>. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
+      <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
       <h2>Common mistakes</h2>
       <ul>
         <li>Using dressed 1½ × 3½ inches for a 2×4 board-foot tally (undercounts).</li>
@@ -1166,6 +1183,32 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </table>
       </div>
       <div class="takeaway"><strong>Key takeaway:</strong> Volume is fixed by geometry; cost is only as good as the prices you paste in. Treat every dollar field as a quote placeholder, not a national average.</div>
+      <h2>Cost per square foot by slab thickness (materials only)</h2>
+      <p>Thickness changes how far one cubic yard stretches. At a uniform thickness, coverage ≈ 27 ÷ (thickness_in ÷ 12) square feet per cubic yard before waste. Material $/sq ft ≈ (your $/cu yd) ÷ that coverage. The table uses the form’s <em>labeled example</em> ready-mix rate of <strong>$160 per cubic yard</strong> with <strong>0% waste and $0 add-ons</strong> so you can see the thickness effect alone—replace $160 with your plant quote before you budget.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Example materials-only $/sq ft at $160/cu yd (labeled example rate—not a market survey)</caption>
+        <thead>
+          <tr><th>Thickness</th><th>Sq ft per cu yd</th><th>Example $/sq ft (materials)</th><th>10×10 materials example</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>3.5 in</td><td>~92.6</td><td>~$1.73</td><td>~$173</td></tr>
+          <tr><td>4 in</td><td>81.0</td><td>~$1.98</td><td>~$198</td></tr>
+          <tr><td>5 in</td><td>64.8</td><td>~$2.47</td><td>~$247</td></tr>
+          <tr><td>6 in</td><td>54.0</td><td>~$2.96</td><td>~$296</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Add 10% waste and the 10×10×4&quot; materials line moves from ~$198 toward the ~$217 worked example above. Gravel, steel, forms, delivery, and labor stack on top—paste those quotes into the add-on fields rather than guessing a “typical” all-in patio price from the internet.</p>
+      <h2>How to read a “regional” concrete price (without fake averages)</h2>
+      <p>Ready-mix tickets vary by market, cement price, trucking distance, minimum load, and short-load fees. YardTally does <strong>not</strong> publish regional averages—those change too fast and too locally to invent safely. Use this workflow instead:</p>
+      <ol>
+        <li>Call two batch plants for today’s $/cu yd, minimum yards, and short-load / delivery fees.</li>
+        <li>Paste the better (or more reliable) ticket into ready-mix mode above.</li>
+        <li>If you’re comparing bags, walk a store aisle for 60/80 lb shelf prices and switch purchase mode.</li>
+        <li>Compare the calculator’s cost per sq ft for the same footprint at 4&quot; vs 5&quot; vs 6&quot; so thickness—not folklore—drives the budget delta.</li>
+      </ol>
+      <p>Treat any blog “national average $/sq ft for a concrete patio” as entertainment until it matches a written quote for your address. The differentiator here is a clear what-to-buy list: rounded yards or bags, visible waste %, and bag yields tied to QUIKRETE/Sakrete planning sheets—not a made-up city price table.</p>
       <h2>When ready-mix wins vs bags</h2>
       <p>Bags are fine for a small pad you can mix in batches. Past about one cubic yard—or any pour that must stay continuous across a patio—most people price a short-load truck even when the yardage looks “small.” Short-load fees often hurt more than the extra concrete on the ticket; I round up to the next quarter yard when the plant bills that way. Run both modes here with your real numbers before you decide.</p>
       <p>Need a volume-only check without money fields? Stay on the <a href="/calculators/concrete-calculator/">yards &amp; bags calculator</a>. Solid poured stairs are a different shape—use the <a href="/calculators/concrete-steps-calculator/">concrete steps calculator</a>. Coverage planning is in <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>; thickness norms in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Strip footings are a different shape—use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Bag charts without pricing live in <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>.</p>
@@ -1188,6 +1231,47 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
         <li>Or walk the bag aisle, note size and shelf price, and switch to bag mode.</li>
         <li>Add gravel, steel, forms, and labor only after you have written quotes—not memory.</li>
         <li>Compare cost per sq ft when sizing two pad options, not just the raw total.</li>
+      </ul>
+      <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
+  `,
+  'shed-materials-calculator': `
+      <h2>What this shed materials calculator counts</h2>
+      <p>It is a rectangular shopping takeoff for wall studs, plate stock, and 4×8 sheathing—not a set of construction plans. Enter floor length and width, wall height, stud spacing, roof pitch (X-in-12), and sheathing waste. The model returns floor area, a planning stud count, plate linear feet (sill + double top), wall sheets, roof area with a pitch factor, and roof sheets.</p>
+      <p>It does not size rafters, trusses, headers, ridge beams, snow or wind load, or door/window king and jack studs. Confirm spans with current AWC tables or an engineer and follow local permits before you build.</p>
+
+      <h2>How the planning math works</h2>
+      <ul>
+        <li><strong>Floor area</strong> = length × width.</li>
+        <li><strong>Perimeter</strong> = 2 × (L + W).</li>
+        <li><strong>Wall studs</strong> ≈ ceil(perimeter ÷ stud spacing) + 4 corner studs.</li>
+        <li><strong>Plates</strong> = 3 × perimeter (bottom + double top).</li>
+        <li><strong>Wall sheathing sheets</strong> = ceil(perimeter × height × (1 + waste%) ÷ 32) for 4×8 panels.</li>
+        <li><strong>Roof area</strong> = floor area × √(1 + (rise/12)²); sheets use the same 32 sq ft panel math with waste.</li>
+      </ul>
+
+      <h2>Worked example: 12×10×8 at 16 in O.C. and 4/12</h2>
+      <p>Floor = 120 sq ft. Perimeter = 44 ft. Studs ≈ ceil(44 ÷ 1.333) + 4 = <strong>37</strong>. Plates = 132 lin ft. Wall area = 352 sq ft → with 10% waste ≈ 387 sq ft → <strong>13</strong> wall sheets. Roof factor at 4/12 ≈ 1.054 → roof ≈ 126.5 sq ft → <strong>5</strong> roof sheets after waste. Those numbers match the calculator defaults on this page.</p>
+      <div class="takeaway"><strong>Key takeaway:</strong> Use this for a lumber-yard shopping list. Openings, rafters, and the slab still need their own takeoffs.</div>
+
+      <h2>What to buy next</h2>
+      <p>Convert odd leftover lengths with the <a href="/calculators/lumber-calculator/">lumber calculator</a> and check stick weight on the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>. Measure pitch safely with <a href="/guides/how-to-measure-roof-pitch/">how to measure roof pitch</a>, then order asphalt with the <a href="/calculators/roofing-shingles-calculator/">roofing shingles calculator</a> and <a href="/guides/how-to-estimate-roofing-shingles/">shingles estimate guide</a>. Size a pad with the <a href="/calculators/concrete-calculator/">concrete calculator</a> or the <a href="/guides/concrete-for-10x10-slab/">10×10 slab guide</a>. Deck-style platforms use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> instead of this stud model.</p>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li>Treating the stud count as a complete wall framing package (openings need extra kings/jacks).</li>
+        <li>Skipping rafter or truss lumber because sheathing sheets looked “complete.”</li>
+        <li>Using plan area as roof area on a steep pitch.</li>
+        <li>Ordering a slab from memory instead of L×W×thickness math.</li>
+      </ul>
+
+      <h2>Assumptions and limits</h2>
+      <p><strong>Planning estimate only.</strong> Defaults assume a simple rectangle, uniform wall height, 16 in O.C. studs, 4/12 pitch, and 4×8 sheathing. Real sheds add doors, windows, vents, overhangs, and site-specific foundations. Metric mode accepts meters for floor and wall height and centimeters for stud spacing.</p>
+      <h2>Shopping checklist</h2>
+      <ul>
+        <li>Lock exterior dimensions and wall height; sketch door and window openings.</li>
+        <li>Run this tool for studs, plates, and sheets; add opening framing by hand.</li>
+        <li>Size rafters/trusses from span tables; estimate shingles separately.</li>
+        <li>Price the pad or piers with the concrete tools before delivery day.</li>
       </ul>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,

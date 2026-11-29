@@ -122,6 +122,7 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
     roofingSquares,
     roofPitch,
     sandVolume,
+    shedMaterials,
     slabVolume,
     mixedSonotubeVolume,
     sodNeeded,
@@ -203,8 +204,9 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
     cheapestLabel?: 'yard' | 'ton' | 'bags';
     cheapestCost?: number;
   }): [string, string][] {
+    const areaSqM = Math.round((r.areaSqFt / 10.7639) * 100) / 100;
     const rows: [string, string][] = [
-      ['Area', `${r.areaSqFt} sq ft`],
+      ['Area', `${r.areaSqFt} sq ft (${areaSqM} m²)`],
       ['Volume', `${r.volumeCuFt} cu ft (${r.volumeCuYd} cu yd / ${r.volumeCuM} m³)`],
     ];
     if (r.tonsFromYards != null) rows.push(['Tons from yards', String(r.tonsFromYards)]);
@@ -233,8 +235,9 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
     costBags2?: number;
     costBags3?: number;
   }): [string, string][] {
+    const areaSqM = Math.round((r.areaSqFt / 10.7639) * 100) / 100;
     const rows: [string, string][] = [
-      ['Area', `${r.areaSqFt} sq ft`],
+      ['Area', `${r.areaSqFt} sq ft (${areaSqM} m²)`],
       ['Volume', `${r.volumeCuFt} cu ft (${r.volumeCuYd} cu yd / ${r.volumeCuM} m³)`],
       ['2 cu ft bags', String(r.bags2CuFt)],
       ['3 cu ft bags', String(r.bags3CuFt)],
@@ -1463,14 +1466,17 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
         { name: 'coats', label: 'Coats', imperialDefault: '2', metricDefault: '2' },
         {
           name: 'coverage',
-          label: 'Coverage per gallon',
+          label: 'Coverage',
           imperialDefault: '350',
-          metricDefault: '350',
-          imperialHint: 'sq ft',
-          metricHint: 'sq ft (label)',
+          metricDefault: '8.6',
+          imperialHint: 'sq ft per gallon',
+          metricHint: 'm² per liter (≈350 sq ft/gal)',
         },
       ],
       compute(v, u) {
+        // Metric coverage input is m² per liter; convert to sq ft/gal for the shared formula.
+        const coverageSqFtPerGallon =
+          u === 'metric' ? v.coverage * (10.7639 * 3.785411784) : v.coverage;
         const r = paintNeeded({
           length: v.length,
           width: v.width,
@@ -1481,8 +1487,17 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
           doors: v.doors,
           windows: v.windows,
           coats: v.coats,
-          coverageSqFtPerGallon: v.coverage,
+          coverageSqFtPerGallon,
         });
+        if (u === 'metric') {
+          return [
+            ['Wall area', `${r.wallAreaSqM} m²`],
+            ['Paintable area', `${r.paintableAreaSqM} m² (${r.paintableAreaSqFt} sq ft)`],
+            ['Liters (1 coat)', String(r.litersOneCoat)],
+            ['Liters (your coats)', String(r.litersTwoCoats)],
+            ['Gallons (your coats)', String(r.gallonsTwoCoats)],
+          ];
+        }
         return [
           ['Wall area', `${r.wallAreaSqFt} sq ft`],
           ['Paintable area', `${r.paintableAreaSqFt} sq ft (${r.paintableAreaSqM} m²)`],
@@ -1600,6 +1615,74 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
           ['Area with waste', `${r.areaWithWasteSqFt} sq ft`],
           ['Rolls / pieces', String(r.pieces)],
           ['Pallets', String(r.pallets)],
+        ];
+      },
+    },
+    shed: {
+      fields: [
+        {
+          name: 'length',
+          label: 'Floor length',
+          imperialDefault: '12',
+          metricDefault: '3.7',
+          imperialHint: 'feet',
+          metricHint: 'meters',
+        },
+        {
+          name: 'width',
+          label: 'Floor width',
+          imperialDefault: '10',
+          metricDefault: '3',
+          imperialHint: 'feet',
+          metricHint: 'meters',
+        },
+        {
+          name: 'height',
+          label: 'Wall height',
+          imperialDefault: '8',
+          metricDefault: '2.4',
+          imperialHint: 'feet',
+          metricHint: 'meters',
+        },
+        {
+          name: 'studOC',
+          label: 'Stud spacing',
+          imperialDefault: '16',
+          metricDefault: '40',
+          imperialHint: 'inches o.c.',
+          metricHint: 'cm o.c.',
+        },
+        {
+          name: 'pitch',
+          label: 'Roof pitch (X in 12)',
+          imperialDefault: '4',
+          metricDefault: '4',
+          imperialHint: 'inches rise per 12 in run',
+          metricHint: 'inches rise per 12 in run',
+        },
+        { name: 'waste', label: 'Sheathing waste %', imperialDefault: '10', metricDefault: '10' },
+      ],
+      compute(v, u) {
+        const studIn = u === 'imperial' ? v.studOC : v.studOC / 2.54;
+        const r = shedMaterials({
+          length: v.length,
+          width: v.width,
+          wallHeight: v.height,
+          lengthUnit: lengthUnit(u),
+          widthUnit: lengthUnit(u),
+          heightUnit: lengthUnit(u),
+          studSpacingIn: studIn,
+          roofPitchOver12: v.pitch,
+          wastePercent: v.waste,
+        });
+        return [
+          ['Floor area', `${r.floorAreaSqFt} sq ft (${r.floorAreaSqM} m²)`],
+          ['Perimeter', `${r.perimeterFt} ft`],
+          ['Wall studs (planning)', String(r.wallStuds)],
+          ['Plates (lin ft)', String(r.platesLinearFt)],
+          ['Wall sheathing (4×8)', String(r.wallSheathingSheets)],
+          ['Roof area', `${r.roofAreaSqFt} sq ft`],
+          ['Roof sheathing (4×8)', String(r.roofSheathingSheets)],
         ];
       },
     },
@@ -2578,10 +2661,12 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
         const rows = config.compute(values, units);
         dl.innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
         resultsEl.hidden = false;
-        syncQuery(values);
+        // Do not rewrite the URL here — replaceState on every keystroke/auto-calc
+        // polluted GA4 landing pages (Enhanced Measurement history page_views).
+        // Shareable query strings are written only when the user clicks Share.
         if (!skipTrack) {
           track('calculation_run', {
-            calculator_id: calculatorId,
+            calculator_id: id,
             unit_system: units,
           });
         }
@@ -2590,8 +2675,8 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
       }
     }
 
-    function syncQuery(values: Record<string, number>) {
-      if (root.dataset.embed === 'true') return;
+    /** Build a shareable results URL (pathname + query). Does not mutate location. */
+    function buildShareUrl(values: Record<string, number>): string {
       const sp = new URLSearchParams();
       sp.set('units', units);
       for (const [k, v] of Object.entries(values)) {
@@ -2607,7 +2692,13 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
         const shapeRaw = (values as any).shapeRaw;
         if (shapeRaw) sp.set('shape', String(shapeRaw));
       }
-      window.history.replaceState({}, '', `${window.location.pathname}?${sp.toString()}`);
+      return `${window.location.pathname}?${sp.toString()}`;
+    }
+
+    /** Write shareable query params into the address bar (Share only). */
+    function syncQueryForShare(values: Record<string, number>) {
+      if (root.dataset.embed === 'true') return;
+      window.history.replaceState({}, '', buildShareUrl(values));
     }
 
     root.querySelectorAll<HTMLButtonElement>('.unit-toggle button').forEach((btn) => {
@@ -2617,7 +2708,7 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
           b.setAttribute('aria-pressed', String(b === btn));
         });
         track('unit_toggle', {
-          calculator_id: calculatorId,
+          calculator_id: id,
           unit_system: units,
         });
         renderFields();
@@ -2630,13 +2721,26 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
         .map((dt, i) => `${dt.textContent}: ${dl.querySelectorAll('dd')[i]?.textContent ?? ''}`)
         .join('\n');
       await navigator.clipboard?.writeText(text);
+      track('result_copy', { calculator_id: id, unit_system: units });
     });
     root.querySelector('[data-action="share"]')?.addEventListener('click', async () => {
-      const shareUrl = window.location.href.split('#')[0];
+      // Persist inputs in the URL only on explicit Share so landing page_views stay clean.
+      let shareUrl: string;
+      try {
+        const values = readValues();
+        syncQueryForShare(values);
+        shareUrl = `${window.location.origin}${buildShareUrl(values)}`;
+      } catch {
+        shareUrl = window.location.href.split('#')[0];
+      }
       if (navigator.share) await navigator.share({ title: document.title, url: shareUrl });
       else await navigator.clipboard?.writeText(shareUrl);
+      track('result_share', { calculator_id: id, unit_system: units });
     });
-    root.querySelector('[data-action="print"]')?.addEventListener('click', () => window.print());
+    root.querySelector('[data-action="print"]')?.addEventListener('click', () => {
+      track('result_print', { calculator_id: id, unit_system: units });
+      window.print();
+    });
 
     // Apply query/unit overrides without wiping SSR markup when already imperial defaults.
     if (units === 'metric' || [...params.keys()].some((k) => k !== 'units')) {

@@ -149,6 +149,7 @@ export const categories: Record<
         <tbody>
           <tr><td>Fence line</td><td><a href="/calculators/fence-calculator/">Fence calculator</a></td><td><a href="/calculators/concrete-calculator-post-holes/">Post hole concrete</a></td></tr>
           <tr><td>Deck</td><td><a href="/calculators/deck-material-calculator/">Deck materials</a></td><td><a href="/calculators/deck-footing-calculator/">Deck footings</a> · <a href="/calculators/sonotube-concrete-calculator/">Sonotube piers</a></td></tr>
+          <tr><td>Shed</td><td><a href="/calculators/shed-materials-calculator/">Shed materials</a></td><td><a href="/calculators/lumber-calculator/">Lumber / board feet</a> · <a href="/calculators/roofing-shingles-calculator/">Roof squares</a></td></tr>
           <tr><td>Roof / re-roof</td><td><a href="/calculators/roof-pitch-calculator/">Pitch</a> → <a href="/calculators/roofing-shingles-calculator/">Shingles</a></td><td><a href="/guides/how-to-measure-roof-pitch/">Measure pitch safely</a></td></tr>
           <tr><td>Painted walls</td><td><a href="/calculators/paint-calculator/">Paint calculator</a></td><td><a href="/guides/how-much-paint-for-a-room/">Room paint guide</a></td></tr>
           <tr><td>Segmental wall</td><td><a href="/calculators/retaining-wall-calculator/">Block calculator</a></td><td><a href="/guides/retaining-wall-blocks-and-base/">Blocks &amp; base guide</a> · <a href="/calculators/paver-base-calculator/">Paver / wall base gravel</a></td></tr>
@@ -162,7 +163,9 @@ export const categories: Record<
       <h2>Worked examples</h2>
       <ul>
         <li><strong>48 ft fence at 8 ft spacing:</strong> 6 sections, 7 posts, 18 rails (3 per bay). For 10&quot; × 2.5 ft holes filled solid, plan ~15 × 80 lb bags after 10% waste—use the post-hole tool, not a flat “one bag per post” rule for cylinder fills.</li>
+        <li><strong>10×10 / 12×12 deck:</strong> square takeoffs in the <a href="/guides/deck-material-list-10x10/">10×10</a> and <a href="/guides/deck-material-list-12x12/">12×12</a> deck material lists.</li>
         <li><strong>12×16 deck:</strong> board and joist takeoff in the <a href="/guides/deck-material-list-12x16/">12×16 deck material list</a>; footing count and bags via the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>, then pier concrete via Sonotube diameter × height.</li>
+        <li><strong>12×20 / 16×16 deck:</strong> orientation-aware lists for <a href="/guides/deck-material-list-12x20/">12×20</a> and <a href="/guides/deck-material-list-16x16/">16×16</a>.</li>
         <li><strong>16×24 deck:</strong> larger rectangular takeoff in the <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a> (boards, joists, beams, posts, footings).</li>
         <li><strong>40×25 plan roof at 6/12:</strong> area factor ≈ 1.118 → ~11.2 squares before waste; with 10% waste and 3 bundles/square, order about 37 bundles.</li>
       </ul>
@@ -215,7 +218,7 @@ export const categories: Record<
         <li>Assuming one national calendar fits every USDA hardiness zone.</li>
         <li>Ordering sod from a seed rate, or seed by the pallet, without converting units.</li>
       </ul>
-      <p>Start with the <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">fertilizer nitrogen per 1,000&nbsp;sq&nbsp;ft</a> guide for label math, then the <a href="/guides/grass-seed-per-sq-ft/">grass seed per sq&nbsp;ft</a>, <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>, and <a href="/guides/raised-bed-soil-mix-4x8/">4×8 raised bed mix</a> guides.</p>
+      <p>Start with the <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">fertilizer nitrogen per 1,000&nbsp;sq&nbsp;ft</a> guide for label math, then the <a href="/guides/grass-seed-per-sq-ft/">grass seed per sq&nbsp;ft</a>, <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>, and <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12 raised bed mix</a> guides.</p>
     `,
   },
 };
@@ -924,7 +927,7 @@ export const tools: ToolDefinition[] = [
       'raised-bed-soil-calculator',
       'sand-calculator',
     ],
-    relatedGuideSlugs: ['topsoil-vs-garden-soil', 'raised-bed-soil-mix-4x8', 'grass-seed-per-sq-ft'],
+    relatedGuideSlugs: ['topsoil-vs-garden-soil', 'raised-bed-soil-mix-4x8', 'raised-bed-soil-mix-4x4', 'raised-bed-soil-mix-4x12', 'grass-seed-per-sq-ft'],
     faq: [
       {
         question: 'How much topsoil to level a yard?',
@@ -1180,6 +1183,8 @@ export const tools: ToolDefinition[] = [
       'how-much-concrete-in-a-sonotube',
       'how-many-bags-of-concrete',
       'deck-material-list-12x16',
+      'deck-material-list-12x20',
+      'deck-material-list-16x16',
       'deck-material-list-16x24',
     ],
     faq: [
@@ -1260,11 +1265,16 @@ export const tools: ToolDefinition[] = [
       'sonotube-concrete-calculator',
       'fence-calculator',
       'lumber-calculator',
+      'shed-materials-calculator',
       'paint-calculator',
       'roof-pitch-calculator',
     ],
     relatedGuideSlugs: [
+      'deck-material-list-10x10',
+      'deck-material-list-12x12',
       'deck-material-list-12x16',
+      'deck-material-list-12x20',
+      'deck-material-list-16x16',
       'deck-material-list-16x24',
       'how-to-measure-roof-pitch',
       'how-much-paint-for-a-room',
@@ -1488,7 +1498,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['paint-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-11-29',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1720,7 +1730,13 @@ export const tools: ToolDefinition[] = [
       'mulch-calculator',
       'grass-seed-calculator',
     ],
-    relatedGuideSlugs: ['raised-bed-soil-mix-4x8', 'topsoil-vs-garden-soil'],
+    relatedGuideSlugs: [
+      'raised-bed-soil-mix-4x4',
+      'raised-bed-soil-mix-3x6',
+      'raised-bed-soil-mix-4x8',
+      'raised-bed-soil-mix-4x12',
+      'topsoil-vs-garden-soil',
+    ],
     faq: [
       {
         question: 'Should I fill the entire depth with potting mix?',
@@ -1942,6 +1958,7 @@ export const tools: ToolDefinition[] = [
     calculatorId: 'lumber',
     relatedSlugs: [
       'deck-material-calculator',
+      'shed-materials-calculator',
       'fence-calculator',
       'roof-pitch-calculator',
       'paint-calculator',
@@ -1951,6 +1968,8 @@ export const tools: ToolDefinition[] = [
     relatedGuideSlugs: [
       'lumber-weight-chart',
       'deck-material-list-12x16',
+      'deck-material-list-12x20',
+      'deck-material-list-16x16',
       'deck-material-list-16x24',
     ],
     faq: [
@@ -2176,7 +2195,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-slab-cost-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-27',
+    dateModified: '2026-11-29',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2460,6 +2479,82 @@ export const tools: ToolDefinition[] = [
     sectionsHtml: toolBodies['mulch-calculator-circular-beds'],
     datePublished: '2026-11-25',
     dateModified: '2026-11-25',
+    applicationCategory: 'UtilitiesApplication',
+    embeddable: true,
+  },
+
+  {
+    slug: 'shed-materials-calculator',
+    name: 'Shed Materials Calculator',
+    shortName: 'Shed materials',
+    category: 'outdoor',
+    primaryKeyword: 'shed materials calculator',
+    secondaryKeywords: [
+      'shed framing calculator',
+      'how much lumber for a shed',
+      'shed stud calculator',
+      'shed sheathing calculator',
+    ],
+    title: 'Shed Materials Calculator: Studs & Sheets',
+    description:
+      'Shed materials calculator for wall studs, plates, and 4×8 sheathing. A 12×10×8 ft shed at 16 in O.C. and 4/12 pitch is a planning takeoff—not engineered plans.',
+    h1: 'Shed Materials Calculator: Studs & Sheets',
+    answerFirst:
+      'A 12×10 shed with 8 ft walls at 16 in stud spacing needs about 37 wall studs and 132 lin ft of plates in YardTally’s planning model, plus about thirteen 4×8 wall sheets and five roof sheets after 10% waste at 4/12 pitch. Confirm spans and snow load with local code—this is a shopping takeoff, not a permit set.',
+    summary: 'Rectangular shed studs, plates, and sheathing sheets with pitch factor.',
+    calculatorId: 'shed',
+    relatedSlugs: [
+      'deck-material-calculator',
+      'lumber-calculator',
+      'roof-pitch-calculator',
+      'roofing-shingles-calculator',
+      'concrete-calculator',
+      'fence-calculator',
+    ],
+    relatedGuideSlugs: [
+      'lumber-weight-chart',
+      'how-to-measure-roof-pitch',
+      'how-to-estimate-roofing-shingles',
+      'concrete-for-10x10-slab',
+    ],
+    faq: [
+      {
+        question: 'Does this design a shed or just count materials?',
+        answer:
+          'It is a rectangular framing/sheathing shopping takeoff only. It does not size rafters, trusses, headers, snow load, or wind bracing. Verify spans with current span tables or an engineer and follow local permits.',
+      },
+      {
+        question: 'How are wall studs counted?',
+        answer:
+          'Planning model: ceil(perimeter ÷ stud spacing) plus four corner studs. Door and window openings still need king/jack studs—add those after you sketch openings.',
+      },
+      {
+        question: 'What does plates linear feet include?',
+        answer:
+          'Three times the perimeter: one bottom (sill) plate plus a double top plate. That is a common shopping assumption; treated sill details and splices may add length.',
+      },
+      {
+        question: 'How is roof sheathing estimated?',
+        answer:
+          'Floor plan area × pitch area factor √(1+(rise/12)²), then ceil with your waste % into 4×8 (32 sq ft) sheets. Default pitch is 4/12. Use the roofing shingles calculator for asphalt squares after you know roof area.',
+      },
+      {
+        question: 'Is the pad or foundation included?',
+        answer:
+          'No. Size a slab with the concrete calculator (and concrete-for-10x10-slab guide for a worked pad), or piers with the Sonotube / deck footing tools.',
+      },
+    ],
+    sources: [
+      {
+        label: 'AWC – Span table / wood design resources',
+        href: 'https://www.awc.org/',
+        usedFor: 'Framing practice context; stud spacing defaults are planning assumptions, not engineered design',
+        checked: '2026-11-29',
+      },
+    ],
+    sectionsHtml: toolBodies['shed-materials-calculator'],
+    datePublished: '2026-11-29',
+    dateModified: '2026-11-29',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },

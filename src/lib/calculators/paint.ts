@@ -2,6 +2,7 @@ import { round, sqFtToSqM, toFeet, type LengthUnit } from '../units';
 
 export interface PaintResult {
   wallAreaSqFt: number;
+  wallAreaSqM: number;
   paintableAreaSqFt: number;
   paintableAreaSqM: number;
   gallonsOneCoat: number;
@@ -43,6 +44,7 @@ export function paintNeeded(opts: {
   const L_PER_GAL = 3.785411784;
   return {
     wallAreaSqFt: round(wallArea, 2),
+    wallAreaSqM: round(sqFtToSqM(wallArea), 2),
     paintableAreaSqFt: round(paintable, 2),
     paintableAreaSqM: round(sqFtToSqM(paintable), 2),
     gallonsOneCoat: round(gallonsOne, 2),

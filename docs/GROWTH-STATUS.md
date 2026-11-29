@@ -1,6 +1,6 @@
 # Growth / SEO status (living)
 
-**Last updated:** 2026-11-27 (sitemap coverage + slab-cost SEO)
+**Last updated:** 2026-11-29 (analytics + content depth + size guides + shed)
 
 Read this before planning growth, SEO, or content work. Update it in the **same PR** when you complete, start, or add an item. Do **not** invent metrics, directory confirmations, or off-repo actions — only record owner-confirmed facts.
 
@@ -28,6 +28,11 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Done
 
+- **2026-11-29 — this PR (analytics + content depth + size guides + shed):**
+  - **Analytics:** Verified `history.replaceState` on every auto-calc polluted GA4 landings (Enhanced Measurement history page_views). Query strings now write **only on Share**; `gtag` `page_path` / Accept `page_view` use pathname only. Fixed `calculation_run` (was referencing undeclared `calculatorId` → now `id` from `data-calculator`). Added `result_copy` / `result_share` / `result_print` via existing `track()` helper.
+  - **Content depth:** Slab-cost $/sq ft-by-thickness + quote methodology (no invented regional averages); paint sq-ft/gal + one-wall / one-bedroom sections + metric L/m² coverage; lumber weight-per-foot / Sonotube sizes / roof shingle-square examples already present—paint guide + slab-cost bodies expanded.
+  - **New URLs:** deck lists `10x10`, `12x12`, `12x20`, `16x16`; raised-bed mixes `4x4`, `3x6`, `4x12`; `/calculators/shed-materials-calculator/` (studs, plates, 4×8 sheathing + pitch factor). KEYWORD-MAP + llms + hub links. Metric: paint liters-first + m²/L coverage; bulk/mulch area shows m².
+  - **No IndexNow pre-deploy.**
 - **2026-11-27 — this PR (sitemap + slab-cost SEO):** Verified live `/sitemap-index.xml` → `sitemap-0.xml` already lists every calculator (incl. `/calculators/concrete-calculator/` and `/calculators/concrete-slab-cost-calculator/`) with apex HTTPS + trailing slash matching page canonicals; `robots.txt` already points at the index. Hardened `audit:indexing` to fail on any missing calculator/guide/hub/static indexable route, missing `lastmod`, or wrong robots Sitemap line; added `tests/sitemap-coverage.test.ts`; wired `npm run audit:indexing` into PR CI after build. Tightened slab-cost title/H1/meta to exact primary query; reciprocal internal links with concrete steps. GSC URL Inspection (2026-11-27): both concrete pages **Submitted and indexed**; resubmitted sitemap-index so Google re-fetches. **No IndexNow from this agent (pre-deploy).**
 - **2026-11-27 — SEO page fixes (#56):** Concrete slab cost title/H1/meta + numeric answerFirst; concrete calculator title “Slab Yards & Bags”; lumber meta + KEYWORD-MAP settle weight-per-foot on chart guide; brick mortar bags (QUIKRETE 1102: 37 bricks / 13 blocks per 80 lb) + retitle; mulch-depth duplicate takeaway removed; how-many-bags → slab-cost link. **No IndexNow.**
 - **2026-11-27 — Worker `/404/` body (#55):** Live `/404/` returned empty body + `Location: /404/` because the Worker fetched `/404.html` and Assets `force-trailing-slash` 307’d it. Now fetches ASSETS `/404/`, strips Location, forces status 404 (also covers `/404.html`).
@@ -77,7 +82,7 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Remaining / risks
 
-1. **After deploy (this PR — do not run IndexNow pre-deploy):** `npm run indexnow` (all `dist/` sitemap URLs including new variant tools + redirect targets; **do not change the IndexNow key**) **and** GSC URL Inspection → Request indexing for slab-cost (title/meta change) + validate sitemap “indexed” count catching up from the 2026-11-27 resubmit / discovered-not-indexed / redirect / noindex buckets.
+1. **After deploy (this PR — do not run IndexNow pre-deploy):** `npm run indexnow` (all `dist/` sitemap URLs including new deck/raised-bed guides + redirect targets; **do not change the IndexNow key**) **and** GSC URL Inspection → Request indexing for the seven new guide URLs + changed siblings; validate sitemap “indexed” count / discovered-not-indexed / redirect / noindex buckets.
 2. **After deploy (Agathox):** confirm Agathox can read the meta tag and/or `/.well-known/agathox-verification.txt` (200, no slash redirect); record listing URL here only when owner-confirmed.
 3. **Optional `sameAs` enrichment:** LinkedIn / X / Product Hunt URLs only when real — set via `PUBLIC_AUTHOR_SAME_AS` / `PUBLIC_ORG_SAME_AS` (GitHub default already ships). Do not invent profiles.
 4. **`PUBLIC_BING_SITE_VERIFICATION` unset** in Workers Builds — Bing HTML meta tag not emitted until set (Bing Webmaster itself was previously verified; confirm if meta tag is still desired).

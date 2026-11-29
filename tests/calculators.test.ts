@@ -27,6 +27,7 @@ import {
   paverCount,
   postHoleVolume,
   raisedBedSoil,
+  shedMaterials,
   rebarForSlab,
   REBAR_LB_PER_FT,
   retainingWallBlocks,
@@ -549,7 +550,28 @@ describe('roof / paint / wall / lawn', () => {
     const walls = 2 * (12 + 10) * 8;
     const paint = walls - 20 - 30;
     expect(r.paintableAreaSqFt).toBe(paint);
+    expect(r.wallAreaSqM).toBeCloseTo(walls / 10.7639, 1);
     expect(r.gallonsTwoCoats).toBeCloseTo((paint * 2) / 350, 2);
+    // liters are rounded independently of gallons; allow one-decimal planning tolerance
+    expect(r.litersTwoCoats).toBeCloseTo(((paint * 2) / 350) * 3.785411784, 1);
+  });
+
+  it('shed materials: 12×10×8 at 16 in O.C. and 4/12', () => {
+    const r = shedMaterials({
+      length: 12,
+      width: 10,
+      wallHeight: 8,
+      studSpacingIn: 16,
+      roofPitchOver12: 4,
+      wastePercent: 10,
+    });
+    expect(r.floorAreaSqFt).toBe(120);
+    expect(r.perimeterFt).toBe(44);
+    expect(r.wallStuds).toBe(37);
+    expect(r.platesLinearFt).toBe(132);
+    expect(r.wallSheathingSheets).toBe(13);
+    expect(r.roofAreaSqFt).toBeCloseTo(120 * Math.sqrt(1 + (4 / 12) ** 2), 2);
+    expect(r.roofSheathingSheets).toBe(5);
   });
 
   it('retaining wall courses and blocks', () => {

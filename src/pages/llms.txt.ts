@@ -57,8 +57,17 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - Lumber weight per foot (2x4, 2x6, 2x8)? → ${origin}/guides/lumber-weight-chart/
 - Lumber board feet and weight calculator? → ${origin}/calculators/lumber-calculator/
 - How much rebar for a slab? → ${origin}/calculators/rebar-calculator/
+- How many boards for a 10x10 deck? → ${origin}/guides/deck-material-list-10x10/
+- How many boards for a 12x12 deck? → ${origin}/guides/deck-material-list-12x12/
+- How many boards for a 12x20 deck? → ${origin}/guides/deck-material-list-12x20/
+- How many boards for a 16x16 deck? → ${origin}/guides/deck-material-list-16x16/
+- How much soil for a 4x4 raised bed? → ${origin}/guides/raised-bed-soil-mix-4x4/
+- How much soil for a 3x6 raised bed? → ${origin}/guides/raised-bed-soil-mix-3x6/
+- How much soil for a 4x12 raised bed? → ${origin}/guides/raised-bed-soil-mix-4x12/
 - How many footings for a deck? → ${origin}/calculators/deck-footing-calculator/
 - Deck footing calculator (count, frost depth, bags)? → ${origin}/calculators/deck-footing-calculator/
+- How much lumber for a shed (studs & sheathing)? → ${origin}/calculators/shed-materials-calculator/
+- Shed materials calculator (studs, plates, 4x8 sheets)? → ${origin}/calculators/shed-materials-calculator/
 - How much does a concrete slab cost? → ${origin}/calculators/concrete-slab-cost-calculator/
 - Concrete slab cost from ready-mix or bags? → ${origin}/calculators/concrete-slab-cost-calculator/
 

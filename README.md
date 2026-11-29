@@ -12,10 +12,10 @@ Production-ready **static** website of free DIY / landscaping material calculato
 
 Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWTH-STATUS.md`](docs/GROWTH-STATUS.md).
 
-### Done (as of 2026-11-27)
+### Done (as of 2026-11-29)
 
-- **Sitemap coverage + slab-cost SEO (this PR):** Confirmed production sitemap lists all indexable calculators/guides/hubs with canonical apex + trailing-slash URLs; hardened `audit:indexing` + Vitest contract + CI gate so missing routes fail the build; slab-cost title/H1/meta tightened to “concrete slab cost calculator”; reciprocal links with concrete steps; GSC sitemap resubmitted.
-- Prior (#56): Slab cost answerFirst; concrete “Slab Yards & Bags”; lumber/brick/mulch SEO; Worker `/404/` (#55); embed framing (#54); analytics (#53); geo consent (#52); SEO authority; durable SEO rules; title rewrite; mulch merge; lumber weight; Agathox; TinyLaunch (2026-12-07).
+- **Analytics + content depth + size guides + shed (this PR):** Clean GA4 paths (Share-only query sync; `calculation_run` / copy-share-print events fixed); slab-cost + paint depth; new deck/raised-bed size guides; `/calculators/shed-materials-calculator/`; paint metric liters + m²/L.
+- Prior: Sitemap coverage + slab-cost SEO; #56; Worker `/404/` (#55); embed (#54); analytics load (#53); geo consent (#52); TinyLaunch (2026-12-07).
 
 ## Embed this calculator
 
@@ -32,7 +32,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (all sitemap URLs including new variants) **and** GSC URL Inspection → Request indexing for changed slab-cost page / validate sitemap indexed count + discovered-not-indexed + redirect/noindex buckets. IndexNow key unchanged.
+- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (all sitemap URLs including new guides + shed calculator) **and** GSC URL Inspection → Request indexing for new/changed URLs. IndexNow key unchanged. Confirm GA4 landings collapse to clean calculator paths and that `calculation_run` appears after manual calc.
 - After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
 - **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.
@@ -69,6 +69,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 | Pavers | `/calculators/paver-calculator/` | paver calculator |
 | Fence materials | `/calculators/fence-calculator/` | fence calculator |
 | Deck materials | `/calculators/deck-material-calculator/` | deck material calculator |
+| Shed materials | `/calculators/shed-materials-calculator/` | shed materials calculator |
 | Deck footings | `/calculators/deck-footing-calculator/` | deck footing calculator |
 | Roof pitch | `/calculators/roof-pitch-calculator/` | roof pitch calculator |
 | Roofing shingles / squares | `/calculators/roofing-shingles-calculator/` | roofing calculator |

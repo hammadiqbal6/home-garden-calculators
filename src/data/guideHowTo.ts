@@ -242,6 +242,57 @@ export const guideHowTo: Record<string, GuideHowTo> = {
       },
     ],
   },
+  'raised-bed-soil-mix-4x4': {
+    name: 'How to fill a 4×4 raised bed',
+    steps: [
+      {
+        name: 'Measure interior dimensions and depth',
+        text: 'Use inside length, width, and the soil depth you will fill (often 12–18 inches for many vegetable beds).',
+      },
+      {
+        name: 'Compute volume',
+        text: 'Cubic feet = length × width × depth in feet. A 4×4 bed 12 inches deep is 16 cu ft (about 0.59 cu yd), roughly 11 bags at 1.5 cu ft.',
+      },
+      {
+        name: 'Choose a mix',
+        text: 'Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+      },
+    ],
+  },
+  'raised-bed-soil-mix-3x6': {
+    name: 'How to fill a 3×6 raised bed',
+    steps: [
+      {
+        name: 'Measure interior dimensions and depth',
+        text: 'Use inside length, width, and the soil depth you will fill (often 12–18 inches for many vegetable beds).',
+      },
+      {
+        name: 'Compute volume',
+        text: 'Cubic feet = length × width × depth in feet. A 3×6 bed 12 inches deep is 18 cu ft (about 0.67 cu yd), roughly 12 bags at 1.5 cu ft.',
+      },
+      {
+        name: 'Choose a mix',
+        text: 'Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+      },
+    ],
+  },
+  'raised-bed-soil-mix-4x12': {
+    name: 'How to fill a 4×12 raised bed',
+    steps: [
+      {
+        name: 'Measure interior dimensions and depth',
+        text: 'Use inside length, width, and the soil depth you will fill (often 12–18 inches for many vegetable beds).',
+      },
+      {
+        name: 'Compute volume',
+        text: 'Cubic feet = length × width × depth in feet. A 4×12 bed 12 inches deep is 48 cu ft (about 1.78 cu yd), roughly 32 bags at 1.5 cu ft.',
+      },
+      {
+        name: 'Choose a mix',
+        text: 'Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+      },
+    ],
+  },
   'paver-base-gravel-and-sand-depth': {
     name: 'How to estimate paver base and sand',
     steps: [
@@ -282,6 +333,74 @@ export const guideHowTo: Record<string, GuideHowTo> = {
       {
         name: 'Confirm footprint and orientation',
         text: 'A 16×24 deck is 384 sq ft of footprint. Board and joist counts change with decking direction.',
+      },
+      {
+        name: 'Run the deck calculator with your board width',
+        text: 'YardTally defaults (5.5 in face, 12 ft stock, 16 in O.C.) are planning assumptions, not a cutting list or priced bill of materials.',
+      },
+      {
+        name: 'Estimate pier concrete separately',
+        text: 'Use the Sonotube guide and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
+      },
+    ],
+  },
+  'deck-material-list-10x10': {
+    name: 'How to build a 10×10 deck material takeoff',
+    steps: [
+      {
+        name: 'Confirm footprint and board direction',
+        text: 'A 10×10 deck is 100 sq ft of footprint. On a square with YardTally defaults, board count is the same either way.',
+      },
+      {
+        name: 'Count boards and joists with stated defaults',
+        text: 'Use actual face width and joist spacing. YardTally defaults (about 5.5 in face, 16 in O.C.) yield about 22 boards and 8 field joists—verify span tables and the decking brand.',
+      },
+      {
+        name: 'Size posts and footings separately',
+        text: 'This takeoff is not a construction plan. Size piers with the Sonotube calculator and follow local code for footings.',
+      },
+    ],
+  },
+  'deck-material-list-12x12': {
+    name: 'How to build a 12×12 deck material takeoff',
+    steps: [
+      {
+        name: 'Confirm footprint and board direction',
+        text: 'A 12×12 deck is 144 sq ft of footprint. Board count stays matched on a square with YardTally defaults.',
+      },
+      {
+        name: 'Count boards and joists with stated defaults',
+        text: 'YardTally defaults (5.5 in face, 12 ft stock, 16 in O.C.) yield about 27 boards and 10 field joists—planning assumptions, not a cutting list.',
+      },
+      {
+        name: 'Size posts and footings separately',
+        text: 'Size piers with the Sonotube calculator and follow local code. Do not treat this page as engineered footing design.',
+      },
+    ],
+  },
+  'deck-material-list-12x20': {
+    name: 'How to build a 12×20 deck material takeoff',
+    steps: [
+      {
+        name: 'Confirm footprint and orientation',
+        text: 'A 12×20 deck is 240 sq ft of footprint. Primary numbers assume boards along the longer 20 ft side.',
+      },
+      {
+        name: 'Run the deck calculator with your board width',
+        text: 'YardTally defaults (5.5 in face, 12 ft stock, 16 in O.C.) yield about 54 boards and 16 field joists on the primary orientation—not a priced BOM.',
+      },
+      {
+        name: 'Estimate pier concrete separately',
+        text: 'Use the Sonotube guide and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
+      },
+    ],
+  },
+  'deck-material-list-16x16': {
+    name: 'How to build a 16×16 deck material takeoff',
+    steps: [
+      {
+        name: 'Confirm footprint and board direction',
+        text: 'A 16×16 deck is 256 sq ft of footprint. With YardTally defaults, plan about 70 boards and 13 field joists before waste.',
       },
       {
         name: 'Run the deck calculator with your board width',

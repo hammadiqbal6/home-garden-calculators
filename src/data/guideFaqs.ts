@@ -226,6 +226,72 @@ export const guideFaqs: Record<string, GuideFaq[]> = {
       "answer": "Optional. Fabric can limit weeds from below but can also impede earthworms and root exploration. Cardboard is a common biodegradable suppressant when installing on turf. Follow local extension preferences."
     }
   ],
+  "raised-bed-soil-mix-4x4": [
+    {
+      "question": "How much soil does a 4×4 raised bed need?",
+      "answer": "At 12 in deep, 16 cu ft (about 0.59 cu yd), roughly 11 bags at 1.5 cu ft each. At 18 in, 24 cu ft (about 0.89 cu yd), about 16 bags. Multiply length × width × depth in feet using interior dimensions."
+    },
+    {
+      "question": "What is a good soil mix for a 4×4 bed?",
+      "answer": "Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand as an excellent mix, or about 70% topsoil and 30% compost as another option. Use mature compost and clean topsoil. There is no single mandatory recipe."
+    },
+    {
+      "question": "Bags or bulk: which should I buy?",
+      "answer": "At about 0.59 cu yd for a 12 in fill, bags are often convenient for a single 4×4. Bulk wins when you fill several beds or go deeper. Calculate cubic feet first."
+    },
+    {
+      "question": "How deep should the soil be?",
+      "answer": "Depends on crops and whether roots can enter native soil below. Many vegetables are comfortable in about a foot of improved media; deep-rooted crops appreciate more. Verify for your plants."
+    },
+    {
+      "question": "Do I need landscape fabric under the bed?",
+      "answer": "Optional. Fabric can limit weeds from below but can also impede earthworms and root exploration. Cardboard is a common biodegradable suppressant when installing on turf. Follow local extension preferences."
+    }
+  ],
+  "raised-bed-soil-mix-3x6": [
+    {
+      "question": "How much soil does a 3×6 raised bed need?",
+      "answer": "At 12 in deep, 18 cu ft (about 0.67 cu yd), roughly 12 bags at 1.5 cu ft each. At 18 in, 27 cu ft (about 1.0 cu yd), about 18 bags. Use interior length × width × depth in feet."
+    },
+    {
+      "question": "What is a good soil mix for a 3×6 bed?",
+      "answer": "Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand as an excellent mix, or about 70% topsoil and 30% compost. Use mature compost and clean topsoil."
+    },
+    {
+      "question": "Why choose 3×6 instead of 4×8?",
+      "answer": "A 3 ft width is easy to reach from either side without stepping on the soil. Volume is lower than a 4×8 (18 vs 32 cu ft at 12 in), so bagged mixes stay manageable. Pick the footprint that fits your path layout."
+    },
+    {
+      "question": "Bags or bulk: which should I buy?",
+      "answer": "Around two-thirds of a yard, bags still work for one bed; bulk often wins if you fill several beds or go to 18 in deep. Calculate cubic feet first."
+    },
+    {
+      "question": "How deep should the soil be?",
+      "answer": "Many vegetables do well near a foot of improved media. Deep-rooted crops appreciate more. If roots can enter loosened native soil below, a 10–12 in fill can behave deeper than the same fill on a patio."
+    }
+  ],
+  "raised-bed-soil-mix-4x12": [
+    {
+      "question": "How much soil does a 4×12 raised bed need?",
+      "answer": "At 12 in deep, 48 cu ft (about 1.78 cu yd), roughly 32 bags at 1.5 cu ft each. At 18 in, 72 cu ft (about 2.67 cu yd), about 48 bags. Use interior dimensions."
+    },
+    {
+      "question": "What is a good soil mix for a 4×12 bed?",
+      "answer": "Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. At 48 cu ft, equal parts are about 16 cu ft each; 70/30 is about 33.6 cu ft topsoil and 14.4 cu ft compost."
+    },
+    {
+      "question": "Bags or bulk: which should I buy?",
+      "answer": "Near 1.8 cu yd, bulk usually wins on cost if you can stage a pile and wheelbarrow. Bags win for precise blends and sites with no truck access. Calculate cubic feet first."
+    },
+    {
+      "question": "How deep should the soil be?",
+      "answer": "Many vegetables are comfortable near a foot of improved media; deep-rooted crops appreciate more. On hardscape, plan full root depth inside the box and favor free-draining mixes."
+    },
+    {
+      "question": "Is a 4×12 harder to reach across than a 4×8?",
+      "answer": "Width is the same 4 ft reach; only length grows. Keep paths on both long sides so you never step on the media. Volume is 1.5× a 4×8 at the same depth (48 vs 32 cu ft at 12 in)."
+    }
+  ],
   "how-much-paint-for-a-room": [
     {
       "question": "How many square feet does a gallon of paint cover?",
@@ -320,6 +386,94 @@ export const guideFaqs: Record<string, GuideFaq[]> = {
     {
       "question": "How many screws do I need?",
       "answer": "About board linear feet × 2 with YardTally defaults (roughly 1,680 screws for the 70-board orientation). Hidden-clip systems use different counts."
+    }
+  ],
+  "deck-material-list-10x10": [
+    {
+      "question": "Is this a 10×10 deck plan or a material list?",
+      "answer": "A takeoff starting point for shopping, not construction plans and not a priced BOM. Verify spans with current AWC/DCA tables and the decking brand, and pull permits where required."
+    },
+    {
+      "question": "How many deck boards for a 10×10 deck?",
+      "answer": "With YardTally defaults (5.5 in effective width, 12 ft stock) on a square, plan on about 22 twelve-foot boards before waste. Board count is the same either orientation with these defaults."
+    },
+    {
+      "question": "How many joists for a 10×10 deck?",
+      "answer": "At YardTally’s 16 in on-center planning default, plan about 8 field joists (+2 rim in the tool). Some decking products require 12 in O.C.—match current span tables and the brand."
+    },
+    {
+      "question": "Does this include railings and stairs?",
+      "answer": "No. Add railings, guards, stairs, and landings as separate takeoffs. They can also change boundary joist and blocking needs."
+    },
+    {
+      "question": "How many screws do I need?",
+      "answer": "About board linear feet × 2 with YardTally defaults (roughly 528 screws for 22 boards × 12 ft). Hidden-clip systems use different counts."
+    }
+  ],
+  "deck-material-list-12x12": [
+    {
+      "question": "Is this a 12×12 deck plan or a material list?",
+      "answer": "A shopping takeoff, not construction plans and not a priced BOM. Verify spans with current AWC/DCA tables and the decking brand."
+    },
+    {
+      "question": "How many deck boards for a 12×12 deck?",
+      "answer": "With YardTally defaults (5.5 in face, 12 ft stock) on a square, plan on about 27 twelve-foot boards before waste. One board per row matches the 12 ft stock length."
+    },
+    {
+      "question": "How many joists for a 12×12 deck?",
+      "answer": "At 16 in O.C., plan about 10 field joists (+2 rim). Confirm spacing for your decking brand and current span tables; some composites need 12 in O.C."
+    },
+    {
+      "question": "Does this include railings and stairs?",
+      "answer": "No. Railings, guards, stairs, and landings are separate takeoffs and can change boundary framing."
+    },
+    {
+      "question": "How many screws do I need?",
+      "answer": "About board linear feet × 2 with YardTally defaults (roughly 648 screws for 27 × 12 ft). Hidden-clip systems differ."
+    }
+  ],
+  "deck-material-list-12x20": [
+    {
+      "question": "Is a 12×20 list the same as a 12×16 scaled up?",
+      "answer": "No. Same takeoff method, different orientation math and stock splices on the 20 ft run. Use the dedicated 12×20 numbers rather than multiplying the 12×16 list by area."
+    },
+    {
+      "question": "How many deck boards for a 12×20 deck?",
+      "answer": "With YardTally defaults and boards along the longer 20 ft side (covering 12 ft width), plan on about 54 twelve-foot boards before waste. Boards along 12 ft covering 20 ft need about 44 pieces."
+    },
+    {
+      "question": "How many joists for a 12×20 deck?",
+      "answer": "Boards along 20 ft imply about 16 field joists at 16 in O.C. (+2 rim). Boards along 12 ft imply about 10 field joists. Verify spacing for your decking brand and current span tables."
+    },
+    {
+      "question": "Does this list include beams, posts, and footings?",
+      "answer": "It discusses them with clear assumptions, but beam/post sizing is not a calculator output. Size members from span tables or an engineer, then estimate pier concrete with the Sonotube calculator."
+    },
+    {
+      "question": "How many screws do I need?",
+      "answer": "About board linear feet × 2 with YardTally defaults (roughly 1,296 screws for the 54-board primary orientation). Hidden-clip systems use different counts."
+    }
+  ],
+  "deck-material-list-16x16": [
+    {
+      "question": "Is this a 16×16 deck plan or a material list?",
+      "answer": "A takeoff starting point for shopping, not construction plans and not a priced BOM. Verify spans with current AWC/DCA tables and the decking brand."
+    },
+    {
+      "question": "How many deck boards for a 16×16 deck?",
+      "answer": "With YardTally defaults (5.5 in face, 12 ft stock) on a square, plan on about 70 twelve-foot boards before waste (35 rows × 2 boards per row)."
+    },
+    {
+      "question": "How many joists for a 16×16 deck?",
+      "answer": "At 16 in O.C., plan about 13 field joists (+2 rim). Confirm spacing for your decking brand and current span tables."
+    },
+    {
+      "question": "Why does 16×16 show the same 70 boards as 16×24 primary?",
+      "answer": "Both cover a 16 ft width with 35 rows and two 12 ft sticks per row. Joist counts differ because the board-run length is 16 ft vs 24 ft. Don't scale other sizes by area."
+    },
+    {
+      "question": "How many screws do I need?",
+      "answer": "About board linear feet × 2 with YardTally defaults (roughly 1,680 screws for 70 × 12 ft). Hidden-clip systems differ."
     }
   ],
   "retaining-wall-blocks-and-base": [

@@ -74,6 +74,14 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - Can I use paver base under a retaining wall? → ${origin}/guides/retaining-wall-blocks-and-base/
 - Is a 12x16 deck material list the same as plans? → ${origin}/guides/deck-material-list-12x16/
 - How many boards for a 16x24 deck? → ${origin}/guides/deck-material-list-16x24/
+- How many boards for a 10x10 deck? → ${origin}/guides/deck-material-list-10x10/
+- How many boards for a 12x12 deck? → ${origin}/guides/deck-material-list-12x12/
+- How many boards for a 12x20 deck (along 20 ft)? → ${origin}/guides/deck-material-list-12x20/
+- How many boards for a 16x16 deck? → ${origin}/guides/deck-material-list-16x16/
+- How much lumber for a 12x10 shed (studs & sheets)? → ${origin}/calculators/shed-materials-calculator/
+- How much soil for a 4x4 raised bed (12 in)? → ${origin}/guides/raised-bed-soil-mix-4x4/
+- How much soil for a 3x6 raised bed (12 in)? → ${origin}/guides/raised-bed-soil-mix-3x6/
+- How much soil for a 4x12 raised bed (12 in)? → ${origin}/guides/raised-bed-soil-mix-4x12/
 - How much asphalt do I need for a driveway? → ${origin}/calculators/asphalt-calculator/
 - How many tons of asphalt per square foot? → ${origin}/calculators/asphalt-calculator/
 - How many bricks do I need for a wall? → ${origin}/calculators/brick-calculator/

@@ -168,17 +168,22 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
               if (!configured) {
                 configured = true;
                 // Advanced Consent Mode: config under current region defaults / updates.
+                // Report clean paths (no calculator query strings). Shareable
+                // ?units=&length=… links still work for users; GA4 should not
+                // treat each input combo as a separate landing page.
                 gtag('config', gaId, {
                   anonymize_ip: true,
                   send_page_view: true,
+                  page_path: location.pathname,
+                  page_location: location.origin + location.pathname,
                 });
               }
             };
 
             function __ycSendPageView() {
               gtag('event', 'page_view', {
-                page_location: location.href,
-                page_path: location.pathname + location.search,
+                page_location: location.origin + location.pathname,
+                page_path: location.pathname,
                 page_title: document.title,
               });
             }

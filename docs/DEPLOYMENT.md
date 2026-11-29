@@ -105,7 +105,7 @@ This file is the **only** place for brand, domain, and third-party IDs at **buil
 | `locale` | `en-US` | `<html lang="…">`. |
 | `defaultOgImage` | `/og-default.png` | Replace image in `public/` if you want custom social preview art. |
 
-**Build env vars:** See [`.env.example`](../.env.example) and [CONFIGURATION.md](./CONFIGURATION.md). `PUBLIC_SITE_URL` drives canonicals, sitemap, `robots.txt`, and `llms.txt` (fallback: `https://getyardtally.com` in `siteDefaults.mjs`). Sister origins use `PUBLIC_SITE_URL_*` via `src/config/sisterSites.ts`. `PUBLIC_CONTACT_EMAIL` overrides the default public inbox (`hello@getyardtally.com`). `PUBLIC_GA4_MEASUREMENT_ID` enables GA4 gtag when set. AdSense stays off until `PUBLIC_ADSENSE_PUBLISHER_ID` is a real `ca-pub-…` **and** `PUBLIC_ADSENSE_ENABLED=true` ( `/ads.txt` is generated from the publisher id). Optional EmailJS contact form: `PUBLIC_EMAILJS_SERVICE_ID` / `PUBLIC_EMAILJS_TEMPLATE_ID` / `PUBLIC_EMAILJS_PUBLIC_KEY` (public IDs only — see [CONTACT-EMAILJS.md](./CONTACT-EMAILJS.md)). Legacy host 301s use Worker vars `CANONICAL_ORIGIN` + `LEGACY_REDIRECT_HOSTS` (see [CUSTOM-DOMAIN.md](./CUSTOM-DOMAIN.md)).
+**Build env vars:** See [`.env.example`](../.env.example) and [CONFIGURATION.md](./CONFIGURATION.md). `PUBLIC_SITE_URL` drives canonicals, sitemap, `robots.txt`, and `llms.txt` (fallback: `https://getyardtally.com` in `siteDefaults.mjs`). Sister origins use `PUBLIC_SITE_URL_*` via `src/config/sisterSites.ts`. `PUBLIC_CONTACT_EMAIL` overrides the default public inbox (`hello@getyardtally.com`). `PUBLIC_GA4_MEASUREMENT_ID` enables GA4 gtag when set. AdSense stays off until `PUBLIC_ADSENSE_PUBLISHER_ID` is a real `ca-pub-…` **and** `PUBLIC_ADSENSE_ENABLED=true` (`public/ads.txt` is committed static — not generated from the publisher id). Optional EmailJS contact form: `PUBLIC_EMAILJS_SERVICE_ID` / `PUBLIC_EMAILJS_TEMPLATE_ID` / `PUBLIC_EMAILJS_PUBLIC_KEY` (public IDs only — see [CONTACT-EMAILJS.md](./CONTACT-EMAILJS.md)). Legacy host 301s use Worker vars `CANONICAL_ORIGIN` + `LEGACY_REDIRECT_HOSTS` (see [CUSTOM-DOMAIN.md](./CUSTOM-DOMAIN.md)).
 
 ### 3.2 Public files — replace placeholders
 
@@ -116,7 +116,7 @@ After you know your real domain (`https://www.yourdomain.com`):
 | **`public/robots.txt`** | Set `Sitemap: https://www.yourdomain.com/sitemap-index.xml` (line 44 today points at `yardtally.example`). |
 | **`public/llms.txt`** | Replace every `https://www.yardtally.example` URL with your domain (optional file for some answer engines). |
 | **`public/_redirects`** | Uncomment/edit apex → `www` (or reverse) rules for Netlify/Cloudflare Pages; see [Section 4](#4-custom-domain-dns-https-www-vs-apex). |
-| **`public/ads.txt`** | Leave commented until AdSense approval; then uncomment and set `google.com, pub-NNNN…, DIRECT, f08c47fec0942fa0` (numeric pub id). |
+| **`public/ads.txt`** | Committed static seller line: `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0` (not env-generated). |
 | **`public/<indexNowKey>.txt`** | Rename file to match `siteConfig.indexNowKey`; file body = the key string. |
 | **`public/_headers`** | Usually no edits; security headers and long-cache for hashed assets. CSP already allows AdSense/GA and `https://api.emailjs.com` (`connect-src`) for the contact form. |
 
@@ -333,10 +333,10 @@ See [ADSENSE.md](./ADSENSE.md) and [`docs/proof/adsense-readiness.md`](./proof/a
 
 ### 9.2 Enable ads in this codebase
 
-1. Set `adsense.publisherId` and `adsense.enabled: true` in `src/config/site.ts`.
-2. Uncomment/fill `public/ads.txt` with your `pub-` id.
+1. Set `PUBLIC_ADSENSE_PUBLISHER_ID=ca-pub-9917549241084882` and `PUBLIC_ADSENSE_ENABLED=true` (Workers Builds / `.env`).
+2. Keep committed `public/ads.txt` as `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0` (do not regenerate from env).
 3. `npm run build` → deploy.
-4. In AdSense UI, confirm **sites** shows “Ready” and **ads.txt** is found at `https://www.yourdomain.com/ads.txt`.
+4. In AdSense UI, confirm **sites** shows “Ready” and **ads.txt** is found at `https://getyardtally.com/ads.txt` (`www` 301 → apex is fine).
 
 The AdSense script in `BaseLayout.astro` loads only when `enabled` is true and the publisher id is not a placeholder.
 
@@ -422,7 +422,7 @@ Also revert the Git commit on `main` if the bad change is in source control.
 | Canonical mismatch warnings in GSC | `siteUrl` ≠ live URL | Align protocol, host, trailing slash (`trailingSlash: 'always'`). |
 | `npm run audit` fails thin pages | Tool copy too short | Expand `src/data/toolBodies.ts`; rebuild. |
 | `npm run proof` fails Lighthouse | Perf regression | See `docs/proof/lighthouse/summary.md`; fix CLS/JS before launch. |
-| AdSense “ads.txt not found” | File commented or wrong domain | Uncomment `public/ads.txt`, correct `pub-` id, redeploy, curl live URL. |
+| AdSense “ads.txt not found” | Comment-only / missing seller line (e.g. old env-generated build without `PUBLIC_ADSENSE_PUBLISHER_ID`), wrong host, or crawler lag | Confirm `public/ads.txt` has the exact `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0` line; redeploy; `curl -sI https://getyardtally.com/ads.txt` → 200 `text/plain`; `www` 301 → apex is OK for AdSense. |
 | GA4 no data | Empty `ga4MeasurementId` or ad blocker | Set ID, redeploy, test in DebugView. |
 | Playwright fails in CI proof job | Chromium install | Full checks caches Playwright and runs `npx playwright install chromium` (no `--with-deps` on ubuntu-24.04); match locally if needed. |
 | Build fails on Node 18 | Astro 5 expects Node 20+ | Set `NODE_VERSION=22` on the host. |

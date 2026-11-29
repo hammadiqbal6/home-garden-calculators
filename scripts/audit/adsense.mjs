@@ -71,7 +71,19 @@ if (!/fonts\.googleapis\.com/.test(headers) || !/fonts\.gstatic\.com/.test(heade
 }
 
 const adsTxt = fs.readFileSync(path.join(DIST, 'ads.txt'), 'utf8');
-if (!/google\.com|adsense|pub-/i.test(adsTxt)) fail('ads.txt invalid/empty');
+const adsTxtExpected =
+  'google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0';
+const adsTxtNorm = adsTxt.replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').trim();
+if (adsTxtNorm !== adsTxtExpected) {
+  fail(
+    `ads.txt must be exactly "${adsTxtExpected}" (got ${JSON.stringify(adsTxtNorm.slice(0, 120))})`,
+  );
+}
+// Guard against a leftover src/pages/ads.txt.ts colliding with public/ads.txt.
+const dynamicAdsRoute = path.join(process.cwd(), 'src', 'pages', 'ads.txt.ts');
+if (fs.existsSync(dynamicAdsRoute)) {
+  fail('src/pages/ads.txt.ts must not exist — use static public/ads.txt only');
+}
 
 for (const file of walkHtml(path.join(DIST, 'calculators'))) {
   const url = relUrl(file);

@@ -1,6 +1,6 @@
 # Growth / SEO status (living)
 
-**Last updated:** 2026-11-29 (calculator disagreement study — verified observations)
+**Last updated:** 2026-11-29 (static ads.txt for AdSense)
 
 Read this before planning growth, SEO, or content work. Update it in the **same PR** when you complete, start, or add an item. Do **not** invent metrics, directory confirmations, or off-repo actions — only record owner-confirmed facts.
 
@@ -28,7 +28,8 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Done
 
-- **2026-11-29 — calculator disagreement study (this PR):** `/studies/` + `/studies/concrete-calculators-compared/` filled with owner-verified observations (2026-11-29). Key findings: Omni 62/83 bags vs yield 56/75 (~11% more via set-concrete density); Calculator.net fractional 55.42; gravel tons 3.6–5.04 (~40%); raised-bed Soup 17 vs exact 16 × 2 cu ft; mulch no disagreement; YardTally 10% matches Sakrete +10%. Exclusions documented (HD/Lowe’s 403, Vigoro TLS, Scotts/MG charts labelled, Gardener’s 404). Added raised-bed **2 cu ft** bag count. Observations JSON + template + DATA.md. **No IndexNow (pre-deploy).**
+- **2026-11-29 — this PR (static ads.txt):** Restored committed `public/ads.txt` with exact seller line `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0`. Removed `src/pages/ads.txt.ts` + `src/lib/adsTxt.ts` so `/ads.txt` no longer depends on `PUBLIC_ADSENSE_PUBLISHER_ID` (comment-only fallback when unset was a likely cause of AdSense “ads.txt not found”). Verified live: apex 200 `text/plain`, no BOM; `www` single-hop 301 → apex `/ads.txt` (AdSense-safe). Tests + `audit:adsense` assert the exact line and forbid a dynamic route collision.
+- **2026-11-29 — calculator disagreement study (#59):** `/studies/` + `/studies/concrete-calculators-compared/` filled with owner-verified observations (2026-11-29). Key findings: Omni 62/83 bags vs yield 56/75 (~11% more via set-concrete density); Calculator.net fractional 55.42; gravel tons 3.6–5.04 (~40%); raised-bed Soup 17 vs exact 16 × 2 cu ft; mulch no disagreement; YardTally 10% matches Sakrete +10%. Exclusions documented (HD/Lowe’s 403, Vigoro TLS, Scotts/MG charts labelled, Gardener’s 404). Added raised-bed **2 cu ft** bag count. Observations JSON + template + DATA.md. **No IndexNow (pre-deploy).**
 - **2026-11-29 — analytics + content depth + size guides + shed (#58):**
   - **Analytics:** Verified `history.replaceState` on every auto-calc polluted GA4 landings (Enhanced Measurement history page_views). Query strings now write **only on Share**; `gtag` `page_path` / Accept `page_view` use pathname only. Fixed `calculation_run` (was referencing undeclared `calculatorId` → now `id` from `data-calculator`). Added `result_copy` / `result_share` / `result_print` via existing `track()` helper.
   - **Content depth:** Slab-cost $/sq ft-by-thickness + quote methodology (no invented regional averages); paint sq-ft/gal + one-wall / one-bedroom sections + metric L/m² coverage; lumber weight-per-foot / Sonotube sizes / roof shingle-square examples already present—paint guide + slab-cost bodies expanded.
@@ -93,7 +94,7 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 9. **Embed-widget outreach** to DIY / landscaping bloggers.
 10. Further impression-adjacent variants still open (e.g. stair **stringer**, not poured-step volume)—see `docs/ideas/README.md`. Avoid lumber-weight or CMU split URLs.
 11. **Weekly GSC check** and refresh baseline metrics in this file.
-12. **AdSense:** keep publishing on schedule; expect review ~3–4 weeks from application (Nov 2026).
+12. **AdSense:** keep publishing on schedule; expect review ~3–4 weeks from application (Nov 2026). After this PR deploys, recheck ads.txt status in the AdSense dashboard (crawler can lag 24–48h).
 13. **TinyLaunch launch day 2026-12-07** — prepare listing assets; badge already via `PUBLIC_DIRECTORY_BADGES`.
 14. **CI follow-up (optional, off-repo):** if Workers Builds install still dominates, tune dashboard Node/cache settings (not expressible in-repo beyond `.npmrc`).
 15. **Re-run `npm run audit:ai-detect`** after future guide/tool body rewrites; keep [`docs/ai-detect-scores.md`](ai-detect-scores.md) in sync.

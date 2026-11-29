@@ -119,6 +119,11 @@ describe('trailing-slash helpers (canonical host behavior)', () => {
     expect(needsTrailingSlashRedirect('/.well-known/agathox-verification.txt')).toBe(false);
     expect(needsTrailingSlashRedirect('/.well-known/security.txt')).toBe(false);
   });
+
+  it('does not trailing-slash-redirect /ads.txt (AdSense crawler)', () => {
+    expect(withTrailingSlashPath('/ads.txt')).toBe('/ads.txt');
+    expect(needsTrailingSlashRedirect('/ads.txt')).toBe(false);
+  });
 });
 
 describe('path alias redirects (live 404 cleanup)', () => {

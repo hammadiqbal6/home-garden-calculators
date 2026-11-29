@@ -22,10 +22,13 @@ export const GET: APIRoute = () => {
 Site: ${origin}/
 Maintainer: ${siteConfig.author.name}
 Methodology: ${origin}/methodology/
+Studies: ${origin}/studies/
 Short index: ${origin}/llms.txt
 Well-known alias: ${origin}/.well-known/llms.txt
 
 ## Question → URL map
+
+- How much do popular concrete / gravel / mulch calculators disagree? → ${origin}/studies/concrete-calculators-compared/
 
 - How much concrete is in a Sonotube? → ${origin}/guides/how-much-concrete-in-a-sonotube/
 - How many bags for a 12-inch Sonotube? → ${origin}/guides/how-much-concrete-in-a-sonotube/

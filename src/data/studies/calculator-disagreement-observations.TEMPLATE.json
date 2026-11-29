@@ -1,0 +1,34 @@
+{
+  "studySlug": "concrete-calculators-compared",
+  "collectedBy": "owner-assistant",
+  "collectedAt": "YYYY-MM-DD",
+  "observations": [
+    {
+      "calculatorId": "quikrete",
+      "scenarioId": "slab_10x10x4",
+      "dateChecked": "YYYY-MM-DD",
+      "urlUsed": "https://www.quikrete.com/calculator/main.asp",
+      "rawPrimaryOutput": "e.g. 56 bags (80 lb) for 100 sq ft at 4 in",
+      "volumeCuFt": null,
+      "volumeCuYd": null,
+      "bags40": null,
+      "bags60": null,
+      "bags80": null,
+      "bags2CuFt": null,
+      "bags3CuFt": null,
+      "bags05CuFt": null,
+      "tons": null,
+      "wasteFactorNoted": "none",
+      "roundingNoted": "ceil to whole bags",
+      "notes": "Entered 100 sq ft; tool is area-based for 4 in / 6 in slabs"
+    }
+  ],
+  "excluded": [
+    {
+      "calculatorId": "example-blocked",
+      "name": "Example",
+      "url": "https://example.invalid/",
+      "reason": "Could not complete a run (CAPTCHA / geo / widget error) — remove this stub when unused"
+    }
+  ]
+}

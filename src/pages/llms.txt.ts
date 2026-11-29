@@ -19,10 +19,13 @@ export const GET: APIRoute = () => {
 Site: ${origin}/
 Maintainer: ${siteConfig.author.name}
 Methodology: ${origin}/methodology/
+Studies: ${origin}/studies/
 Full summary (figures + Q→URL map): ${origin}/llms-full.txt
 Well-known alias: ${origin}/.well-known/llms.txt
 
 ## Question → URL map (short)
+
+- How much do popular concrete calculators disagree? → ${origin}/studies/concrete-calculators-compared/
 
 - How many bags of concrete do I need? → ${origin}/calculators/concrete-calculator/
 - How many 80 lb bags of concrete per cubic yard? → ${origin}/guides/how-many-bags-of-concrete/

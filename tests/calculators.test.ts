@@ -605,6 +605,8 @@ describe('roof / paint / wall / lawn', () => {
   it('raised bed soil volume', () => {
     const r = raisedBedSoil({ length: 8, width: 4, depthInches: 12 });
     expect(r.volumeCuFt).toBe(32);
+    expect(r.bags15CuFt).toBe(22);
+    expect(r.bags2CuFt).toBe(16);
   });
 
   it('sod area with waste rounds pieces and pallets up', () => {

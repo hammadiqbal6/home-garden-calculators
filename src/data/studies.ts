@@ -1,7 +1,8 @@
 /**
  * Original data studies (linkable research pages under /studies/).
- * Competitor observation cells stay PENDING until the owner supplies a verified data file.
+ * Competitor observations load from calculator-disagreement-observations.json (owner-verified).
  */
+import observationsFile from './studies/calculator-disagreement-observations.json';
 
 export type StudyMaterial = 'concrete' | 'gravel' | 'mulch' | 'soil';
 
@@ -16,26 +17,22 @@ export interface StudyScenario {
   id: string;
   label: string;
   material: StudyMaterial;
-  /** Human-readable dimensions as entered on calculators. */
   dimensions: string;
-  /** Matching YardTally calculator path (trailing slash). */
   yardtallyPath: string;
   formula: string;
-  /** Mathematically correct volume before any waste factor. */
   baseline: {
     volumeCuFt: number;
     volumeCuYd: number;
-    /** Optional secondary units for bulk materials. */
     tonsAtDensity?: number;
     densityNote?: string;
     bags60?: number;
     bags80?: number;
     bags2CuFt?: number;
     bags3CuFt?: number;
+    bags15CuFt?: number;
     bags05CuFt?: number;
     notes: string;
   };
-  /** Same volume with a disclosed planning waste factor (when applicable). */
   withWaste?: {
     wasteFactor: number;
     volumeCuFt: number;
@@ -48,14 +45,11 @@ export interface StudyScenario {
   };
 }
 
-/** One recorded run of a third-party calculator on a fixed scenario. */
 export interface CompetitorObservation {
   calculatorId: string;
   scenarioId: string;
-  /** ISO date the assistant recorded the output. */
   dateChecked: string;
   urlUsed: string;
-  /** Exact primary figure(s) as shown — keep as string for fidelity. */
   rawPrimaryOutput: string;
   volumeCuFt?: number | null;
   volumeCuYd?: number | null;
@@ -66,11 +60,11 @@ export interface CompetitorObservation {
   bags3CuFt?: number | null;
   bags05CuFt?: number | null;
   tons?: number | null;
-  /** e.g. "none", "10% added in UI", "default 5%", "not shown". */
   wasteFactorNoted: string;
-  /** e.g. "ceil to whole bag", "prints 55.42 fractional bags", "nearest bag". */
   roundingNoted: string;
   notes?: string;
+  /** Optional: chart vs interactive calculator. */
+  sourceKind?: 'calculator' | 'chart';
 }
 
 export interface CompetitorCalculator {
@@ -78,9 +72,17 @@ export interface CompetitorCalculator {
   name: string;
   url: string;
   materials: StudyMaterial[];
-  /** pending = awaiting owner data; recorded = has observations; excluded = could not be run. */
   status: 'pending' | 'recorded' | 'excluded';
   excludeReason?: string;
+  /** Label charts clearly (Scotts / Miracle-Gro printed tables). */
+  sourceKind?: 'calculator' | 'chart';
+}
+
+export interface StudyExclusion {
+  calculatorId: string;
+  name: string;
+  url: string;
+  reason: string;
 }
 
 export interface StudyFaq {
@@ -90,7 +92,6 @@ export interface StudyFaq {
 
 export interface StudyDefinition {
   slug: string;
-  /** Title prop ≤48 chars (formatPageTitle adds | YardTally). */
   title: string;
   h1: string;
   description: string;
@@ -98,27 +99,60 @@ export interface StudyDefinition {
   datePublished: string;
   dateModified: string;
   primaryKeyword: string;
-  /** Gate: do not treat competitor tables as final until complete. */
   competitorDataStatus: 'awaiting_owner_file' | 'complete';
+  dataCollectedAt?: string;
   scenarios: StudyScenario[];
   calculators: CompetitorCalculator[];
-  /** Empty until owner file is merged. */
   observations: CompetitorObservation[];
+  excluded: StudyExclusion[];
   sources: StudySource[];
   faq: StudyFaq[];
   relatedToolSlugs: string[];
   relatedGuideSlugs: string[];
 }
 
-/**
- * Bag yields (standard concrete mix planning figures):
- * QUIKRETE Concrete Mix No. 1101 ≈ 0.30 / 0.45 / 0.60 cu ft for 40 / 60 / 80 lb
- * Sakrete High-Strength TDS ≈ 0.30 / 0.45 / 0.6 cu ft for 40 / 60 / 80 lb
- */
 const QUIKRETE_TDS =
   'https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf';
 const SAKRETE_TDS =
   'https://www.sakrete.com/wp-content/uploads/2024/01/Sakrete-High-Strength-Concrete-Mix-TDS.pdf';
+
+type ObsFile = {
+  studySlug: string;
+  collectedBy: string;
+  collectedAt: string;
+  observations: CompetitorObservation[];
+  excluded: StudyExclusion[];
+};
+
+const obsData = observationsFile as ObsFile;
+
+const recordedIds = new Set(obsData.observations.map((o) => o.calculatorId));
+const excludedById = new Map(obsData.excluded.map((e) => [e.calculatorId, e]));
+
+function calc(
+  id: string,
+  name: string,
+  url: string,
+  materials: StudyMaterial[],
+  opts: { sourceKind?: 'calculator' | 'chart' } = {},
+): CompetitorCalculator {
+  const excl = excludedById.get(id);
+  if (excl) {
+    return {
+      id,
+      name: excl.name || name,
+      url: excl.url || url,
+      materials,
+      status: 'excluded',
+      excludeReason: excl.reason,
+      sourceKind: opts.sourceKind,
+    };
+  }
+  if (recordedIds.has(id)) {
+    return { id, name, url, materials, status: 'recorded', sourceKind: opts.sourceKind };
+  }
+  return { id, name, url, materials, status: 'pending', sourceKind: opts.sourceKind };
+}
 
 export const studies: StudyDefinition[] = [
   {
@@ -126,13 +160,14 @@ export const studies: StudyDefinition[] = [
     title: 'Concrete Calculators Compared',
     h1: 'We tested popular concrete, gravel and mulch calculators: here’s how much they disagree',
     description:
-      'YardTally study: fixed slab, raised-bed, gravel, and mulch scenarios with correct volumes, cited bag yields, and fair calculator comparisons from verified runs.',
+      'YardTally study (2026-11-29): slab, raised-bed, gravel, and mulch scenarios with cited yields and verified outputs—Omni bags high; gravel tons span ~40%.',
     answerFirst:
-      'A 10×10 ft slab at 4 inches is 33.33 cu ft (1.235 cu yd) before waste—56 of the 80 lb bags at the QUIKRETE/Sakrete 0.60 cu ft yield, or 62 bags after a 10% waste factor. This study locks four DIY scenarios, shows that math with citations, then compares what popular calculators print once verified runs are recorded.',
+      'Checked 2026-11-29: a 10×10×4″ slab is 56×80 lb bags at QUIKRETE/Sakrete yield; Omni printed 62 (~11% more) via set-concrete density. Gravel tons for 12×20×4″ spanned 3.6–5.04 t (~40%). Mulch matched across tools. YardTally’s 10% waste (62/82) matches Sakrete’s +10% column.',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
     primaryKeyword: 'concrete calculator comparison',
-    competitorDataStatus: 'awaiting_owner_file',
+    competitorDataStatus: 'complete',
+    dataCollectedAt: '2026-11-29',
     scenarios: [
       {
         id: 'slab_10x10x4',
@@ -168,9 +203,10 @@ export const studies: StudyDefinition[] = [
         baseline: {
           volumeCuFt: 32,
           volumeCuYd: 1.185,
-          bags05CuFt: 64,
+          bags15CuFt: 22,
+          bags2CuFt: 16,
           notes:
-            'Soil fill volume only (not mulch). Bag count assumes common 0.5 cu ft landscape soil bags when a tool shows bags.',
+            'Soil fill only. Exact bag math: ceil(32÷1.5)=22 of 1.5 cu ft; ceil(32÷2)=16 of 2 cu ft.',
         },
       },
       {
@@ -214,64 +250,93 @@ export const studies: StudyDefinition[] = [
       },
     ],
     calculators: [
-      {
-        id: 'quikrete',
-        name: 'QUIKRETE',
-        url: 'https://www.quikrete.com/calculator/main.asp',
-        materials: ['concrete'],
-        status: 'pending',
-      },
-      {
-        id: 'sakrete',
-        name: 'Sakrete',
-        url: 'https://www.sakrete.com/concrete-calculators/?calculator=slab-pour',
-        materials: ['concrete'],
-        status: 'pending',
-      },
-      {
-        id: 'calculator-net',
-        name: 'Calculator.net',
-        url: 'https://www.calculator.net/concrete-calculator.html',
-        materials: ['concrete'],
-        status: 'pending',
-      },
-      {
-        id: 'inch-calculator',
-        name: 'Inch Calculator',
-        url: 'https://www.inchcalculator.com/concrete-calculator/',
-        materials: ['concrete', 'gravel', 'mulch'],
-        status: 'pending',
-      },
-      {
-        id: 'omnicalculator',
-        name: 'Omni Calculator',
-        url: 'https://www.omnicalculator.com/construction/concrete-slab',
-        materials: ['concrete'],
-        status: 'pending',
-      },
-      {
-        id: 'homedepot',
-        name: 'The Home Depot',
-        url: 'https://www.homedepot.com/calculator/mulch',
-        materials: ['mulch', 'soil', 'concrete'],
-        status: 'pending',
-      },
-      {
-        id: 'lowes',
-        name: "Lowe's",
-        url: 'https://www.lowes.com/n/calculators/concrete-slabs-calculator',
-        materials: ['concrete', 'mulch', 'soil'],
-        status: 'pending',
-      },
-      {
-        id: 'yardtally',
-        name: 'YardTally',
-        url: '/calculators/concrete-calculator/',
-        materials: ['concrete', 'gravel', 'mulch', 'soil'],
-        status: 'pending',
-      },
+      calc('yardtally', 'YardTally', '/calculators/concrete-calculator/', [
+        'concrete',
+        'gravel',
+        'mulch',
+        'soil',
+      ]),
+      calc('quikrete', 'QUIKRETE', 'https://www.quikrete.com/calculator/main.asp', ['concrete']),
+      calc('sakrete', 'Sakrete', 'https://www.sakrete.com/concrete-calculators/?calculator=slab-pour', [
+        'concrete',
+        'gravel',
+      ]),
+      calc('calculator-net', 'Calculator.net', 'https://www.calculator.net/concrete-calculator.html', [
+        'concrete',
+        'gravel',
+        'mulch',
+      ]),
+      calc('inch-calculator', 'Inch Calculator', 'https://www.inchcalculator.com/concrete-calculator/', [
+        'concrete',
+        'gravel',
+        'mulch',
+        'soil',
+      ]),
+      calc('calculator-soup', 'Calculator Soup', 'https://www.calculatorsoup.com/calculators/construction/concrete-calculator.php', [
+        'concrete',
+        'gravel',
+        'mulch',
+        'soil',
+      ]),
+      calc('omnicalculator', 'Omni Calculator', 'https://www.omnicalculator.com/construction/concrete-slab', [
+        'concrete',
+        'gravel',
+        'mulch',
+        'soil',
+      ]),
+      calc('gravelcalculator-org', 'GravelCalculator.org', 'https://gravelcalculator.org/', ['gravel']),
+      calc(
+        'miracle-gro-chart',
+        'Miracle-Gro / Scotts raised-bed chart',
+        'https://scottsmiraclegro.com/en-us/support/help-center/mulchessoils.html',
+        ['soil'],
+        { sourceKind: 'chart' },
+      ),
+      calc(
+        'scotts-chart',
+        'Scotts mulch coverage chart',
+        'https://scottsmiraclegro.com/en-us/support/help-center/mulchessoils.html',
+        ['mulch'],
+        { sourceKind: 'chart' },
+      ),
+      calc('homedepot', 'The Home Depot', 'https://www.homedepot.com/c/concrete_calculator', [
+        'concrete',
+        'mulch',
+        'soil',
+      ]),
+      calc('lowes', "Lowe's", 'https://www.lowes.com/n/how-to/concrete-calculator', [
+        'concrete',
+        'mulch',
+        'soil',
+      ]),
+      calc('vigoro', 'Vigoro', 'https://www.vigoro.com/mulch-calculator', ['mulch']),
+      calc(
+        'scotts-mulch-calculator',
+        'Scotts interactive mulch calculator',
+        'https://scottsmiraclegro.com/en-us/mulch-calculator.html',
+        ['mulch'],
+      ),
+      calc(
+        'miraclegro-soil-calculator',
+        'Miracle-Gro soil calculator',
+        'https://www.miraclegro.com/en-us/soil-calculator.html',
+        ['soil'],
+      ),
+      calc(
+        'gardeners-supply',
+        "Gardener's Supply raised bed soil calculator",
+        'https://www.gardeners.com/how-to/raised-bed-soil-calculator/9019.html',
+        ['soil'],
+      ),
     ],
-    observations: [],
+    observations: obsData.observations.map((o) => ({
+      ...o,
+      sourceKind:
+        o.calculatorId === 'miracle-gro-chart' || o.calculatorId === 'scotts-chart'
+          ? 'chart'
+          : 'calculator',
+    })),
+    excluded: obsData.excluded,
     sources: [
       {
         label: 'QUIKRETE Concrete Mix (No. 1101) data sheet',
@@ -286,9 +351,9 @@ export const studies: StudyDefinition[] = [
         checked: '2026-11-29',
       },
       {
-        label: 'QUIKRETE online concrete calculator',
-        href: 'https://www.quikrete.com/calculator/main.asp',
-        usedFor: 'Manufacturer calculator URL for the study panel (outputs pending owner file)',
+        label: 'Owner-verified observation file (2026-11-29)',
+        href: '/studies/concrete-calculators-compared/#comparison',
+        usedFor: 'Recorded calculator outputs, waste notes, rounding, and exclusions',
         checked: '2026-11-29',
       },
       {
@@ -302,22 +367,27 @@ export const studies: StudyDefinition[] = [
       {
         question: 'What is the correct volume for a 10×10×4 inch slab?',
         answer:
-          '33.33 cubic feet, or 1.235 cubic yards, before any waste factor. That is 10 × 10 × (4 ÷ 12). Bag counts then depend on the published yield of the mix you buy.',
+          '33.33 cubic feet, or 1.235 cubic yards, before any waste factor. That is 10 × 10 × (4 ÷ 12). At the QUIKRETE/Sakrete 0.60 cu ft per 80 lb yield that is 56 whole bags before waste, or 62 after 10%.',
       },
       {
-        question: 'Why do bag counts disagree between calculators?',
+        question: 'Why did Omni ask for more bags than QUIKRETE?',
         answer:
-          'Most often because tools either divide volume by manufacturer yield (about 0.60 cu ft per 80 lb bag) or convert volume to weight with a density assumption and divide by bag weight. Waste factors and rounding (ceil vs fractional bags) add more spread. This study records which method each tool appears to use once verified outputs are filled in.',
+          'On 2026-11-29 Omni’s slab tool defaulted to about 150 lb/cu ft (set/placed concrete density) and divided weight by bag weight, printing 62 × 80 lb and 83 × 60 lb at 0% waste—about 10.7–12.3% above the manufacturer yield path (56 / 75). We switched its loaded metric defaults to imperial feet/inches/pounds and left its density and 0% waste unchanged.',
       },
       {
         question: 'Should I add a waste factor?',
         answer:
-          'For DIY bag pours, 5–10% extra for uneven base and spillage is common planning practice. YardTally’s concrete and gravel tools default to 10% and show it in the UI. Manufacturer calculators often print the bare yield and tell you waste is not included—read the note on the page you use.',
+          'For DIY bag pours, 5–10% extra for uneven base and spillage is common. YardTally’s concrete and gravel tools default to 10% and show it. Sakrete’s slab tool prints both EST and +10%; YardTally’s 62 / 82 matches Sakrete’s +10% column for this slab. QUIKRETE’s calculator does not add waste.',
       },
       {
-        question: 'Is this study finished?',
+        question: 'Why do gravel ton estimates disagree so much?',
         answer:
-          'Baseline math and methodology are complete. Competitor comparison cells stay marked pending until a verified observation file from the owner’s assistant is merged. We do not invent third-party outputs.',
+          'Volume for 12×20×4″ is the same (~2.96 cu yd). Tons depend on density. Recorded outputs on 2026-11-29 spanned about 3.6 t (Calculator Soup #57 at 2,431 lb/yd³) to 5.04 t (Inch Calculator range high)—roughly a 40% spread.',
+      },
+      {
+        question: 'Which calculators were excluded?',
+        answer:
+          'Home Depot and Lowe’s returned HTTP 403 (bot protection). Vigoro failed TLS (ERR_CERT_COMMON_NAME_INVALID). Scotts/Miracle-Gro interactive calculators were gone (404 / blank); their published coverage charts were used and labelled as charts. Gardener’s Supply raised-bed URL returned 404.',
       },
     ],
     relatedToolSlugs: [
@@ -342,4 +412,9 @@ export function getStudy(slug: string): StudyDefinition | undefined {
 
 export function studyPath(slug: string): string {
   return `/studies/${slug}/`;
+}
+
+/** Helpers for study page spread stats (no invented values). */
+export function observationsFor(study: StudyDefinition, scenarioId: string): CompetitorObservation[] {
+  return study.observations.filter((o) => o.scenarioId === scenarioId);
 }

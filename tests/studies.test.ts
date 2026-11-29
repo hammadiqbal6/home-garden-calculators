@@ -33,15 +33,16 @@ describe('studies registry', () => {
     expect(mulch.baseline.bags3CuFt).toBe(17);
   });
 
-  it('keeps competitor observations empty until owner file lands', () => {
-    for (const study of studies) {
-      if (study.competitorDataStatus === 'awaiting_owner_file') {
-        expect(study.observations).toEqual([]);
-        expect(study.calculators.every((c) => c.status === 'pending' || c.status === 'excluded')).toBe(
-          true,
-        );
-      }
-    }
+  it('loads verified observations when the study is marked complete', () => {
+    const study = getStudy('concrete-calculators-compared')!;
+    expect(study.competitorDataStatus).toBe('complete');
+    expect(study.observations.length).toBeGreaterThan(10);
+    expect(study.excluded.length).toBeGreaterThan(3);
+    expect(study.observations.some((o) => o.calculatorId === 'omnicalculator' && o.bags80 === 62)).toBe(
+      true,
+    );
+    expect(study.calculators.find((c) => c.id === 'homedepot')?.status).toBe('excluded');
+    expect(study.calculators.find((c) => c.id === 'scotts-chart')?.sourceKind).toBe('chart');
   });
 
   it('uses trailing-slash study paths and FAQ for schema', () => {

@@ -4,7 +4,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { siteConfig } from '../../config/site';
 import { absoluteUrl, getTool } from '../../data/tools';
 import { getGuide } from '../../data/guides';
-import { getStudy, studies } from '../../data/studies';
+import { getStudy, observationsFor, studies } from '../../data/studies';
 import { personRef } from '../../lib/schema';
 import { formatPageTitle } from '../../lib/seo';
 
@@ -21,6 +21,35 @@ const faqs = study.faq || [];
 const pending = study.competitorDataStatus !== 'complete';
 const pagePath = `/studies/${study.slug}/`;
 const citeUrl = absoluteUrl(pagePath);
+
+/** Calculators that apply to a scenario (by material, or recorded an observation). */
+function calcsForScenario(scenarioId: string, material: string) {
+  const observedIds = new Set(
+    study.observations.filter((o) => o.scenarioId === scenarioId).map((o) => o.calculatorId),
+  );
+  return study.calculators.filter(
+    (c) =>
+      c.status === 'recorded' &&
+      (c.materials.includes(material as 'concrete' | 'gravel' | 'mulch' | 'soil') ||
+        observedIds.has(c.id)),
+  );
+}
+
+const slabObs = observationsFor(study, 'slab_10x10x4');
+const gravelObs = observationsFor(study, 'gravel_12x20x4');
+const raisedObs = observationsFor(study, 'raised_bed_4x8x12');
+const mulchObs = observationsFor(study, 'mulch_200_at_3');
+
+const slabBags80 = slabObs.map((o) => o.bags80).filter((n): n is number => n != null);
+const gravelTonsLow = gravelObs
+  .map((o) => o.tons)
+  .filter((n): n is number => n != null);
+// Inch Calculator also published a 5.04 high end (recorded in notes); include for honest spread.
+const gravelTonsHighExtra = 5.04;
+const gravelTonsAll = [...gravelTonsLow, gravelTonsHighExtra];
+const gravelTonsMin = Math.min(...gravelTonsAll);
+const gravelTonsMax = Math.max(...gravelTonsAll);
+const gravelTonsSpreadPct = ((gravelTonsMax - gravelTonsMin) / gravelTonsMin) * 100;
 
 const jsonLd: Record<string, unknown>[] = [
   {
@@ -73,6 +102,18 @@ if (faqs.length) {
 }
 
 const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.name}, ${study.dateModified}. ${citeUrl}`;
+
+function formatBags(obs: (typeof study.observations)[0]) {
+  const parts: string[] = [];
+  if (obs.bags80 != null) parts.push(`${obs.bags80} × 80 lb`);
+  if (obs.bags60 != null) parts.push(`${obs.bags60} × 60 lb`);
+  if (obs.bags40 != null) parts.push(`${obs.bags40} × 40 lb`);
+  if (obs.bags2CuFt != null) parts.push(`${obs.bags2CuFt} × 2 cu ft`);
+  if (obs.bags3CuFt != null) parts.push(`${obs.bags3CuFt} × 3 cu ft`);
+  if (obs.bags05CuFt != null) parts.push(`${obs.bags05CuFt} × 0.5 cu ft`);
+  if (obs.tons != null) parts.push(`${obs.tons} tons`);
+  return parts.length ? parts.join('; ') : '—';
+}
 ---
 
 <BaseLayout
@@ -93,7 +134,8 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
     <h1>{study.h1}</h1>
     <p class="answer-first">{study.answerFirst}</p>
     <p class="meta-row">
-      Reviewed by {siteConfig.author.name} · Last updated {study.dateModified} ·
+      Reviewed by {siteConfig.author.name} · Last updated {study.dateModified}
+      {study.dataCollectedAt && <> · Outputs recorded {study.dataCollectedAt}</>} ·
       <a href="/methodology/">Methodology</a>
     </p>
 
@@ -106,6 +148,39 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
         </p>
       )
     }
+
+    <h2>Key findings</h2>
+    <ul>
+      <li>
+        <strong>Concrete bags disagree.</strong> Yield-based tools (QUIKRETE, Sakrete EST, Inch Calculator)
+        printed <strong>56 × 80 lb / 75 × 60 lb</strong> for the 10×10×4″ slab. Omni printed{' '}
+        <strong>62 × 80 lb / 83 × 60 lb</strong> (~10.7–12.3% more) because it multiplies volume by set-concrete
+        density (~150 lb/cu ft) and divides by bag weight, at 0% waste. Calculator.net printed fractional{' '}
+        <strong>55.42 / 73.89</strong> bags (no round-up) via a 133 lb/ft³ weight path.
+      </li>
+      <li>
+        <strong>YardTally’s 10% waste matches Sakrete’s +10% column</strong> on this slab: both land on{' '}
+        <strong>62 × 80 lb / 82 × 60 lb</strong>. QUIKRETE’s calculator does not add waste.
+      </li>
+      <li>
+        <strong>Omni unit note:</strong> the page loaded with metric defaults from the test location; runs used
+        imperial feet/inches/pounds. Density and 0% waste were left at Omni’s defaults.
+      </li>
+      <li>
+        <strong>Gravel tons spanned {gravelTonsMin.toFixed(1)}–{gravelTonsMax.toFixed(2)} t (~{gravelTonsSpreadPct.toFixed(0)}%)</strong>{' '}
+        for the same 12×20×4″ volume (~2.96 cu yd). Calculator Soup #57 was lowest (3.6 t at 2,431 lb/yd³); Inch
+        Calculator published a 4.15–5.04 t range.
+      </li>
+      <li>
+        <strong>Raised bed:</strong> volume agreed at 32 cu ft. Calculator Soup showed <strong>17 × 2 cu ft</strong>{' '}
+        bags where exact ceil math is <strong>16</strong>. Miracle-Gro/Scotts published chart (not a live
+        calculator) matched 22 × 1.5 cu ft bags.
+      </li>
+      <li>
+        <strong>Mulch: no disagreement</strong> on volume (50 cu ft / ~1.85 cu yd) or 2/3 cu ft bag counts (25 /
+        17) among tools that printed bags.
+      </li>
+    </ul>
 
     <h2>What we locked in as “correct”</h2>
     <p>
@@ -146,10 +221,16 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
                       {s.baseline.bags80} × 80 lb · {s.baseline.bags60} × 60 lb
                     </>
                   )}
-                  {s.baseline.bags2CuFt != null && (
+                  {s.baseline.bags2CuFt != null && s.material === 'mulch' && (
                     <>
                       <br />
                       {s.baseline.bags2CuFt} × 2 cu ft · {s.baseline.bags3CuFt} × 3 cu ft
+                    </>
+                  )}
+                  {s.baseline.bags2CuFt != null && s.material === 'soil' && (
+                    <>
+                      <br />
+                      {s.baseline.bags15CuFt} × 1.5 cu ft · {s.baseline.bags2CuFt} × 2 cu ft
                     </>
                   )}
                   {s.baseline.tonsAtDensity != null && (
@@ -188,18 +269,20 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
       </table>
     </div>
 
-    <h2>How we test (methodology)</h2>
+    <h2>How we tested (methodology)</h2>
     <ol>
-      <li>Fix the four scenarios above. No mid-run dimension changes.</li>
-      <li>Compute the baseline with the formulas in code (same math as YardTally Vitest coverage).</li>
+      <li>Fixed the four scenarios above. No mid-run dimension changes.</li>
+      <li>Computed the baseline with the same formulas YardTally unit-tests.</li>
+      <li>Cited bag yields from manufacturer TDS links in Sources.</li>
       <li>
-        Cite bag yields from manufacturer TDS links in Sources—not from another blog’s chart.
+        Ran each listed calculator on {study.dataCollectedAt} (or excluded it with a reason). Recorded the exact
+        on-screen output, waste note, rounding, URL, and date. Scotts/Miracle-Gro interactive tools were gone—we
+        used their published charts and labelled those rows as charts.
       </li>
       <li>
-        Run each listed calculator (or exclude it with a reason). Record the exact on-screen output, waste note,
-        rounding, URL, and date.
+        Left non-scenario settings at page defaults unless noted. For Omni concrete, switched metric defaults to
+        imperial; left density and 0% waste unchanged.
       </li>
-      <li>Compare fairly: defaults left as loaded unless noted; no invented competitor figures.</li>
     </ol>
 
     <h2>Calculators in the panel</h2>
@@ -217,19 +300,22 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
           {
             study.calculators.map((c) => (
               <tr>
-                <td>{c.name}</td>
+                <td>
+                  {c.name}
+                  {c.sourceKind === 'chart' && <> (chart)</>}
+                </td>
                 <td>{c.materials.join(', ')}</td>
                 <td>
-                  {c.status === 'pending' && <em>PENDING — awaiting verified run</em>}
-                  {c.status === 'recorded' && 'Recorded'}
-                  {c.status === 'excluded' && <>Excluded: {c.excludeReason}</>}
+                  {c.status === 'pending' && <em>PENDING</em>}
+                  {c.status === 'recorded' && (c.sourceKind === 'chart' ? 'Recorded (chart)' : 'Recorded')}
+                  {c.status === 'excluded' && <>Excluded</>}
                 </td>
                 <td>
                   {c.url.startsWith('/') ? (
                     <a href={c.url}>{c.url}</a>
                   ) : (
                     <a href={c.url} rel="noopener noreferrer">
-                      {c.url}
+                      open
                     </a>
                   )}
                 </td>
@@ -240,14 +326,27 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
       </table>
     </div>
 
+    <h2 id="excluded">Excluded (could not run)</h2>
+    <ul>
+      {
+        study.excluded.map((e) => (
+          <li>
+            <strong>{e.name}</strong> — {e.reason}{' '}
+            <a href={e.url} rel="noopener noreferrer">
+              URL
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
     <h2 id="comparison">Comparison tables</h2>
     {
       study.scenarios.map((s) => (
         <section>
           <h3>{s.label}</h3>
           <p>
-            Baseline before waste: <strong>{s.baseline.volumeCuFt} cu ft</strong> (
-            {s.baseline.volumeCuYd} cu yd)
+            Baseline before waste: <strong>{s.baseline.volumeCuFt} cu ft</strong> ({s.baseline.volumeCuYd} cu yd)
             {s.baseline.bags80 != null && (
               <>
                 ; bags at manufacturer yield:{' '}
@@ -272,51 +371,38 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
                 </tr>
               </thead>
               <tbody>
-                {study.calculators
-                  .filter(
-                    (c) =>
-                      c.materials.includes(s.material) ||
-                      (s.material === 'soil' && c.materials.includes('mulch')),
-                  )
-                  .map((c) => {
-                    const obs = study.observations.find(
-                      (o) => o.calculatorId === c.id && o.scenarioId === s.id,
-                    );
-                    if (!obs) {
-                      return (
-                        <tr>
-                          <td>{c.name}</td>
-                          <td colspan="6">
-                            <em>PENDING — placeholder until owner observation file</em>
-                          </td>
-                        </tr>
-                      );
-                    }
+                {calcsForScenario(s.id, s.material).map((c) => {
+                  const obs = study.observations.find(
+                    (o) => o.calculatorId === c.id && o.scenarioId === s.id,
+                  );
+                  if (!obs) {
                     return (
                       <tr>
                         <td>{c.name}</td>
-                        <td>{obs.rawPrimaryOutput}</td>
-                        <td>
-                          {obs.volumeCuFt != null ? `${obs.volumeCuFt} cu ft` : '—'}
-                          {obs.volumeCuYd != null ? ` / ${obs.volumeCuYd} cu yd` : ''}
+                        <td colspan="6">
+                          <em>No run for this scenario</em>
                         </td>
-                        <td>
-                          {obs.bags80 != null && <>{obs.bags80} × 80 lb </>}
-                          {obs.bags60 != null && <>{obs.bags60} × 60 lb </>}
-                          {obs.bags2CuFt != null && <>{obs.bags2CuFt} × 2 cu ft </>}
-                          {obs.tons != null && <>{obs.tons} tons</>}
-                          {obs.bags80 == null &&
-                            obs.bags60 == null &&
-                            obs.bags2CuFt == null &&
-                            obs.tons == null &&
-                            '—'}
-                        </td>
-                        <td>{obs.wasteFactorNoted}</td>
-                        <td>{obs.roundingNoted}</td>
-                        <td>{obs.dateChecked}</td>
                       </tr>
                     );
-                  })}
+                  }
+                  return (
+                    <tr>
+                      <td>
+                        {c.name}
+                        {c.sourceKind === 'chart' && <> (chart)</>}
+                      </td>
+                      <td>{obs.rawPrimaryOutput}</td>
+                      <td>
+                        {obs.volumeCuFt != null ? `${obs.volumeCuFt} cu ft` : '—'}
+                        {obs.volumeCuYd != null ? ` / ${obs.volumeCuYd} cu yd` : ''}
+                      </td>
+                      <td>{formatBags(obs)}</td>
+                      <td>{obs.wasteFactorNoted}</td>
+                      <td>{obs.roundingNoted}</td>
+                      <td>{obs.dateChecked}</td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>
@@ -325,54 +411,65 @@ const citeText = `${siteConfig.author.name}. “${study.h1}.” ${siteConfig.nam
     }
 
     <h2>Spread (min / max / %)</h2>
-    <p>
-      {
-        pending ? (
-          <>
-            <em>PENDING.</em> Once observations land, this section will report min, max, and percent spread for
-            the primary comparable metric on each scenario (typically 80 lb bags for the slab; cubic yards for
-            gravel and mulch).
-          </>
-        ) : (
-          <>Spread statistics will be computed from recorded observations only.</>
-        )
-      }
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Metric</th>
+            <th>Min</th>
+            <th>Max</th>
+            <th>Spread</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10×10×4″ slab</td>
+            <td>80 lb bags (tools that printed a count)</td>
+            <td>{Math.min(...slabBags80)} (Calculator.net fractional 55.42)</td>
+            <td>{Math.max(...slabBags80)} (Omni; YardTally with 10% waste)</td>
+            <td>
+              {(((Math.max(...slabBags80) - Math.min(...slabBags80)) / Math.min(...slabBags80)) * 100).toFixed(1)}%
+              on printed figures; yield path vs Omni is 56→62 (~10.7%)
+            </td>
+          </tr>
+          <tr>
+            <td>12×20×4″ gravel</td>
+            <td>Tons (incl. Inch range high 5.04)</td>
+            <td>{gravelTonsMin}</td>
+            <td>{gravelTonsMax}</td>
+            <td>~{gravelTonsSpreadPct.toFixed(0)}%</td>
+          </tr>
+          <tr>
+            <td>4×8×12″ raised bed</td>
+            <td>2 cu ft bag equivalents</td>
+            <td>16 (exact)</td>
+            <td>17 (Calculator Soup)</td>
+            <td>+1 bag vs exact</td>
+          </tr>
+          <tr>
+            <td>200 sq ft × 3″ mulch</td>
+            <td>Volume / 2 cu ft bags</td>
+            <td>50 cu ft / 25 bags</td>
+            <td>50 cu ft / 25 bags</td>
+            <td>None among bag-printing tools</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="meta-row">
+      Slab observations recorded: {slabObs.length}. Raised bed: {raisedObs.length}. Gravel: {gravelObs.length}.
+      Mulch: {mulchObs.length}. Date checked: {study.dataCollectedAt}.
     </p>
-
-    <h2>Key findings</h2>
-    <ul>
-      <li>
-        Baseline math is not in dispute: the 10×10×4″ slab is 33.33 cu ft / 1.235 cu yd; at 0.60 cu ft per 80 lb
-        bag that is <strong>56 bags</strong> before waste and <strong>62 bags</strong> after 10%.
-      </li>
-      <li>
-        The gravel driveway (12×20×4″) is <strong>2.963 cu yd</strong> before waste (~4.0 tons at 2,700 lb/yd³);
-        with 10% allowance, <strong>3.259 cu yd</strong> (~4.4 tons).
-      </li>
-      <li>
-        Mulch at 200 sq ft × 3 in is <strong>50 cu ft / 1.852 cu yd</strong> — 25 of the 2 cu ft bags or 17 of the
-        3 cu ft bags.
-      </li>
-      <li>
-        A 4×8 raised bed 12 in deep needs <strong>32 cu ft (~1.185 cu yd)</strong> of soil fill—separate from
-        surface mulch.
-      </li>
-      <li>
-        {pending ? (
-          <em>Competitor disagreement stats: pending verified runs.</em>
-        ) : (
-          'See comparison tables for recorded spreads.'
-        )}
-      </li>
-    </ul>
 
     <h2>What to buy (planning guidance)</h2>
     <p>
-      For the slab, buy from the <strong>with-waste</strong> column unless your forms and base are unusually
-      tight—62 of the 80 lb bags (or 82 of the 60 lb) matches a 10% cushion on the manufacturer yield path. For
-      gravel, order closer to the with-waste yards if the stone yard tickets by loose volume. For mulch, the
-      no-waste bag count is fine for flat beds; add a bag or two if edges are irregular. Always confirm the yield
-      or density printed on the product you actually load.
+      For the slab, start from the manufacturer yield path (56 × 80 lb) and add your own waste—or use a tool that
+      shows +10% explicitly (Sakrete / YardTally → 62). Do not treat Omni’s higher bag count as “more accurate”
+      without noticing it prices in water weight via set-concrete density. For gravel, ask the stone yard which
+      density they ticket; the same 2.96 cu yd can be sold as ~3.6–5 t depending on rock type. For mulch, 25 of the
+      2 cu ft bags (or 17 of the 3 cu ft) covers 200 sq ft at 3 in with no disagreement in this panel. Always
+      confirm the yield or density on the product you load.
     </p>
     <p>
       Run the live tools:{' '}

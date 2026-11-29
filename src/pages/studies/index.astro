@@ -47,8 +47,10 @@ const jsonLd = [
           <a class="tool-card" href={`/studies/${s.slug}/`}>
             <h2 class="tool-card-title">{s.title}</h2>
             <p>{s.description}</p>
-            {s.competitorDataStatus !== 'complete' && (
+            {s.competitorDataStatus !== 'complete' ? (
               <p class="meta-row">Competitor table: awaiting verified data</p>
+            ) : (
+              <p class="meta-row">Recorded {s.dataCollectedAt}</p>
             )}
           </a>
         ))

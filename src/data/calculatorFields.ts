@@ -969,6 +969,7 @@ export const defaultResultRows: Record<string, [string, string][]> = {
     ['Cubic yards', String(bedDefault.volumeCuYd)],
     ['Cubic meters', String(bedDefault.volumeCuM)],
     ['1.5 cu ft bags', String(bedDefault.bags15CuFt)],
+    ['2 cu ft bags', String(bedDefault.bags2CuFt)],
   ],
   asphalt: [
     ['Area', `${asphaltDefault.areaSqFt} sq ft`],

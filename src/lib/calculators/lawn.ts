@@ -84,6 +84,8 @@ export interface RaisedBedResult {
   volumeCuYd: number;
   volumeCuM: number;
   bags15CuFt: number;
+  /** Common 2 cu ft bagged garden / raised-bed mixes. */
+  bags2CuFt: number;
 }
 
 /** Raised bed soil fill: L × W × depth (interior dimensions). */
@@ -104,6 +106,7 @@ export function raisedBedSoil(opts: {
     volumeCuYd: round(volumeCuFt / 27, 3),
     volumeCuM: round(volumeCuFt / Math.pow(3.280839895, 3), 3),
     bags15CuFt: ceilBags(volumeCuFt, 1.5),
+    bags2CuFt: ceilBags(volumeCuFt, 2),
   };
 }
 

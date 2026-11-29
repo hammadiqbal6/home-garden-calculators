@@ -1,18 +1,19 @@
 # Competitor observation file — format for owner / assistant
 
-**Study URL (branch):** `/studies/concrete-calculators-compared/`  
+**Study URL:** `/studies/concrete-calculators-compared/`  
 **Code registry:** `src/data/studies.ts`  
-**Status gate:** `competitorDataStatus` must stay `awaiting_owner_file` until this file is verified and merged. **Do not open the PR until observations are real.**
+**Live observations:** `src/data/studies/calculator-disagreement-observations.json` (merged 2026-11-29; `competitorDataStatus: complete`)
 
-## What is already done in the branch
+## Shipped
 
 - Fixed scenarios + mathematically correct baseline volumes / bag counts
 - Cited QUIKRETE 1101 + Sakrete High-Strength bag yields
-- Page shell: methodology, tables (pending cells), FAQ, cite block, schema, sitemap wiring
+- Verified competitor observations + exclusions (HD/Lowe’s 403, Vigoro TLS, Scotts/MG charts, Gardener’s 404)
+- Page: methodology, comparison tables, spread, FAQ, cite block, schema, sitemap wiring
 
-## What you need to supply
+## Format (for future refreshes)
 
-A JSON file (preferred path after handoff: `src/data/studies/calculator-disagreement-observations.json`) with **only real recorded runs**. If a calculator cannot be run, list it under `excluded` with a reason — do not invent numbers.
+A JSON file at `src/data/studies/calculator-disagreement-observations.json` with **only real recorded runs**. If a calculator cannot be run, list it under `excluded` with a reason — do not invent numbers.
 
 ### Top-level shape
 

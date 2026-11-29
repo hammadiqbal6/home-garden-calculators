@@ -1751,7 +1751,7 @@ export const tools: ToolDefinition[] = [
       {
         question: 'How do I convert cubic feet to bags?',
         answer:
-          'Divide total cubic feet by the cubic feet printed on the bag. Bag sizes vary widely—always use the label volume rather than assuming a standard bag.',
+          'Divide total cubic feet by the cubic feet printed on the bag, then round up. This calculator shows common 1.5 cu ft and 2 cu ft bag counts (32 cu ft → 22 and 16 bags). Always use the label volume on the bags you buy.',
       },
       {
         question: 'Will the soil settle after filling?',
@@ -1769,7 +1769,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['raised-bed-soil-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-11-29',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },

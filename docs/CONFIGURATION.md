@@ -4,7 +4,7 @@ Brand and site-identity values are driven by **environment variables** with Yard
 
 | Mechanism | When it applies | Where to set |
 |-----------|-----------------|--------------|
-| **Build-time `PUBLIC_*`** | Baked into Astro HTML, sitemap, OG SVGs, `site.webmanifest`, JSON-LD, `ads.txt` | Cloudflare **Workers Builds → Variables**, GitHub Actions `env`, local `.env` |
+| **Build-time `PUBLIC_*`** | Baked into Astro HTML, sitemap, OG SVGs, `site.webmanifest`, JSON-LD (not `ads.txt` — that file is static in `public/`) | Cloudflare **Workers Builds → Variables**, GitHub Actions `env`, local `.env` |
 | **Worker runtime vars** | Host 301s only (`CANONICAL_ORIGIN`, `LEGACY_REDIRECT_HOSTS`) | `wrangler.jsonc` `vars` and/or Cloudflare Worker **Variables** (next deploy) |
 
 Do **not** put `PUBLIC_*` in top-level wrangler `vars` (breaks `npx wrangler preview` and does not bake Astro HTML). See `wrangler.jsonc` comments.
@@ -43,7 +43,7 @@ Do **not** put `PUBLIC_*` in top-level wrangler `vars` (breaks `npx wrangler pre
 | `PUBLIC_GSC_VERIFICATION` | _(current GSC token)_ | Search Console meta |
 | `PUBLIC_BING_SITE_VERIFICATION` | _(empty)_ | Bing meta |
 | `PUBLIC_INDEXNOW_KEY` / `INDEXNOW_KEY` | _(current key)_ | IndexNow |
-| `PUBLIC_ADSENSE_PUBLISHER_ID` | _(empty)_ | `ads.txt` line + ad client id |
+| `PUBLIC_ADSENSE_PUBLISHER_ID` | _(empty)_ | Ad client id (`ca-pub-…`); ads stay off until set + `ENABLED=true`. **`public/ads.txt` is committed static** (not from this env). |
 | `PUBLIC_ADSENSE_ENABLED` | _(empty/false)_ | Ad slots stay off until `true` + real pub id |
 | `PUBLIC_ADSENSE_SLOT_DISPLAY` | _(empty)_ | Numeric ad unit id for the fixed calculator display slot; empty → no fixed `<ins>` (Auto ads OK) |
 | `PUBLIC_ADSENSE_SLOT_TOP` / `_MID` / `_BOTTOM` | _(empty)_ | Optional per-placement numeric overrides; each falls back to `DISPLAY` |

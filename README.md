@@ -14,8 +14,8 @@ Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWT
 
 ### Done (as of 2026-11-29)
 
-- **Calculator disagreement study (this PR):** `/studies/concrete-calculators-compared/` with verified 2026-11-29 observations—Omni bag premium (~11%), gravel ton spread ~40%, mulch agreement, Sakrete +10% ↔ YardTally; exclusions listed; raised-bed 2 cu ft bags added.
-- Prior: Analytics + content depth + size guides + shed (#58); Sitemap coverage + slab-cost SEO; #56; Worker `/404/` (#55); embed (#54); analytics load (#53); geo consent (#52); TinyLaunch (2026-12-07).
+- **Static ads.txt (this PR):** Committed `public/ads.txt` with `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0`; removed env-generated `src/pages/ads.txt.ts` so AdSense no longer depends on `PUBLIC_ADSENSE_PUBLISHER_ID` at build time. www → apex 301 verified OK for the crawler.
+- Prior: Calculator disagreement study (#59); Analytics + content depth + size guides + shed (#58); Sitemap coverage + slab-cost SEO; #56; Worker `/404/` (#55); embed (#54); analytics load (#53); geo consent (#52); TinyLaunch (2026-12-07).
 
 ## Embed this calculator
 
@@ -36,7 +36,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 - After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
 - **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.
-- AdSense still in “Getting ready”; more directory submissions / embed outreach.
+- AdSense still in “Getting ready”; after deploy, recheck ads.txt status in AdSense (crawler may lag). More directory submissions / embed outreach.
 - Further impression-adjacent variants (e.g. stair **stringer**) still in `docs/ideas/README.md` — do not split lumber-weight or CMU URLs.
 - Re-score bodies with `npm run audit:ai-detect` when copy changes; keep [`docs/ai-detect-scores.md`](docs/ai-detect-scores.md) in sync (not part of CI).
 
@@ -323,9 +323,10 @@ System fonts, reserved ad slots, hashed assets, `_headers` long-cache for `/asse
 ## AdSense setup (summary)
 
 1. Ship 20–30 quality pages + some traffic  
-2. Set `PUBLIC_ADSENSE_PUBLISHER_ID` + `PUBLIC_ADSENSE_ENABLED=true`  
-3. Set `PUBLIC_ADSENSE_SLOT_DISPLAY` to a numeric ad unit id for the fixed calculator slot (leave empty to rely on Auto ads only)  
-4. Install certified CMP before personalized ads in EEA/UK/CH  
+2. Keep committed `public/ads.txt` seller line (not env-generated)  
+3. Set `PUBLIC_ADSENSE_PUBLISHER_ID` + `PUBLIC_ADSENSE_ENABLED=true` to load ad scripts  
+4. Set `PUBLIC_ADSENSE_SLOT_DISPLAY` to a numeric ad unit id for the fixed calculator slot (leave empty to rely on Auto ads only)  
+5. Install certified CMP before personalized ads in EEA/UK/CH  
 
 Details: [`docs/ADSENSE.md`](docs/ADSENSE.md) · env reference: [`.env.example`](.env.example)
 

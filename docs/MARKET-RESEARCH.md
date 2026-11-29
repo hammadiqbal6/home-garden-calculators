@@ -139,7 +139,7 @@ Based on the AdSense eligibility page [S10], "account wasn't approved" reasons [
 - [ ] **Compliant content and traffic:** no prohibited content, no paid-to-click or incentivized traffic, follow Better Ads Standards [S11][S13]
 - [ ] **A supported language** for most of the content [S11]
 - [ ] **The tool really works.** A tool that "intentionally leads users to deceptive ads rather than providing the claimed services" is spam [S5]
-- [ ] Add an **ads.txt** after approval (standard AdSense setup step, recommendation)
+- [x] **ads.txt** committed at `public/ads.txt` with YardTally publisher line (standard AdSense setup)
 
 **What gets tool sites approved (synthesis):** tools plus explanatory content on each page, plus a few genuine guides, plus trust pages. Google reviews **all pages**, not just the submitted URL [S11]. AdPrepare's guide on tool-site approval says the tool interface alone usually isn't enough [S16].
 

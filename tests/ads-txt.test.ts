@@ -1,22 +1,30 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { buildAdsTxt } from '../src/lib/adsTxt';
+import { needsTrailingSlashRedirect } from '../src/lib/workerRedirect';
 
-describe('buildAdsTxt', () => {
-  it('emits a comment placeholder when publisher id is empty', () => {
-    const body = buildAdsTxt('');
-    expect(body).toContain('intentionally omitted');
-    expect(body).not.toMatch(/^google\.com,/m);
+/** IAB ads.txt Google AdSense authorized seller line (YardTally publisher). */
+const EXPECTED_LINE =
+  'google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0';
+
+describe('public/ads.txt', () => {
+  const adsTxtPath = path.join(process.cwd(), 'public', 'ads.txt');
+
+  it('exists as a committed static file with the exact AdSense seller line', () => {
+    expect(fs.existsSync(adsTxtPath)).toBe(true);
+    const raw = fs.readFileSync(adsTxtPath);
+    // No UTF-8 BOM (EF BB BF) — AdSense crawlers can reject BOM-prefixed files.
+    expect(raw[0]).not.toBe(0xef);
+    const body = raw.toString('utf8');
+    const lines = body.replace(/\r\n/g, '\n').split('\n');
+    // Exact authorized seller line; optional single trailing newline only.
+    expect(lines[0]).toBe(EXPECTED_LINE);
+    expect(lines.filter((l) => l.length > 0)).toEqual([EXPECTED_LINE]);
+    expect(body.endsWith('\n')).toBe(true);
+    expect(body.trimEnd()).toBe(EXPECTED_LINE);
   });
 
-  it('accepts ca-pub- prefix and emits pub- line', () => {
-    expect(buildAdsTxt('ca-pub-1234567890123456')).toBe(
-      'google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0\n',
-    );
-  });
-
-  it('accepts pub- prefix as-is', () => {
-    expect(buildAdsTxt('pub-9876543210987654')).toBe(
-      'google.com, pub-9876543210987654, DIRECT, f08c47fec0942fa0\n',
-    );
+  it('is not trailing-slash redirected by the Worker (FILE_EXT .txt)', () => {
+    expect(needsTrailingSlashRedirect('/ads.txt')).toBe(false);
   });
 });

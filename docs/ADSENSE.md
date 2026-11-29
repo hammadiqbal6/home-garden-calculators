@@ -18,15 +18,19 @@ Apply after launch content is live, Search Console shows impressions, and you ha
 ## Enable ads in this repo
 
 1. Get approved; copy your publisher ID (`ca-pub-XXXXXXXXXXXXXXXX`).
-2. Set build env (Workers Builds / `.env`):
+2. **`public/ads.txt` is committed static** (not env-generated). It must contain exactly:
+   ```
+   google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0
+   ```
+   Do **not** re-add `src/pages/ads.txt.ts` — a dynamic route colliding with `public/ads.txt` is undefined. Apex serves the file at `/ads.txt` (200, `text/plain`); `www` **301**s to the apex URL (path preserved). AdSense follows that single-hop host redirect.
+3. Set build env (Workers Builds / `.env`) to load ad scripts (separate from ads.txt):
    ```bash
-   PUBLIC_ADSENSE_PUBLISHER_ID=ca-pub-XXXXXXXXXXXXXXXX
+   PUBLIC_ADSENSE_PUBLISHER_ID=ca-pub-9917549241084882
    PUBLIC_ADSENSE_ENABLED=true
    # Numeric ad unit id from AdSense → Ads → By ad unit (not the word "auto")
    PUBLIC_ADSENSE_SLOT_DISPLAY=1234567890
    ```
    Leave `PUBLIC_ADSENSE_SLOT_DISPLAY` empty to skip fixed `<ins>` units so **Auto ads** alone can fill. Optional overrides: `PUBLIC_ADSENSE_SLOT_TOP`, `PUBLIC_ADSENSE_SLOT_MID`, `PUBLIC_ADSENSE_SLOT_BOTTOM` (each falls back to `DISPLAY`).
-3. `/ads.txt` is generated from the publisher id at build time (no manual `public/ads.txt` edit needed).
 4. Redeploy. When a numeric slot id is set, reserved CSS (`--ad-slot-h`) protects CLS for that fixed unit.
 
 ## CMP (EEA / UK / CH)

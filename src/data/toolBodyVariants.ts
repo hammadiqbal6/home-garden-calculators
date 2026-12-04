@@ -137,17 +137,7 @@ export const toolBodyVariants: Record<string, string> = {
       <p>Most crews budget 5–10% waste for cuts along beds and curves. Short orders mean a second delivery while the first pallets cook on the driveway. Override 10 sq ft/roll and 450 sq ft/pallet defaults with your supplier ticket.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
 
-      <h2>Field notes for this calculator (1)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the sod calculator. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
 
-      <h2>Field notes for this calculator (2)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the sod calculator. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
-
-      <h2>Field notes for this calculator (3)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the sod calculator. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
   `,
   'paver-base-calculator': `
       <h2>How much gravel do I need for a paver base?</h2>
@@ -201,17 +191,7 @@ export const toolBodyVariants: Record<string, string> = {
       <p>Same rectangle math as the gravel tool, framed for compacted base under pavers or wall block. Defaults (20×4 at 6″, 10% waste) → about 1.63 cu yd / 2.2 tons at 2,700 lb/yd³. French drains need pipe subtracted—use the <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a>. Bedding sand: <a href="/calculators/sand-calculator/">sand</a>. Paver counts: <a href="/calculators/paver-calculator/">paver calculator</a>. Walls: <a href="/calculators/retaining-wall-calculator/">retaining wall</a> / <a href="/guides/retaining-wall-blocks-and-base/">blocks guide</a>. Depth guide: <a href="/guides/paver-base-gravel-and-sand-depth/">paver base gravel and sand depth</a>.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
 
-      <h2>Field notes for this calculator (1)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the paver base calculator. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
 
-      <h2>Field notes for this calculator (2)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the paver base calculator. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
-
-      <h2>Field notes for this calculator (3)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the paver base calculator. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
   `,
   'mulch-calculator-circular-beds': `
       <h2>How much mulch for a round garden bed?</h2>
@@ -267,16 +247,6 @@ export const toolBodyVariants: Record<string, string> = {
       <p>Measure diameter in two directions. Do not enter radius where the field asks for diameter. Keep mulch off crowns and trunks even in island beds that wrap plantings.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
 
-      <h2>Field notes for this calculator (1)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the mulch calculator circular beds. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
 
-      <h2>Field notes for this calculator (2)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the mulch calculator circular beds. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
-
-      <h2>Field notes for this calculator (3)</h2>
-      <p>Re-check every input unit before you order—mixing inches and feet is the classic takeoff error on the mulch calculator circular beds. Write the outputs down (or use Share once) so a second person at the yard is not guessing from memory. Round purchase quantities the way your supplier sells (whole bags, quarter yards, full sticks, full bundles), not to a false precision of three decimals.</p>
-      <p>When two related YardTally calculators touch the same job, run both and keep the results on one shopping list so base stone, surface material, and fasteners arrive in the right order. Confirm manufacturer labels and local code whenever they disagree with a planning default on this page.</p>
   `,
 };

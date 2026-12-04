@@ -8,8 +8,14 @@ import EmbedSnippet from '../../components/EmbedSnippet.astro';
 import SisterLinks from '../../components/SisterLinks.astro';
 import { siteConfig } from '../../config/site';
 import { sisterUrl } from '../../config/sisterSites';
-import { absoluteUrl, categories, getTool, tools } from '../../data/tools';
-import { getGuide } from '../../data/guides';
+import {
+  absoluteUrl,
+  categories,
+  getTool,
+  isToolIndexable,
+  tools,
+} from '../../data/tools';
+import { getGuide, isGuideIndexable } from '../../data/guides';
 import { toolHowTo } from '../../data/toolHowTo';
 import { howToJsonLd, toolPageGraph } from '../../lib/schema';
 import { formatPageTitle } from '../../lib/seo';
@@ -22,9 +28,14 @@ const { slug } = Astro.params;
 const tool = getTool(slug!);
 if (!tool) throw new Error(`Unknown tool ${slug}`);
 
+const pageIndexable = isToolIndexable(tool);
 const cat = categories[tool.category];
-const related = tool.relatedSlugs.map((s) => getTool(s)).filter(Boolean);
-const relatedGuides = tool.relatedGuideSlugs.map((s) => getGuide(s)).filter(Boolean);
+const related = tool.relatedSlugs
+  .map((s) => getTool(s))
+  .filter((t): t is NonNullable<typeof t> => Boolean(t) && isToolIndexable(t));
+const relatedGuides = tool.relatedGuideSlugs
+  .map((s) => getGuide(s))
+  .filter((g): g is NonNullable<typeof g> => Boolean(g) && isGuideIndexable(g));
 
 const diagramByTool: Record<string, { src: string; alt: string }> = {
   'concrete-calculator': {
@@ -66,8 +77,16 @@ const STRUCTURAL_SLUGS = new Set([
   'french-drain-gravel-calculator',
 ]);
 const isStructural = STRUCTURAL_SLUGS.has(tool.slug);
+const isCostTool = tool.slug === 'concrete-slab-cost-calculator';
 const structuralDisclaimer =
   'Planning estimate only—check manufacturer specs and local code before you pour, dig, reinforce, or order materials. Not a substitute for engineered drawings or a building permit review. Not affiliated with QUIKRETE, Sakrete, Sonoco, or any manufacturer named in the sources.';
+const costDisclaimer =
+  'Cost estimates vary by market, mix, fees, and labor. Cited US $/yd and $/sq ft bands are labeled planning ranges from published sources—not a bid. Replace every price field with your plant or store quote; confirm local codes and supplier tickets before you order. Not affiliated with QUIKRETE, Sakrete, Sonoco, or any manufacturer named in the sources.';
+const trustDisclaimer = isCostTool
+  ? costDisclaimer
+  : isStructural
+    ? structuralDisclaimer
+    : undefined;
 
 const sisterByTool: Record<string, { href: string; label: string; why: string }[]> = {
   'concrete-calculator': [
@@ -166,6 +185,8 @@ if (howTo) {
   description={tool.description}
   canonicalPath={`/calculators/${tool.slug}/`}
   jsonLd={jsonLd}
+  robots={pageIndexable ? undefined : 'noindex, nofollow'}
+  suppressAds={!pageIndexable}
   ogImagePath={`/og/calculator-${tool.slug}.png`}
   ogImageAlt={diagram?.alt ?? `${tool.name} — ${siteConfig.name}`}
 >
@@ -188,6 +209,15 @@ if (howTo) {
             <strong>Planning estimate only.</strong> Check manufacturer specs and local code before you pour,
             dig, reinforce, or order materials. This tool does not design structural thickness, frost depth, or
             reinforcement schedules.
+          </p>
+        )
+      }
+      {
+        isCostTool && (
+          <p class="planning-note" role="note">
+            <strong>Cost estimates vary.</strong> Cited US ready-mix ranges are labeled planning bands from
+            published sources—not a guaranteed local price. Paste your plant or bag quotes above, and confirm
+            short-load fees, delivery, and codes before you budget a pour.
           </p>
         )
       }
@@ -235,7 +265,7 @@ if (howTo) {
           )
         }
       </div>
-      <AdSlot position="mid" />
+      {pageIndexable && <AdSlot position="mid" />}
     </aside>
     <article class="panel tool-content prose" id="tool-guide">
       {
@@ -298,7 +328,7 @@ if (howTo) {
       <TrustBlock
         sources={tool.sources}
         lastReviewed={tool.dateModified}
-        disclaimer={isStructural ? structuralDisclaimer : undefined}
+        disclaimer={trustDisclaimer}
       />
       <SisterLinks links={sisterLinks} />
       <div class="author-box">

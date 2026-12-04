@@ -24,7 +24,6 @@ Local Hugging Face sequence classifiers on stripped HTML from `src/data/guideBod
 | guide | `deck-material-list-16x24` | 0.0 | 0.0 | 0.0 | yes |
 | guide | `retaining-wall-blocks-and-base` | 0.0 | 0.0 | 0.0 | yes |
 | guide | `topsoil-vs-garden-soil` | 0.0 | 0.0 | 0.0 | yes |
-| guide | `how-much-concrete-in-a-sonotube` | 0.1 | 0.0 | 0.1 | yes |
 | guide | `how-to-estimate-roofing-shingles` | 0.0 | 0.0 | 0.0 | yes |
 | tool | `concrete-calculator` | 0.0 | 0.0 | 0.0 | yes |
 | tool | `concrete-calculator-post-holes` | 0.0 | 0.0 | 0.0 | yes |

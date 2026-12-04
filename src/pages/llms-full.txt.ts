@@ -1,14 +1,14 @@
 import type { APIRoute } from 'astro';
 import { siteConfig } from '../config/site';
-import { tools } from '../data/tools';
-import { guides } from '../data/guides';
+import { indexableTools } from '../data/tools';
+import { indexableGuides } from '../data/guides';
 
 export const GET: APIRoute = () => {
   const origin = siteConfig.siteUrl;
-  const calcLines = tools
+  const calcLines = indexableTools()
     .map((t) => `- [${t.name}](${origin}/calculators/${t.slug}/): ${t.summary}`)
     .join('\n');
-  const guideLines = guides
+  const guideLines = indexableGuides()
     .map(
       (g) =>
         `- [${g.h1}](${origin}/guides/${g.slug}/): ${g.answerFirst.slice(0, 160).trim()}${g.answerFirst.length > 160 ? '…' : ''}`,
@@ -30,8 +30,8 @@ Well-known alias: ${origin}/.well-known/llms.txt
 
 - How much do popular concrete / gravel / mulch calculators disagree? → ${origin}/studies/concrete-calculators-compared/
 
-- How much concrete is in a Sonotube? → ${origin}/guides/how-much-concrete-in-a-sonotube/
-- How many bags for a 12-inch Sonotube? → ${origin}/guides/how-much-concrete-in-a-sonotube/
+- How much concrete is in a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
+- How many bags for a 12-inch Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
 - Is this a concrete calculator for tubes? → ${origin}/calculators/sonotube-concrete-calculator/
 - How much concrete for a Sonotube (bags by diameter)? → ${origin}/calculators/sonotube-concrete-calculator/
 - Topsoil vs garden soil? → ${origin}/guides/topsoil-vs-garden-soil/

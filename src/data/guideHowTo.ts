@@ -106,23 +106,6 @@ export const guideHowTo: Record<string, GuideHowTo> = {
       },
     ],
   },
-  'how-much-concrete-in-a-sonotube': {
-    name: 'How to estimate concrete in a Sonotube',
-    steps: [
-      {
-        name: 'Confirm inside diameter and height',
-        text: 'Use the tube’s inside diameter and the height you will fill, not the cardboard wall thickness.',
-      },
-      {
-        name: 'Compute cylinder volume',
-        text: 'Volume (cu ft) = π × (diameter ÷ 2)² × height with diameter and height in feet. A 12-inch × 4 ft tube is about 3.14 cu ft.',
-      },
-      {
-        name: 'Convert to bags',
-        text: 'Divide by bag yield (about 0.60 cu ft per 80 lb, 0.45 per 60 lb for QUIKRETE 1101 / Sakrete High-Strength), multiply by pier count, then round up with a little leftover.',
-      },
-    ],
-  },
   'how-to-estimate-roofing-shingles': {
     name: 'How to estimate roofing shingles',
     steps: [
@@ -340,7 +323,7 @@ export const guideHowTo: Record<string, GuideHowTo> = {
       },
       {
         name: 'Estimate pier concrete separately',
-        text: 'Use the Sonotube guide and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
+        text: 'Use the Sonotube calculator and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
       },
     ],
   },
@@ -391,7 +374,7 @@ export const guideHowTo: Record<string, GuideHowTo> = {
       },
       {
         name: 'Estimate pier concrete separately',
-        text: 'Use the Sonotube guide and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
+        text: 'Use the Sonotube calculator and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
       },
     ],
   },
@@ -408,7 +391,7 @@ export const guideHowTo: Record<string, GuideHowTo> = {
       },
       {
         name: 'Estimate pier concrete separately',
-        text: 'Use the Sonotube guide and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
+        text: 'Use the Sonotube calculator and calculator for tube diameter × depth bag counts. Do not treat this page as engineered footing design.',
       },
     ],
   },

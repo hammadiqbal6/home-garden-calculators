@@ -2,8 +2,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { siteConfig } from './src/config/site.ts';
-import { tools, categories } from './src/data/tools.ts';
-import { guides } from './src/data/guides.ts';
+import { tools, categories, isToolIndexable } from './src/data/tools.ts';
+import { guides, isGuideIndexable } from './src/data/guides.ts';
 import { studies } from './src/data/studies.ts';
 
 /** Per-URL lastmod from content registries (falls back to site-wide stamp). */
@@ -37,12 +37,28 @@ export default defineConfig({
     sitemap({
       changefreq: undefined,
       priority: undefined,
-      filter: (page) =>
-        !page.includes('/404') &&
-        !page.includes('/embed/') &&
-        !page.includes('/privacy/') &&
-        !page.includes('/cookies/') &&
-        !page.includes('/terms/'),
+      filter: (page) => {
+        if (
+          page.includes('/404') ||
+          page.includes('/embed/') ||
+          page.includes('/privacy/') ||
+          page.includes('/cookies/') ||
+          page.includes('/terms/')
+        ) {
+          return false;
+        }
+        try {
+          const pathname = new URL(page).pathname;
+          const path = pathname.endsWith('/') ? pathname : `${pathname}/`;
+          const tool = tools.find((t) => path === `/calculators/${t.slug}/`);
+          if (tool && !isToolIndexable(tool)) return false;
+          const guide = guides.find((g) => path === `/guides/${g.slug}/`);
+          if (guide && !isGuideIndexable(guide)) return false;
+        } catch {
+          /* keep page if URL parse fails */
+        }
+        return true;
+      },
       serialize(item) {
         try {
           const pathname = new URL(item.url).pathname;

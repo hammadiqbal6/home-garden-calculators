@@ -21,7 +21,7 @@ export const guideFaqs: Record<string, GuideFaq[]> = {
     },
     {
       "question": "Can I use the slab concrete calculator for post holes?",
-      "answer": "No. Slabs are rectangular volume (length × width × thickness). Post holes are cylinders. Use the post hole concrete calculator so diameter and depth convert correctly, then convert volume to bags. Cardboard tube forms belong on the Sonotube calculator and Sonotube guide instead."
+      "answer": "No. Slabs are rectangular volume (length × width × thickness). Post holes are cylinders. Use the post hole concrete calculator so diameter and depth convert correctly, then convert volume to bags. Cardboard tube forms belong on the Sonotube calculator and Sonotube calculator instead."
     }
   ],
   "mulch-depth-guide":   [
@@ -381,7 +381,7 @@ export const guideFaqs: Record<string, GuideFaq[]> = {
     },
     {
       "question": "Does this list include beams, posts, and footings?",
-      "answer": "It discusses them with clear assumptions, but beam/post sizing is not a calculator output. Size members from span tables or an engineer, then estimate pier concrete with the Sonotube calculator and Sonotube guide."
+      "answer": "It discusses them with clear assumptions, but beam/post sizing is not a calculator output. Size members from span tables or an engineer, then estimate pier concrete with the Sonotube calculator and Sonotube calculator."
     },
     {
       "question": "How many screws do I need?",
@@ -522,28 +522,6 @@ export const guideFaqs: Record<string, GuideFaq[]> = {
     {
       "question": "When should I buy bulk yards instead of bags?",
       "answer": "Once you need roughly a cubic yard or more and a truck can access the site, bulk screened topsoil is usually cheaper per cubic foot. Under about half a yard, bags are often simpler. Calculate volume first, then compare delivered yard price to bag totals."
-    }
-  ],
-  "how-much-concrete-in-a-sonotube": [
-    {
-      "question": "How much concrete is in a Sonotube?",
-      "answer": "Volume equals π × r² × height using inside diameter. A 12-inch tube 4 feet tall holds about 3.14 cu ft (~0.12 cu yd). Convert that volume to bags with the yield on your mix, multiply by pier count, and add a little for spillage. Use the Sonotube calculator for live totals."
-    },
-    {
-      "question": "How many bags of concrete for a 12-inch Sonotube?",
-      "answer": "A 12-inch × 4 ft tube is about 3.14 cu ft. That is roughly 5.2 of the 80 lb bags before rounding, so plan on 6 bags, or about 7 of the 60 lb bags at 0.45 cu ft yield. Shorter 2 ft and 3 ft piers need about three and four 80 lb bags."
-    },
-    {
-      "question": "Are Sonotubes necessary for deck posts?",
-      "answer": "Not always. Tube forms give a clean round pier with a known diameter and consistent column. Many decks still use square formed footings or poured holes when the detail allows it. Follow the footing size on your plan or local practice. This page only sizes concrete once you choose a tube."
-    },
-    {
-      "question": "Do Sonotubes need rebar?",
-      "answer": "It depends on the structural detail, local code, and load. Some pier details call for vertical bars. Others are plain concrete for light loads. Check the plan, deck hardware instructions, and building department. Do not invent a rebar schedule from a bag chart."
-    },
-    {
-      "question": "Which concrete calculator should I use for tubes?",
-      "answer": "Use the Sonotube concrete calculator for round forms. Enter inside diameter, height, and tube count for cubic feet, yards, and a bags-per-tube chart covering 40/50/60/80 lb mixes. Use the slab calculator for rectangles and the post hole calculator for dug fence holes without cardboard forms."
     }
   ],
   "how-to-estimate-roofing-shingles": [

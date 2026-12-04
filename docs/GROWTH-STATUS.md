@@ -1,6 +1,6 @@
 # Growth / SEO status (living)
 
-**Last updated:** 2026-11-29 (static ads.txt for AdSense)
+**Last updated:** 2026-12-04 (GSC indexing report fixes)
 
 Read this before planning growth, SEO, or content work. Update it in the **same PR** when you complete, start, or add an item. Do **not** invent metrics, directory confirmations, or off-repo actions — only record owner-confirmed facts.
 
@@ -28,7 +28,9 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Done
 
-- **2026-11-29 — this PR (static ads.txt):** Restored committed `public/ads.txt` with exact seller line `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0`. Removed `src/pages/ads.txt.ts` + `src/lib/adsTxt.ts` so `/ads.txt` no longer depends on `PUBLIC_ADSENSE_PUBLISHER_ID` (comment-only fallback when unset was a likely cause of AdSense “ads.txt not found”). Verified live: apex 200 `text/plain`, no BOM; `www` single-hop 301 → apex `/ads.txt` (AdSense-safe). Tests + `audit:adsense` assert the exact line and forbid a dynamic route collision.
+- **2026-12-04 — this PR (GSC indexing report + content enrichment):** Applied [`docs/getyardtally-indexing.md`](getyardtally-indexing.md) (72 sitemap URLs inspected: **57** indexed, **12** discovered-not-indexed, **2** unknown, **1** crawled-not-indexed). Fixes: unique enriched calculator bodies (thin boilerplate removed; ~740–1,690 words); **301** `/guides/how-much-concrete-in-a-sonotube/` → `/calculators/sonotube-concrete-calculator/` (removed from guides registry/sitemap; footing guide kept); paint calculator **kept** and reframed as fence/deck/shed + rooms (outdoor hub); fertilizer guide retitled to N-P-K label math vs area takeoff calculator; homepage popular + hub/guide inbound for concrete-steps, sod, topsoil, deck-material, paint; `dateModified` **2026-12-04** on changed tools/guides; `indexable` hide plumbing + [`docs/hidden-pages.md`](hidden-pages.md) / [`docs/seo-issues.md`](seo-issues.md) / [`docs/google-policy-brief.md`](google-policy-brief.md). **No IndexNow (pre-deploy).**
+- **2026-12-04 — GSC thin calculator body enrichment (same PR):** Rewrote/enriched priority `toolBodies.ts` pages plus variants (`mulch-calculator-circular-beds`, `paver-base-calculator`, `sod-calculator`; concrete-steps). Unique formula H2, worked examples, tables, checklists; FAQs 4–6 where thin.
+- **2026-11-29 — static ads.txt (#60):** Restored committed `public/ads.txt` with exact seller line `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0`. Removed `src/pages/ads.txt.ts` + `src/lib/adsTxt.ts` so `/ads.txt` no longer depends on `PUBLIC_ADSENSE_PUBLISHER_ID` (comment-only fallback when unset was a likely cause of AdSense “ads.txt not found”). Verified live: apex 200 `text/plain`, no BOM; `www` single-hop 301 → apex `/ads.txt` (AdSense-safe). Tests + `audit:adsense` assert the exact line and forbid a dynamic route collision.
 - **2026-11-29 — calculator disagreement study (#59):** `/studies/` + `/studies/concrete-calculators-compared/` filled with owner-verified observations (2026-11-29). Key findings: Omni 62/83 bags vs yield 56/75 (~11% more via set-concrete density); Calculator.net fractional 55.42; gravel tons 3.6–5.04 (~40%); raised-bed Soup 17 vs exact 16 × 2 cu ft; mulch no disagreement; YardTally 10% matches Sakrete +10%. Exclusions documented (HD/Lowe’s 403, Vigoro TLS, Scotts/MG charts labelled, Gardener’s 404). Added raised-bed **2 cu ft** bag count. Observations JSON + template + DATA.md. **No IndexNow (pre-deploy).**
 - **2026-11-29 — analytics + content depth + size guides + shed (#58):**
   - **Analytics:** Verified `history.replaceState` on every auto-calc polluted GA4 landings (Enhanced Measurement history page_views). Query strings now write **only on Share**; `gtag` `page_path` / Accept `page_view` use pathname only. Fixed `calculation_run` (was referencing undeclared `calculatorId` → now `id` from `data-calculator`). Added `result_copy` / `result_share` / `result_print` via existing `track()` helper.
@@ -83,8 +85,24 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Remaining / risks
 
-1. **After deploy (this study PR — do not run IndexNow pre-deploy):** `npm run indexnow` + GSC Request indexing for `/studies/` and `/studies/concrete-calculators-compared/`.
-2. **After deploy (#58 analytics/content/guides/shed + prior sitemap/slab-cost — do not run IndexNow pre-deploy):** `npm run indexnow` (all `dist/` sitemap URLs including new deck/raised-bed guides + redirect targets; **do not change the IndexNow key**) **and** GSC URL Inspection → Request indexing for the seven new guide URLs + changed siblings; validate sitemap “indexed” count / discovered-not-indexed / redirect / noindex buckets. Confirm GA4 landings collapse to clean calculator paths and that `calculation_run` appears after manual calc.
+1. **After deploy (this GSC indexing PR — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for these live URLs (unknown first, then discovered; validate Sonotube guide **301** instead of re-requesting the old guide):
+   1. `/calculators/deck-material-calculator/` *(unknown)*
+   2. `/calculators/topsoil-calculator/` *(unknown)*
+   3. `/calculators/concrete-steps-calculator/`
+   4. `/calculators/sod-calculator/`
+   5. `/calculators/paint-calculator/`
+   6. `/calculators/fence-calculator/`
+   7. `/calculators/fertilizer-calculator/`
+   8. `/calculators/gravel-calculator/`
+   9. `/calculators/deck-footing-calculator/`
+   10. `/calculators/rebar-calculator/`
+   11. `/calculators/retaining-wall-calculator/`
+   12. `/calculators/mulch-calculator-circular-beds/`
+   13. `/calculators/mulch-calculator-tree-rings/`
+   14. `/guides/fertilizer-nitrogen-per-1000-sq-ft/`
+   15. `/calculators/sonotube-concrete-calculator/` *(canonical after Sonotube guide 301)*
+   Also validate redirect: `/guides/how-much-concrete-in-a-sonotube/` → Sonotube calculator. Optionally re-score with `npm run audit:ai-detect`.
+2. **After deploy (study / #58 / slab-cost — do not run IndexNow pre-deploy):** `npm run indexnow` (all `dist/` sitemap URLs including `/studies/`, new deck/raised-bed guides + redirect targets; **do not change the IndexNow key**) **and** GSC URL Inspection → Request indexing for study + prior #58 / slab-cost siblings; validate sitemap “indexed” count / discovered-not-indexed / redirect / noindex buckets. Confirm GA4 landings collapse to clean calculator paths and that `calculation_run` appears after manual calc.
 3. **After deploy (Agathox):** confirm Agathox can read the meta tag and/or `/.well-known/agathox-verification.txt` (200, no slash redirect); record listing URL here only when owner-confirmed.
 4. **Optional `sameAs` enrichment:** LinkedIn / X / Product Hunt URLs only when real — set via `PUBLIC_AUTHOR_SAME_AS` / `PUBLIC_ORG_SAME_AS` (GitHub default already ships). Do not invent profiles.
 5. **`PUBLIC_BING_SITE_VERIFICATION` unset** in Workers Builds — Bing HTML meta tag not emitted until set (Bing Webmaster itself was previously verified; confirm if meta tag is still desired).
@@ -101,7 +119,7 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## In progress
 
-- None for the calculator disagreement study PR; off-repo directory/embed/Product Hunt work remains below.
+- None for the GSC indexing PR; off-repo directory/embed/Product Hunt work remains below. Wait for post-deploy Request indexing + crawl.
 
 ## Off-repo work
 

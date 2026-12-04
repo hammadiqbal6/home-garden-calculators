@@ -36,6 +36,9 @@
 /guides/how-much-mulch-do-i-need /calculators/mulch-calculator/ 301
 /guides/how-much-mulch-do-i-need/ /calculators/mulch-calculator/ 301
 
+/guides/how-much-concrete-in-a-sonotube /calculators/sonotube-concrete-calculator/ 301
+/guides/how-much-concrete-in-a-sonotube/ /calculators/sonotube-concrete-calculator/ 301
+
 # —— Dynamic aliases ——
 /calculators/:slug/embed /embed/:slug/ 301
 /calculators/:slug/embed/ /embed/:slug/ 301

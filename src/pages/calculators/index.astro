@@ -2,11 +2,12 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { siteConfig } from '../../config/site';
-import { categories, tools, absoluteUrl } from '../../data/tools';
+import { categories, indexableTools, absoluteUrl } from '../../data/tools';
 import { collectionPageJsonLd } from '../../lib/schema';
 
 const pageTitle = 'All Calculators: Concrete, Mulch, Gravel & More';
 const pageDescription = `Browse free ${siteConfig.name} tools for concrete, mulch, gravel, fence, deck, roof, paint, and lawn. US and metric units, bag counts, no signup.`;
+const tools = indexableTools();
 
 const jsonLd = [
   {
@@ -86,7 +87,7 @@ const categoryHints: Record<string, string> = {
             <tr>
               <td>Sonotube / cardboard pier forms</td>
               <td><a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a></td>
-              <td><a href="/guides/how-much-concrete-in-a-sonotube/">How much concrete in a Sonotube</a></td>
+              <td><a href="/guides/sonotube-footing-and-depth/">Sonotube footing &amp; frost depth</a></td>
             </tr>
             <tr>
               <td>Mulch or gravel volume</td>

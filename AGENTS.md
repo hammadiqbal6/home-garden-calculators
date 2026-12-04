@@ -5,8 +5,48 @@
 - **YardTally** (`getyardtally.com`) — free home & garden material calculators (concrete, mulch, gravel, paint, seed, etc.).
 - Goals: Google ranking, AI-search citations, AdSense readiness, mobile Core Web Vitals.
 - **Stack:** Astro 5 static site + TypeScript; Vitest for calculator math; minimal client JS (calculator island); Cloudflare Worker serves `dist/`.
-- **Deploy:** merge to `main` → Workers Builds auto-deploys the Cloudflare Worker (`npx wrangler deploy` + IndexNow). See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+- **Deploy:** merge to `main` → Cloudflare **Workers Builds** watches **`main`** → build (`npm run build`) → deploy command `npx wrangler deploy && node scripts/indexnow.mjs`. See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 - Canonical origin: `PUBLIC_SITE_URL` → `siteConfig.siteUrl` only. Never hardcode the site hostname in pages/scripts.
+
+## Google policies (mandatory)
+
+**Cited brief:** [docs/google-policy-brief.md](docs/google-policy-brief.md) (researched **2026-12-04**). Rule file: [`.cursor/rules/google-policies.mdc`](.cursor/rules/google-policies.mdc). Skill: [`.cursor/skills/google-policy-check/SKILL.md`](.cursor/skills/google-policy-check/SKILL.md). Issue log: [docs/seo-issues.md](docs/seo-issues.md). Hidden pages: [docs/hidden-pages.md](docs/hidden-pages.md).
+
+### Stay current (before any content / SEO / ads change)
+
+1. Check the brief §8 URLs (Search Status Dashboard, Search Central docs changelog, spam policies “Last updated”, AdSense / Publisher policies) for anything **newer than the brief date**.
+2. If anything material changed, update `docs/google-policy-brief.md` **and** this file in the **same PR** (cite URL + date).
+3. Avoid large content ships during an **active** core or spam rollout. A December 2026 core update was **preannounced** (not necessarily live)—prefer finishing before rollout, not during it.
+
+### Hard rules (MUST NOT)
+
+- No scaled / templated low-effort pages; no city/state doorway farms.
+- No keyword stuffing, hidden text/links, cloaking, sneaky redirects, or back-button / history hijacking.
+- Calculators must work end-to-end (no misleading functionality / ad bait).
+- No invented stats, reviews, ratings, authors, credentials, or “expert reviewed” claims.
+- Structured data must match **visible** content only. Never invent `aggregateRating` / reviews. FAQPage/HowTo **no longer produce Google rich results**—do not add them for ranking; visible FAQ/steps as HTML are fine.
+- Do not alter AdSense ad code or `ads.txt` unless the owner asks; no click encouragement; keep ads away from inputs/buttons/nav; leave About/Contact/Privacy intact.
+- Prefer **fix** thin pages. If still risky: **hide** (`indexable: false` → `noindex,nofollow`, sitemap + link removal, `suppressAds`)—**never** `Disallow` those URLs in robots.txt. Log in `docs/hidden-pages.md`. Genuine duplicates → **301**.
+
+### Pre-merge checklist (every PR)
+
+Run [google-policy-check](.cursor/skills/google-policy-check/SKILL.md). Include a **Google policy check** section in the PR description.
+
+### Recurring SEO issue types
+
+See [docs/seo-issues.md](docs/seo-issues.md) checklist (thin/templated bodies, cannibalization, trust gaps, indexing orphans, structured-data mismatch, ads on thin surfaces, hidden-page hygiene).
+
+## AI search (Overviews / AI Mode / ChatGPT / Perplexity / Copilot / Claude)
+
+Google states **no special markup** is required for AI features. Optimize for quotable, people-first HTML:
+
+1. **Answer first** — 2–3 sentence direct answer/summary on every calculator and guide (`answerFirst`), then worked examples, tables, question-style H2s with a 1–2 sentence answer under each.
+2. **SSR HTML** — formulas, common-input results, and tables must be server-rendered text (not JS-only or images-as-text).
+3. Show formulas, assumptions, units, and **cited sources**; consistent entity naming (**YardTally**); Organization/WebSite JSON-LD with **real** `sameAs` only.
+4. **`robots.txt`** — allow Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Claude-User, Applebot. **GPTBot** and **Google-Extended** are also **allowed** (owner choice: training/AI-feature crawlers may use site content; revisit here if the owner wants to block training-only bots later).
+5. **`/llms.txt`** (+ `/llms-full.txt`, `/.well-known/llms.txt`) — short site summary + key links. **Google does not use `llms.txt` for ranking**; keep it for other AI tools.
+6. **IndexNow** — key file + post-deploy ping already wired in Workers Builds (`npx wrangler deploy && node scripts/indexnow.mjs`). Do not add a second submitter or change the key. Helps Bing/Copilot; Google does not use IndexNow.
+7. Accurate sitemap **`lastmod`** from real `dateModified`. No cloaking / bot-only content.
 
 ## SEO state (as of 2026-11-15)
 
@@ -103,14 +143,14 @@ Standing rule file: [`.cursor/rules/seo.mdc`](.cursor/rules/seo.mdc). Page check
 Every new indexable page needs inbound links from: (1) its **hub** body/prose, (2) homepage and/or index, (3) **2–3 related** siblings. Keep `relatedSlugs` / `relatedGuideSlugs` reciprocal with body anchors. Weak inbound (5–7 links) delays indexing.
 
 ### AI Overviews / AI Mode / answer engines
-On calculator and guide bodies:
-1. **1–2 sentence direct answer under each question H2**, then detail.
+See **AI search** section above. On calculator and guide bodies:
+1. Page-level answer-first **2–3 sentences**, plus **1–2 sentence direct answer under each question H2**, then detail.
 2. Plain HTML **summary tables** (sizes, bags, yards, weights) computed from formulas/sources — never copy competitors.
-3. Show the **formula** and a **worked example** matching Vitest / calculator output.
+3. Show the **formula** and a **worked example** matching Vitest / calculator output (SSR, not JS-only).
 4. Visible **Reviewed by** / last updated (guides byline; tools `TrustBlock`) and cite methodology or primary sources (USDA Wood Handbook, QUIKRETE/Sakrete TDS, extensions).
 5. Clear link to the matching calculator so AI readers can click through.
-6. Valid structured data: tools → WebApplication (+ FAQPage when FAQ visible); guides → Article (+ FAQPage); BreadcrumbList; HowTo **only** from real on-page steps. No fake `aggregateRating`.
-7. Do **not** block AI crawlers in `robots.txt`. Keep `/llms.txt`, `/llms-full.txt`, `/.well-known/llms.txt` in sync when answers/figures change (`llms.txt` helps AI crawlers, not Google ranking).
+6. Structured data: tools → WebApplication (free Offer; **no** fake ratings); guides → Article; BreadcrumbList matching the visible trail. FAQ/HowTo JSON-LD optional only when identical content is visible—**not** for rich-result chasing (deprecated). No fake `aggregateRating`.
+7. Do **not** block listed AI crawlers in `robots.txt`. Keep `/llms.txt` / `/llms-full.txt` in sync when answers/figures change.
 
 ### Canonicals, sitemap, embeds
 - Self-canonical via `siteConfig.siteUrl`; **trailing-slash** URLs; embeds stay **`noindex,follow`** with canonical to the tool.

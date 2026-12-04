@@ -1,0 +1,42 @@
+---
+description: Google Search spam/helpful-content + AdSense hard rules for YardTally
+alwaysApply: true
+---
+
+# Google Search + AdSense policies (YardTally)
+
+**Full brief (cited):** [docs/google-policy-brief.md](../../docs/google-policy-brief.md) (researched 2026-12-04).  
+**Agent checklist + stay-current URLs:** [AGENTS.md](../../AGENTS.md) § Google policies.  
+**Reusable skill:** [`.cursor/skills/google-policy-check/SKILL.md`](../skills/google-policy-check/SKILL.md).  
+**Issue log:** [docs/seo-issues.md](../../docs/seo-issues.md). **Hidden pages:** [docs/hidden-pages.md](../../docs/hidden-pages.md).
+
+## Before any content / SEO / ads change
+
+1. Check the **How to stay current** URLs in the brief §8 (Search Status Dashboard, docs changelog, spam policies, AdSense policies) for anything newer than the brief date.
+2. If anything changed, update `docs/google-policy-brief.md` and `AGENTS.md` in the **same PR** and cite the URL + date.
+3. Run the pre-merge checklist in brief §7 / AGENTS.md.
+
+## Hard rules (MUST NOT)
+
+- **No scaled / templated low-effort pages** (city/state farms, synonym swaps, doorway keyword clones).
+- **No doorway or near-duplicate** URLs that funnel the same intent; merge + **301** genuine duplicates.
+- **Calculators must work** end-to-end (no misleading buttons / ad bait).
+- **No keyword stuffing**, hidden text/links, cloaking, or sneaky redirects.
+- **No back-button / history hijacking** (including via third-party scripts).
+- **No invented** stats, reviews, ratings, authors, credentials, or “expert reviewed” claims.
+- **Structured data** must match **visible** content only. Do **not** invent `aggregateRating` / reviews. FAQPage/HowTo no longer produce Google rich results—do not add them for ranking; visible FAQ/steps are fine as HTML.
+- **AdSense:** do not alter ad code or `ads.txt` unless the owner asks; no click encouragement; keep ads away from calculator inputs/buttons/nav; leave privacy/about/contact intact.
+- Prefer **fix** thin pages. If a page still risks spam/low-value flags, **hide** it (`noindex,nofollow`, drop from sitemap + internal links, no ads)—do **not** `Disallow` in robots.txt. Log in `docs/hidden-pages.md`.
+
+## AI search (Overviews / AI Mode / ChatGPT / Perplexity / Copilot / Claude)
+
+Google needs **no special AI markup**. Optimize for quotable, people-first content:
+
+- Answer-first 2–3 sentences; question H2s; SSR HTML formulas/tables/examples (not JS-only).
+- Cite sources; consistent YardTally naming; real `sameAs` only.
+- Allow major AI crawlers in `robots.txt` (see AGENTS.md). Keep `/llms.txt` (Google ignores it). IndexNow for Bing/Copilot already ships on deploy.
+- Accurate sitemap `lastmod`; no cloaking.
+
+## Ship window
+
+A **December 2026 core update** was preannounced and may not be live yet—finish and ship **before** an active core/spam rollout when possible (check the dashboard).

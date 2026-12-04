@@ -50,8 +50,39 @@ export const toolBodyVariants: Record<string, string> = {
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> Assumes uniform rise, tread, and width with solid fill—not hollow block or precast. Does not design structural capacity or code dimensions. Bag yields follow QUIKRETE 1101 published coverage.</p>
+
+      <h2>Light touch: bags vs ready-mix for larger flights</h2>
+      <p>The worked three-step example stays a bag-mix job for many DIYers. Bigger flights scale fast—compare ready-mix once you pass about a cubic yard. Landing mats and strip footings still need their own tools linked on this page. Confirm rise/tread units (inches vs feet) every time you change an input.</p>
+
+      <h2>When the stair pour needs a footing</h2>
+      <p>Solid stair fill volume is not the footing under the bottom step. If local code wants a frost footing or thickened edge, size that strip or pad on the concrete footing calculator and keep the stair mass on this page. Rebar in landings belongs on the rebar calculator. Do not swap in flat slab math from the main concrete calculator unless you are pouring a slab landing separately.</p>
+      <p>Confirm rise and tread units every time—leaving 7 and 11 in inches while width is already in feet is the classic over-order. Nose overhangs and tight forms deserve a waste factor; cold joints on the top tread look worse than leftover mix.</p>
+
+      <h2>Scaling the n(n+1)/2 stair series</h2>
+      <p>Four steps at the same 7″ × 11″ × 3 ft geometry use n(n+1)/2 = 10 instead of 6, so volume jumps from about 9.63 cu ft to about 16.04 cu ft before waste. Five steps use 15 in the series factor. That is why swapping in flat rectangle math undercounts a solid stair pour.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>3 ft wide, 7″ rise, 11″ tread (before waste)</caption>
+        <thead><tr><th>Steps n</th><th>n(n+1)/2</th><th>~Cu ft</th><th>~80 lb bags after 10% waste</th></tr></thead>
+        <tbody>
+          <tr><td>2</td><td>3</td><td>~4.81</td><td>~9</td></tr>
+          <tr><td>3</td><td>6</td><td>~9.63</td><td>~18</td></tr>
+          <tr><td>4</td><td>10</td><td>~16.04</td><td>~30</td></tr>
+          <tr><td>5</td><td>15</td><td>~24.06</td><td>~45</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Bag yields follow QUIKRETE 1101 planning figures (~0.30 / 0.45 / 0.60 cu ft). Compare ready-mix once you pass about a cubic yard. Size footings under the stair separately.</p>
+
+      <h2>Forms, noses, and finish timing</h2>
+      <p>Solid stair forms need to hold a wedge of wet concrete without bulging. Brace the riser boards; a belly in the form shows forever on the finished face. Release agent on the forms makes stripping cleaner—plan that before the first bag is mixed.</p>
+      <p>Nose overhangs and tooled edges take finish time. Work from the bottom step up if that matches your forming sequence, and do not leave a cold joint on the tread people see every day. Keep one spare bag sealed until the pour is clearly finished; opening it beats a thin top tread.</p>
+      <p>When the stair ties into a landing slab, pour or joint according to the plan so the stair mass and landing are detailed correctly. Volume for the landing rectangle belongs on the slab calculator, not in the n(n+1)/2 series.</p>
+      <h2>Ready-mix vs bags as flights grow</h2>
+      <p>Three steps at the default geometry stay near 10.6 cu ft after waste—bag territory for many DIYers. Five steps near 24 cu ft before waste climb past a cubic yard after waste and finish work. That is the moment to price a short-load truck against lifting forty-plus 80 lb bags up a forming bay. Access still wins: if a chute cannot reach the forms, bags may remain the practical path even when yards look “large.”</p>
+      <p>Stage forms and release agent the day before so pour morning is only mixing, placing, and finishing.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
-`,
+  `,
   'sod-calculator': `
       <h2>How much sod do I need for my lawn?</h2>
       <p>Area = length × width. With waste: area × (1 + waste%). Pieces = ceil(area_with_waste ÷ sq ft per roll). Pallets = ceil(area_with_waste ÷ sq ft per pallet). Override the 10 sq ft / 450 sq ft defaults with your supplier ticket.</p>
@@ -100,8 +131,14 @@ export const toolBodyVariants: Record<string, string> = {
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> Treats the lawn as your entered length × width. Roll/pallet sizes are user inputs—defaults are placeholders until the supplier confirms. No brand yields are invented.</p>
+
+      <h2>Delivery timing and soil prep</h2>
+      <p>Schedule delivery inside the farm’s harvest window. Pre-grade and lightly irrigate subgrade so edges do not lift. Size import soil with the <a href="/calculators/topsoil-calculator/">topsoil calculator</a> first. After sod is down, size nitrogen with the <a href="/calculators/fertilizer-calculator/">fertilizer calculator</a>. Seeding instead: <a href="/calculators/grass-seed-calculator/">grass seed calculator</a> and <a href="/guides/grass-seed-per-sq-ft/">seed guide</a>. More lawn tools: <a href="/hubs/lawn/">lawn hub</a>.</p>
+      <p>Most crews budget 5–10% waste for cuts along beds and curves. Short orders mean a second delivery while the first pallets cook on the driveway. Override 10 sq ft/roll and 450 sq ft/pallet defaults with your supplier ticket.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
-`,
+
+
+  `,
   'paver-base-calculator': `
       <h2>How much gravel do I need for a paver base?</h2>
       <p>Paver base here means compacted gravel or crushed stone under pavers—or the same material in a retaining-wall footing trench. Volume = length × width × depth, plus waste for compaction and spill. Tons use a mid planning density of about <strong>2,700 lb/cu yd</strong>.</p>
@@ -149,8 +186,13 @@ export const toolBodyVariants: Record<string, string> = {
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> Assumes uniform depth. The 2,700 lb/cu yd factor is a mid estimate—confirm with your supplier. Does not design pavement structure or wall stability.</p>
+
+      <h2>Paver pads vs retaining-wall trenches vs French drains</h2>
+      <p>Same rectangle math as the gravel tool, framed for compacted base under pavers or wall block. Defaults (20×4 at 6″, 10% waste) → about 1.63 cu yd / 2.2 tons at 2,700 lb/yd³. French drains need pipe subtracted—use the <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a>. Bedding sand: <a href="/calculators/sand-calculator/">sand</a>. Paver counts: <a href="/calculators/paver-calculator/">paver calculator</a>. Walls: <a href="/calculators/retaining-wall-calculator/">retaining wall</a> / <a href="/guides/retaining-wall-blocks-and-base/">blocks guide</a>. Depth guide: <a href="/guides/paver-base-gravel-and-sand-depth/">paver base gravel and sand depth</a>.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
-`,
+
+
+  `,
   'mulch-calculator-circular-beds': `
       <h2>How much mulch for a round garden bed?</h2>
       <p>Area (sq ft) = π × (diameter ÷ 2)². Volume (cu ft) = area × (depth_in ÷ 12). You get cubic yards and bag counts for 2 and 3 cu ft bags (ceil).</p>
@@ -199,6 +241,12 @@ export const toolBodyVariants: Record<string, string> = {
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> Assumes a flat circle with uniform depth. Bag sizes are planning defaults—confirm cu ft on the package.</p>
+
+      <h2>Round beds vs tree rings</h2>
+      <p>A circular planter bed is solid mulch over soil. Tree wells with a bare trunk opening need the <a href="/calculators/mulch-calculator-tree-rings/">tree ring calculator</a>. Rectangles: <a href="/calculators/mulch-calculator/">mulch calculator</a>. Defaults (8 ft diameter at 3 in) → ~50.27 sq ft, ~12.57 cu ft (~0.47 cu yd), 7×2 cu ft bags or 5×3 cu ft bags. Depth: <a href="/guides/mulch-depth-guide/">mulch depth guide</a>. Charts: <a href="/guides/mulch-for-common-garden-beds/">common beds</a>.</p>
+      <p>Measure diameter in two directions. Do not enter radius where the field asks for diameter. Keep mulch off crowns and trunks even in island beds that wrap plantings.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
-`,
+
+
+  `,
 };

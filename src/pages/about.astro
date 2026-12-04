@@ -84,14 +84,21 @@ const jsonLd = [
     <p>
       Each calculator is pure client-side math (TypeScript unit-tested in this repo). You enter dimensions; the
       page converts units, applies the documented formula, and shows volume, bags, or piece counts. Inputs stay
-      in your browser—nothing is uploaded to size a pour or bed.
+      in your browser—nothing is uploaded to size a pour or bed. SSR pages also print the formula, a worked
+      example, and tables so the numbers are readable without running JavaScript.
     </p>
     <p>
       Every tool lists its formula and its sources at the bottom of the page. Sources are manufacturer
       coverage pages (for example QUIKRETE bag yields), American Cement Association materials, ACI residential
-      concrete guidance, and university extension pages on mulch depth and lawn fertility. Each page shows the
-      date I last checked it against those sources. Full details:
+      concrete guidance, university extension pages on mulch depth and lawn fertility, and—when we show cost or
+      frost planning bands—clearly labeled published ranges (not invented local prices). Each page shows the
+      date content or math last changed. Full details:
       <a href="/methodology/">Methodology</a>.
+    </p>
+    <p>
+      Publisher: <strong>{siteConfig.name}</strong> ({siteConfig.siteUrl}). Maintainer identity is listed above;
+      there is no separate editorial board. If a richer professional bio or additional public profiles are added
+      later, they will appear here and in Person/Organization <code>sameAs</code> only when real.
     </p>
 
     <h2>What this site doesn’t do</h2>

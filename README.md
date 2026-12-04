@@ -12,10 +12,11 @@ Production-ready **static** website of free DIY / landscaping material calculato
 
 Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWTH-STATUS.md`](docs/GROWTH-STATUS.md).
 
-### Done (as of 2026-11-29)
+### Done (as of 2026-12-04)
 
-- **Static ads.txt (this PR):** Committed `public/ads.txt` with `google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0`; removed env-generated `src/pages/ads.txt.ts` so AdSense no longer depends on `PUBLIC_ADSENSE_PUBLISHER_ID` at build time. www → apex 301 verified OK for the crawler.
-- Prior: Calculator disagreement study (#59); Analytics + content depth + size guides + shed (#58); Sitemap coverage + slab-cost SEO; #56; Worker `/404/` (#55); embed (#54); analytics load (#53); geo consent (#52); TinyLaunch (2026-12-07).
+- **GSC indexing report fixes (this PR):** From [`docs/getyardtally-indexing.md`](docs/getyardtally-indexing.md) (72 sitemap URLs: 57 indexed / 12 discovered-not-indexed / 2 unknown / 1 crawled-not-indexed). Enriched unique calculator bodies; **301** Sonotube volume guide → Sonotube calculator; paint reframed fence/deck/rooms (kept, not hidden); fertilizer guide retitled to N-P-K label math; inbound links from home/hubs/guides for weak pages (concrete-steps, sod, topsoil, deck-material); `dateModified` 2026-12-04 on changed URLs; policy docs (`google-policy-brief`, `seo-issues`, `hidden-pages`) + `indexable` hide plumbing.
+- **GSC thin calculator body enrichment:** Rewrote priority tool bodies + variants; removed shared boilerplate; unique formulas/examples/tables/checklists; FAQs 4–6. Bodies ≥2× prior length (~740–1,690 words).
+- Prior: Static ads.txt (#60); Calculator disagreement study (#59); Analytics + content depth + size guides + shed (#58); Sitemap coverage + slab-cost SEO; #56–#55; TinyLaunch (2026-12-07).
 
 ## Embed this calculator
 
@@ -32,7 +33,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (all sitemap URLs including `/studies/`, new guides + shed) **and** GSC URL Inspection → Request indexing for the study page + prior #58 / slab-cost work. IndexNow key unchanged. Confirm GA4 landings collapse to clean calculator paths and that `calculation_run` appears after manual calc.
+- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (all sitemap URLs + live redirect targets; IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for the 14 live problem URLs listed in the PR / `docs/GROWTH-STATUS.md` (plus validate the Sonotube guide **301**). Optionally re-run `audit:ai-detect` on rewritten bodies.
 - After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
 - **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.

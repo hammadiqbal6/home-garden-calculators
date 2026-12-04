@@ -19,7 +19,8 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/calculators/concrete-footing-calculator/` | concrete footing calculator | strip footing calculator, pad footing calculator, continuous footing calculator, how much concrete for a footing |
 | `/calculators/concrete-slab-cost-calculator/` | concrete slab cost calculator | concrete slab cost, cost of concrete slab, concrete patio cost calculator, ready mix concrete cost calculator |
 | `/calculators/concrete-calculator-post-holes/` | concrete calculator for post holes | fence post concrete calculator, how much concrete per fence post |
-| `/calculators/sonotube-concrete-calculator/` | sonotube concrete calculator | concrete tube calculator, concrete calculator for tubes, column concrete calculator, cardboard form calculator, how much concrete for sonotube |
+| `/calculators/sonotube-concrete-calculator/` | sonotube concrete calculator | how much concrete in a sonotube, sonotube bags of concrete, concrete for 12 inch sonotube, concrete tube calculator, concrete calculator for tubes, column concrete calculator, cardboard form calculator, how much concrete for sonotube |
+| `/guides/how-much-concrete-in-a-sonotube/` | (301 → Sonotube calculator) | volume/bag chart merged into `/calculators/sonotube-concrete-calculator/` |
 | `/calculators/mulch-calculator/` | how much mulch do I need | mulch calculator, mulch calculator bags, mulch calculator cubic yards, mulch bags vs bulk, how much will 25 bags of mulch cover, 3-3-3 rule for mulch |
 | `/calculators/mulch-calculator-circular-beds/` | circular mulch calculator | round garden bed mulch calculator, mulch for round beds |
 | `/calculators/mulch-calculator-tree-rings/` | mulch calculator for tree rings | tree ring mulch calculator, mulch around trees |
@@ -35,7 +36,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/calculators/deck-footing-calculator/` | deck footing calculator | deck pier calculator, how many footings for a deck, deck post footing calculator |
 | `/calculators/roof-pitch-calculator/` | roof pitch calculator | roof slope calculator, roof angle calculator |
 | `/calculators/roofing-shingles-calculator/` | roofing calculator | shingle estimator square feet, shingle estimator, shingle calculator, roofing squares calculator |
-| `/calculators/paint-calculator/` | paint calculator | how much paint do I need, room paint calculator |
+| `/calculators/paint-calculator/` | paint calculator | fence paint calculator, deck paint calculator, how much paint do I need, room paint calculator |
 | `/calculators/retaining-wall-calculator/` | retaining wall calculator | retaining wall block calculator |
 | `/calculators/grass-seed-calculator/` | grass seed calculator | grass seed per 1000 sq ft, overseeding calculator, grass seed density |
 | `/calculators/sod-calculator/` | sod calculator | how much sod do I need, sod pallet calculator, lawn sod calculator |
@@ -43,7 +44,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/calculators/raised-bed-soil-calculator/` | raised bed soil calculator | garden box soil calculator |
 | `/calculators/asphalt-calculator/` | asphalt calculator | asphalt driveway calculator, how much asphalt do I need, asphalt tons calculator, blacktop calculator |
 | `/calculators/brick-calculator/` | brick calculator | brick estimator, how many bricks do I need, concrete block calculator, CMU calculator, cinder block calculator |
-| `/calculators/lumber-calculator/` | lumber calculator | board feet calculator, how many board feet, what is a board foot, how much lumber do I need, lumber weight calculator, dimensional lumber weight calculator, square foot lumber calculator |
+| `/calculators/lumber-calculator/` | lumber calculator | lumber weight & board feet calculator, board feet calculator, how many board feet, what is a board foot, how much lumber do I need, lumber weight calculator, dimensional lumber weight calculator, square foot lumber calculator |
 | `/guides/lumber-weight-chart/` | lumber weight chart | 2x4 weight, 2x4 weight per foot, how much does a 2x4x8 weigh, lumber weight per foot, dimensional lumber weight per foot, pressure treated lumber weight |
 | `/calculators/rebar-calculator/` | rebar calculator | how much rebar for a slab, concrete slab rebar, rebar spacing calculator, rebar for 20x20 slab |
 | `/guides/how-much-concrete-for-fence-posts/` | how much concrete for fence posts | bags of concrete for fence posts |
@@ -53,18 +54,17 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/guides/mulch-for-common-garden-beds/` | mulch for garden bed sizes | how much mulch for a 4x8 garden bed, mulch bags vs bulk |
 | `/guides/gravel-types-for-driveways/` | gravel types for driveways | best gravel for driveway, dense grade gravel |
 | `/guides/how-to-measure-roof-pitch/` | how to measure roof pitch | measure roof slope |
-| `/guides/how-much-concrete-in-a-sonotube/` | how much concrete in a sonotube | sonotube bags of concrete, concrete for 12 inch sonotube |
 | `/guides/how-to-estimate-roofing-shingles/` | how to estimate roofing shingles | how to figure shingles for a roof, roofing squares vs square feet |
 | `/guides/concrete-slab-thickness/` | concrete slab thickness | what is the standard thickness for a concrete slab, how thick should a concrete slab be, does a 4 inch concrete slab need rebar, how many yards for 30x40 slab |
 | `/guides/how-much-concrete-do-i-need/` | how much concrete do I need | how much will 1 yard of concrete cover, how much does 3 yards of concrete cover, bags vs ready mix concrete |
 | `/guides/sonotube-footing-and-depth/` | sonotube footing | do I need a footing under a Sonotube, how deep should a Sonotube be, bags for a 4 foot sonotube |
 | `/guides/grass-seed-per-sq-ft/` | grass seed per square foot | how much grass seed per 1000 sq ft, grass seed rate per 1000 sq ft |
-| `/guides/fertilizer-nitrogen-per-1000-sq-ft/` | fertilizer nitrogen per 1000 sq ft | what does 30-0-4 mean, lawn fertilizer rate |
+| `/guides/fertilizer-nitrogen-per-1000-sq-ft/` | fertilizer nitrogen per 1000 sq ft | what does 30-0-4 mean, N-P-K label math, how much fertilizer per 1000 sq ft, lawn fertilizer rate |
 | `/guides/raised-bed-soil-mix-4x8/` | raised bed soil mix 4x8 | how much soil for 4x8 raised bed, good soil mix for raised bed |
 | `/guides/raised-bed-soil-mix-4x4/` | raised bed soil mix 4x4 | how much soil for 4x4 raised bed, good soil mix for raised bed 4x4 |
 | `/guides/raised-bed-soil-mix-3x6/` | raised bed soil mix 3x6 | how much soil for 3x6 raised bed, 3x6 raised bed soil calculator |
 | `/guides/raised-bed-soil-mix-4x12/` | raised bed soil mix 4x12 | how much soil for 4x12 raised bed, 4x12 raised bed soil bags |
-| `/guides/how-much-paint-for-a-room/` | how much paint for a room | how many square feet does a gallon of paint cover, paint gallons for a room, how much paint for small bathroom, how much paint for a 12x12 room |
+| `/guides/how-much-paint-for-a-room/` | how many gallons of paint do I need | how much paint for a room, how many square feet does a gallon of paint cover, paint coverage per gallon, paint gallons for a room, how much paint for small bathroom, how much paint for a 12x12 room |
 | `/guides/paver-base-gravel-and-sand-depth/` | paver base gravel and sand depth | how deep should paver base gravel be, paver base thickness, bedding sand depth for pavers, how much sand under pavers |
 | `/guides/deck-material-list-12x16/` | deck material list 12x16 | 12x16 deck boards, how many joists for 12x16 deck, 12x16 deck plan vs material list |
 | `/guides/deck-material-list-16x24/` | 16x24 deck material list | 16x24 deck boards, how many joists for 16x24 deck, is 16x24 deck list same as 12x16 scaled |
@@ -101,7 +101,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 - Do **not** create `/concrete-calculator-yards/` style clones; put unit language on the primary page.
 - Long-tail size guides (`10x10 slab`, `common garden beds`) must link to the primary calculator and not duplicate its primary keyword.
 - **Concrete slab thickness** (how thick / 12×12·20×20·30×40 yards) ≠ **10×10 slab** size chart ≠ **how much concrete do I need** (1-yard / 3-yard coverage + bags vs yards) ≠ **how many bags of concrete** (bag-yield tables) ≠ main concrete calculator primary.
-- **Sonotube footing & depth** (do I need a footing / frost depth) ≠ **how much concrete in a Sonotube** (πr²h bag charts).
+- **Sonotube footing & depth** (do I need a footing / frost depth) ≠ Sonotube **volume/bags** (πr²h)—volume lives on `/calculators/sonotube-concrete-calculator/`. Legacy `/guides/how-much-concrete-in-a-sonotube/` **301** → that calculator (do not recreate).
 - **How much mulch do I need** lives on `/calculators/mulch-calculator/` (merged; do not recreate the guide). Still ≠ **mulch depth** ≠ **common garden bed** quantity chart.
 - **Calculator comparison study** (`/studies/concrete-calculators-compared/`) owns compare/disagreement intent across concrete/gravel/mulch tools—do not retarget those queries on calculator title/meta; link tools ↔ study instead. Do not invent competitor outputs.
 - Expanded guide bodies live in `src/data/guideExpansions.ts`. Related tools must be **topic-matched** (fence→post-hole/fence; mulch→mulch tools; gravel→gravel/sand/paver; roof→pitch/shingles)—never a fixed concrete/gravel/mulch set on every guide.

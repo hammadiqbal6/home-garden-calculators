@@ -80,6 +80,7 @@ export const PATH_ALIAS_REDIRECTS: Readonly<Record<string, string>> = {
   '/sitemap_index.xml': '/sitemap-index.xml',
   '/guides/16x24-deck-material-list': '/guides/deck-material-list-16x24/',
   '/guides/how-much-mulch-do-i-need': '/calculators/mulch-calculator/',
+  '/guides/how-much-concrete-in-a-sonotube': '/calculators/sonotube-concrete-calculator/',
 };
 
 /** /calculators/:slug/embed[/] → /embed/:slug/ */

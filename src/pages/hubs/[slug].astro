@@ -2,8 +2,14 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { siteConfig } from '../../config/site';
-import { absoluteUrl, categories, tools, type ToolCategory } from '../../data/tools';
-import { guides } from '../../data/guides';
+import {
+  absoluteUrl,
+  categories,
+  isToolIndexable,
+  tools,
+  type ToolCategory,
+} from '../../data/tools';
+import { guides, isGuideIndexable } from '../../data/guides';
 
 export function getStaticPaths() {
   return Object.values(categories).map((c) => ({ params: { slug: c.slug } }));
@@ -13,9 +19,13 @@ const { slug } = Astro.params;
 const entry = Object.entries(categories).find(([, c]) => c.slug === slug);
 if (!entry) throw new Error('Unknown hub');
 const [catKey, cat] = entry;
-const hubTools = tools.filter((t) => t.category === (catKey as ToolCategory));
-const hubGuides = guides.filter((g) =>
-  g.relatedToolSlugs.some((s) => hubTools.some((t) => t.slug === s)),
+const hubTools = tools.filter(
+  (t) => t.category === (catKey as ToolCategory) && isToolIndexable(t),
+);
+const hubGuides = guides.filter(
+  (g) =>
+    isGuideIndexable(g) &&
+    g.relatedToolSlugs.some((s) => hubTools.some((t) => t.slug === s)),
 );
 
 const jsonLd = [

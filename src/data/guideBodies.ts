@@ -47,7 +47,7 @@ export const guideBodies: Record<string, string> = {
         <li>Call before you dig. Utility locates exist for a reason.</li>
         <li>Keep a spare bag or two on site. Running short mid-set wastes a day.</li>
         <li>Fast-setting mixes are handy for posts. Structural deck footings often need mixed concrete and cardboard forms instead.</li>
-        <li>For cardboard tube forms (deck piers), run the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> for live bag counts, or read the <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a> guide. This page is for dug fence holes, not tube forms.</li>
+        <li>For cardboard tube forms (deck piers), run the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> for live bag counts and diameter × height charts. This page is for dug fence holes, not tube forms.</li>
         <li>Use the <a href="/guides/concrete-for-10x10-slab/">10×10 slab guide</a> only when you're pouring pads, not round holes.</li>
       </ul>
 
@@ -209,7 +209,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>How do I convert cubic feet to bags of concrete?</h2>
       <p>Bags = ceil(volume_cu_ft ÷ yield). Get volume from the shape first, add waste, then divide. Slabs use length × width × (thickness inches ÷ 12). Post holes and Sonotubes use π × r² × height × count. Divide cubic feet by 27 for cubic yards when you're comparing ready-mix quotes.</p>
-      <p>Pick the right tool: <a href="/calculators/concrete-calculator/">concrete calculator</a> for slabs and steps, <a href="/calculators/concrete-calculator-post-holes/">post hole calculator</a> for fence posts, and <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for cardboard forms. Tube charts live in the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube concrete guide</a>.</p>
+      <p>Pick the right tool: <a href="/calculators/concrete-calculator/">concrete calculator</a> for slabs, the <a href="/calculators/concrete-steps-calculator/">concrete steps calculator</a> for solid poured stairs (n(n+1)/2 fill), <a href="/calculators/concrete-calculator-post-holes/">post hole calculator</a> for fence posts, and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for cardboard pier forms (bags-per-foot charts on that page). Price a slab with the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a> once you have a plant quote.</p>
       <p>Weight matters for logistics. Forty-five 80&nbsp;lb bags are about 3,600&nbsp;lb of dry mix before water. If you're working alone, factor mixing time. That labor math is why the “about one cubic yard” ready-mix threshold is a practical rule of thumb, not a hard law.</p>
 
       <h2>Worked example: 10×10×4&quot; slab</h2>
@@ -257,7 +257,7 @@ export const guideBodies: Record<string, string> = {
   `,
   'concrete-for-10x10-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A 10×10&nbsp;ft slab at 4&nbsp;inches is about 1.23&nbsp;cu&nbsp;yd (33.3&nbsp;cu&nbsp;ft) before waste. With YardTally’s 10% waste factor, plan on roughly 62 bags of 80&nbsp;lb mix or 82 bags of 60&nbsp;lb mix. Gravel base is ordered separately.</div>
 
-      <p>This page is a size-specific chart. For other footprints use the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Round holes belong on the <a href="/guides/how-much-concrete-for-fence-posts/">fence post guide</a> or <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube guide</a>. Bag yields follow the <a href="/guides/how-many-bags-of-concrete/">bags of concrete guide</a>.</p>
+      <p>This page is a size-specific chart. For other footprints use the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Round holes belong on the <a href="/guides/how-much-concrete-for-fence-posts/">fence post guide</a> or the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>. Bag yields follow the <a href="/guides/how-many-bags-of-concrete/">bags of concrete guide</a>.</p>
       <figure class="diagram">
         <img src="/diagrams/slab-dimensions.svg" width="960" height="540" alt="Diagram of a rectangular concrete slab showing length, width and thickness" loading="lazy" />
       </figure>
@@ -618,7 +618,7 @@ export const guideBodies: Record<string, string> = {
       <p>A 50 × 40 ft lawn is 2,000 square feet (2 × 1,000). Using the calculator’s default new-lawn rate of 3.5 lb per 1,000:</p>
       <p>(2,000 ÷ 1,000) × 3.5 = <strong>7 lb of seed for a new lawn</strong>.</p>
       <p>At the default overseed rate of 1.75 lb per 1,000: <strong>3.5 lb for overseeding</strong>.</p>
-      <p>If your tall-fescue bag follows PM 1072 at 8 lb per 1,000 on bare soil, the same yard needs 16 lb. That is more than double the cool-season blend default. Before seeding, thin thatch, rake bare spots, and consider a light topdressing so seed contacts soil. Estimate fill with the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>, then compare products in <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>. After establishment, see <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">fertilizer nitrogen per 1,000 sq ft</a> and the <a href="/calculators/fertilizer-calculator/">fertilizer calculator</a>.</p>
+      <p>If your tall-fescue bag follows PM 1072 at 8 lb per 1,000 on bare soil, the same yard needs 16 lb. That is more than double the cool-season blend default. Before seeding, thin thatch, rake bare spots, and consider a light topdressing so seed contacts soil. Estimate fill with the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>, then compare products in <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>. Prefer instant turf instead of seed? Size rolls and pallets with the <a href="/calculators/sod-calculator/">sod calculator</a> (area + waste → pieces)—don’t use seed lb rates for sod tickets. After establishment, see <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">fertilizer nitrogen per 1,000 sq ft</a> and the <a href="/calculators/fertilizer-calculator/">fertilizer calculator</a>.</p>
 
       <h2>Cool-season timing (PM 1072)</h2>
       <p>PM 1072 says the best time to seed a lawn in Iowa is between mid-August and mid/late September. Lawns can still establish as late as late September in central Iowa and early October in southern Iowa. Late summer planting is preferred to spring because warm soil and cool nights favor seedlings. Spring seeding is possible with irrigation but often fights more annual weeds. Seeding from late May to mid-August is extremely difficult and usually unsuccessful per that publication.</p>
@@ -1090,13 +1090,13 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
       </ul>
   `,
-  'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Key takeaway:</strong> Estimate wall area as perimeter × ceiling height, subtract doors and windows, then divide by label coverage per coat. BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; YardTally defaults to 350. Multiply by the number of coats and read your can.</div>
+  'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Key takeaway:</strong> How many gallons of paint you need = paintable wall area × coats ÷ coverage (sq ft per gallon). BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; YardTally defaults to 350. Subtract doors and windows, multiply by coats, and read your can.</div>
 
-      <h2>How many square feet does a gallon of paint cover?</h2>
-      <p>BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints. YardTally defaults to 350. Rough texture, primer needs, and big color changes push you toward the low end. Read the can in your hand—not a generic blog chart.</p>
+      <h2>Paint coverage per gallon (start here)</h2>
+      <p>Use the label on the can you buy. Until then, plan inside BEHR’s published interior band of about <strong>250–400 sq ft per gallon per coat</strong> for several ULTRA and PREMIUM PLUS products. YardTally’s <a href="/calculators/paint-calculator/">paint calculator</a> defaults to <strong>350 sq ft/gal</strong>.</p>
       <div class="table-scroll">
       <table>
-        <caption>Square feet one gallon covers per coat (BEHR interior band; confirm your can)</caption>
+        <caption>Coverage planning table — sq ft one gallon covers per coat (confirm your can)</caption>
         <thead><tr><th>Surface / situation</th><th>Planning coverage</th><th>Notes</th></tr></thead>
         <tbody>
           <tr><td>Smooth, primed drywall</td><td>~350–400 sq ft/gal</td><td>High end of Behr’s published band</td></tr>
@@ -1105,7 +1105,22 @@ export const guideBodies: Record<string, string> = {
         </tbody>
       </table>
       </div>
-      <p>Coverage is never a single magic number. Always use the coverage printed on the product you buy, then run the <a href="/calculators/paint-calculator/">paint calculator</a> with that number. Metric shoppers: ~8.6 m² per liter ≈ 350 sq ft per gallon.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Gallons for common rooms (8 ft ceilings, 2 coats @ 350 sq ft/gal, one door + one window deducted)</caption>
+        <thead><tr><th>Room</th><th>Approx. paintable walls</th><th>Gallons (2 coats)</th></tr></thead>
+        <tbody>
+          <tr><td>10×10</td><td>~300 sq ft</td><td>~1.7 gal</td></tr>
+          <tr><td>12×12</td><td>~334 sq ft</td><td>~1.9 gal</td></tr>
+          <tr><td>12×14</td><td>~366 sq ft</td><td>~2.1 gal</td></tr>
+          <tr><td>12×16</td><td>~430 sq ft</td><td>~2.5 gal</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Metric shoppers: ~8.6 m² per liter ≈ 350 sq ft per gallon. Always override coverage with the product data sheet.</p>
+
+      <h2>How many square feet does a gallon of paint cover?</h2>
+      <p>BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints. YardTally defaults to 350. Rough texture, primer needs, and big color changes push you toward the low end. Read the can in your hand—not a generic blog chart.</p>
 
       <h2>How much paint for one wall?</h2>
       <p>One wall is width × height, minus openings on that wall only. A 12×8 ft accent wall with no openings is 96 sq ft. At 350 sq ft/gal, two coats need about 0.55 gallons—one gallon of the same batch usually covers it with touch-up left. Measure picture windows or patio doors that sit on that wall so you don't over-subtract.</p>
@@ -1310,7 +1325,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Is this a 12×16 deck plan or a material list?</h2>
       <p>It's a material-list starting point for shopping, not construction plans and not a priced BOM. Board, joist, and fastener counts help you order lumber. Verify joist and beam sizes against current AWC or DCA span tables, the decking brand, and local permits before you build.</p>
       <p>The <a href="/calculators/deck-material-calculator/">deck material calculator</a> encodes that simplified model with defaults of 5.5 in board width (dimensional 6 in decking allowance for gap), 12 ft board length, 16 in joist spacing, and about two screws per board-foot. Real decks also need beams, posts, footings, ledger details, flashing, railings, and lateral bracing. None of those are fully designed here.</p>
-      <p>Sister takeoffs: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and the larger <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube concrete guide</a> when estimating footing mix. Low retaining edges beside a patio-to-deck transition are a different system; compare with the <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> guide if you're holding soil, not framing lumber.</p>
+      <p>Sister takeoffs: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and the larger <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> when estimating footing mix. Low retaining edges beside a patio-to-deck transition are a different system; compare with the <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> guide if you're holding soil, not framing lumber.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>For a rectangular deck with boards running along the length dimension:</p>
@@ -1355,7 +1370,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Beyond boards: beams, posts, and footings</h2>
       <p>A board-and-joist shopping list is only the deck skin and ribs. Beams that carry joists, posts that carry beams, and footings that carry posts must be sized for tributary load, snow load where applicable, and species/grade. Many jurisdictions require permits and inspections for elevated decks. Ledger connections to houses need correct flashing and tension hardware. Free-standing decks need adequate bracing against lateral movement.</p>
-      <p>Footing volume is a concrete problem, not a decking problem. Once you know diameter and depth (often to below frost), estimate bags or yards with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube / concrete tube calculator</a> and guides such as <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> or <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a>. Don't pour footings on organic topsoil.</p>
+      <p>Footing volume is a concrete problem, not a decking problem. Once you know diameter and depth (often to below frost), estimate bags or yards with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube / concrete tube calculator</a> and the <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> chart. Don't pour footings on organic topsoil.</p>
       <p>If your deck meets a grade change or patio, you may also be holding soil with a short wall. That is a different system. See <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> rather than improvising landscape blocks as structural deck foundations.</p>
 
       <h2>Step-by-step</h2>
@@ -1458,7 +1473,7 @@ export const guideBodies: Record<string, string> = {
       <p>Each post that bears on soil needs a footing sized for load and frost depth. Once you know diameter and depth (often to below frost), estimate concrete with tube forms:</p>
       <ul>
         <li>Use the <a href="/calculators/sonotube-concrete-calculator/">concrete tube / Sonotube calculator</a> for cardboard forms (diameter × height × count).</li>
-        <li>Worked tube examples and bag charts: <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a>.</li>
+        <li>Worked tube examples and bag charts: <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags by diameter</a>.</li>
         <li>Bag charts and waste notes: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>.</li>
         <li>Round hole intuition for fence-style piers: <a href="/guides/how-much-concrete-for-fence-posts/">concrete for fence posts</a> (different detail than deck piers, still useful for bag math).</li>
       </ul>
@@ -1479,7 +1494,7 @@ export const guideBodies: Record<string, string> = {
         <li>Choose decking direction for appearance and joist span.</li>
         <li>Run the <a href="/calculators/deck-material-calculator/">deck material calculator</a> with your board width and stock length.</li>
         <li>Size beams and posts from current AWC/DCA span tables or an engineer. Don't guess from board count alone.</li>
-        <li>Plan footings below frost where required; estimate concrete with the Sonotube tool and the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube guide</a>.</li>
+        <li>Plan footings below frost where required; estimate concrete with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> and the <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a> guide.</li>
         <li>Order fasteners rated for the lumber or composite system.</li>
         <li>Dry-fit patterns, then fasten per manufacturer spacing diagrams.</li>
       </ol>
@@ -1521,7 +1536,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Is this a 10×10 deck plan or a material list?</h2>
       <p>It's a material-list starting point for shopping, not construction plans and not a priced BOM. Board, joist, and fastener counts help you order lumber. Verify joist and beam sizes against current AWC or DCA span tables, the decking brand, and local permits before you build.</p>
       <p>The <a href="/calculators/deck-material-calculator/">deck material calculator</a> encodes that simplified model with defaults of 5.5 in board width (dimensional 6 in decking allowance for gap), 12 ft board length, 16 in joist spacing, and about two screws per board-foot. Real decks also need beams, posts, footings, ledger details, flashing, railings, and lateral bracing. None of those are fully designed here.</p>
-      <p>Compare sister takeoffs for a <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck when you're sizing up or down. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube concrete guide</a> when estimating footing mix.</p>
+      <p>Compare sister takeoffs for a <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck when you're sizing up or down. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> when estimating footing mix.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>For a rectangular deck with boards running along the length dimension:</p>
@@ -1561,7 +1576,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Beyond boards: beams, posts, and footings</h2>
       <p>A board-and-joist shopping list is only the deck skin and ribs. Beams that carry joists, posts that carry beams, and footings that carry posts must be sized for tributary load, snow load where applicable, and species/grade. Many jurisdictions require permits and inspections for elevated decks. Ledger connections to houses need correct flashing and tension hardware.</p>
-      <p>Footing volume is a concrete problem. Once you know diameter and depth (often to below frost), estimate bags or yards with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube / concrete tube calculator</a> and guides such as <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> or <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a>. Pair pier counts with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> when you're still laying out post spacing.</p>
+      <p>Footing volume is a concrete problem. Once you know diameter and depth (often to below frost), estimate bags or yards with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube / concrete tube calculator</a> and the <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> chart. Pair pier counts with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> when you're still laying out post spacing.</p>
 
       <h2>Step-by-step</h2>
       <ol>
@@ -1610,7 +1625,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Is this a 12×12 deck plan or a material list?</h2>
       <p>It's a shopping takeoff, not plans and not a priced bill of materials. Use it to ballpark boards, joists, and screws. Structural sizes still come from current AWC or DCA span tables, the decking brand, and local permits.</p>
       <p>Run live numbers in the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your face width or joist spacing differs from YardTally defaults (5.5 in face, 12 ft stock, 16 in O.C.). Beams, posts, footings, ledgers, railings, and bracing are outside this simplified board-and-joist model.</p>
-      <p>Sibling size lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Footing mix belongs with the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube guide</a> and <a href="/guides/how-many-bags-of-concrete/">bag charts</a>.</p>
+      <p>Sibling size lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Footing mix belongs with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> and <a href="/guides/how-many-bags-of-concrete/">bag charts</a>.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>Boards run along length; count across width:</p>
@@ -1702,7 +1717,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Is a 12×20 list just a 12×16 scaled up?</h2>
       <p>No. Same takeoff method, but you can't multiply the <a href="/guides/deck-material-list-12x16/">12×16</a> counts by area and call it done. Orientation, stock splices on a 20 ft run, and joist span direction change the math. Use these numbers or set length = 20 and width = 12 in the <a href="/calculators/deck-material-calculator/">deck material calculator</a>.</p>
-      <p>Also compare <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> when you're weighing footprints. Pier concrete still lives on the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube guide</a>.</p>
+      <p>Also compare <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> when you're weighing footprints. Pier concrete still lives on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>.</p>
 
       <h2>Clear assumptions for this material list</h2>
       <ul>
@@ -1743,7 +1758,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Beams, posts, and footings</h2>
       <p>A 20 ft span direction usually means a more serious beam and post conversation than a short square pad. Count beam lines from your sketch, size members from span tables, and plan posts at intervals the beam can carry. Use the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> for a spacing grid, then the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for tube diameter × depth bag counts.</p>
-      <p>Worked tube charts: <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a>. Bag yield notes: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>.</p>
+      <p>Worked tube charts: <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags by diameter</a>. Bag yield notes: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>.</p>
 
       <h2>Step-by-step</h2>
       <ol>
@@ -1829,7 +1844,7 @@ export const guideBodies: Record<string, string> = {
       </div>
 
       <h2>Beyond boards: beams, posts, and footings</h2>
-      <p>At 256 sq ft you're past a tiny pad. Size beams and posts from span tables or an engineer, then plan footings for load and frost. Use the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> for pier count from spacing, and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> plus <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube bag charts</a> for concrete.</p>
+      <p>At 256 sq ft you're past a tiny pad. Size beams and posts from span tables or an engineer, then plan footings for load and frost. Use the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> for pier count from spacing, and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for diameter × height bag charts.</p>
       <p>Odd leftover lengths convert with the <a href="/calculators/lumber-calculator/">lumber calculator</a> and the <a href="/guides/lumber-weight-chart/">lumber weight chart</a> when the yard prices by the board foot or you need truck weight ballparks.</p>
 
       <h2>Step-by-step</h2>
@@ -2077,92 +2092,6 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://hgic.clemson.edu/factsheet/soil-conditioning-establishing-a-successful-gardening-foundation/" rel="noopener noreferrer">Clemson HGIC – Soil conditioning</a></li>
       </ul>
   `,
-  'how-much-concrete-in-a-sonotube': `      <div class="takeaway"><strong>Key takeaway:</strong> Sonotube volume is π × r² × height using inside diameter. A 12-inch tube 4&nbsp;ft tall holds about 3.14&nbsp;cu&nbsp;ft—plan on six 80&nbsp;lb bags or seven 60&nbsp;lb bags before waste. Multiply by pier count, then add a little for spillage.</div>
-
-      <h2>How much concrete is in a Sonotube?</h2>
-      <p>Sonotube volume is π × r² × height using inside diameter. A 12-inch tube 4&nbsp;ft tall holds about 3.14&nbsp;cu&nbsp;ft. Plan on six 80&nbsp;lb bags or seven 60&nbsp;lb bags before waste. Multiply by pier count, then add a little for spillage. I'd rather carry one spare bag than stop a pour short.</p>
-      <p>For live totals and a bags-per-tube chart covering 40 / 50 / 60 / 80&nbsp;lb mixes, use the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>. This guide explains the formula and common sizes. The calculator is the interactive planning tool. Fence post holes without cardboard forms belong on the <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a> guide and the <a href="/calculators/concrete-calculator-post-holes/">post hole concrete calculator</a> instead.</p>
-
-      <h2>How many bags of concrete for a 12-inch Sonotube?</h2>
-      <p>Per foot of height, a 12&quot; tube needs about 0.785&nbsp;cu&nbsp;ft. A 2&nbsp;ft pier is ~1.57&nbsp;cu&nbsp;ft (three 80&nbsp;lb or four 60&nbsp;lb bags). A 3&nbsp;ft pier is ~2.36&nbsp;cu&nbsp;ft (four 80&nbsp;lb or six 60&nbsp;lb). A 4&nbsp;ft pier is ~3.14&nbsp;cu&nbsp;ft—about 5.2 of the 80&nbsp;lb bags before rounding, so plan on 6, or about 7 of the 60&nbsp;lb bags.</p>
-      <p>Bag counts below use ceil(volume ÷ yield) with 0.60&nbsp;cu&nbsp;ft per 80&nbsp;lb bag and 0.45&nbsp;cu&nbsp;ft per 60&nbsp;lb bag (QUIKRETE 1101 / Sakrete planning yields). YardTally’s Sonotube tool also adds a default 5% waste for formed cylinders when you leave waste on.</p>
-
-      <h2>Sonotube bag chart (before waste)</h2>
-      <div class="table-scroll">
-      <table>
-        <caption>Concrete volume and bags for common Sonotube sizes at 2, 3, and 4 ft (before waste)</caption>
-        <thead>
-          <tr>
-            <th>Diameter</th>
-            <th>Height</th>
-            <th>Volume (cu ft)</th>
-            <th>80 lb bags</th>
-            <th>60 lb bags</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>8"</td><td>2 ft</td><td>0.70</td><td>2</td><td>2</td></tr>
-          <tr><td>8"</td><td>3 ft</td><td>1.05</td><td>2</td><td>3</td></tr>
-          <tr><td>8"</td><td>4 ft</td><td>1.40</td><td>3</td><td>4</td></tr>
-          <tr><td>10"</td><td>2 ft</td><td>1.09</td><td>2</td><td>3</td></tr>
-          <tr><td>10"</td><td>3 ft</td><td>1.64</td><td>3</td><td>4</td></tr>
-          <tr><td>10"</td><td>4 ft</td><td>2.18</td><td>4</td><td>5</td></tr>
-          <tr><td>12"</td><td>2 ft</td><td>1.57</td><td>3</td><td>4</td></tr>
-          <tr><td>12"</td><td>3 ft</td><td>2.36</td><td>4</td><td>6</td></tr>
-          <tr><td>12"</td><td>4 ft</td><td>3.14</td><td>6</td><td>7</td></tr>
-          <tr><td>16"</td><td>2 ft</td><td>2.79</td><td>5</td><td>7</td></tr>
-          <tr><td>16"</td><td>3 ft</td><td>4.19</td><td>7</td><td>10</td></tr>
-          <tr><td>16"</td><td>4 ft</td><td>5.59</td><td>10</td><td>13</td></tr>
-          <tr><td>18"</td><td>2 ft</td><td>3.53</td><td>6</td><td>8</td></tr>
-          <tr><td>18"</td><td>3 ft</td><td>5.30</td><td>9</td><td>12</td></tr>
-          <tr><td>18"</td><td>4 ft</td><td>7.07</td><td>12</td><td>16</td></tr>
-        </tbody>
-      </table>
-      </div>
-      <p>Use inside diameter. Manufacturers label common sizes such as 8&quot;, 10&quot;, and 12&quot;. Outside cardboard thickness doesn't get filled with concrete.</p>
-
-      <h2>Worked example: eight 12&quot; × 4 ft piers</h2>
-      <p>One tube ≈ 3.14&nbsp;cu&nbsp;ft. Eight tubes ≈ 25.1&nbsp;cu&nbsp;ft before waste. With 5% waste ≈ 26.4&nbsp;cu&nbsp;ft → ceil(26.4 ÷ 0.60) = 44 bags of 80&nbsp;lb mix. That is near one cubic yard, so price ready-mix if the truck can reach the pour. Full bag math context: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>.</p>
-
-      <h2>Are Sonotubes necessary for deck posts?</h2>
-      <p>Not always. Cardboard tube forms give a clean round pier with a known diameter and a consistent column. Many decks still use square formed footings or poured holes when the detail allows it. Follow the footing size on your plan or local practice. This page only sizes concrete once you choose a tube.</p>
-
-      <h2>Do Sonotubes need rebar?</h2>
-      <p>That depends on the structural detail, local code, and load, not on a volume chart. Some pier details call for vertical bars and a cage. Others are plain concrete for light loads. Check the plan, the deck hardware instructions, and your building department. Don't invent a rebar schedule from bag counts.</p>
-
-      <h2>How do I use a concrete calculator for tubes?</h2>
-      <p>Enter inside diameter, height, and tube count in the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>. Read cubic feet, yards, and 40 / 60 / 80&nbsp;lb bag estimates. For rectangular pads use the <a href="/calculators/concrete-calculator/">slab calculator</a> instead. Deck lumber takeoffs are separate in the <a href="/calculators/deck-material-calculator/">deck material calculator</a>.</p>
-      <ol>
-        <li>Confirm inside diameter and pour height for each pier (include above-grade reveal if the tube stays).</li>
-        <li>Count tubes. Corner and stair piers often differ from field piers.</li>
-        <li>Run πr²h or the Sonotube calculator for total volume.</li>
-        <li>Convert to bags with the yield on your mix. Add about 5% for formed cylinders unless you already rounded aggressively.</li>
-        <li>Brace tubes plumb before you place concrete. Strip cardboard only when the mix has set per the form and mix instructions.</li>
-      </ol>
-
-      <h2>What usually bites people</h2>
-      <ul>
-        <li>Buy one product line for the whole pour so color and strength stay consistent.</li>
-        <li>Stage water and a mixing plan before the first bag opens. Tube pours go fast once you start.</li>
-        <li>For full deck lumber lists after the piers, see size lists such as <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a>.</li>
-      </ul>
-
-      <h2>Common mistakes</h2>
-      <ul>
-        <li>Using outside diameter instead of inside diameter.</li>
-        <li>Applying fence-hole depth rules to formed deck piers without checking frost and plan details.</li>
-        <li>Forgetting to multiply by pier count.</li>
-        <li>Ordering from a slab chart that assumes a rectangle.</li>
-      </ul>
-
-      <p>Inside diameter only. Outside diameter will short every pier on the list.</p>
-
-      <h2>Sources</h2>
-      <ul class="sources">
-        <li><a href="https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf" rel="noopener noreferrer">QUIKRETE Concrete Mix (No. 1101) data sheet – bag yields</a></li>
-        <li><a href="https://www.sakrete.com/wp-content/uploads/2024/01/Sakrete-High-Strength-Concrete-Mix-TDS.pdf" rel="noopener noreferrer">Sakrete High Strength Concrete Mix TDS – bag yields</a></li>
-      </ul>
-  `,
   'how-to-estimate-roofing-shingles': `      <div class="takeaway"><strong>Key takeaway:</strong> One roofing square covers 100&nbsp;sq&nbsp;ft of roof surface. Multiply plan length × width by the pitch area factor, divide by 100 for squares, then add about 10–15% waste. Most common asphalt products use about 3 bundles per square. Specialty laminates can need 4–5.</div>
 
       <h2>How do I estimate roofing shingles for a roof?</h2>
@@ -2380,7 +2309,7 @@ export const guideBodies: Record<string, string> = {
 
   'sonotube-footing-and-depth': `      <div class="takeaway"><strong>Key takeaway:</strong> A Sonotube is a cardboard form. For many deck posts the concrete poured inside the tube <em>is</em> the footing, so you do not automatically pour a separate pad under every tube—local frost depth, soil bearing, and the permit still control diameter and depth. QUIKRETE’s deck-footing steps say footings typically must extend below frost. A 12-inch × 4&nbsp;ft tube needs about six 80&nbsp;lb bags after 5% waste.</div>
 
-      <p>Bag counts and πr²h math live on the <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a> guide and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>. This page answers the footing and depth questions that show up next to those searches. Still need a pier count from deck size and spacing? Start with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Continuous strip or pad footings under walls belong on the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>, not this tube page.</p>
+      <p>Bag counts and πr²h math live on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> (bags by diameter and height). This page answers the footing and depth questions that show up next to those searches. Still need a pier count from deck size and spacing? Start with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Continuous strip or pad footings under walls belong on the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>, not this tube page.</p>
 
       <h2>Do I need a footing under a Sonotube?</h2>
       <p>Often, no separate “footing under the tube” is required because the poured pier itself is the footing. The tube shapes the column; the concrete bears on firm soil at the bottom of the hole. Some jobs still use a wider poured bell, a Bigfoot-style base form, or a pad poured first with the tube set into plastic concrete when soil is weak or the post carries a large tributary area.</p>
@@ -2390,7 +2319,27 @@ export const guideBodies: Record<string, string> = {
       <h2>How deep should a Sonotube be?</h2>
       <p>Depth is a code and frost question, not a tube-size question. QUIKRETE’s deck footing guidance says to check local minimum diameter and depth, and that footings typically must extend below the frost line so freeze–thaw cycles do not shift the support. Dig the hole to the required depth, then cut the tube to fit.</p>
       <p>QUIKRETE’s step list digs about 6&nbsp;inches deeper than the required footing depth, places and compacts about 6&nbsp;inches of gravel, then sets the cut QUIK-Tube (their cardboard form) on that base. That gravel is a leveling and drainage detail in their how-to—not a license to stop the concrete short of frost depth. The bottom of the structural concrete still needs to land where the jurisdiction says frost protection starts.</p>
-      <p>Frost lines jump a lot across the country. Warm-climate sheds freestanding on grade are not the same job as a ledger-attached deck in a cold county. When the permit says 36&nbsp;inches or 42&nbsp;inches to the bottom of the footing, that number overrides any “rule of thumb” height you saw on a product page.</p>
+      <p>The <a href="https://codes.iccsafe.org/s/IRC2024P2/chapter-3-building-planning/IRC2024P2-Pt03-Ch03-SecR301.2" rel="noopener noreferrer">2024 IRC Table R301.2</a> does <strong>not</strong> publish a national frost depth—each jurisdiction fills in the frost-line column. IRC R403.1.4 also sets a 12-inch minimum below undisturbed ground for exterior footings (whichever is deeper wins). Call your building department before you dig.</p>
+
+      <h2>Typical frost-depth ranges by US region (planning only)</h2>
+      <p><strong>These are illustrative planning bands</strong> drawn from commonly adopted local figures—not a permit depth and not a substitute for your AHJ’s Table R301.2 entry. Counties next door can differ by a foot. Confirm before you order tubes or bags.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Illustrative frost / footing depth bands by US region (confirm local code)</caption>
+        <thead>
+          <tr><th>US region (examples)</th><th>Typical adopted range</th><th>How to use this</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Gulf Coast, Florida, Hawaii, low desert</td><td>~0–6 in (many warm sites use the 12 in IRC minimum)</td><td>Still verify; some counties list “NA” frost and keep the 12 in floor</td></tr>
+          <tr><td>Southeast, Pacific Northwest lowlands, Arizona valleys</td><td>~12 in</td><td>Common local fill-in when frost is shallow</td></tr>
+          <tr><td>Upper South, southern Plains, inland Northwest</td><td>~18–24 in</td><td>Plan tube height and gravel detail against the written number</td></tr>
+          <tr><td>Mid-Atlantic, lower Midwest, central Plains, Front Range / Utah valleys</td><td>~30–36 in</td><td>Many deck permits land here—don’t stop at a 24 in tube stub</td></tr>
+          <tr><td>Upper Midwest, New York, southern New England</td><td>~40–48 in</td><td>Example: several New England / Midwest codes use ~42–48 in</td></tr>
+          <tr><td>Northern tier and mountain towns</td><td>~48–72 in</td><td>Example: Minnesota zones run about 42 in south / 60 in north; alpine towns can go deeper</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Once you have the <em>required</em> depth, enter diameter × height × pier count in the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> (and use the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a> when you still need a pier grid from deck size).</p>
 
       <h2>Do I need rebar in a Sonotube?</h2>
       <p>Maybe. Plans and local rules decide. QUIKRETE’s deck footing video/article shows consolidating the pour with a piece of rebar or a shovel to knock out air pockets after the form is partly filled—that is placement technique, not a full structural cage design. Many deck piers use vertical bars or a cage when the engineer or manufacturer hardware details call for it. This page will not invent bar counts.</p>
@@ -2409,7 +2358,7 @@ export const guideBodies: Record<string, string> = {
         </tbody>
       </table>
       </div>
-      <p>Multiply by pier count. Four 12-inch × 4&nbsp;ft piers are about 24 of the 80&nbsp;lb bags after the calculator’s waste factor, before you add any separate bell or pad volume. Full diameter charts sit on the <a href="/guides/how-much-concrete-in-a-sonotube/">Sonotube volume guide</a>.</p>
+      <p>Multiply by pier count. Four 12-inch × 4&nbsp;ft piers are about 24 of the 80&nbsp;lb bags after the calculator’s waste factor, before you add any separate bell or pad volume. Full diameter × height bag charts live on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>.</p>
 
       <h2>Worked example: four deck piers at frost depth</h2>
       <p>Say the county wants 48&nbsp;inches to the bottom of the footing and you choose 12-inch tubes with QUIKRETE’s gravel detail under each. The concrete column height inside the tube is still about 4&nbsp;feet if the tube sits on the compacted gravel at that depth—confirm the section on your sketch so gravel does not steal structural depth. One tube ≈ 3.14&nbsp;cu&nbsp;ft; four tubes ≈ 12.6&nbsp;cu&nbsp;ft before waste (~0.47&nbsp;cu&nbsp;yd). With 5% waste ≈ 13.2&nbsp;cu&nbsp;ft → about twenty-two 80&nbsp;lb bags (ceil(13.2 ÷ 0.60)). Brace tubes plumb, place hardware before the mix sets, and keep wood posts off damp soil with the approved base connector.</p>
@@ -2442,6 +2391,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Sources</h2>
       <ul class="sources">
         <li><a href="https://www.quikrete.com/athome/video-deck-footings.asp" rel="noopener noreferrer">QUIKRETE – Building deck footings (frost depth, gravel, QUIK-Tube steps)</a></li>
+        <li><a href="https://codes.iccsafe.org/s/IRC2024P2/chapter-3-building-planning/IRC2024P2-Pt03-Ch03-SecR301.2" rel="noopener noreferrer">ICC – 2024 IRC R301.2 / Table R301.2 (jurisdiction fills frost line depth)</a></li>
         <li><a href="https://lakecountyin.gov/departments/planning-commission/building-department-forms-c/forms/code%20requirements%20for%20design%20and%20construction%20of%20residential%20decks.pdf" rel="noopener noreferrer">Lake County, IN – Code requirements for residential decks (Sonotube columns, frost, footing size pointers)</a></li>
         <li><a href="https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf" rel="noopener noreferrer">QUIKRETE Concrete Mix (No. 1101) data sheet – bag yields</a></li>
         <li><a href="https://www.sonotube.com/sonotube-concrete-forms" rel="noopener noreferrer">Sonotube – Concrete forms product sizing</a></li>

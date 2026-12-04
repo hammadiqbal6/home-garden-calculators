@@ -16,6 +16,12 @@ export interface GuideDefinition {
   dateModified: string;
   bodyHtml: string;
   faq: GuideFaq[];
+  /**
+   * When false, page is policy-hidden: robots noindex,nofollow; excluded from sitemap
+   * and internal discovery surfaces; ads suppressed. Still crawlable (no robots.txt Disallow).
+   * Default true. See docs/hidden-pages.md.
+   */
+  indexable?: boolean;
 }
 
 const UPDATED = siteConfig.contentUpdated;
@@ -57,8 +63,7 @@ export const guides: GuideDefinition[] = [
     relatedGuideSlugs: [
       'how-many-bags-of-concrete',
       'concrete-for-10x10-slab',
-      'how-much-concrete-in-a-sonotube',
-    ],
+          ],
     datePublished: '2026-10-19',
     dateModified: '2026-11-19',
   }),
@@ -104,6 +109,7 @@ export const guides: GuideDefinition[] = [
       'An 80 lb bag yields about 0.60 cu ft; you need roughly 45 bags per cubic yard before waste. Divide your project volume in cubic feet by the bag yield (about 0.30 / 0.45 / 0.60 for 40 / 60 / 80 lb), then round up. For pours larger than about one yard, ready-mix is usually more practical.',
     relatedToolSlugs: [
       'concrete-calculator',
+      'concrete-steps-calculator',
       'concrete-slab-cost-calculator',
       'concrete-calculator-post-holes',
       'sonotube-concrete-calculator',
@@ -114,11 +120,10 @@ export const guides: GuideDefinition[] = [
       'concrete-slab-thickness',
       'how-much-concrete-for-fence-posts',
       'concrete-for-10x10-slab',
-      'how-much-concrete-in-a-sonotube',
       'sonotube-footing-and-depth',
     ],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-04',
   }),
   g({
     slug: 'concrete-for-10x10-slab',
@@ -221,32 +226,33 @@ export const guides: GuideDefinition[] = [
     ],
     answerFirst:
       'Grass seed rates are listed in pounds per 1,000 square feet. Multiply (lawn sq ft ÷ 1,000) by the bag or extension rate. Iowa State PM 1072 lists cool-season mixes from 1–1.5 lb per 1,000 for Kentucky bluegrass up to 7–9 lb for tall fescue. Warm-season grasses need Southern extension rates; do not invent them here.',
-    relatedToolSlugs: ['grass-seed-calculator', 'topsoil-calculator', 'fertilizer-calculator'],
+    relatedToolSlugs: ['grass-seed-calculator', 'sod-calculator', 'topsoil-calculator', 'fertilizer-calculator'],
     relatedGuideSlugs: [
       'fertilizer-nitrogen-per-1000-sq-ft',
       'topsoil-vs-garden-soil',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
   }),
   g({
     slug: 'fertilizer-nitrogen-per-1000-sq-ft',
-    title: 'How Much Fertilizer per 1,000 Sq Ft?',
+    title: 'Fertilizer N-P-K: lb N per 1,000 Sq Ft',
     description:
-      'How much fertilizer per 1,000 sq ft from nitrogen targets and N-P-K. Includes 10-10-10, starter rates, and product pounds for lawn feeding.',
-    h1: 'How Much Fertilizer per 1,000 Square Feet?',
+      'What N-P-K means and how to convert nitrogen targets into product pounds per 1,000 sq ft. Label math for 10-10-10 and 30-0-4.',
+    h1: 'Fertilizer N-P-K: lb N per 1,000 Sq Ft',
     primaryKeyword: 'fertilizer nitrogen per 1000 sq ft',
     secondaryKeywords: [
       'how to calculate fertilizer for 1 lb nitrogen',
       'what does 30-0-4 mean',
+      'how much fertilizer per 1000 sq ft',
       'lawn fertilizer rate calculator',
     ],
     answerFirst:
-      'Product pounds equal desired nitrogen pounds divided by N% as a decimal. For 1 lb N per 1,000 sq ft with 30-0-4, use about 3.3 lb of product per 1,000. Penn State cites about 2 lb N per 1,000 per season as a starting rate; Pennsylvania caps total N near 0.9 lb per application. Follow the label and local law.',
-    relatedToolSlugs: ['fertilizer-calculator', 'grass-seed-calculator'],
+      'This guide is the label math: product lb = desired lb N ÷ (N% ÷ 100). For 1 lb N per 1,000 sq ft with 30-0-4, use about 3.3 lb of product per 1,000. Use the fertilizer calculator when you already know lawn area and want total product pounds. Penn State cites about 2 lb N per 1,000 per season as a starting rate; follow the label and local law.',
+    relatedToolSlugs: ['fertilizer-calculator', 'grass-seed-calculator', 'sod-calculator'],
     relatedGuideSlugs: ['grass-seed-per-sq-ft', 'topsoil-vs-garden-soil'],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
   }),
   g({
     slug: 'raised-bed-soil-mix-4x8',
@@ -350,23 +356,25 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'how-much-paint-for-a-room',
-    title: 'How Much Paint for a Room? Gallons by Size',
+    title: 'How Many Gallons of Paint Do I Need?',
     description:
-      'How much paint for a room by size and coats. Gallons for walls and ceilings with door and window deductions—pair with the paint calculator.',
-    h1: 'How Much Paint for a Room? Gallons by Size',
-    primaryKeyword: 'how much paint for a room',
+      'How many gallons of paint do I need for walls by room size and coats. Coverage table (sq ft per gallon), door/window deductions, and a free paint calculator.',
+    h1: 'How Many Gallons of Paint Do I Need?',
+    primaryKeyword: 'how many gallons of paint do I need',
     secondaryKeywords: [
+      'how much paint for a room',
       'how many square feet does a gallon of paint cover',
       'paint gallons for a room',
       'how much paint for small bathroom',
       'how much paint for a 12x12 room',
+      'paint coverage per gallon',
     ],
     answerFirst:
-      'BEHR says one gallon of BEHR ULTRA or PREMIUM PLUS interior paint and primer covers about 250–400 sq ft per coat. YardTally’s paint calculator defaults to 350, in that range. Gallons equal paintable wall area times coats divided by coverage; confirm the can for your room.',
+      'Gallons ≈ paintable wall area × coats ÷ coverage. BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; YardTally defaults to 350. A typical 12×12×8 room after one door and two windows needs about two gallons for two coats—confirm the can and run the paint calculator.',
     relatedToolSlugs: ['paint-calculator', 'fence-calculator', 'deck-material-calculator'],
     relatedGuideSlugs: ['deck-material-list-12x16', 'retaining-wall-blocks-and-base'],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-04',
   }),
   g({
     slug: 'paver-base-gravel-and-sand-depth',
@@ -605,37 +613,6 @@ export const guides: GuideDefinition[] = [
     dateModified: '2026-11-19',
   }),
   g({
-    slug: 'how-much-concrete-in-a-sonotube',
-    title: 'How Much Concrete in a Sonotube? Size Chart',
-    description:
-      'How much concrete in a Sonotube by diameter and height. Size chart for bags and yards, plus links to the free Sonotube calculator.',
-    h1: 'How Much Concrete in a Sonotube? Size Chart',
-    primaryKeyword: 'how much concrete in a sonotube',
-    secondaryKeywords: [
-      'sonotube bags of concrete',
-      'concrete for 12 inch sonotube',
-      'concrete calculator for tubes',
-    ],
-    answerFirst:
-      'A 12-inch Sonotube that is 4 feet tall holds about 3.14 cubic feet of concrete. That is roughly 5.2 of the 80 lb bags before you round up, so plan on 6 bags, or about 7 of the 60 lb bags. Multiply by pier count, then add a little for spillage.',
-    relatedToolSlugs: [
-      'sonotube-concrete-calculator',
-      'deck-footing-calculator',
-      'concrete-footing-calculator',
-      'concrete-calculator-post-holes',
-      'concrete-calculator',
-      'deck-material-calculator',
-    ],
-    relatedGuideSlugs: [
-      'sonotube-footing-and-depth',
-      'how-many-bags-of-concrete',
-      'how-much-concrete-for-fence-posts',
-      'deck-material-list-16x24',
-    ],
-    datePublished: '2026-11-13',
-    dateModified: '2026-11-19',
-  }),
-  g({
     slug: 'how-to-estimate-roofing-shingles',
     title: 'Estimate Roofing Shingles: Squares & Bundles',
     description:
@@ -671,6 +648,7 @@ export const guides: GuideDefinition[] = [
       'IRMCA recommends a 4-inch minimum for residential exterior flatwork and 5 inches where delivery vehicles or heavy loads are expected. QUIKRETE lists sidewalks and patios at least 4 inches thick. A 12×12 slab at 4 inches is about 1.78 cu yd before waste; run the calculator for bags.',
     relatedToolSlugs: [
       'concrete-calculator',
+      'concrete-steps-calculator',
       'concrete-slab-cost-calculator',
       'concrete-footing-calculator',
       'rebar-calculator',
@@ -682,7 +660,7 @@ export const guides: GuideDefinition[] = [
       'how-many-bags-of-concrete',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
   }),
   g({
     slug: 'how-much-concrete-do-i-need',
@@ -701,6 +679,7 @@ export const guides: GuideDefinition[] = [
       'One cubic yard of concrete covers about 81 sq ft at 4 inches thick, or about 54 sq ft at 6 inches. Three yards cover about 243 sq ft at 4 inches. Past roughly one yard, ready-mix usually beats bagging by hand. Convert yards to bags with the bags guide and QUIKRETE 1101 yields when you stay on bags.',
     relatedToolSlugs: [
       'concrete-calculator',
+      'concrete-steps-calculator',
       'concrete-slab-cost-calculator',
       'concrete-footing-calculator',
       'concrete-calculator-post-holes',
@@ -713,13 +692,13 @@ export const guides: GuideDefinition[] = [
       'sonotube-footing-and-depth',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
   }),
   g({
     slug: 'sonotube-footing-and-depth',
     title: 'Sonotube Footing Size & Depth: Frost Rules',
     description:
-      'Sonotube footing size and depth with frost-line rules of thumb. Diameter and embedment planning plus a free Sonotube concrete calculator.',
+      'Sonotube footing size and depth with frost-line guidance by US region (confirm local code). Diameter, embedment, and a free Sonotube concrete calculator.',
     h1: 'Sonotube Footing Size & Depth: Frost Rules',
     primaryKeyword: 'sonotube footing',
     secondaryKeywords: [
@@ -727,9 +706,10 @@ export const guides: GuideDefinition[] = [
       'how deep should a Sonotube be',
       'do I need rebar in a Sonotube',
       'how many bags of concrete for a 4 foot sonotube',
+      'frost depth for deck footings',
     ],
     answerFirst:
-      'A Sonotube is a cardboard form. The concrete pier poured inside it is the footing for many deck posts, so you do not always pour a separate pad underneath—local code and soil still decide diameter and depth. QUIKRETE says footings typically must extend below frost. A 12-inch × 4 ft tube needs about six 80 lb bags after 5% waste.',
+      'A Sonotube is a cardboard form. The concrete pier poured inside it is the footing for many deck posts, so you do not always pour a separate pad underneath—local code and soil still decide diameter and depth. The IRC leaves frost depth to each jurisdiction; QUIKRETE says footings typically must extend below frost. A 12-inch × 4 ft tube needs about six 80 lb bags after 5% waste.',
     relatedToolSlugs: [
       'sonotube-concrete-calculator',
       'deck-footing-calculator',
@@ -739,13 +719,12 @@ export const guides: GuideDefinition[] = [
       'rebar-calculator',
     ],
     relatedGuideSlugs: [
-      'how-much-concrete-in-a-sonotube',
       'how-much-concrete-do-i-need',
       'how-much-concrete-for-fence-posts',
       'deck-material-list-12x16',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
   }),
   g({
     slug: 'lumber-weight-chart',
@@ -779,4 +758,13 @@ export const guides: GuideDefinition[] = [
 
 export function getGuide(slug: string): GuideDefinition | undefined {
   return guides.find((g) => g.slug === slug);
+}
+
+/** Default true — only false when explicitly policy-hidden. */
+export function isGuideIndexable(guide: GuideDefinition): boolean {
+  return guide.indexable !== false;
+}
+
+export function indexableGuides(): GuideDefinition[] {
+  return guides.filter(isGuideIndexable);
 }

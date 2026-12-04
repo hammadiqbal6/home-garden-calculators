@@ -1,17 +1,22 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteConfig } from '../config/site';
-import { categories, tools } from '../data/tools';
-import { guides } from '../data/guides';
+import { categories, indexableTools } from '../data/tools';
+import { indexableGuides } from '../data/guides';
 import { homeGraph, collectionPageJsonLd } from '../lib/schema';
+
+const tools = indexableTools();
+const guides = indexableGuides();
 
 const popularTools = [
   { name: 'Concrete calculator', path: '/calculators/concrete-calculator/' },
   { name: 'Mulch calculator', path: '/calculators/mulch-calculator/' },
   { name: 'Gravel calculator', path: '/calculators/gravel-calculator/' },
-  { name: 'Paver calculator', path: '/calculators/paver-calculator/' },
+  { name: 'Topsoil calculator', path: '/calculators/topsoil-calculator/' },
   { name: 'Fence calculator', path: '/calculators/fence-calculator/' },
   { name: 'Deck material calculator', path: '/calculators/deck-material-calculator/' },
+  { name: 'Concrete steps calculator', path: '/calculators/concrete-steps-calculator/' },
+  { name: 'Sod calculator', path: '/calculators/sod-calculator/' },
 ];
 
 const jsonLd = [

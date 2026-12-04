@@ -1,14 +1,14 @@
 import type { APIRoute } from 'astro';
 import { siteConfig } from '../config/site';
-import { tools } from '../data/tools';
-import { guides } from '../data/guides';
+import { indexableTools } from '../data/tools';
+import { indexableGuides } from '../data/guides';
 
 export const GET: APIRoute = () => {
   const origin = siteConfig.siteUrl;
-  const calcLines = tools
+  const calcLines = indexableTools()
     .map((t) => `- [${t.name}](${origin}/calculators/${t.slug}/): ${t.summary}`)
     .join('\n');
-  const guideLines = guides
+  const guideLines = indexableGuides()
     .map((g) => `- [${g.h1}](${origin}/guides/${g.slug}/): ${g.answerFirst.slice(0, 120).trim()}…`)
     .join('\n');
 
@@ -37,11 +37,13 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - How much concrete for poured steps? → ${origin}/calculators/concrete-steps-calculator/
 - How much concrete for a strip footing? → ${origin}/calculators/concrete-footing-calculator/
 - Concrete footing calculator (strip and pad)? → ${origin}/calculators/concrete-footing-calculator/
-- How much concrete in a Sonotube? → ${origin}/guides/how-much-concrete-in-a-sonotube/
+- How much concrete in a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
 - Do I need a footing under a Sonotube? → ${origin}/guides/sonotube-footing-and-depth/
 - How many bags of concrete for a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
 - Sonotube concrete calculator (bags by diameter)? → ${origin}/calculators/sonotube-concrete-calculator/
+- How many gallons of paint do I need? → ${origin}/guides/how-much-paint-for-a-room/
 - How much area will one gallon of paint cover? → ${origin}/guides/how-much-paint-for-a-room/
+- Fence, deck, or room paint gallons? → ${origin}/calculators/paint-calculator/
 - How deep should mulch be? → ${origin}/guides/mulch-depth-guide/
 - How much mulch do I need (bags vs bulk)? → ${origin}/calculators/mulch-calculator/
 - How much mulch for a round / circular bed? → ${origin}/calculators/mulch-calculator-circular-beds/

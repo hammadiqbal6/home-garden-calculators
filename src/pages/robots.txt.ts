@@ -31,6 +31,12 @@ ${disallows}
 User-agent: Claude-SearchBot
 ${disallows}
 
+User-agent: Claude-User
+${disallows}
+
+User-agent: Applebot
+${disallows}
+
 User-agent: GPTBot
 ${disallows}
 

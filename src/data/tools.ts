@@ -46,6 +46,12 @@ export interface ToolDefinition {
   dateModified: string;
   applicationCategory: string;
   embeddable?: boolean;
+  /**
+   * When false, page is policy-hidden: robots noindex,nofollow; excluded from sitemap
+   * and internal discovery surfaces; ads suppressed. Still crawlable (no robots.txt Disallow).
+   * Default true. See docs/hidden-pages.md.
+   */
+  indexable?: boolean;
 }
 
 const UPDATED = siteConfig.contentUpdated;
@@ -94,7 +100,7 @@ export const categories: Record<
       <h2>How to choose bag mix vs ready-mix</h2>
       <p>Bagged QUIKRETE / Sakrete-style mixes suit posts, small pads, and repairs you can place in batches. Past about one cubic yard—or any pour that must be continuous across a large slab—compare the cost and labor of ready-mix delivery with the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a> (your prices only). YardTally bag counts use published standard-mix yields of about 0.30 / 0.45 / 0.60 cu ft for 40 / 60 / 80 lb bags; lightweight and high-yield products differ, so read the label. Coverage planning (“how much will one yard cover?”) lives in <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>.</p>
       <h2>Worked example: 10×10 patio</h2>
-      <p>Volume = 10 × 10 × (4÷12) = 33.33 cu ft ≈ 1.23 cu yd. With the default 10% waste factor that becomes 36.7 cu ft → 62 bags of 80 lb mix or 82 bags of 60 lb mix. Order gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>. Strip and pad runs use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Thickness norms (about 4 inches for many patios) are in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Full charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, <a href="/guides/concrete-for-10x10-slab/">concrete for a 10×10 slab</a>, <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a>, <a href="/guides/how-much-concrete-in-a-sonotube/">how much concrete in a Sonotube</a>, and <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>.</p>
+      <p>Volume = 10 × 10 × (4÷12) = 33.33 cu ft ≈ 1.23 cu yd. With the default 10% waste factor that becomes 36.7 cu ft → 62 bags of 80 lb mix or 82 bags of 60 lb mix. Order gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>. Strip and pad runs use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Thickness norms (about 4 inches for many patios) are in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Full charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, <a href="/guides/concrete-for-10x10-slab/">concrete for a 10×10 slab</a>, <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a>, <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags by diameter</a>, and <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>.</p>
       <h2>Waste, frost, and regional caveats</h2>
       <p>Uneven subgrade and spillage routinely consume 5–10% extra on DIY bag mixes. Frost-line depth, soil type, and local code control hole depth and slab thickness—this hub estimates volume only. Confirm reinforcement, joints, and base with local practice before you pour. Deck pier grids that still need a footing count belong on the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>.</p>
       <h2>Related materials outside this hub</h2>
@@ -151,7 +157,7 @@ export const categories: Record<
           <tr><td>Deck</td><td><a href="/calculators/deck-material-calculator/">Deck materials</a></td><td><a href="/calculators/deck-footing-calculator/">Deck footings</a> · <a href="/calculators/sonotube-concrete-calculator/">Sonotube piers</a></td></tr>
           <tr><td>Shed</td><td><a href="/calculators/shed-materials-calculator/">Shed materials</a></td><td><a href="/calculators/lumber-calculator/">Lumber / board feet</a> · <a href="/calculators/roofing-shingles-calculator/">Roof squares</a></td></tr>
           <tr><td>Roof / re-roof</td><td><a href="/calculators/roof-pitch-calculator/">Pitch</a> → <a href="/calculators/roofing-shingles-calculator/">Shingles</a></td><td><a href="/guides/how-to-measure-roof-pitch/">Measure pitch safely</a></td></tr>
-          <tr><td>Painted walls</td><td><a href="/calculators/paint-calculator/">Paint calculator</a></td><td><a href="/guides/how-much-paint-for-a-room/">Room paint guide</a></td></tr>
+          <tr><td>Fence, deck, shed, or room paint</td><td><a href="/calculators/paint-calculator/">Paint calculator (outdoor + rooms)</a></td><td><a href="/guides/how-much-paint-for-a-room/">How many gallons of paint</a></td></tr>
           <tr><td>Segmental wall</td><td><a href="/calculators/retaining-wall-calculator/">Block calculator</a></td><td><a href="/guides/retaining-wall-blocks-and-base/">Blocks &amp; base guide</a> · <a href="/calculators/paver-base-calculator/">Paver / wall base gravel</a></td></tr>
           <tr><td>Brick or CMU masonry wall</td><td><a href="/calculators/brick-calculator/">Brick / block calculator</a></td><td>Modular brick ≈ 6.86 / sq ft with ⅜&quot; joint</td></tr>
           <tr><td>General lumber takeoff</td><td><a href="/calculators/lumber-calculator/">Lumber / board feet &amp; weight</a></td><td><a href="/guides/lumber-weight-chart/">Weight per foot chart</a> (SPF / DF / SP)</td></tr>
@@ -260,7 +266,6 @@ export const tools: ToolDefinition[] = [
       'concrete-slab-thickness',
       'concrete-for-10x10-slab',
       'how-much-concrete-for-fence-posts',
-      'how-much-concrete-in-a-sonotube',
       'sonotube-footing-and-depth',
     ],
     faq: [
@@ -355,7 +360,6 @@ export const tools: ToolDefinition[] = [
     relatedGuideSlugs: [
       'how-much-concrete-for-fence-posts',
       'how-many-bags-of-concrete',
-      'how-much-concrete-in-a-sonotube',
     ],
     faq: [
       {
@@ -372,6 +376,16 @@ export const tools: ToolDefinition[] = [
         question: 'Should posts be set in gravel or concrete?',
         answer:
           'Both methods are used. Concrete holds posts rigid; gravel can improve drainage in some soils. Check local code and wood-preservative requirements for ground contact.',
+      },
+      {
+        question: 'How many bags for 8 posts at 10″ × 2.5 ft?',
+        answer:
+          'About 12.0 cu ft after 10% waste—roughly twenty 80 lb bags, twenty-seven 60 lb bags, or forty 40 lb bags using QUIKRETE/Sakrete planning yields of about 0.60 / 0.45 / 0.30 cu ft. Enter your diameter, depth, and count above to match.',
+      },
+      {
+        question: 'Post holes vs Sonotube — which calculator?',
+        answer:
+          'Use this page for dug fence or sign post holes without a cardboard tube. Round pier forms for decks belong on the Sonotube concrete calculator. Pair post counts with the fence calculator.',
       },
     ],
     sources: [
@@ -396,7 +410,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-calculator-post-holes'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -430,7 +444,6 @@ export const tools: ToolDefinition[] = [
       'deck-material-calculator',
     ],
     relatedGuideSlugs: [
-      'how-much-concrete-in-a-sonotube',
       'sonotube-footing-and-depth',
       'how-much-concrete-for-fence-posts',
       'how-many-bags-of-concrete',
@@ -499,7 +512,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['sonotube-concrete-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -537,7 +550,6 @@ export const tools: ToolDefinition[] = [
       'how-much-concrete-do-i-need',
       'concrete-slab-thickness',
       'sonotube-footing-and-depth',
-      'how-much-concrete-in-a-sonotube',
     ],
     faq: [
       {
@@ -752,7 +764,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['mulch-calculator-tree-rings'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -823,7 +835,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['gravel-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -960,7 +972,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['topsoil-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1019,7 +1031,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['sand-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1078,7 +1090,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['paver-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1147,7 +1159,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['fence-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1180,7 +1192,6 @@ export const tools: ToolDefinition[] = [
     ],
     relatedGuideSlugs: [
       'sonotube-footing-and-depth',
-      'how-much-concrete-in-a-sonotube',
       'how-many-bags-of-concrete',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
@@ -1241,7 +1252,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['deck-footing-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1311,7 +1322,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['deck-material-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1368,7 +1379,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['roof-pitch-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1441,7 +1452,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['roofing-shingles-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1451,18 +1462,25 @@ export const tools: ToolDefinition[] = [
     shortName: 'Paint',
     category: 'outdoor',
     primaryKeyword: 'paint calculator',
-    secondaryKeywords: ['how much paint do I need', 'room paint calculator', 'gallon paint calculator'],
-    title: 'Paint Calculator: Gallons for Walls & Trim',
+    secondaryKeywords: [
+      'how much paint do I need',
+      'fence paint calculator',
+      'deck paint calculator',
+      'room paint calculator',
+      'gallon paint calculator',
+    ],
+    title: 'Paint Calculator: Fence, Deck & Rooms',
     description:
-      'Paint calculator for gallons of wall and trim paint. Enter room size, coats, and openings to estimate coverage before you buy cans.',
-    h1: 'Paint Calculator: Gallons for Walls & Trim',
+      'Paint calculator for outdoor fence and deck faces plus room walls. Enter area or room size, coats, and openings for gallons before you buy cans.',
+    h1: 'Paint Calculator: Fence, Deck & Rooms',
     answerFirst:
-      'Paint gallons ≈ paintable wall area × coats ÷ coverage. Wall area is perimeter × height (or 2×(L+W)×H for a rectangular room). Subtract doors (~20 sq ft) and windows (~15 sq ft each). At 350 sq ft/gallon, two coats on 400 sq ft need about 2.3 gallons.',
-    summary: 'Room paint in gallons and liters with openings deducted.',
+      'Paint gallons ≈ paintable area × coats ÷ coverage. For a fence or deck face, use length × height (minus openings). For a room, use perimeter × height minus doors (~20 sq ft) and windows (~15 sq ft). At 350 sq ft/gallon, two coats on 400 sq ft need about 2.3 gallons—confirm the can.',
+    summary: 'Fence, deck, and room paint gallons with openings deducted.',
     calculatorId: 'paint',
     relatedSlugs: [
       'fence-calculator',
       'deck-material-calculator',
+      'shed-materials-calculator',
       'lumber-calculator',
     ],
     relatedGuideSlugs: ['how-much-paint-for-a-room'],
@@ -1470,35 +1488,51 @@ export const tools: ToolDefinition[] = [
       {
         question: 'What coverage should I enter?',
         answer:
-          'Use the sq ft per gallon per coat on your paint can. BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; YardTally defaults to 350 until you override it.',
+          'Use the sq ft per gallon per coat on your paint or stain can. BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; exterior wood often sits toward the low end. YardTally defaults to 350 until you override it.',
+      },
+      {
+        question: 'Can I use this for fence and deck paint?',
+        answer:
+          'Yes. Enter the paintable face area (length × height for a fence panel run, or board face area for a deck) and coats, then divide by the coverage on your exterior product. Pair with the fence or deck material calculator when you still need piece counts.',
       },
       {
         question: 'Do I subtract doors and windows?',
         answer:
-          'Yes. Enter door and window counts (or areas) so openings are removed from wall area before coats and coverage are applied.',
+          'Yes for rooms. Enter door and window counts (or areas) so openings are removed from wall area before coats and coverage are applied. For fences, subtract gate openings the same way.',
       },
       {
         question: 'How many coats should I plan?',
         answer:
-          'Many interior projects use two finish coats over appropriately primed surfaces. Follow the label for hide, color change, and primer requirements.',
+          'Many interior projects use two finish coats over appropriately primed surfaces. Exterior fences and decks often need two coats as well—follow the label for hide, color change, and primer or stain requirements.',
       },
       {
         question: 'Should I buy all gallons from one tint lot?',
         answer:
-          'Yes when possible. Round up to whole containers from the same tint batch so wall color stays consistent across the room.',
+          'Yes when possible. Round up to whole containers from the same tint batch so color stays consistent across the fence run, deck, or room.',
+      },
+      {
+        question: 'How much paint for a 14×12×8 bedroom?',
+        answer:
+          'Wall area is 416 sq ft; with two doors and two windows paintable area is about 346 sq ft. At 350 sq ft/gal, two coats need about 1.98 gallons—buy two gallons from one tint batch, or three for a dark-to-light change.',
       },
     ],
     sources: [
       {
+        label: 'BEHR – How much paint do I need (coverage band)',
+        href: 'https://www.behr.com/consumer/how-to/paint/how-much-paint-do-i-need',
+        usedFor: 'Published ~250–400 sq ft/gal per coat planning band; YardTally default 350',
+        checked: '2026-12-04',
+      },
+      {
         label: 'Sherwin-Williams – Coverage guidelines (typical)',
         href: 'https://www.sherwin-williams.com/',
-        usedFor: 'Typical interior coverage band; YardTally defaults to 350 sq ft/gal',
+        usedFor: 'Typical coverage guidance; confirm the can for exterior products',
         checked: '2026-11-07',
       },
     ],
     sectionsHtml: toolBodies['paint-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1558,7 +1592,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['retaining-wall-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1632,7 +1666,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['grass-seed-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-25',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1706,7 +1740,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['fertilizer-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1769,7 +1803,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['raised-bed-soil-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1846,7 +1880,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['asphalt-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-11-25',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1929,13 +1963,13 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['brick-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
   {
     slug: 'lumber-calculator',
-    name: 'Lumber Calculator',
+    name: 'Lumber Weight & Board Feet Calculator',
     shortName: 'Lumber',
     category: 'outdoor',
     primaryKeyword: 'lumber calculator',
@@ -1948,10 +1982,10 @@ export const tools: ToolDefinition[] = [
       'dimensional lumber weight calculator',
       'square foot lumber calculator',
     ],
-    title: 'Lumber Calculator: Board Feet & Weight',
+    title: 'Lumber Weight & Board Feet Calculator',
     description:
-      'Free lumber calculator for board feet, piece counts, and softwood weight (dressed size × USDA density). Per-foot charts live on the lumber weight chart guide.',
-    h1: 'Lumber Calculator: Board Feet & Weight',
+      'Lumber weight and board feet calculator: piece counts plus softwood weight from dressed size × USDA density. Per-foot charts on the weight guide.',
+    h1: 'Lumber Weight & Board Feet Calculator',
     answerFirst:
       'Board feet = (nominal thickness × nominal width × length in feet) ÷ 12. Ten 2×4×8s are 53.3 board feet. Weight uses the dressed section (a 2×4 is 1½×3½) × USDA Wood Handbook density—about 8.4 lb for one kiln-dried SPF 2×4×8 as a planning estimate.',
     summary: 'Softwood board feet, piece counts, and planning weight from nominal sizes.',
@@ -2027,7 +2061,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['lumber-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2107,7 +2141,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['rebar-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2125,10 +2159,10 @@ export const tools: ToolDefinition[] = [
     ],
     title: 'Concrete Slab Cost Calculator',
     description:
-      'Concrete slab cost calculator for ready-mix $/yd or bag prices. A 10×10×4″ pour is ~1.36 cu yd with 10% waste—enter your quotes for total cost and $/sq ft.',
+      'Concrete slab cost calculator: enter your ready-mix or bag prices for total and $/sq ft. A 10×10×4″ pour is ~1.36 cu yd with 10% waste.',
     h1: 'Concrete Slab Cost Calculator',
     answerFirst:
-      'A 10×10 slab at 4 inches is about 1.23 cu yd before waste (~1.36 cu yd with 10% waste). This concrete slab cost calculator multiplies that volume (or bag count) by the ready-mix or bag price you enter, then adds optional gravel, rebar, forms, delivery, and labor you price yourself. Default dollar fields are labeled examples—not market stats.',
+      'A 10×10 slab at 4 inches is about 1.23 cu yd before waste (~1.36 cu yd with 10% waste). Published US ready-mix planning bands often sit near $160–$195 per cubic yard (materials)—about $2–$2.40 per sq ft at 4 inches before waste, fees, and labor. This calculator multiplies your quote (or bag price) by volume, then adds optional gravel, rebar, forms, delivery, and labor you enter. Defaults are labeled examples; confirm local prices.',
     summary: 'Slab volume priced with your ready-mix or bag quotes plus optional add-ons.',
     calculatorId: 'concrete-slab-cost',
     relatedSlugs: [
@@ -2160,12 +2194,17 @@ export const tools: ToolDefinition[] = [
       {
         question: 'Are the default dollar amounts real market prices?',
         answer:
-          'No. Ready-mix and bag defaults are labeled examples so the form shows a worked total. Replace every price field with your plant ticket or store tag before you budget. Optional add-ons start at $0 until you paste a quote.',
+          'No. Ready-mix and bag defaults are labeled examples so the form shows a worked total. The page also cites a typical US ready-mix planning band (~$160–$195/cu yd from published Concrete Network reporting)—still not a bid for your address. Replace every price field with your plant ticket or store tag before you budget.',
+      },
+      {
+        question: 'What is a typical US cost per cubic yard of ready-mix?',
+        answer:
+          'Published national planning bands often cite about $160–$195 per cubic yard for residential ready-mix materials (Concrete Network 2026 reporting; mid-2020s averages near ~$180/yd). Short-load fees, delivery, and higher PSI mixes can push the ticket higher. Always confirm with local plants.',
       },
       {
         question: 'Does cost per square foot include labor?',
         answer:
-          'Only if you enter a labor rate per sq ft. Leave labor at $0 for a materials-only estimate. Cost per sq ft is total ÷ slab area for whatever line items you filled in.',
+          'Only if you enter a labor rate per sq ft. Leave labor at $0 for a materials-only estimate. At 4 inches, materials-only $/sq ft ≈ (your $/yd) ÷ 81 before waste. Cost per sq ft in the results is total ÷ slab area for whatever line items you filled in.',
       },
       {
         question: 'Where do I get yards and bags without pricing?',
@@ -2187,6 +2226,13 @@ export const tools: ToolDefinition[] = [
         checked: '2026-11-19',
       },
       {
+        label: 'Concrete Network – Concrete prices (national ready-mix ranges)',
+        href: 'https://www.concretenetwork.com/concrete-prices.html',
+        usedFor:
+          'Cited typical US ready-mix planning band (~$160–$195/cu yd) shown as labeled ranges—not a local bid',
+        checked: '2026-12-04',
+      },
+      {
         label: 'American Cement Association (formerly PCA)',
         href: 'https://www.cement.org/',
         usedFor: 'Industry context on cement and concrete materials (not regional price data)',
@@ -2195,7 +2241,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-slab-cost-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2265,7 +2311,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-steps-calculator'],
     datePublished: '2026-11-25',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2337,7 +2383,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['sod-calculator'],
     datePublished: '2026-11-25',
-    dateModified: '2026-11-25',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2411,7 +2457,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['paver-base-calculator'],
     datePublished: '2026-11-25',
-    dateModified: '2026-11-25',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2461,6 +2507,16 @@ export const tools: ToolDefinition[] = [
         answer:
           'Most organic mulches for shrub and flower beds land around 2–3 inches. See the mulch depth guide, then enter that depth here.',
       },
+      {
+        question: 'Do I enter diameter or radius?',
+        answer:
+          'Enter diameter across the planting zone—the full width of the circle. Entering radius where the field asks for diameter under-orders by about 4× on area.',
+      },
+      {
+        question: 'When should I use the rectangle mulch calculator instead?',
+        answer:
+          'Use the main mulch calculator for rectangular beds. Split L-shapes into rectangles and add. Keep this circular tool for round islands and round flower beds.',
+      },
     ],
     sources: [
       {
@@ -2478,7 +2534,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['mulch-calculator-circular-beds'],
     datePublished: '2026-11-25',
-    dateModified: '2026-11-25',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2554,7 +2610,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['shed-materials-calculator'],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-04',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2565,8 +2621,17 @@ export function getTool(slug: string): ToolDefinition | undefined {
   return tools.find((t) => t.slug === slug);
 }
 
+/** Default true — only false when explicitly policy-hidden. */
+export function isToolIndexable(tool: ToolDefinition): boolean {
+  return tool.indexable !== false;
+}
+
+export function indexableTools(): ToolDefinition[] {
+  return tools.filter(isToolIndexable);
+}
+
 export function toolsByCategory(category: ToolCategory): ToolDefinition[] {
-  return tools.filter((t) => t.category === category);
+  return tools.filter((t) => t.category === category && isToolIndexable(t));
 }
 
 export function absoluteUrl(path: string): string {

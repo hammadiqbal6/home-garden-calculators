@@ -14,8 +14,8 @@ Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWT
 
 ### Done (as of 2026-12-06)
 
-- **GSC impression SEO + calculator LCP (this PR):** Slab-cost exact-match title/H1 + short yards→bags→$ worked example; paint guide coverage answer + expanded room→gallons table; Sonotube footing bags-per-foot table + calculator link; lumber calculator lb/ft table; calculator diagrams eager + `fetchpriority="high"`.
-- Prior (2026-12-04): GSC indexing report fixes; thin calculator body enrichment; Sonotube volume guide **301**; static ads.txt (#60); calculator disagreement study (#59); TinyLaunch (2026-12-07).
+- **SEO audit follow-ups (this change):** Enriched `/studies/` hub copy (keep indexable); fixed brand-duplicated Contact/About/Methodology titles (`Contact Feedback & Bugs | YardTally`); added `/manifest.webmanifest` alongside `/site.webmanifest`; title-length audit (all branded titles ≤60).
+- Prior: GSC impression SEO + calculator LCP; GSC indexing report fixes; thin calculator body enrichment; Sonotube volume guide **301**; static ads.txt (#60); calculator disagreement study (#59); TinyLaunch (2026-12-07).
 
 ## Embed this calculator
 
@@ -32,7 +32,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for slab-cost, paint guide, Sonotube footing, lumber calculator/chart (this PR) plus the prior discovered/unknown URLs in `docs/GROWTH-STATUS.md` (validate Sonotube guide **301**). Optionally re-run `audit:ai-detect` on rewritten bodies.
+- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for `/studies/`, Contact/About/Methodology, plus prior slab-cost / paint / Sonotube / lumber / discovered-unknown URLs in `docs/GROWTH-STATUS.md` (validate Sonotube guide **301**). Optionally re-run `audit:ai-detect` on rewritten bodies.
 - After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
 - **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.

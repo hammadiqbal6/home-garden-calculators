@@ -4,7 +4,6 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { absoluteUrl } from '../../data/tools';
 import { studies } from '../../data/studies';
 import { collectionPageJsonLd } from '../../lib/schema';
-import { formatPageTitle } from '../../lib/seo';
 
 const pageTitle = 'Original Calculator Studies';
 const pageDescription =
@@ -29,23 +28,67 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={formatPageTitle(pageTitle)}
+  title={pageTitle}
   description={pageDescription}
   canonicalPath="/studies/"
   jsonLd={jsonLd}
 >
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Studies' }]} />
-  <section class="container" style="margin:1rem auto 3rem;max-width:860px">
+  <section class="container prose" style="margin:1rem auto 3rem;max-width:860px">
     <h1>Original calculator studies</h1>
     <p class="answer-first">
       These pages lock fixed DIY scenarios, show the mathematically correct volumes with cited manufacturer
       yields, and compare what popular calculators print—only from verified runs, never invented figures.
     </p>
-    <div class="tool-grid" style="margin-top:1.5rem">
+
+    <h2>What these studies are for</h2>
+    <p>
+      Online material calculators often disagree on bags, tons, and yards for the same dimensions. Some bake in
+      waste. Some use set-concrete density instead of bag yield. Some round early. Homeowners who shop by bag
+      chart then get a different number from a web tool. These studies put that gap on the record with fixed
+      inputs, cited QUIKRETE / Sakrete yields, and screenshots of what each tool actually printed on a given date.
+    </p>
+    <p>
+      Every study follows the same rules: one locked scenario per row, a YardTally baseline that matches our
+      unit-tested formulas, and competitor cells filled only from owner-verified runs. If a site blocked the run
+      (403, TLS, login wall) or only published a chart, it goes in the exclusions list with a reason—we do not
+      invent a number to fill the table.
+    </p>
+
+    <h2>How we collect the data</h2>
+    <ul>
+      <li>Pick dimensions people actually search (for example a 10×10×4″ slab or a 12×20×4″ gravel pad).</li>
+      <li>
+        Compute volume and bag/ton counts from published yields (80 lb ≈ 0.60 cu ft for common QUIKRETE /
+        Sakrete mixes) and document the formula on the study page.
+      </li>
+      <li>Run each competitor calculator with the same inputs and record the raw primary output.</li>
+      <li>Note waste factors, rounding, and density assumptions when the tool shows them.</li>
+      <li>Link related YardTally calculators and guides so you can re-run the baseline yourself.</li>
+    </ul>
+
+    <h2>Headline finding so far</h2>
+    <p>
+      The first completed study—
+      <a href="/studies/concrete-calculators-compared/">concrete, gravel, and mulch calculators compared</a>
+      (data collected 2026-11-29)—found roughly an 11% bag gap on a 10×10×4″ slab (Omni 62 × 80 lb bags vs yield
+      math 56) and about a 40% span in gravel tons for a 12×20×4″ pad (3.6–5.04 t depending on density). Mulch
+      volume matched across the tools we could run. YardTally’s default 10% waste lands on the same 62 / 82 bag
+      counts as Sakrete’s published +10% column.
+    </p>
+    <p>
+      Full tables, exclusions (Home Depot / Lowe’s blocked, chart-only sources labeled), and methodology notes
+      live on each study page. Corrections go through the
+      <a href="/contact/">contact form</a> or the
+      <a href="/methodology/#changelog">methodology correction log</a>.
+    </p>
+
+    <h2>Published studies</h2>
+    <div class="tool-grid" style="margin-top:1rem">
       {
         studies.map((s) => (
           <a class="tool-card" href={`/studies/${s.slug}/`}>
-            <h2 class="tool-card-title">{s.title}</h2>
+            <h3 class="tool-card-title">{s.title}</h3>
             <p>{s.description}</p>
             {s.competitorDataStatus !== 'complete' ? (
               <p class="meta-row">Competitor table: awaiting verified data</p>

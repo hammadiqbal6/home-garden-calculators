@@ -50,6 +50,10 @@
 /site.webmanifest
   Cache-Control: public, max-age=86400
 
+# Common alternate path (SEO auditors / older PWA probes); same file as site.webmanifest.
+/manifest.webmanifest
+  Cache-Control: public, max-age=86400
+
 # ads.txt: short cache so AdSense crawler picks up seller-line edits quickly.
 /ads.txt
   Cache-Control: public, max-age=3600

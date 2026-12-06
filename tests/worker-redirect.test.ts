@@ -105,9 +105,11 @@ describe('trailing-slash helpers (canonical host behavior)', () => {
       '/calculators/concrete-calculator/',
     );
     expect(withTrailingSlashPath('/site.webmanifest')).toBe('/site.webmanifest');
+    expect(withTrailingSlashPath('/manifest.webmanifest')).toBe('/manifest.webmanifest');
     expect(withTrailingSlashPath('/og/home.svg')).toBe('/og/home.svg');
     expect(withTrailingSlashPath('/')).toBe('/');
     expect(needsTrailingSlashRedirect('/site.webmanifest')).toBe(false);
+    expect(needsTrailingSlashRedirect('/manifest.webmanifest')).toBe(false);
   });
 
   it('does not trailing-slash-redirect .well-known verification .txt paths', () => {

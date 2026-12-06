@@ -1902,6 +1902,26 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
         </tbody>
       </table>
       </div>
+
+      <h2>Dimensional lumber weight per linear foot</h2>
+      <p>Weight uses the dressed section × USDA Wood Handbook planning density—not nominal 2×4 volume. KD density ≈ SG × 62.4 × 1.12. Same figures as the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>; use the calculator fields above for mixed lengths and piece counts.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Weight per linear foot (lb/ft), planning estimates</caption>
+        <thead>
+          <tr><th>Size</th><th>SPF KD</th><th>Doug fir-larch KD</th><th>Southern pine KD</th><th>SP green / wet PT</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>2×4</td><td>1.05</td><td>1.22</td><td>1.30</td><td>1.93</td></tr>
+          <tr><td>2×6</td><td>1.64</td><td>1.92</td><td>2.04</td><td>3.04</td></tr>
+          <tr><td>2×8</td><td>2.17</td><td>2.53</td><td>2.69</td><td>4.00</td></tr>
+          <tr><td>2×10</td><td>2.76</td><td>3.23</td><td>3.43</td><td>5.11</td></tr>
+          <tr><td>2×12</td><td>3.36</td><td>3.92</td><td>4.17</td><td>6.21</td></tr>
+          <tr><td>4×4</td><td>2.44</td><td>2.85</td><td>3.03</td><td>4.51</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Multiply lb/ft by stick length for one piece (SPF KD 2×4×8 ≈ 8.4 lb). Wet treated southern pine can nearly double kiln-dried weight on load-out day.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Board feet price the wood; actual section × density estimates what you'll lift. Use the <a href="/calculators/lumber-calculator/">lumber weight calculator</a> fields above for live numbers, and the <a href="/guides/lumber-weight-chart/">weight chart</a> for SPF / Doug fir / southern pine tables.</div>
       <h2>Deck projects vs general takeoffs</h2>
       <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
@@ -2000,6 +2020,8 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
   'concrete-slab-cost-calculator': `
+      <div class="takeaway"><strong>Worked cost example (10×10×4&quot; patio):</strong> Volume = 10 × 10 × (4÷12) = 33.33 cu ft ≈ <strong>1.23 cu yd</strong> before waste → <strong>~1.36 cu yd</strong> / <strong>62 × 80 lb bags</strong> after 10% waste. At the form’s labeled example ready-mix rate of <strong>$160/cu yd</strong> (materials only, $0 add-ons), total ≈ <strong>$217</strong> (~$2.17/sq ft). Swap $160 for your plant ticket—or switch to bag mode and multiply 62 by your shelf price.</div>
+
       <h2>Typical US ready-mix cost ranges (labeled planning bands)</h2>
       <p><strong>Estimates vary by market, mix strength, trucking distance, and short-load fees.</strong> These figures are published national planning ranges—not a bid for your address. Always paste your plant quote into the calculator fields below.</p>
       <div class="table-scroll">

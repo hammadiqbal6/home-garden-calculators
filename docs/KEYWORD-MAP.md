@@ -57,7 +57,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/guides/how-to-estimate-roofing-shingles/` | how to estimate roofing shingles | how to figure shingles for a roof, roofing squares vs square feet |
 | `/guides/concrete-slab-thickness/` | concrete slab thickness | what is the standard thickness for a concrete slab, how thick should a concrete slab be, does a 4 inch concrete slab need rebar, how many yards for 30x40 slab |
 | `/guides/how-much-concrete-do-i-need/` | how much concrete do I need | how much will 1 yard of concrete cover, how much does 3 yards of concrete cover, bags vs ready mix concrete |
-| `/guides/sonotube-footing-and-depth/` | sonotube footing | do I need a footing under a Sonotube, how deep should a Sonotube be, bags for a 4 foot sonotube |
+| `/guides/sonotube-footing-and-depth/` | sonotube footing | do I need a footing under a Sonotube, how deep should a Sonotube be, bags for a 4 foot sonotube, sonotube bags per foot |
 | `/guides/grass-seed-per-sq-ft/` | grass seed per square foot | how much grass seed per 1000 sq ft, grass seed rate per 1000 sq ft |
 | `/guides/fertilizer-nitrogen-per-1000-sq-ft/` | fertilizer nitrogen per 1000 sq ft | what does 30-0-4 mean, N-P-K label math, how much fertilizer per 1000 sq ft, lawn fertilizer rate |
 | `/guides/raised-bed-soil-mix-4x8/` | raised bed soil mix 4x8 | how much soil for 4x8 raised bed, good soil mix for raised bed |

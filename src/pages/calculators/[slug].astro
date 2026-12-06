@@ -276,7 +276,8 @@ if (howTo) {
               width="960"
               height="540"
               alt={diagram.alt}
-              loading="lazy"
+              loading="eager"
+              fetchpriority="high"
               decoding="async"
             />
             <figcaption>{diagram.alt}</figcaption>

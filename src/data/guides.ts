@@ -248,11 +248,11 @@ export const guides: GuideDefinition[] = [
       'lawn fertilizer rate calculator',
     ],
     answerFirst:
-      'This guide is the label math: product lb = desired lb N ÷ (N% ÷ 100). For 1 lb N per 1,000 sq ft with 30-0-4, use about 3.3 lb of product per 1,000. Use the fertilizer calculator when you already know lawn area and want total product pounds. Penn State cites about 2 lb N per 1,000 per season as a starting rate; follow the label and local law.',
+      'This guide is the label math: product lb = desired lb N ÷ (N% ÷ 100). For 1 lb N per 1,000 sq ft with 30-0-4, use about 3.3 lb of product per 1,000. Use the fertilizer calculator for lawn-area totals. Penn State cites about 2 lb N per 1,000 per season as a starting rate—follow the label.',
     relatedToolSlugs: ['fertilizer-calculator', 'grass-seed-calculator', 'sod-calculator'],
     relatedGuideSlugs: ['grass-seed-per-sq-ft', 'topsoil-vs-garden-soil'],
     datePublished: '2026-10-23',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-06',
   }),
   g({
     slug: 'raised-bed-soil-mix-4x8',
@@ -358,7 +358,7 @@ export const guides: GuideDefinition[] = [
     slug: 'how-much-paint-for-a-room',
     title: 'How Many Gallons of Paint Do I Need?',
     description:
-      'How many gallons of paint do I need for walls by room size and coats. Coverage table (sq ft per gallon), door/window deductions, and a free paint calculator.',
+      'How many gallons of paint do I need by room size. Typical coverage is ~250–400 sq ft per gallon; YardTally defaults to 350. Room table + free calculator.',
     h1: 'How Many Gallons of Paint Do I Need?',
     primaryKeyword: 'how many gallons of paint do I need',
     secondaryKeywords: [
@@ -370,11 +370,11 @@ export const guides: GuideDefinition[] = [
       'paint coverage per gallon',
     ],
     answerFirst:
-      'Gallons ≈ paintable wall area × coats ÷ coverage. BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; YardTally defaults to 350. A typical 12×12×8 room after one door and two windows needs about two gallons for two coats—confirm the can and run the paint calculator.',
+      'One gallon of interior wall paint typically covers about 250–400 sq ft per coat (BEHR ULTRA / PREMIUM PLUS band); YardTally plans at 350. Gallons ≈ paintable wall area × coats ÷ coverage. A 12×12×8 room after one door and two windows needs about two gallons for two coats—confirm the can and run the paint calculator.',
     relatedToolSlugs: ['paint-calculator', 'fence-calculator', 'deck-material-calculator'],
     relatedGuideSlugs: ['deck-material-list-12x16', 'retaining-wall-blocks-and-base'],
     datePublished: '2026-10-23',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-06',
   }),
   g({
     slug: 'paver-base-gravel-and-sand-depth',
@@ -709,7 +709,7 @@ export const guides: GuideDefinition[] = [
       'frost depth for deck footings',
     ],
     answerFirst:
-      'A Sonotube is a cardboard form. The concrete pier poured inside it is the footing for many deck posts, so you do not always pour a separate pad underneath—local code and soil still decide diameter and depth. The IRC leaves frost depth to each jurisdiction; QUIKRETE says footings typically must extend below frost. A 12-inch × 4 ft tube needs about six 80 lb bags after 5% waste.',
+      'A Sonotube is a cardboard form; the pier poured inside is often the footing—local frost and soil still set diameter and depth. QUIKRETE says footings typically must extend below frost. A 12″ tube needs about two 80 lb bags per foot before waste (~six for 4 ft after 5% waste). Use the Sonotube calculator for live totals.',
     relatedToolSlugs: [
       'sonotube-concrete-calculator',
       'deck-footing-calculator',
@@ -724,7 +724,7 @@ export const guides: GuideDefinition[] = [
       'deck-material-list-12x16',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-06',
   }),
   g({
     slug: 'lumber-weight-chart',
@@ -738,6 +738,7 @@ export const guides: GuideDefinition[] = [
       '2x4 weight per foot',
       'how much does a 2x4x8 weigh',
       'lumber weight per foot',
+      'dimensional lumber weight',
       'pressure treated lumber weight',
     ],
     answerFirst:
@@ -752,7 +753,7 @@ export const guides: GuideDefinition[] = [
       'deck-material-list-16x24',
     ],
     datePublished: '2026-11-22',
-    dateModified: '2026-11-25',
+    dateModified: '2026-12-06',
   }),
 ];
 

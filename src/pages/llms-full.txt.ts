@@ -51,6 +51,7 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - How many bags of concrete per fence post? → ${origin}/guides/how-much-concrete-for-fence-posts/
 - Do I need a footing under a Sonotube? → ${origin}/guides/sonotube-footing-and-depth/
 - How deep should a Sonotube be? → ${origin}/guides/sonotube-footing-and-depth/
+- How many bags of concrete per foot of Sonotube? → ${origin}/guides/sonotube-footing-and-depth/
 - How many bags of concrete for a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
 - How much area will one gallon of paint cover? → ${origin}/guides/how-much-paint-for-a-room/
 - How much paint for a small bathroom? → ${origin}/guides/how-much-paint-for-a-room/

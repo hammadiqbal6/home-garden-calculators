@@ -2061,7 +2061,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['lumber-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-06',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2159,10 +2159,10 @@ export const tools: ToolDefinition[] = [
     ],
     title: 'Concrete Slab Cost Calculator',
     description:
-      'Concrete slab cost calculator: enter your ready-mix or bag prices for total and $/sq ft. A 10×10×4″ pour is ~1.36 cu yd with 10% waste.',
+      'Concrete slab cost calculator for yards, bags, and $/sq ft from your ready-mix or bag prices. Example: 10×10×4″ ≈ 1.36 cu yd after 10% waste.',
     h1: 'Concrete Slab Cost Calculator',
     answerFirst:
-      'A 10×10 slab at 4 inches is about 1.23 cu yd before waste (~1.36 cu yd with 10% waste). Published US ready-mix planning bands often sit near $160–$195 per cubic yard (materials)—about $2–$2.40 per sq ft at 4 inches before waste, fees, and labor. This calculator multiplies your quote (or bag price) by volume, then adds optional gravel, rebar, forms, delivery, and labor you enter. Defaults are labeled examples; confirm local prices.',
+      'This concrete slab cost calculator turns size into yards or bags, then multiplies by your ready-mix or bag price. A 10×10×4″ patio is ~1.23 cu yd before waste (~1.36 cu yd / ~62 × 80 lb bags after 10%). At a labeled $160/yd example, materials land near $217 (~$2.17/sq ft)—replace with your plant quote.',
     summary: 'Slab volume priced with your ready-mix or bag quotes plus optional add-ons.',
     calculatorId: 'concrete-slab-cost',
     relatedSlugs: [
@@ -2241,7 +2241,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-slab-cost-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-06',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },

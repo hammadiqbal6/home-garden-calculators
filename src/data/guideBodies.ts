@@ -1090,7 +1090,7 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
       </ul>
   `,
-  'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Key takeaway:</strong> How many gallons of paint you need = paintable wall area × coats ÷ coverage (sq ft per gallon). BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints; YardTally defaults to 350. Subtract doors and windows, multiply by coats, and read your can.</div>
+  'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Direct answer:</strong> One gallon typically covers about <strong>250–400 sq ft per coat</strong> on interior walls (BEHR ULTRA / PREMIUM PLUS published band). YardTally’s default is <strong>350 sq ft/gal</strong>. Gallons ≈ paintable wall area × coats ÷ coverage. Subtract doors and windows, multiply by coats, and read your can—then run the <a href="/calculators/paint-calculator/">paint calculator</a>.</div>
 
       <h2>Paint coverage per gallon (start here)</h2>
       <p>Use the label on the can you buy. Until then, plan inside BEHR’s published interior band of about <strong>250–400 sq ft per gallon per coat</strong> for several ULTRA and PREMIUM PLUS products. YardTally’s <a href="/calculators/paint-calculator/">paint calculator</a> defaults to <strong>350 sq ft/gal</strong>.</p>
@@ -1107,17 +1107,21 @@ export const guideBodies: Record<string, string> = {
       </div>
       <div class="table-scroll">
       <table>
-        <caption>Gallons for common rooms (8 ft ceilings, 2 coats @ 350 sq ft/gal, one door + one window deducted)</caption>
-        <thead><tr><th>Room</th><th>Approx. paintable walls</th><th>Gallons (2 coats)</th></tr></thead>
+        <caption>Common room sizes → gallons needed (8 ft ceilings, 2 coats @ 350 sq ft/gal)</caption>
+        <thead><tr><th>Room (L×W)</th><th>Openings deducted</th><th>Paintable walls</th><th>Gallons (2 coats)</th><th>Buy (same tint)</th></tr></thead>
         <tbody>
-          <tr><td>10×10</td><td>~300 sq ft</td><td>~1.7 gal</td></tr>
-          <tr><td>12×12</td><td>~334 sq ft</td><td>~1.9 gal</td></tr>
-          <tr><td>12×14</td><td>~366 sq ft</td><td>~2.1 gal</td></tr>
-          <tr><td>12×16</td><td>~430 sq ft</td><td>~2.5 gal</td></tr>
+          <tr><td>5×8 bath</td><td>1 door + 1 small window</td><td>~173 sq ft</td><td>~1.0 gal</td><td>1 gal</td></tr>
+          <tr><td>8×10</td><td>1 door + 1 window</td><td>~253 sq ft</td><td>~1.4 gal</td><td>2 gal</td></tr>
+          <tr><td>10×10</td><td>1 door + 1 window</td><td>~285 sq ft</td><td>~1.6 gal</td><td>2 gal</td></tr>
+          <tr><td>10×12</td><td>1 door + 1 window</td><td>~317 sq ft</td><td>~1.8 gal</td><td>2 gal</td></tr>
+          <tr><td>12×12</td><td>1 door + 2 windows</td><td>~334 sq ft</td><td>~1.9 gal</td><td>2 gal</td></tr>
+          <tr><td>12×14</td><td>1 door + 2 windows</td><td>~366 sq ft</td><td>~2.1 gal</td><td>3 gal</td></tr>
+          <tr><td>12×16</td><td>1 door + 2 windows</td><td>~398 sq ft</td><td>~2.3 gal</td><td>3 gal</td></tr>
+          <tr><td>14×16</td><td>1 door + 2 windows</td><td>~430 sq ft</td><td>~2.5 gal</td><td>3 gal</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Metric shoppers: ~8.6 m² per liter ≈ 350 sq ft per gallon. Always override coverage with the product data sheet.</p>
+      <p>Door ≈ 20 sq ft and window ≈ 15 sq ft in these rows (same defaults as the calculator). Metric shoppers: ~8.6 m² per liter ≈ 350 sq ft per gallon. Always override coverage with the product data sheet.</p>
 
       <h2>How many square feet does a gallon of paint cover?</h2>
       <p>BEHR lists about 250–400 sq ft per gallon per coat for several ULTRA and PREMIUM PLUS interior paints. YardTally defaults to 350. Rough texture, primer needs, and big color changes push you toward the low end. Read the can in your hand—not a generic blog chart.</p>
@@ -2307,9 +2311,38 @@ export const guideBodies: Record<string, string> = {
       </ul>
   `,
 
-  'sonotube-footing-and-depth': `      <div class="takeaway"><strong>Key takeaway:</strong> A Sonotube is a cardboard form. For many deck posts the concrete poured inside the tube <em>is</em> the footing, so you do not automatically pour a separate pad under every tube—local frost depth, soil bearing, and the permit still control diameter and depth. QUIKRETE’s deck-footing steps say footings typically must extend below frost. A 12-inch × 4&nbsp;ft tube needs about six 80&nbsp;lb bags after 5% waste.</div>
+  'sonotube-footing-and-depth': `      <div class="takeaway"><strong>Key takeaway:</strong> A Sonotube is a cardboard form. For many deck posts the concrete poured inside the tube <em>is</em> the footing, so you do not automatically pour a separate pad under every tube—local frost depth, soil bearing, and the permit still control diameter and depth. QUIKRETE’s deck-footing steps say footings typically must extend below frost. A 12-inch tube needs about <strong>two 80&nbsp;lb bags per foot</strong> before waste (~six bags for a 4&nbsp;ft tube after 5% waste).</div>
 
-      <p>Bag counts and πr²h math live on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> (bags by diameter and height). This page answers the footing and depth questions that show up next to those searches. Still need a pier count from deck size and spacing? Start with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Continuous strip or pad footings under walls belong on the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>, not this tube page.</p>
+      <p><strong>Need bags and yards for your diameters?</strong> Open the free <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> for live πr²h totals, mixed tube sizes, and optional bell/pad bases—then come back here for frost depth and “do I need a footing under the tube?”. Still need a pier count from deck size and spacing? Start with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Continuous strip or pad footings under walls belong on the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>, not this tube page.</p>
+
+      <h2>Sonotube diameter → bags of concrete per foot</h2>
+      <p>Volume per foot = π × (Ø ÷ 24)² with Ø in inches. Bags = ceil(cu ft per ft ÷ bag yield). Multiply by height and pier count, then add waste. Yields match QUIKRETE Concrete Mix No. 1101: about 0.30 / 0.375 / 0.45 / 0.60 cu ft for 40 / 50 / 60 / 80 lb. Same numbers as the calculator’s bags-per-foot chart.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Bags per foot of height before waste (QUIKRETE 1101 yields)</caption>
+        <thead>
+          <tr>
+            <th>Inside Ø</th>
+            <th>Cu ft / ft</th>
+            <th>40 lb</th>
+            <th>50 lb</th>
+            <th>60 lb</th>
+            <th>80 lb</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>8″</td><td>0.349</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
+          <tr><td>10″</td><td>0.545</td><td>2</td><td>2</td><td>2</td><td>1</td></tr>
+          <tr><td>12″</td><td>0.785</td><td>3</td><td>3</td><td>2</td><td>2</td></tr>
+          <tr><td>14″</td><td>1.069</td><td>4</td><td>3</td><td>3</td><td>2</td></tr>
+          <tr><td>16″</td><td>1.396</td><td>5</td><td>4</td><td>4</td><td>3</td></tr>
+          <tr><td>18″</td><td>1.767</td><td>6</td><td>5</td><td>4</td><td>3</td></tr>
+          <tr><td>20″</td><td>2.182</td><td>8</td><td>6</td><td>5</td><td>4</td></tr>
+          <tr><td>24″</td><td>3.142</td><td>11</td><td>9</td><td>7</td><td>6</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Example: 12″ × 4 ft → 0.785 × 4 ≈ 3.14 cu ft → six 80 lb bags before waste (ceil(3.14 ÷ 0.60)). With the calculator’s default 5% waste, the same pour still rounds to six 80 lb bags. Enter diameter, height, and pier count on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for live totals.</p>
 
       <h2>Do I need a footing under a Sonotube?</h2>
       <p>Often, no separate “footing under the tube” is required because the poured pier itself is the footing. The tube shapes the column; the concrete bears on firm soil at the bottom of the hole. Some jobs still use a wider poured bell, a Bigfoot-style base form, or a pad poured first with the tube set into plastic concrete when soil is weak or the post carries a large tributary area.</p>

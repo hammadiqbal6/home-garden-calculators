@@ -39,6 +39,7 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - Concrete footing calculator (strip and pad)? → ${origin}/calculators/concrete-footing-calculator/
 - How much concrete in a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
 - Do I need a footing under a Sonotube? → ${origin}/guides/sonotube-footing-and-depth/
+- How many bags of concrete per foot of Sonotube? → ${origin}/guides/sonotube-footing-and-depth/
 - How many bags of concrete for a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
 - Sonotube concrete calculator (bags by diameter)? → ${origin}/calculators/sonotube-concrete-calculator/
 - How many gallons of paint do I need? → ${origin}/guides/how-much-paint-for-a-room/

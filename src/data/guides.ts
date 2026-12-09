@@ -256,18 +256,19 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'raised-bed-soil-mix-4x8',
-    title: 'Raised Bed Soil Mix for a 4x8: Ratios & Cu Ft',
+    title: '4x8 Raised Bed Soil Mix: Mel’s Mix Cu Ft',
     description:
-      'Raised bed soil mix for a 4×8 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 4x8: Ratios & Cu Ft',
+      '4×8 raised bed soil mix for vegetable beds: Mel’s Mix–style thirds, Iowa State ratios, and 1.5/2/3 cu ft bag counts at 6–12 in. Free calculator linked.',
+    h1: '4x8 Raised Bed Soil Mix: Mel’s Mix Cu Ft',
     primaryKeyword: 'raised bed soil mix 4x8',
     secondaryKeywords: [
       'how much soil for 4x8 raised bed',
       'good soil mix for raised bed',
       'raised bed soil depth',
+      'Mel’s Mix 4x8 volumes',
     ],
     answerFirst:
-      'A 4×8 ft raised bed filled 12 inches deep needs 32 cubic feet of mix (about 1.19 cubic yards). Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+      'A 4×8 vegetable bed filled 12 inches deep needs 32 cubic feet of mix (about 1.19 cubic yards)—about 22 bags at 1.5 cu ft. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Mel’s Mix–style thirds split that 32 cu ft into ~10.7 cu ft each.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -277,22 +278,23 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'raised-bed-soil-mix-4x4',
-    title: 'Raised Bed Soil Mix for a 4x4: Ratios & Cu Ft',
+    title: '4x4 Raised Bed Soil Mix: Patio Bag List',
     description:
-      'Raised bed soil mix for a 4×4 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 4x4: Ratios & Cu Ft',
+      '4×4 raised bed soil mix for patio herb beds: bag-only shopping lists, Iowa/UMN ratios, and 1.5/2/3 cu ft bag counts for 6–12 in fills.',
+    h1: '4x4 Raised Bed Soil Mix: Patio Bag List',
     primaryKeyword: 'raised bed soil mix 4x4',
     secondaryKeywords: [
       'how much soil for 4x4 raised bed',
       'good soil mix for raised bed 4x4',
       '4x4 raised bed soil depth',
+      '4x4 raised bed soil bags',
     ],
     answerFirst:
-      'A 4×4 ft raised bed filled 12 inches deep needs 16 cubic feet of mix (about 0.59 cubic yards), roughly 11 bags at 1.5 cu ft each. Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
+      'A 4×4 patio or herb bed filled 12 inches deep needs 16 cubic feet (about 0.59 cubic yards)—roughly 11 bags at 1.5 cu ft, 8 at 2 cu ft, or 6 at 3 cu ft. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Bag shopping fits this footprint cleanly.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-3x6',
@@ -302,22 +304,23 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'raised-bed-soil-mix-3x6',
-    title: 'Raised Bed Soil Mix for a 3x6: Ratios & Cu Ft',
+    title: '3x6 Raised Bed Soil Mix: Narrow Access',
     description:
-      'Raised bed soil mix for a 3×6 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 3x6: Ratios & Cu Ft',
+      '3×6 raised bed soil mix for against-wall or balcony layouts: reach-friendly fill volumes, Clemson width notes, and bag counts at 6–12 in.',
+    h1: '3x6 Raised Bed Soil Mix: Narrow Access',
     primaryKeyword: 'raised bed soil mix 3x6',
     secondaryKeywords: [
       'how much soil for 3x6 raised bed',
       'good soil mix for raised bed 3x6',
       '3x6 raised bed soil calculator',
+      'narrow raised bed soil volume',
     ],
     answerFirst:
-      'A 3×6 ft raised bed filled 12 inches deep needs 18 cubic feet of mix (about 0.67 cubic yards), roughly 12 bags at 1.5 cu ft each. Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
+      'A 3×6 narrow-access bed filled 12 inches deep needs 18 cubic feet (about 0.67 cubic yards)—about 12 bags at 1.5 cu ft. The 3 ft width lets you tend from one side against a wall or balcony rail. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -327,22 +330,23 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'raised-bed-soil-mix-4x12',
-    title: 'Raised Bed Soil Mix for a 4x12: Ratios & Cu Ft',
+    title: '4x12 Raised Bed Soil Mix: Bulk Lasagna',
     description:
-      'Raised bed soil mix for a 4×12 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 4x12: Ratios & Cu Ft',
+      '4×12 raised bed soil mix at bulk scale: 1.78 cu yd at 12 in, Iowa State volumes, OSU lasagna layering splits, and bag counts for 6–12 in.',
+    h1: '4x12 Raised Bed Soil Mix: Bulk Lasagna',
     primaryKeyword: 'raised bed soil mix 4x12',
     secondaryKeywords: [
       'how much soil for 4x12 raised bed',
       'good soil mix for raised bed 4x12',
       '4x12 raised bed soil bags',
+      'lasagna fill raised bed 4x12',
     ],
     answerFirst:
-      'A 4×12 ft raised bed filled 12 inches deep needs 48 cubic feet of mix (about 1.78 cubic yards), roughly 32 bags at 1.5 cu ft each. Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
+      'A 4×12 bed filled 12 inches deep needs 48 cubic feet (about 1.78 cubic yards)—roughly 32 bags at 1.5 cu ft. Bulk delivery usually wins past about a yard and a half. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost; lasagna layers can cut bought mix on the lower lifts.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -352,7 +356,7 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-much-paint-for-a-room',

@@ -757,339 +757,282 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://yardandgarden.extension.iastate.edu/how-to/all-about-tall-fescue-low-maintenance-alternative-kentucky-bluegrass" rel="noopener noreferrer">Iowa State Extension – Tall fescue fertility (about 1 lb N late fall for low-maintenance lawns)</a></li>
       </ul>
   `,
-  'raised-bed-soil-mix-4x8': `      <div class="takeaway"><strong>Key takeaway:</strong> Soil volume for a raised bed is length × width × depth using interior dimensions. A 4×8 ft bed 12 in deep holds 32 cu ft (about 1.19 cu yd). Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.</div>
+  'raised-bed-soil-mix-4x8': `      <div class="takeaway"><strong>Key takeaway:</strong> A classic 4×8 vegetable bed filled 12 in deep holds <strong>32 cu ft</strong> (about 1.19 cu yd)—roughly 22 bags at 1.5 cu ft, 16 at 2 cu ft, or 11 at 3 cu ft. Iowa State Extension’s raised-bed FAQ lists equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Many square-foot gardeners instead split that 32 cu ft into Mel’s Mix–style thirds (~10.7 cu ft each of compost, peat, and vermiculite).</div>
 
-      <h2>How much soil for a 4×8?</h2>
-      <p>Volume is length × width × depth using interior dimensions. A 4×8 ft bed 12 in deep holds 32 cu ft (about 1.19 cu yd). Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Measure inside the boards, not outside.</p>
-      <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
-      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
+      <h2>How much soil for a 4×8 vegetable bed?</h2>
+      <p>Interior math first: 4 × 8 × (depth ÷ 12). At a foot of fill you need 32 cu ft. That’s the workhorse backyard footprint—wide enough for tomatoes and peppers in a grid, short enough that you can still reach the middle from either long side without walking on the mix.</p>
+      <p>Run the numbers in the <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> if you change depth. Paths and leveling outside the box belong on the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, check the <a href="/guides/mulch-depth-guide/">mulch depth guide</a> and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Bag labels make more sense once you’ve read <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Smaller patio or bulk-delivery sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
 
-      <h2>What is a good soil mix?</h2>
-      <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
-      <p>At 12 inches depth (32 cu ft total), an equal-parts mix is about 10.7 cu ft of each component. A 70/30 mix is about 22.4 cu ft topsoil and 9.6 cu ft compost. Pick one coherent recipe and stick to it rather than stacking every internet blend at once.</p>
+      <h2>Mel’s Mix–style volumes for a 4×8</h2>
+      <p>Square Foot Gardening’s Mel’s Mix is a popular soilless-style blend: one-third compost, one-third peat moss (or a peat alternative), and one-third coarse vermiculite by volume. On a full 32 cu ft fill that’s about <strong>10.7 cu ft of each</strong>. You’re buying structure and drainage, not native mineral soil—plan for annual compost top-offs as the organic fraction shrinks.</p>
+      <p>Iowa State Extension takes a different route. Their FAQ calls equal parts topsoil, organic matter, and coarse sand an excellent mix, or about 70% topsoil with 30% compost. At 32 cu ft, equal parts are also ~10.7 cu ft each; a 70/30 split is about <strong>22.4 cu ft topsoil and 9.6 cu ft compost</strong>. Pick Mel’s Mix or an Iowa-style mineral blend—don’t dump both recipes into the same box.</p>
 
-      <h2>How deep should the soil be?</h2>
-      <p>Depth depends on crops and whether roots can enter native soil below. Many vegetables grow well in about a foot of improved media. Deep-rooted crops appreciate more. If the bed sits on open ground and you loosen native soil below, a 10–12 inch fill may behave deeper than the same fill on a sealed patio.</p>
-      <p>On hardscape, plan the full root depth inside the box and favor mixes that drain freely so the bed doesn't become a stagnant tub after storms. Width matters for access: many gardeners keep beds near 3–4 ft wide so they never step on the growing media.</p>
-
-      <h2>How bed volume is calculated</h2>
-      <p><strong>Cubic feet = length (ft) × width (ft) × (depth in inches ÷ 12).</strong></p>
-      <p><strong>Cubic yards = cubic feet ÷ 27.</strong></p>
-      <p>Depth is the finished soil depth you want after settling, not the board height if you leave freeboard at the top.</p>
-
-      <h2>Worked example: 4×8 bed at 12 in and 18 in</h2>
-      <p>Interior footprint = 4 × 8 = 32 sq ft.</p>
-      <p>At 12 in depth: 32 × (12÷12) = <strong>32 cu ft ≈ 1.185 cu yd</strong>. At 1.5 cu ft per bag that is about <strong>22 bags</strong> before you blend multiple products (matches raised-bed calculator output).</p>
-      <p>At 18 in depth: 32 × 1.5 = <strong>48 cu ft ≈ 1.778 cu yd</strong>, roughly <strong>32</strong> of those 1.5 cu ft bags.</p>
-
-      <h2>Volume and bag planning table</h2>
+      <h2>Depth table: 6, 8, 10, and 12 inches</h2>
+      <p>Depth is finished soil after settling, not board height if you leave freeboard. Bag counts use ceil(cu ft ÷ bag size) for common 1.5, 2, and 3 cu ft bags.</p>
       <div class="table-scroll">
       <table>
-        <caption>4×8 ft raised bed fill volumes by soil depth (interior dimensions)</caption>
+        <caption>4×8 ft interior fill volumes and bag counts by depth</caption>
         <thead>
-          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th></tr>
+          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th><th>~2 cu ft bags</th><th>~3 cu ft bags</th></tr>
         </thead>
         <tbody>
-          <tr><td>6"</td><td>16</td><td>0.59</td><td>11</td></tr>
-          <tr><td>8"</td><td>21.3</td><td>0.79</td><td>15</td></tr>
-          <tr><td>12"</td><td>32</td><td>1.19</td><td>22</td></tr>
-          <tr><td>18"</td><td>48</td><td>1.78</td><td>32</td></tr>
-          <tr><td>24"</td><td>64</td><td>2.37</td><td>43</td></tr>
+          <tr><td>6"</td><td>16</td><td>0.59</td><td>11</td><td>8</td><td>6</td></tr>
+          <tr><td>8"</td><td>21.3</td><td>0.79</td><td>15</td><td>11</td><td>8</td></tr>
+          <tr><td>10"</td><td>26.7</td><td>0.99</td><td>18</td><td>14</td><td>9</td></tr>
+          <tr><td>12"</td><td>32</td><td>1.19</td><td>22</td><td>16</td><td>11</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Bulk delivery often becomes cheaper near or above one cubic yard if you can wheelbarrow from the driveway. Bagged mixes win on small top-ups and patio beds with no native soil contact.</p>
+      <p>Shallow 6–8 in fills suit leafy greens when roots can punch into loosened native soil below. Tomatoes, peppers, and root crops usually want closer to a foot of media—especially on a patio where the box is the entire root zone.</p>
 
-      <h2>Step-by-step</h2>
+      <h2>Worked example: first fill at 12 inches</h2>
+      <p>Interior footprint = 32 sq ft. At 12 in: 32 × 1 = <strong>32 cu ft ≈ 1.19 cu yd</strong>. Shopping Mel’s Mix thirds means three ~10.7 cu ft piles (compost / peat / vermiculite). Shopping Iowa 70/30 means ~22.4 cu ft topsoil plus ~9.6 cu ft compost. Bagged only at 1.5 cu ft: about <strong>22 bags</strong> before you mix products.</p>
+      <p>Formula reminder: <strong>cu ft = L × W × (depth in ÷ 12)</strong>; <strong>cu yd = cu ft ÷ 27</strong>. Measure inside the boards—outside length quietly pads the order.</p>
+
+      <h2>Worked example: spring top-off after settling</h2>
+      <p>A year later the bed often sinks an inch or two as air pockets collapse and compost breaks down. A 2 in top-off across 32 sq ft is 32 × (2÷12) = <strong>5.3 cu ft</strong>—about four 1.5 cu ft bags of compost-heavy mix, or two 3 cu ft bags. You’re refreshing the surface, not rebuilding Mel’s Mix from scratch. Water it in, then mulch; see the mulch depth guide for 2–3 in bed norms.</p>
+
+      <h2>Building and filling a 4×8 for vegetables</h2>
       <ol>
-        <li>Build or place the frame on a level, well-drained spot; confirm interior length and width with a tape.</li>
-        <li>Choose crop-appropriate depth (many gardeners start near 10–12 in of quality media).</li>
-        <li>Calculate volume with the formula or raised-bed calculator.</li>
-        <li>Select an Iowa-style mix (equal parts topsoil / organic matter / coarse sand, or ~70% topsoil / ~30% compost) or a reputable bagged raised-bed mix.</li>
-        <li>Remove sod if present and loosen native soil at the base when the bed sits on ground so layers don't perch water.</li>
-        <li>Add mix in lifts and incorporate into the existing soil as Iowa recommends, lightly firming without compacting like a road base.</li>
-        <li>Water to settle, top off, soil-test after settling, then mulch paths and bed surfaces as appropriate.</li>
+        <li>Level the frame on well-drained ground; tape the interior 4×8, not the outside of the lumber.</li>
+        <li>Pick depth for your crops (many vegetable beds land near 10–12 in of quality media).</li>
+        <li>Decide Mel’s Mix thirds or an Iowa-style topsoil/compost (/sand) recipe—one coherent plan.</li>
+        <li>Strip sod if needed and loosen native soil at the base so layers don’t perch water.</li>
+        <li>Add mix in lifts, blending as Iowa recommends when you’re using mineral soil; don’t compact like road base.</li>
+        <li>Water to settle, top off once, soil-test after a few weeks, then plant and mulch.</li>
       </ol>
 
-      <h2>What usually bites people</h2>
+      <h2>What usually bites a 4×8 build</h2>
       <ul>
-        <li>Order a little extra; mixes settle and compost volume shrinks over a season.</li>
-        <li>Ask bulk yards about screening, weed seeds, and whether the “topsoil” is sandy loam or heavy clay.</li>
-        <li>Keep treated lumber ratings appropriate for garden contact if you use pressure-treated sides.</li>
-        <li>Replenish organic matter annually; beds shrink as carbon decomposes.</li>
-        <li>Use mulch to cut evaporation; see the mulch depth guide for 2–3 in bed norms.</li>
+        <li>Ordering from outside board dimensions on a “4×8 kit” that measures smaller inside.</li>
+        <li>Filling only with compost or manure—too rich, too soft, and it shrinks hard.</li>
+        <li>Skipping drainage on a sealed patio so the classic veg bed becomes a bathtub.</li>
+        <li>Treating Mel’s Mix vermiculite volumes as optional fluff; without aeration the bed packs.</li>
+        <li>Forgetting annual organic matter; carbon burns down and the rim shows bare board.</li>
       </ul>
 
-      <h2>Common mistakes</h2>
-      <ul>
-        <li>Buying “4×8” volume using outside board dimensions.</li>
-        <li>Filling only with pure compost or pure manure.</li>
-        <li>Creating a bathtub on compacted subgrade with no drainage path.</li>
-        <li>Mixing unreliable units (inches of depth treated as feet).</li>
-        <li>Assuming every bag labeled “garden soil” matches mineral topsoil; read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
-      </ul>
+      <h2>Depth vs native soil contact</h2>
+      <p>Oregon State Extension notes that when a frame sits on native soil, loosening about 6 in below and blending as you fill (sometimes called double digging) helps roots push deeper than the board height alone. On a classic 4×8 vegetable bed over lawn, that trick stretches a 10–12 in purchased fill. On a sealed patio you don’t get that bonus—plan the full root depth inside the box and favor freer-draining mixes.</p>
 
-      <h2>Settling, top-offs, and weight</h2>
-      <p>Freshly filled beds settle as air pockets collapse and organic matter breaks down, so it's normal to top off an inch or two after the first season. Fill to just below the rim at first so water doesn't wash soil over the edge. Mix components thoroughly rather than stacking abrupt layers that can slow water movement.</p>
-      <p>Soil is heavy when wet. A full 4×8 bed is a substantial load for a deck or rooftop not designed for it. For deliveries over about one cubic yard, bulk soil is typically less expensive per cubic foot than bagged product, but you need a place for the pile and a plan to move it promptly.</p>
-
-      <p>Use interior dimensions. Outside board measurements quietly inflate the soil order.</p>
+      <h2>When bags still beat bulk on a 4×8</h2>
+      <p>At ~1.2 cu yd you’re near the usual bulk-delivery break-even, but bagged Mel’s Mix components (especially vermiculite) are often sold in bags anyway. If the truck can’t reach the backyard, 22 of the 1.5 cu ft bags—or 11 of the 3 cu ft size—still finish a 12 in fill without a driveway pile. For true bulk economics on a longer box, jump to the <a href="/guides/raised-bed-soil-mix-4x12/">4×12 guide</a>.</p>
 
       <h2>Sources</h2>
       <ul class="sources">
         <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
+        <li><a href="https://extension.umaine.edu/publications/2761e/" rel="noopener noreferrer">University of Maine Extension – Gardening in Small Spaces (Bulletin #2761; Square Foot Gardening mix = equal volumes peat or coir, coarse vermiculite, and compost; 4×4 at 6 in needs 8 cu ft)</a></li>
+        <li><a href="https://squarefootgardening.org/method/" rel="noopener noreferrer">Square Foot Gardening Foundation – Method (Mel’s Mix equal volumes compost, peat or coir, coarse vermiculite)</a></li>
+        <li><a href="https://extension.oregonstate.edu/catalog/pub/fs-270-raised-bed-gardening" rel="noopener noreferrer">Oregon State Extension – Raised bed gardening (FS 270; loosen native soil under framed beds)</a></li>
       </ul>
   `,
-  'raised-bed-soil-mix-4x4': `      <div class="takeaway"><strong>Key takeaway:</strong> Soil volume for a raised bed is length × width × depth using interior dimensions. A 4×4 bed 12 in deep holds 16 cu ft (about 0.59 cu yd), roughly <strong>11</strong> bags at 1.5 cu ft each. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.</div>
+  'raised-bed-soil-mix-4x4': `      <div class="takeaway"><strong>Key takeaway:</strong> A square 4×4 patio or herb bed filled 12 in deep holds <strong>16 cu ft</strong> (about 0.59 cu yd)—roughly <strong>11</strong> bags at 1.5 cu ft, <strong>8</strong> at 2 cu ft, or <strong>6</strong> at 3 cu ft. That’s a weekend cart trip, not a dump-truck order. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost—easy to assemble from labeled bags on a sealed patio.</div>
 
-      <h2>How much soil for a 4×4 raised bed?</h2>
-      <p>Volume is length × width × depth using interior dimensions. A 4×4 ft bed 12 in deep holds 16 cu ft (about 0.59 cu yd)—about 11 of the 1.5 cu ft bags before you blend products. Measure inside the boards, not outside.</p>
-      <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
-      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
+      <h2>How much soil for a 4×4 patio herb bed?</h2>
+      <p>Volume is still length × width × depth with interior tape measures. A 4×4 at 12 in is 16 cu ft—half a classic 4×8. Herbs, salad greens, and a couple of compact peppers fit the footprint without needing a bulk yard account.</p>
+      <p>Confirm with the <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a>. Use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a> only for paths beside the box. After planting, skim the <a href="/guides/mulch-depth-guide/">mulch depth guide</a> and <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a>. Product labels: <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Other footprints: <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
 
-      <h2>What is a good soil mix?</h2>
-      <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
-      <p>At 12 inches depth (16 cu ft total), an equal-parts mix is about 5.3 cu ft of each component. A 70/30 mix is about 11.2 cu ft topsoil and 4.8 cu ft compost. Pick one coherent recipe and stick to it rather than stacking every internet blend at once.</p>
+      <h2>UMN-style topsoil/compost ratios on a 4×4</h2>
+      <p>University of Minnesota Extension describes an ideal raised-bed mix as roughly <strong>½ to ⅔ topsoil</strong> with <strong>⅓ to ½ plant-based compost</strong>, and warns that too much compost can dry out and repel water. On a 16 cu ft (12 in) fill, a mid-range 60/40 split is about <strong>9.6 cu ft topsoil and 6.4 cu ft compost</strong>. That sits between Iowa’s 70/30 and a 50/50 bag stack—useful when your patio mix arrives as “garden soil” bags that already lean compost-heavy. UMN also notes bulk by the yard is generally cheaper than bags; on a half-yard 4×4, bags still win on convenience unless you’re filling several squares the same weekend.</p>
 
-      <h2>How deep should the soil be?</h2>
-      <p>Depth depends on crops and whether roots can enter native soil below. Many vegetables grow well in about a foot of improved media. Deep-rooted crops appreciate more. If the bed sits on open ground and you loosen native soil below, a 10–12 inch fill may behave deeper than the same fill on a sealed patio.</p>
-      <p>On hardscape, plan the full root depth inside the box and favor mixes that drain freely so the bed doesn't become a stagnant tub after storms. Width matters for access: many gardeners keep beds near 3–4 ft wide so they never step on the growing media.</p>
+      <h2>Bag-only shopping list (Iowa-style blend)</h2>
+      <p>On hardscape you usually can’t scrape native soil into the mix, so bagged components matter. Iowa’s FAQ lists equal parts topsoil, organic matter, and coarse sand as an excellent raised-bed recipe—or about 70% topsoil and 30% compost. At 16 cu ft, equal parts are about <strong>5.3 cu ft each</strong>. A 70/30 split is about <strong>11.2 cu ft topsoil and 4.8 cu ft compost</strong>.</p>
+      <p>Practical cart math at 12 in depth with 1.5 cu ft bags: roughly four bags of bagged topsoil/garden blend, four bags of compost, and three–four bags of a coarse sand or aeration product if you’re chasing the equal-parts recipe (adjust to the labels you find—bag volumes vary). Prefer a single “raised bed mix” SKU if the store’s blend already mirrors Iowa’s ratios; don’t stack every bag type “just in case.”</p>
 
-      <h2>How bed volume is calculated</h2>
-      <p><strong>Cubic feet = length (ft) × width (ft) × (depth in inches ÷ 12).</strong></p>
-      <p><strong>Cubic yards = cubic feet ÷ 27.</strong></p>
-      <p><strong>1.5 cu ft bags ≈ ceil(cubic feet ÷ 1.5).</strong></p>
-      <p>Depth is the finished soil depth you want after settling, not the board height if you leave freeboard at the top.</p>
-
-      <h2>Worked example: 4×4 bed at 12 in and 18 in</h2>
-      <p>Interior footprint = 4 × 4 = 16 sq ft.</p>
-      <p>At 12 in depth: 16 × (12÷12) = <strong>16 cu ft ≈ 0.59 cu yd</strong>. At 1.5 cu ft per bag that is about <strong>11 bags</strong> (matches raised-bed calculator output).</p>
-      <p>At 18 in depth: 16 × 1.5 = <strong>24 cu ft ≈ 0.89 cu yd</strong>, roughly <strong>16</strong> of those 1.5 cu ft bags.</p>
-
-      <h2>Volume and bag planning table</h2>
+      <h2>Depth table: 6, 8, 10, and 12 inches</h2>
+      <p>Herb beds on patios often run shallower than tomato boxes because you’re hauling every pound up stairs or across pavers. Counts below use ceil(cu ft ÷ bag size).</p>
       <div class="table-scroll">
       <table>
-        <caption>4×4 ft raised bed fill volumes by soil depth (interior dimensions)</caption>
+        <caption>4×4 ft interior fill volumes and bag counts by depth</caption>
         <thead>
-          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th></tr>
+          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th><th>~2 cu ft bags</th><th>~3 cu ft bags</th></tr>
         </thead>
         <tbody>
-          <tr><td>6"</td><td>8</td><td>0.30</td><td>6</td></tr>
-          <tr><td>8"</td><td>10.6667</td><td>0.40</td><td>8</td></tr>
-          <tr><td>12"</td><td>16</td><td>0.59</td><td>11</td></tr>
-          <tr><td>18"</td><td>24</td><td>0.89</td><td>16</td></tr>
-          <tr><td>24"</td><td>32</td><td>1.19</td><td>22</td></tr>
+          <tr><td>6"</td><td>8</td><td>0.30</td><td>6</td><td>4</td><td>3</td></tr>
+          <tr><td>8"</td><td>10.7</td><td>0.40</td><td>8</td><td>6</td><td>4</td></tr>
+          <tr><td>10"</td><td>13.3</td><td>0.49</td><td>9</td><td>7</td><td>5</td></tr>
+          <tr><td>12"</td><td>16</td><td>0.59</td><td>11</td><td>8</td><td>6</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Bulk delivery often becomes cheaper near or above one cubic yard if you can wheelbarrow from the driveway. Bagged mixes win on small top-ups and patio beds with no native soil contact.</p>
+      <p>Six inches works for shallow herbs if drainage is excellent. Eight to ten inches is a sweet spot for basil, parsley, thyme, and salad mixes without turning the patio into a soil warehouse. Go to 12 in if you want a dwarf tomato or deeper-rooted annuals in the same square.</p>
 
-      <h2>Step-by-step</h2>
+      <h2>Worked example: bag-only first fill at 10 inches</h2>
+      <p>Interior footprint = 16 sq ft. At 10 in: 16 × (10÷12) = <strong>13.3 cu ft ≈ 0.49 cu yd</strong>. That’s about <strong>9</strong> of the 1.5 cu ft bags, <strong>7</strong> of the 2 cu ft bags, or <strong>5</strong> of the 3 cu ft bags. Split Iowa 70/30 as ~9.3 cu ft topsoil-side product and ~4.0 cu ft compost. Everything fits in one car trunk if you make two trips—or one trip with 3 cu ft bags.</p>
+
+      <h2>Worked example: midseason top-off without a truck</h2>
+      <p>After the first summer, a 4×4 often needs about 1–2 in of compost on top. Two inches over 16 sq ft is <strong>2.7 cu ft</strong>—two 1.5 cu ft compost bags with a little left, or one 3 cu ft bag. No bulk delivery, no pile on the driveway. Water lightly, scratch the compost into the top inch, and remulch so herbs don’t dry out on reflective pavers.</p>
+
+      <h2>Patio and weight notes for a 4×4</h2>
+      <p>Wet soil is dense. A full 12 in 4×4 is a serious load for a second-story deck or rooftop that wasn’t designed for planters—check structure before you fill. On grade-level concrete, drill or leave drainage gaps so the square box doesn’t pond. Fabric under the bed is optional; on a patio you’re mostly stopping grit from staining the slab, not fighting turf weeds.</p>
+
+      <h2>Step-by-step bag fill</h2>
       <ol>
-        <li>Build or place the frame on a level, well-drained spot; confirm interior length and width with a tape.</li>
-        <li>Choose crop-appropriate depth (many gardeners start near 10–12 in of quality media).</li>
-        <li>Calculate volume with the formula or <a href="/calculators/raised-bed-soil-calculator/">raised-bed calculator</a>.</li>
-        <li>Select an Iowa-style mix (equal parts topsoil / organic matter / coarse sand, or ~70% topsoil / ~30% compost) or a reputable bagged raised-bed mix.</li>
-        <li>Remove sod if present and loosen native soil at the base when the bed sits on ground so layers don't perch water.</li>
-        <li>Add mix in lifts and incorporate into the existing soil as Iowa recommends, lightly firming without compacting like a road base.</li>
-        <li>Water to settle, top off, soil-test after settling, then mulch paths and bed surfaces as appropriate.</li>
+        <li>Set the square frame level on pavers or a deck with proper drainage; confirm a true 4×4 interior.</li>
+        <li>Choose depth for herbs vs deeper crops (8–10 in is common for herb-only boxes).</li>
+        <li>Buy one Iowa-aligned recipe in bags—equal parts or ~70/30—or a labeled raised-bed mix.</li>
+        <li>Stage bags next to the bed; cut and pour in lifts so you can stir without compacting.</li>
+        <li>Water to settle, top off once, plant, then mulch lightly so stems stay dry.</li>
       </ol>
 
-      <h2>What usually bites people</h2>
+      <h2>Mistakes that hit small patio beds</h2>
       <ul>
-        <li>Order a little extra; mixes settle and compost volume shrinks over a season.</li>
-        <li>Ask bulk yards about screening, weed seeds, and whether the “topsoil” is sandy loam or heavy clay.</li>
-        <li>Keep treated lumber ratings appropriate for garden contact if you use pressure-treated sides.</li>
-        <li>Replenish organic matter annually; beds shrink as carbon decomposes.</li>
-        <li>Use mulch to cut evaporation; see the mulch depth guide for 2–3 in bed norms.</li>
+        <li>Buying “4×4” volume from outside kit dimensions when the liner is smaller.</li>
+        <li>Using only potting mix meant for containers; it can be too light and hydrophobic when it dries.</li>
+        <li>Skipping drainage holes or a gap at the base on sealed hardscape.</li>
+        <li>Ordering bulk for 0.5 cu yd and paying a short-load fee that exceeds bag prices.</li>
+        <li>Assuming every “garden soil” bag matches mineral topsoil—read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
       </ul>
-
-      <h2>Common mistakes</h2>
-      <ul>
-        <li>Buying “4×4” volume using outside board dimensions.</li>
-        <li>Filling only with pure compost or pure manure.</li>
-        <li>Creating a bathtub on compacted subgrade with no drainage path.</li>
-        <li>Mixing unreliable units (inches of depth treated as feet).</li>
-        <li>Assuming every bag labeled “garden soil” matches mineral topsoil; read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
-      </ul>
-
-      <h2>Settling, top-offs, and weight</h2>
-      <p>Freshly filled beds settle as air pockets collapse and organic matter breaks down, so it's normal to top off an inch or two after the first season. Fill to just below the rim at first so water doesn't wash soil over the edge. Mix components thoroughly rather than stacking abrupt layers that can slow water movement.</p>
-      <p>Soil is heavy when wet. A full 4×4 bed is a real load for a deck or rooftop not designed for it. For deliveries near or above one cubic yard, bulk soil is typically less expensive per cubic foot than bagged product, but you need a place for the pile and a plan to move it promptly.</p>
-
-      <p>Use interior dimensions. Outside board measurements quietly inflate the soil order.</p>
 
       <h2>Sources</h2>
       <ul class="sources">
         <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
+        <li><a href="https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/raised-bed-gardens" rel="noopener noreferrer">University of Minnesota Extension – Raised bed gardens (about ½–⅔ topsoil with ⅓–½ compost; bulk usually cheaper than bags)</a></li>
+        <li><a href="https://extension.umaine.edu/publications/2761e/" rel="noopener noreferrer">University of Maine Extension – Gardening in Small Spaces (Bulletin #2761; 4×4 Square Foot bed at 6 in ≈ 8 cu ft of mix)</a></li>
       </ul>
   `,
-  'raised-bed-soil-mix-3x6': `      <div class="takeaway"><strong>Key takeaway:</strong> Soil volume for a raised bed is length × width × depth using interior dimensions. A 3×6 bed 12 in deep holds 18 cu ft (about 0.67 cu yd), roughly <strong>12</strong> bags at 1.5 cu ft each. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.</div>
+  'raised-bed-soil-mix-3x6': `      <div class="takeaway"><strong>Key takeaway:</strong> A narrow 3×6 bed filled 12 in deep holds <strong>18 cu ft</strong> (about 0.67 cu yd)—about <strong>12</strong> bags at 1.5 cu ft, <strong>9</strong> at 2 cu ft, or <strong>6</strong> at 3 cu ft. The 3 ft width is the point: you can tend from one side against a wall, balcony rail, or fence without stepping on the soil. Iowa State Extension’s equal-parts or ~70/30 topsoil–compost recipes scale cleanly to this smaller volume.</div>
 
-      <h2>How much soil for a 3×6 raised bed?</h2>
-      <p>Volume is length × width × depth using interior dimensions. A 3×6 ft bed 12 in deep holds 18 cu ft (about 0.67 cu yd)—about 12 of the 1.5 cu ft bags before you blend products. Measure inside the boards, not outside.</p>
-      <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
-      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
+      <h2>How much soil for a 3×6 narrow-access bed?</h2>
+      <p>Interior volume: 3 × 6 × (depth ÷ 12). At 12 in you need 18 cu ft—more than a 4×4, less than a 4×8. Builders pick 3×6 when a 4 ft width won’t fit a path, when the bed sits against a house wall, or when a balcony only allows reach from the open long side.</p>
+      <p>Plug custom depths into the <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a>. Leveling outside the box: <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. Mulch after planting: <a href="/guides/mulch-depth-guide/">mulch depth guide</a> and <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a>. Bag types: <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Compare footprints: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>, and <a href="/guides/raised-bed-soil-mix-4x12/">4×12</a>.</p>
 
-      <h2>What is a good soil mix?</h2>
-      <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
-      <p>At 12 inches depth (18 cu ft total), an equal-parts mix is about 6.0 cu ft of each component. A 70/30 mix is about 12.6 cu ft topsoil and 5.4 cu ft compost. Pick one coherent recipe and stick to it rather than stacking every internet blend at once.</p>
+      <h2>Why 3 ft wide changes the fill plan</h2>
+      <p>Reach beats raw square footage. From one side you can comfortably work about 18–24 in into the bed; a 3 ft width leaves a manageable far edge without boot prints in the mix. Against a wall, leave a small air gap behind the boards so siding stays dry and you can still fish out weeds at the back.</p>
+      <p>Balcony and railing installs add weight limits and drainage rules. Eighteen cubic feet of wet media is still heavy—lighter soilless blends help, but Iowa’s mineral recipes assume you can support the load. If the structure is marginal, drop depth to 8–10 in and grow shallow crops rather than forcing a 12 in fill.</p>
 
-      <h2>How deep should the soil be?</h2>
-      <p>Depth depends on crops and whether roots can enter native soil below. Many vegetables grow well in about a foot of improved media. Deep-rooted crops appreciate more. If the bed sits on open ground and you loosen native soil below, a 10–12 inch fill may behave deeper than the same fill on a sealed patio.</p>
-      <p>On hardscape, plan the full root depth inside the box and favor mixes that drain freely so the bed doesn't become a stagnant tub after storms. Width matters for access: many gardeners keep beds near 3–4 ft wide so they never step on the growing media.</p>
+      <h2>Width guidance from Clemson</h2>
+      <p>Clemson HGIC keeps raised beds about <strong>3 to 4 ft wide</strong> so you can reach the center without stepping in—exactly why a 3×6 exists. Their factsheet also talks about working a 2–3 in organic layer into existing soil and keeping compost in roughly the <strong>10–20%</strong> range of total media when you’re amending on-grade soil (too little or too much compost both cause trouble). That’s a lighter compost dose than Iowa’s ~30% full-fill recipe. On a narrow against-wall bed over decent native soil, you can loosen the base, add a thinner purchased lift, and let roots finish in the ground below—then your bag count drops below the full 18 cu ft table.</p>
 
-      <h2>How bed volume is calculated</h2>
-      <p><strong>Cubic feet = length (ft) × width (ft) × (depth in inches ÷ 12).</strong></p>
-      <p><strong>Cubic yards = cubic feet ÷ 27.</strong></p>
-      <p><strong>1.5 cu ft bags ≈ ceil(cubic feet ÷ 1.5).</strong></p>
-      <p>Depth is the finished soil depth you want after settling, not the board height if you leave freeboard at the top.</p>
+      <h2>Iowa mix volumes at 3×6</h2>
+      <p>Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand as an excellent mix, or about 70% topsoil and 30% compost. At 18 cu ft, equal parts are <strong>6.0 cu ft each</strong>. A 70/30 split is about <strong>12.6 cu ft topsoil and 5.4 cu ft compost</strong>. That’s a tidy weekend haul in 1.5 or 2 cu ft bags without needing a bulk pile in a shared alley.</p>
 
-      <h2>Worked example: 3×6 bed at 12 in and 18 in</h2>
-      <p>Interior footprint = 3 × 6 = 18 sq ft.</p>
-      <p>At 12 in depth: 18 × (12÷12) = <strong>18 cu ft ≈ 0.67 cu yd</strong>. At 1.5 cu ft per bag that is about <strong>12 bags</strong> (matches raised-bed calculator output).</p>
-      <p>At 18 in depth: 18 × 1.5 = <strong>27 cu ft ≈ 1.00 cu yd</strong>, roughly <strong>18</strong> of those 1.5 cu ft bags.</p>
-
-      <h2>Volume and bag planning table</h2>
+      <h2>Depth table: 6, 8, 10, and 12 inches</h2>
       <div class="table-scroll">
       <table>
-        <caption>3×6 ft raised bed fill volumes by soil depth (interior dimensions)</caption>
+        <caption>3×6 ft interior fill volumes and bag counts by depth</caption>
         <thead>
-          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th></tr>
+          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th><th>~2 cu ft bags</th><th>~3 cu ft bags</th></tr>
         </thead>
         <tbody>
-          <tr><td>6"</td><td>9</td><td>0.33</td><td>6</td></tr>
-          <tr><td>8"</td><td>12</td><td>0.44</td><td>8</td></tr>
-          <tr><td>12"</td><td>18</td><td>0.67</td><td>12</td></tr>
-          <tr><td>18"</td><td>27</td><td>1.00</td><td>18</td></tr>
-          <tr><td>24"</td><td>36</td><td>1.33</td><td>24</td></tr>
+          <tr><td>6"</td><td>9</td><td>0.33</td><td>6</td><td>5</td><td>3</td></tr>
+          <tr><td>8"</td><td>12</td><td>0.44</td><td>8</td><td>6</td><td>4</td></tr>
+          <tr><td>10"</td><td>15</td><td>0.56</td><td>10</td><td>8</td><td>5</td></tr>
+          <tr><td>12"</td><td>18</td><td>0.67</td><td>12</td><td>9</td><td>6</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Bulk delivery often becomes cheaper near or above one cubic yard if you can wheelbarrow from the driveway. Bagged mixes win on small top-ups and patio beds with no native soil contact.</p>
+      <p>Against-wall beds often stop at 8–10 in so the top of the soil sits below window sills and splash lines. Balcony boxes may match railing height for wind protection. Only push to 12 in when the structure and crops both justify the extra media.</p>
 
-      <h2>Step-by-step</h2>
+      <h2>Worked example: against-wall first fill at 8 inches</h2>
+      <p>Interior footprint = 18 sq ft. At 8 in: 18 × (8÷12) = <strong>12 cu ft ≈ 0.44 cu yd</strong>. Bag counts: <strong>8</strong> × 1.5 cu ft, <strong>6</strong> × 2 cu ft, or <strong>4</strong> × 3 cu ft. Iowa 70/30 at this depth is about 8.4 cu ft topsoil-side product and 3.6 cu ft compost. Carry bags along the path beside the house; you don’t need a wheelbarrow runway the way a 4×12 does.</p>
+
+      <h2>Worked example: balcony top-off after wind and watering</h2>
+      <p>Exposed balcony beds dry and settle faster. A 1.5 in refresh over 18 sq ft is 18 × (1.5÷12) = <strong>2.25 cu ft</strong>—two 1.5 cu ft compost bags with a scoop left over, or one 2 cu ft bag plus a little from last season’s leftover. Top off before the heat of the day, water gently so fines don’t blow off the rail, then remulch. You’re maintaining a narrow planting strip, not rebuilding a vegetable plot.</p>
+
+      <h2>Access layout tips</h2>
+      <ul>
+        <li>Keep the open long side clear—tools and harvest baskets need that aisle more than the short ends.</li>
+        <li>If both long sides are open, 3 ft width is luxurious; you still shouldn’t step in the bed.</li>
+        <li>Run drip line or soaker hose down the center so you aren’t dragging a hose across plantings every evening.</li>
+        <li>On shared walls, choose rot-resistant boards and keep soil below the top edge so wet media doesn’t contact siding.</li>
+      </ul>
+
+      <h2>Step-by-step for a tight site</h2>
       <ol>
-        <li>Build or place the frame on a level, well-drained spot; confirm interior length and width with a tape.</li>
-        <li>Choose crop-appropriate depth (many gardeners start near 10–12 in of quality media).</li>
-        <li>Calculate volume with the formula or <a href="/calculators/raised-bed-soil-calculator/">raised-bed calculator</a>.</li>
-        <li>Select an Iowa-style mix (equal parts topsoil / organic matter / coarse sand, or ~70% topsoil / ~30% compost) or a reputable bagged raised-bed mix.</li>
-        <li>Remove sod if present and loosen native soil at the base when the bed sits on ground so layers don't perch water.</li>
-        <li>Add mix in lifts and incorporate into the existing soil as Iowa recommends, lightly firming without compacting like a road base.</li>
-        <li>Water to settle, top off, soil-test after settling, then mulch paths and bed surfaces as appropriate.</li>
+        <li>Dry-fit the 3×6 frame where it will live; confirm you can kneel or sit and reach the back row.</li>
+        <li>Choose depth for structure and crops (8–10 in is common against walls or on balconies).</li>
+        <li>Calculate cu ft, then shop Iowa equal-parts or 70/30 in bags sized for stair carries.</li>
+        <li>Protect flooring or siding with a tarp while you pour; mix in the bed, not in the hallway.</li>
+        <li>Water to settle, top off, plant the back row first while you can still lean in, then mulch.</li>
       </ol>
 
-      <h2>What usually bites people</h2>
+      <h2>Common 3×6 mistakes</h2>
       <ul>
-        <li>Order a little extra; mixes settle and compost volume shrinks over a season.</li>
-        <li>Ask bulk yards about screening, weed seeds, and whether the “topsoil” is sandy loam or heavy clay.</li>
-        <li>Keep treated lumber ratings appropriate for garden contact if you use pressure-treated sides.</li>
-        <li>Replenish organic matter annually; beds shrink as carbon decomposes.</li>
-        <li>Use mulch to cut evaporation; see the mulch depth guide for 2–3 in bed norms.</li>
+        <li>Copying a 4×8 soil order and overbuying by nearly 2×.</li>
+        <li>Pushing the bed flush to siding with no gap or flashing plan.</li>
+        <li>Filling 12 in deep on a balcony that can’t take the wet weight.</li>
+        <li>Using outside kit dimensions when the liner is closer to 2.5×5.5 ft.</li>
+        <li>Treating depth inches as feet in the volume formula.</li>
       </ul>
-
-      <h2>Common mistakes</h2>
-      <ul>
-        <li>Buying “3×6” volume using outside board dimensions.</li>
-        <li>Filling only with pure compost or pure manure.</li>
-        <li>Creating a bathtub on compacted subgrade with no drainage path.</li>
-        <li>Mixing unreliable units (inches of depth treated as feet).</li>
-        <li>Assuming every bag labeled “garden soil” matches mineral topsoil; read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
-      </ul>
-
-      <h2>Settling, top-offs, and weight</h2>
-      <p>Freshly filled beds settle as air pockets collapse and organic matter breaks down, so it's normal to top off an inch or two after the first season. Fill to just below the rim at first so water doesn't wash soil over the edge. Mix components thoroughly rather than stacking abrupt layers that can slow water movement.</p>
-      <p>Soil is heavy when wet. A full 3×6 bed is a real load for a deck or rooftop not designed for it. For deliveries near or above one cubic yard, bulk soil is typically less expensive per cubic foot than bagged product, but you need a place for the pile and a plan to move it promptly.</p>
-
-      <p>Use interior dimensions. Outside board measurements quietly inflate the soil order.</p>
 
       <h2>Sources</h2>
       <ul class="sources">
         <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
+        <li><a href="https://hgic.clemson.edu/factsheet/raised-beds/" rel="noopener noreferrer">Clemson HGIC 1257 – Raised Beds (keep beds about 3–4 ft wide for reach; compost often 10–20% when amending existing soil)</a></li>
+        <li><a href="https://www.aces.edu/blog/topics/lawn-garden/raised-bed-gardening/" rel="noopener noreferrer">Alabama Extension – Raised Bed Gardening (about 6–12 in soil depth for drainage and rooting)</a></li>
       </ul>
   `,
-  'raised-bed-soil-mix-4x12': `      <div class="takeaway"><strong>Key takeaway:</strong> Soil volume for a raised bed is length × width × depth using interior dimensions. A 4×12 bed 12 in deep holds 48 cu ft (about 1.78 cu yd), roughly <strong>32</strong> bags at 1.5 cu ft each. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.</div>
+  'raised-bed-soil-mix-4x12': `      <div class="takeaway"><strong>Key takeaway:</strong> A 4×12 bed filled 12 in deep holds <strong>48 cu ft</strong> (about <strong>1.78 cu yd</strong>)—roughly <strong>32</strong> bags at 1.5 cu ft, <strong>24</strong> at 2 cu ft, or <strong>16</strong> at 3 cu ft. Past about a yard and a half, bulk delivery usually beats bag-by-bag shopping if you can stage a pile. Iowa State Extension’s equal-parts or ~70/30 recipes scale to ~16 cu ft per third, or ~33.6 cu ft topsoil plus ~14.4 cu ft compost. Lasagna layering can cut bought mix by filling lower lifts with carbon-rich debris—still finish with quality media on top.</div>
 
-      <h2>How much soil for a 4×12 raised bed?</h2>
-      <p>Volume is length × width × depth using interior dimensions. A 4×12 ft bed 12 in deep holds 48 cu ft (about 1.78 cu yd)—about 32 of the 1.5 cu ft bags before you blend products. Measure inside the boards, not outside.</p>
-      <p>The <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a> returns cubic feet, yards, and an approximate count of 1.5 cu ft bags. For paths or topping beside the bed, use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting, see the <a href="/guides/mulch-depth-guide/">mulch depth for gardens</a> guide and the <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a> chart. Choosing bagged products is easier once you understand <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
-      <p>Other worked sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, and <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>.</p>
+      <h2>How much soil for a 4×12 bed?</h2>
+      <p>Interior math: 4 × 12 × (depth ÷ 12). At a foot of fill you’re looking at 48 cu ft—1.5× a 4×8 at the same depth. Reach across the 4 ft width is unchanged; only the haul distance and delivery math get serious.</p>
+      <p>Verify with the <a href="/calculators/raised-bed-soil-calculator/">raised bed soil calculator</a>. Paths and grading: <a href="/calculators/topsoil-calculator/">topsoil calculator</a>. After planting: <a href="/guides/mulch-depth-guide/">mulch depth guide</a> and <a href="/guides/mulch-for-common-garden-beds/">mulch for common garden beds</a>. Product choice: <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a>.</p>
+      <p>Smaller worked sizes: <a href="/guides/raised-bed-soil-mix-4x4/">4×4</a>, <a href="/guides/raised-bed-soil-mix-3x6/">3×6</a>, and <a href="/guides/raised-bed-soil-mix-4x8/">4×8</a>.</p>
 
-      <h2>What is a good soil mix?</h2>
-      <p>Iowa State Extension’s raised-bed FAQ describes an excellent mix as equal parts topsoil, organic matter (compost, well-rotted manure, or peat), and coarse sand. Another option listed there is about 70% topsoil and 30% compost. Use mature compost that isn't overly salty, and avoid contaminated fill soil.</p>
-      <p>At 12 inches depth (48 cu ft total), an equal-parts mix is about 16.0 cu ft of each component. A 70/30 mix is about 33.6 cu ft topsoil and 14.4 cu ft compost. Pick one coherent recipe and stick to it rather than stacking every internet blend at once.</p>
+      <h2>Bulk delivery threshold</h2>
+      <p>University of Minnesota Extension notes that shorter side boards (about 6 ft or less) warp less than long runs—and that several smaller beds can make crop rotation easier than one long box. A 4×12 still works when you want one continuous harvest row; just expect more bracing on the long sides and plan soil in bulk, not bag carts.</p>
+      <p>At 1.78 cu yd for a 12 in fill, most landscape yards will deliver without treating you like a novelty order. Ask about screening, weed seed load, and whether “topsoil” is sandy loam or sticky clay. Stage the pile on cardboard or a tarp near the bed—48 cu ft moved by wheelbarrow is a half-day job, not a lunch break.</p>
+      <p>Bag math for comparison: 32 of the 1.5 cu ft bags is a pallet’s worth of lifting. If the truck can’t reach the backyard and you refuse a driveway pile, bags still work—but price-per-foot usually favors bulk once you’re past roughly one cubic yard. Deeper 18 in fills jump to 72 cu ft (~2.67 cu yd); plan labor before you deepen the boards.</p>
 
-      <h2>How deep should the soil be?</h2>
-      <p>Depth depends on crops and whether roots can enter native soil below. Many vegetables grow well in about a foot of improved media. Deep-rooted crops appreciate more. If the bed sits on open ground and you loosen native soil below, a 10–12 inch fill may behave deeper than the same fill on a sealed patio.</p>
-      <p>On hardscape, plan the full root depth inside the box and favor mixes that drain freely so the bed doesn't become a stagnant tub after storms. Width matters for access: many gardeners keep beds near 3–4 ft wide so they never step on the growing media.</p>
+      <h2>Iowa mix volumes at bulk scale</h2>
+      <p>Iowa State Extension’s raised-bed FAQ lists equal parts topsoil, organic matter, and coarse sand as an excellent mix, or about 70% topsoil and 30% compost. On 48 cu ft, equal parts are <strong>16 cu ft each</strong> (~0.59 cu yd per component). A 70/30 blend is about <strong>33.6 cu ft topsoil and 14.4 cu ft compost</strong>. Order those as bulk fractions when the yard will blend or when you’ll mix on the tarp yourself.</p>
 
-      <h2>How bed volume is calculated</h2>
-      <p><strong>Cubic feet = length (ft) × width (ft) × (depth in inches ÷ 12).</strong></p>
-      <p><strong>Cubic yards = cubic feet ÷ 27.</strong></p>
-      <p><strong>1.5 cu ft bags ≈ ceil(cubic feet ÷ 1.5).</strong></p>
-      <p>Depth is the finished soil depth you want after settling, not the board height if you leave freeboard at the top.</p>
+      <h2>Lasagna layering volumes for a 4×12</h2>
+      <p>Oregon State Extension’s EM 9559 describes lasagna composting as cardboard (or paper) plus alternating nitrogen-rich “greens” and carbon-rich “browns,” often built 18 in or taller when the pile will settle. In a framed 4×12 you’re usually capping total height at the board rim, so treat lasagna as a <em>lower</em> fill strategy—not a free pass to skip finished media on top.</p>
+      <p>Lasagna (sheet) gardening stacks carbon and nitrogen layers—cardboard, leaves, straw, unfinished compost—under a finished growing mix. It doesn’t change the geometry: you still need 48 cu ft of <em>something</em> to reach a 12 in rim. What changes is how much purchased soil you buy.</p>
+      <p>Example split many DIYers use on a first fill: roughly the bottom half (~24 cu ft) as layered organic debris that will settle and compost in place, then the top half (~24 cu ft) as Iowa-style finished mix so seeds and transplants sit in stable media. Expect more settling the first season—budget a spring top-off. Don’t bury fresh kitchen scraps against plant stems, and keep the top lift free of large sticks that block roots.</p>
 
-      <h2>Worked example: 4×12 bed at 12 in and 18 in</h2>
-      <p>Interior footprint = 4 × 12 = 48 sq ft.</p>
-      <p>At 12 in depth: 48 × (12÷12) = <strong>48 cu ft ≈ 1.78 cu yd</strong>. At 1.5 cu ft per bag that is about <strong>32 bags</strong> (matches raised-bed calculator output).</p>
-      <p>At 18 in depth: 48 × 1.5 = <strong>72 cu ft ≈ 2.67 cu yd</strong>, roughly <strong>48</strong> of those 1.5 cu ft bags.</p>
-
-      <h2>Volume and bag planning table</h2>
+      <h2>Depth table: 6, 8, 10, and 12 inches</h2>
       <div class="table-scroll">
       <table>
-        <caption>4×12 ft raised bed fill volumes by soil depth (interior dimensions)</caption>
+        <caption>4×12 ft interior fill volumes and bag counts by depth</caption>
         <thead>
-          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th></tr>
+          <tr><th>Depth</th><th>Cu ft</th><th>Cu yd</th><th>~1.5 cu ft bags</th><th>~2 cu ft bags</th><th>~3 cu ft bags</th></tr>
         </thead>
         <tbody>
-          <tr><td>6"</td><td>24</td><td>0.89</td><td>16</td></tr>
-          <tr><td>8"</td><td>32</td><td>1.19</td><td>22</td></tr>
-          <tr><td>12"</td><td>48</td><td>1.78</td><td>32</td></tr>
-          <tr><td>18"</td><td>72</td><td>2.67</td><td>48</td></tr>
-          <tr><td>24"</td><td>96</td><td>3.56</td><td>64</td></tr>
+          <tr><td>6"</td><td>24</td><td>0.89</td><td>16</td><td>12</td><td>8</td></tr>
+          <tr><td>8"</td><td>32</td><td>1.19</td><td>22</td><td>16</td><td>11</td></tr>
+          <tr><td>10"</td><td>40</td><td>1.48</td><td>27</td><td>20</td><td>14</td></tr>
+          <tr><td>12"</td><td>48</td><td>1.78</td><td>32</td><td>24</td><td>16</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Bulk delivery often becomes cheaper near or above one cubic yard if you can wheelbarrow from the driveway. Bagged mixes win on small top-ups and patio beds with no native soil contact.</p>
+      <p>Even a “shallow” 8 in 4×12 is already 32 cu ft—the same volume as a full-foot 4×8—so bulk thinking starts earlier than the bed’s depth alone suggests.</p>
 
-      <h2>Step-by-step</h2>
+      <h2>Worked example: bulk first fill at 12 inches</h2>
+      <p>Interior footprint = 48 sq ft. At 12 in: <strong>48 cu ft ≈ 1.78 cu yd</strong>. Order about <strong>2 cu yd</strong> if you want a cushion for settling and path spills, or stick close to 1.75–1.8 cu yd if the yard sells fractional yards and you’ll lasagna the bottom. Iowa 70/30 on the full 48 cu ft means ~1.24 cu yd topsoil-side material and ~0.53 cu yd compost. Move the pile the day it arrives so rain doesn’t turn it into a driveway brick.</p>
+
+      <h2>Worked example: spring top-off after lasagna settle</h2>
+      <p>Layered beds often drop more than bag-only fills. A 3 in top-off across 48 sq ft is 48 × (3÷12) = <strong>12 cu ft (about 0.44 cu yd)</strong>—eight 1.5 cu ft bags, six 2 cu ft bags, or four 3 cu ft bags of finished compost-rich mix. You’re rebuilding the seedbed on top of last year’s layers, not re-ordering the entire 1.78 cu yd. Water thoroughly so the new lift contacts the old surface without leaving air gaps.</p>
+
+      <h2>Step-by-step bulk + lasagna fill</h2>
       <ol>
-        <li>Build or place the frame on a level, well-drained spot; confirm interior length and width with a tape.</li>
-        <li>Choose crop-appropriate depth (many gardeners start near 10–12 in of quality media).</li>
-        <li>Calculate volume with the formula or <a href="/calculators/raised-bed-soil-calculator/">raised-bed calculator</a>.</li>
-        <li>Select an Iowa-style mix (equal parts topsoil / organic matter / coarse sand, or ~70% topsoil / ~30% compost) or a reputable bagged raised-bed mix.</li>
-        <li>Remove sod if present and loosen native soil at the base when the bed sits on ground so layers don't perch water.</li>
-        <li>Add mix in lifts and incorporate into the existing soil as Iowa recommends, lightly firming without compacting like a road base.</li>
-        <li>Water to settle, top off, soil-test after settling, then mulch paths and bed surfaces as appropriate.</li>
+        <li>Build the 4×12 on level, drained ground; tape the interior length and width.</li>
+        <li>Decide full bought mix vs lasagna lower lifts; calculate cu ft for each zone.</li>
+        <li>Schedule bulk delivery (or bag backup) for Iowa equal-parts or 70/30 volumes.</li>
+        <li>Lay cardboard/leaves/straw for lasagna zones if using them; wet each layer as you go.</li>
+        <li>Wheelbarrow finished mix into the top zone in lifts; blend per Iowa guidance when mixing mineral soil.</li>
+        <li>Water to settle, top off, soil-test after settling, plant, then mulch paths and surfaces.</li>
       </ol>
 
-      <h2>What usually bites people</h2>
+      <h2>What usually bites a 4×12 order</h2>
       <ul>
-        <li>Order a little extra; mixes settle and compost volume shrinks over a season.</li>
-        <li>Ask bulk yards about screening, weed seeds, and whether the “topsoil” is sandy loam or heavy clay.</li>
-        <li>Keep treated lumber ratings appropriate for garden contact if you use pressure-treated sides.</li>
-        <li>Replenish organic matter annually; beds shrink as carbon decomposes.</li>
-        <li>Use mulch to cut evaporation; see the mulch depth guide for 2–3 in bed norms.</li>
+        <li>Paying bag retail for nearly two yards when the truck could have dumped once.</li>
+        <li>Lasagna-only fills with no finished media on top—seeds struggle in coarse debris.</li>
+        <li>Measuring outside board length on a 12 ft run (an inch per end adds real volume).</li>
+        <li>Leaving a bulk pile for a week so weeds seed into your “clean” topsoil.</li>
+        <li>Deepening to 18 in without a labor plan for 72 cu ft.</li>
       </ul>
-
-      <h2>Common mistakes</h2>
-      <ul>
-        <li>Buying “4×12” volume using outside board dimensions.</li>
-        <li>Filling only with pure compost or pure manure.</li>
-        <li>Creating a bathtub on compacted subgrade with no drainage path.</li>
-        <li>Mixing unreliable units (inches of depth treated as feet).</li>
-        <li>Assuming every bag labeled “garden soil” matches mineral topsoil; read the <a href="/guides/topsoil-vs-garden-soil/">comparison guide</a>.</li>
-      </ul>
-
-      <h2>Settling, top-offs, and weight</h2>
-      <p>Freshly filled beds settle as air pockets collapse and organic matter breaks down, so it's normal to top off an inch or two after the first season. Fill to just below the rim at first so water doesn't wash soil over the edge. Mix components thoroughly rather than stacking abrupt layers that can slow water movement.</p>
-      <p>Soil is heavy when wet. A full 4×12 bed is a real load for a deck or rooftop not designed for it. For deliveries near or above one cubic yard, bulk soil is typically less expensive per cubic foot than bagged product, but you need a place for the pile and a plan to move it promptly.</p>
-
-      <p>Use interior dimensions. Outside board measurements quietly inflate the soil order.</p>
 
       <h2>Sources</h2>
       <ul class="sources">
         <li><a href="https://yardandgarden.extension.iastate.edu/faq/what-would-be-good-soil-mix-raised-bed" rel="noopener noreferrer">Iowa State Extension – What would be a good soil mix for a raised bed?</a></li>
+        <li><a href="https://extension.oregonstate.edu/catalog/em-9559-sheet-mulching-lasagna-composting-cardboard" rel="noopener noreferrer">Oregon State Extension – Sheet mulching and lasagna composting with cardboard (EM 9559)</a></li>
+        <li><a href="https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/raised-bed-gardens" rel="noopener noreferrer">University of Minnesota Extension – Raised bed gardens (bulk cubic-yard buying vs bags)</a></li>
+        <li><a href="https://yardandgarden.extension.iastate.edu/how-to/creating-raised-bed-planters" rel="noopener noreferrer">Iowa State Extension – Creating raised bed planters (volume = L × W × wall height; leave room for mulch)</a></li>
       </ul>
   `,
   'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Direct answer:</strong> One gallon typically covers about <strong>250–400 sq ft per coat</strong> on interior walls (BEHR ULTRA / PREMIUM PLUS published band). YardTally’s default is <strong>350 sq ft/gal</strong>. Gallons ≈ paintable wall area × coats ÷ coverage. Subtract doors and windows, multiply by coats, and read your can—then run the <a href="/calculators/paint-calculator/">paint calculator</a>.</div>

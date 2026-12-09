@@ -14,7 +14,7 @@ Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWT
 
 ### Done (as of 2026-12-09)
 
-- **GSC SEO/growth fixes (this change):** Confirmed redirect/noindex buckets expected; indexing audit now flags mulch + Sonotube guide **301** aliases. CTR titles/metas for brick, asphalt, post-hole; strengthened Sonotube footing + mulch-depth + deck 12×16 vs 16×16 differentiation; 1,000 sq ft lawn examples on grass-seed/fertilizer; deck size comparison table; `calculator_first_use` GA4 event (key-event guidance in GROWTH-STATUS). **No IndexNow / ads.txt / AdSense changes.**
+- **GSC SEO/growth fixes (this change):** Confirmed redirect/noindex buckets expected; indexing audit now flags mulch + Sonotube guide **301** aliases. CTR titles/metas for brick, asphalt, post-hole; strengthened Sonotube footing + mulch-depth + deck 12×16 vs 16×16 differentiation; 1,000 sq ft lawn examples on grass-seed/fertilizer; deck size comparison table; `calculator_first_use` GA4 event (key-event guidance in GROWTH-STATUS). Differentiated raised-bed soil mix guides (`3×6` narrow access, `4×4` patio bags, `4×8` Mel’s Mix, `4×12` bulk/lasagna) without deletes/redirects. **No IndexNow / ads.txt / AdSense changes.**
 - Prior: SEO audit follow-ups (studies hub, titles, webmanifest); GSC impression SEO + LCP; indexing report; TinyLaunch (2026-12-07).
 
 ## Embed this calculator
@@ -32,7 +32,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for changed CTR/content URLs (brick, asphalt, post-holes, Sonotube footing, mulch-depth, deck 12×16/16×16, grass-seed, fertilizer, deck-material) plus prior `/studies/` / Contact/About/Methodology / discovered-unknown list in `docs/GROWTH-STATUS.md`. In GA4 Admin → mark `calculator_first_use` (and optionally `result_copy` / `result_share` / `result_print`) as key events; do **not** mark `calculation_run`. Optionally re-run `audit:ai-detect`.
+- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for changed CTR/content URLs (brick, asphalt, post-holes, Sonotube footing, mulch-depth, deck 12×16/16×16, grass-seed, fertilizer, deck-material) plus differentiated raised-bed mix guides (`3×6`, `4×4`, `4×8`, `4×12`) and prior `/studies/` / Contact/About/Methodology / discovered-unknown list in `docs/GROWTH-STATUS.md`. In GA4 Admin → mark `calculator_first_use` (and optionally `result_copy` / `result_share` / `result_print`) as key events; do **not** mark `calculation_run`. Optionally re-run `audit:ai-detect`.
 - After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
 - **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.

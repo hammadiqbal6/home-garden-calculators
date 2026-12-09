@@ -60,10 +60,10 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/guides/sonotube-footing-and-depth/` | sonotube footing | do I need a footing under a Sonotube, how deep should a Sonotube be, bags for a 4 foot sonotube, sonotube bags per foot |
 | `/guides/grass-seed-per-sq-ft/` | grass seed per square foot | how much grass seed per 1000 sq ft, grass seed rate per 1000 sq ft |
 | `/guides/fertilizer-nitrogen-per-1000-sq-ft/` | fertilizer nitrogen per 1000 sq ft | what does 30-0-4 mean, N-P-K label math, how much fertilizer per 1000 sq ft, lawn fertilizer rate |
-| `/guides/raised-bed-soil-mix-4x8/` | raised bed soil mix 4x8 | how much soil for 4x8 raised bed, good soil mix for raised bed |
-| `/guides/raised-bed-soil-mix-4x4/` | raised bed soil mix 4x4 | how much soil for 4x4 raised bed, good soil mix for raised bed 4x4 |
-| `/guides/raised-bed-soil-mix-3x6/` | raised bed soil mix 3x6 | how much soil for 3x6 raised bed, 3x6 raised bed soil calculator |
-| `/guides/raised-bed-soil-mix-4x12/` | raised bed soil mix 4x12 | how much soil for 4x12 raised bed, 4x12 raised bed soil bags |
+| `/guides/raised-bed-soil-mix-4x8/` | raised bed soil mix 4x8 | how much soil for 4x8 raised bed, good soil mix for raised bed, Mel’s Mix 4x8 volumes (veg bed / Mel’s Mix angle; distinct from patio 4×4, narrow 3×6, bulk 4×12) |
+| `/guides/raised-bed-soil-mix-4x4/` | raised bed soil mix 4x4 | how much soil for 4x4 raised bed, good soil mix for raised bed 4x4, 4x4 raised bed soil bags (patio / bag-shopping angle) |
+| `/guides/raised-bed-soil-mix-3x6/` | raised bed soil mix 3x6 | how much soil for 3x6 raised bed, 3x6 raised bed soil calculator, narrow raised bed soil volume (against-wall / one-sided reach angle) |
+| `/guides/raised-bed-soil-mix-4x12/` | raised bed soil mix 4x12 | how much soil for 4x12 raised bed, 4x12 raised bed soil bags, lasagna fill raised bed 4x12 (bulk delivery + lasagna layering angle) |
 | `/guides/how-much-paint-for-a-room/` | how many gallons of paint do I need | how much paint for a room, how many square feet does a gallon of paint cover, paint coverage per gallon, paint gallons for a room, how much paint for small bathroom, how much paint for a 12x12 room |
 | `/guides/paver-base-gravel-and-sand-depth/` | paver base gravel and sand depth | how deep should paver base gravel be, paver base thickness, bedding sand depth for pavers, how much sand under pavers |
 | `/guides/deck-material-list-12x16/` | deck material list 12x16 | 12x16 deck boards, how many joists for 12x16 deck, 12x16 deck plan vs material list, 12 x 16 deck material list |
@@ -105,5 +105,6 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 - **How much mulch do I need** lives on `/calculators/mulch-calculator/` (merged; do not recreate the guide). Still ≠ **mulch depth** ≠ **common garden bed** quantity chart.
 - **12×16 deck list** owns the **192 sq ft rectangle** (orientation-aware board runs). **16×16 deck list** owns the **256 sq ft square** (two 12 ft sticks per row). Do not let titles/metas swap “rectangle vs square”; never invent a thin `/guides/deck-material-list-10x16/` doorway—extend the calculator + existing size lists instead.
 - **1,000 sq ft lawn** seed/fertilizer long-tails live on `/calculators/grass-seed-calculator/` and `/calculators/fertilizer-calculator/` (plus the N-rate guide)—do not create `/1000-sq-ft-lawn-calculator/` clones.
+- **Raised-bed soil mix size guides** stay as four URLs (do **not** 301/merge): `4×8` = classic veg / Mel’s Mix volumes; `4×4` = patio bag shopping; `3×6` = narrow/against-wall access; `4×12` = bulk + lasagna. Primary volume tool remains `/calculators/raised-bed-soil-calculator/`.
 - **Calculator comparison study** (`/studies/concrete-calculators-compared/`) owns compare/disagreement intent across concrete/gravel/mulch tools—do not retarget those queries on calculator title/meta; link tools ↔ study instead. Do not invent competitor outputs.
 - Expanded guide bodies live in `src/data/guideExpansions.ts`. Related tools must be **topic-matched** (fence→post-hole/fence; mulch→mulch tools; gravel→gravel/sand/paver; roof→pitch/shingles)—never a fixed concrete/gravel/mulch set on every guide.

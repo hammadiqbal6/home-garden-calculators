@@ -346,7 +346,7 @@ export const guides: GuideDefinition[] = [
       'lasagna fill raised bed 4x12',
     ],
     answerFirst:
-      'A 4×12 bed filled 12 inches deep needs 48 cubic feet (about 1.78 cubic yards)—roughly 32 bags at 1.5 cu ft. Bulk delivery usually wins past about a yard and a half. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost; lasagna layers can cut bought mix on the lower lifts.',
+      'A 4×12 bed filled 12 inches deep needs 48 cubic feet (about 1.78 cubic yards)—roughly 32 bags at 1.5 cu ft. Bulk usually wins past about a yard and a half. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost; lasagna layers can cut bought mix below.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -360,10 +360,10 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'how-much-paint-for-a-room',
-    title: 'How Many Gallons of Paint Do I Need?',
+    title: 'How Many Gallons of Paint? Coverage per Gallon',
     description:
       'How many gallons of paint do I need by room size. Typical coverage is ~250–400 sq ft per gallon; YardTally defaults to 350. Room table + free calculator.',
-    h1: 'How Many Gallons of Paint Do I Need?',
+    h1: 'How Many Gallons of Paint? Coverage per Gallon',
     primaryKeyword: 'how many gallons of paint do I need',
     secondaryKeywords: [
       'how much paint for a room',
@@ -378,7 +378,7 @@ export const guides: GuideDefinition[] = [
     relatedToolSlugs: ['paint-calculator', 'fence-calculator', 'deck-material-calculator'],
     relatedGuideSlugs: ['deck-material-list-12x16', 'retaining-wall-blocks-and-base'],
     datePublished: '2026-10-23',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'paver-base-gravel-and-sand-depth',
@@ -628,7 +628,7 @@ export const guides: GuideDefinition[] = [
       'grass-seed-per-sq-ft',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-to-estimate-roofing-shingles',
@@ -644,10 +644,10 @@ export const guides: GuideDefinition[] = [
     ],
     answerFirst:
       'One roofing square covers 100 square feet of roof surface. Multiply plan length × width by the pitch area factor, divide by 100 for squares, then add about 10–15% waste. Most common asphalt products use about 3 bundles per square; specialty products can need 4–5.',
-    relatedToolSlugs: ['roofing-shingles-calculator', 'roof-pitch-calculator'],
+    relatedToolSlugs: ['roofing-shingles-calculator', 'roof-pitch-calculator', 'shed-materials-calculator'],
     relatedGuideSlugs: ['how-to-measure-roof-pitch'],
     datePublished: '2026-11-13',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'concrete-slab-thickness',
@@ -678,7 +678,7 @@ export const guides: GuideDefinition[] = [
       'how-many-bags-of-concrete',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-much-concrete-do-i-need',
@@ -773,7 +773,7 @@ export const guides: GuideDefinition[] = [
       'deck-material-list-16x24',
     ],
     datePublished: '2026-11-22',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
   }),
 ];
 

@@ -127,10 +127,14 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
     mixedSonotubeVolume,
     sodNeeded,
     stepsVolume,
+    stairStringer,
+    fillDirtVolume,
+    rafterLength,
     topsoilVolume,
     treeRingMulch,
     type BagSizeLb,
     type RebarSize,
+    type FillSoilType,
   } from '../lib/calculators';
 
   type Units = 'imperial' | 'metric';
@@ -1616,6 +1620,291 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
           ['Rolls / pieces', String(r.pieces)],
           ['Pallets', String(r.pallets)],
         ];
+      },
+    },
+    'stair-stringer': {
+      fields: [
+        {
+          name: 'totalRise',
+          label: 'Total rise',
+          imperialDefault: '112',
+          metricDefault: '284',
+          imperialHint: 'inches (finished floor to finished floor)',
+          metricHint: 'cm',
+        },
+        {
+          name: 'maxRiser',
+          label: 'Max riser height',
+          imperialDefault: '7.75',
+          metricDefault: '19.7',
+          imperialHint: 'inches (IRC planning 7¾″)',
+          metricHint: 'cm',
+        },
+        {
+          name: 'tread',
+          label: 'Tread depth',
+          imperialDefault: '10',
+          metricDefault: '25.4',
+          imperialHint: 'inches (IRC planning ≥10″)',
+          metricHint: 'cm',
+        },
+        {
+          name: 'treadThickness',
+          label: 'Tread board thickness',
+          imperialDefault: '1.5',
+          metricDefault: '3.8',
+          imperialHint: 'inches (for first-riser cut)',
+          metricHint: 'cm',
+          optional: true,
+        },
+      ],
+      compute(v, u) {
+        const riseUnit = u === 'metric' ? 'cm' : 'in';
+        const r = stairStringer({
+          totalRise: v.totalRise,
+          totalRiseUnit: riseUnit,
+          maxRiserIn: u === 'metric' ? v.maxRiser / 2.54 : v.maxRiser,
+          treadDepthIn: u === 'metric' ? v.tread / 2.54 : v.tread,
+          treadThicknessIn: u === 'metric' ? v.treadThickness / 2.54 : v.treadThickness,
+        });
+        return [
+          ['Risers', String(r.riserCount)],
+          ['Riser height', `${r.riserHeightIn} in`],
+          ['Treads', String(r.treadCount)],
+          ['Tread depth', `${r.treadDepthIn} in`],
+          [
+            'Total run',
+            `${r.totalRunIn} in (${Math.round((r.totalRunIn / 12) * 100) / 100} ft)`,
+          ],
+          [
+            'Stringer length',
+            `${r.stringerLengthIn} in (${Math.round((r.stringerLengthIn / 12) * 100) / 100} ft)`,
+          ],
+          ['Angle', `${r.angleDegrees}°`],
+          ['First-riser cut', `${r.firstRiserCutIn} in`],
+          ['2R + T (rule of thumb)', `${r.twoRPlusT} in`],
+          [
+            'IRC planning checks',
+            `riser ${r.riserWithinMax ? 'OK' : 'over max'}; tread ${r.treadMeetsMin ? 'OK' : 'under 10″'}; flight rise ${r.riseWithinFlightMax ? 'OK' : '>151″'}`,
+          ],
+        ];
+      },
+    },
+    'fill-dirt': {
+      fields: [
+        {
+          name: 'shape',
+          label: 'Shape',
+          type: 'select',
+          options: [
+            { value: 'rectangle', label: 'Rectangle' },
+            { value: 'circle', label: 'Circle' },
+            { value: 'wedge', label: 'Wedge / slope' },
+          ],
+          imperialDefault: 'rectangle',
+          metricDefault: 'rectangle',
+        },
+        {
+          name: 'length',
+          label: 'Length',
+          imperialDefault: '20',
+          metricDefault: '6',
+          imperialHint: 'feet',
+          metricHint: 'meters',
+        },
+        {
+          name: 'width',
+          label: 'Width',
+          imperialDefault: '10',
+          metricDefault: '3',
+          imperialHint: 'feet',
+          metricHint: 'meters',
+        },
+        {
+          name: 'diameter',
+          label: 'Diameter (circle)',
+          imperialDefault: '20',
+          metricDefault: '6',
+          imperialHint: 'feet',
+          metricHint: 'meters',
+          optional: true,
+        },
+        {
+          name: 'depth',
+          label: 'Depth (or deep end)',
+          imperialDefault: '6',
+          metricDefault: '15',
+          imperialHint: 'inches',
+          metricHint: 'cm',
+        },
+        {
+          name: 'depthShallow',
+          label: 'Shallow end (wedge)',
+          imperialDefault: '0',
+          metricDefault: '0',
+          imperialHint: 'inches',
+          metricHint: 'cm',
+          optional: true,
+        },
+        {
+          name: 'soilType',
+          label: 'Soil type',
+          type: 'select',
+          options: [
+            { value: 'sandGravel', label: 'Sand / gravel (×1.17 loose)' },
+            { value: 'loam', label: 'Loam / common earth (×1.39)' },
+            { value: 'clay', label: 'Clay (×1.59)' },
+          ],
+          imperialDefault: 'loam',
+          metricDefault: 'loam',
+        },
+        { name: 'waste', label: 'Waste %', imperialDefault: '5', metricDefault: '5' },
+        {
+          name: 'density',
+          label: 'Density (optional)',
+          imperialDefault: '0',
+          metricDefault: '0',
+          imperialHint: 'lb/cu yd — 0 to skip tons',
+          metricHint: 'lb/cu yd — 0 to skip tons',
+          optional: true,
+        },
+        {
+          name: 'truck',
+          label: 'Truck capacity (optional)',
+          imperialDefault: '0',
+          metricDefault: '0',
+          imperialHint: 'cu yd — 0 to skip',
+          metricHint: 'cu yd — 0 to skip',
+          optional: true,
+        },
+      ],
+      compute(v, u) {
+        const shape = (v.selectValues?.shape ?? 'rectangle') as 'rectangle' | 'circle' | 'wedge';
+        const soilType = (v.selectValues?.soilType ?? 'loam') as FillSoilType;
+        const depthIn =
+          u === 'metric' ? v.depth / 2.54 : v.depth;
+        const shallowIn =
+          u === 'metric' ? v.depthShallow / 2.54 : v.depthShallow;
+        const r = fillDirtVolume({
+          shape,
+          length: v.length,
+          width: v.width,
+          diameter: v.diameter,
+          lengthUnit: lengthUnit(u),
+          widthUnit: lengthUnit(u),
+          diameterUnit: lengthUnit(u),
+          depthInches: depthIn,
+          depthShallowInches: shallowIn,
+          soilType,
+          wastePercent: v.waste,
+          densityLbPerCuYd: v.density > 0 ? v.density : undefined,
+          truckCapacityCuYd: v.truck > 0 ? v.truck : undefined,
+        });
+        const rows: [string, string][] = [
+          ['Area', `${r.areaSqFt} sq ft`],
+          ['Avg depth', `${r.depthFt} ft`],
+          [
+            'In-place volume',
+            `${r.inPlaceCuFt} cu ft (${r.inPlaceCuYd} cu yd / ${r.inPlaceCuM} m³)`,
+          ],
+          ['Loose factor', String(r.looseFactor)],
+          [
+            'Order (loose)',
+            `${r.orderCuFt} cu ft (${r.orderCuYd} cu yd / ${r.orderCuM} m³)`,
+          ],
+        ];
+        if (r.tons != null) rows.push(['Tons (at your density)', String(r.tons)]);
+        if (r.truckLoads != null) rows.push(['Truck loads', String(r.truckLoads)]);
+        return rows;
+      },
+    },
+    rafter: {
+      fields: [
+        {
+          name: 'span',
+          label: 'Building span',
+          imperialDefault: '12',
+          metricDefault: '3.6',
+          imperialHint: 'feet (eave to eave; run = span ÷ 2)',
+          metricHint: 'meters',
+        },
+        {
+          name: 'pitch',
+          label: 'Pitch (rise per 12)',
+          imperialDefault: '6',
+          metricDefault: '6',
+          imperialHint: 'inches rise per 12 in run',
+          metricHint: 'inches rise per 12 in run',
+        },
+        {
+          name: 'overhang',
+          label: 'Horizontal overhang',
+          imperialDefault: '12',
+          metricDefault: '30',
+          imperialHint: 'inches',
+          metricHint: 'cm',
+        },
+        {
+          name: 'ridge',
+          label: 'Ridge board thickness',
+          imperialDefault: '1.5',
+          metricDefault: '3.8',
+          imperialHint: 'inches',
+          metricHint: 'cm',
+          optional: true,
+        },
+        {
+          name: 'buildingLength',
+          label: 'Building length (optional)',
+          imperialDefault: '20',
+          metricDefault: '6',
+          imperialHint: 'feet — for rafter count',
+          metricHint: 'meters',
+          optional: true,
+        },
+        {
+          name: 'spacing',
+          label: 'Rafter spacing',
+          type: 'select',
+          options: [
+            { value: '16', label: '16 in O.C.' },
+            { value: '24', label: '24 in O.C.' },
+            { value: '12', label: '12 in O.C.' },
+            { value: '19.2', label: '19.2 in O.C.' },
+          ],
+          imperialDefault: '16',
+          metricDefault: '16',
+        },
+      ],
+      compute(v, u) {
+        const overhangIn = u === 'metric' ? v.overhang / 2.54 : v.overhang;
+        const ridgeIn = u === 'metric' ? v.ridge / 2.54 : v.ridge;
+        const spacing = Number(v.selectValues?.spacing ?? 16);
+        const r = rafterLength({
+          span: v.span,
+          spanUnit: lengthUnit(u),
+          pitchOver12: v.pitch,
+          overhang: overhangIn,
+          overhangUnit: 'in',
+          ridgeThicknessIn: ridgeIn,
+          buildingLength: v.buildingLength > 0 ? v.buildingLength : undefined,
+          buildingLengthUnit: lengthUnit(u),
+          spacingIn: spacing,
+        });
+        const rows: [string, string][] = [
+          ['Run (to ridge)', `${r.runFt} ft`],
+          ['Slope factor', String(r.slopeFactor)],
+          ['Rafter to ridge', `${r.rafterToRidgeFt} ft`],
+          ['Overhang along slope', `${r.overhangAlongSlopeFt} ft`],
+          ['Ridge deduction', `${r.ridgeDeductionFt} ft`],
+          ['Rafter length (stock)', `${r.rafterLengthFt} ft`],
+          ['Plumb-cut angle', `${r.plumbCutDegrees}°`],
+        ];
+        if (r.raftersPerSide != null) {
+          rows.push(['Rafters per side', String(r.raftersPerSide)]);
+          rows.push(['Total rafters (both sides)', String(r.totalRafters)]);
+        }
+        return rows;
       },
     },
     shed: {

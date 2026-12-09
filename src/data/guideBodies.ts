@@ -26,6 +26,23 @@ export const guideBodies: Record<string, string> = {
       <p>QUIKRETE’s setting-posts guidance commonly puts about one-third to one-half of the above-ground post length in the ground, and often adds a few inches of gravel under the post. Dig below the local frost line where frost heave is a real risk. Gate and corner posts usually need deeper or wider holes than line posts because they take more load.</p>
       <p>Hole diameter is often about three times the post width as a starting rule (a 4-inch post in a roughly 12-inch hole). Soft or sandy soil may need a wider collar so the concrete has more contact with undisturbed ground. Tall privacy panels that catch wind deserve the same caution.</p>
 
+      <h2>Why calculators say 5 bags and your neighbour used 1</h2>
+      <p>Both can be right. Bag count tracks <em>hole volume</em>, not “one post = one bag.” QUIKRETE’s setting-posts guidance often sizes the hole about three times the post width, then you fill around the post (and often a gravel base under it). A wide, deep hole for a 6×6 eats far more mix than a skinny collar on a 4×4.</p>
+      <p>Displacement matters: the wood occupies space, so a full-cylinder calculator that ignores the post overstates a little. Gravel in the bottom displaces more. Partial fills and Fast-Setting dry-pour charts (when you follow that product) use fewer bags than a water-mixed fill to grade. Bag size swings the count too—50 / 60 / 80 lb bags yield about 0.375 / 0.45 / 0.60 cu ft on QUIKRETE Concrete Mix 1101—so “five bags” on an 80 lb chart is not the same shopping list as five 50 lb bags.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Same post, different hole — why bag counts diverge (80 lb @ ~0.60 cu ft, before waste)</caption>
+        <thead><tr><th>Post</th><th>Hole (planning)</th><th>~Volume</th><th>~80 lb bags</th></tr></thead>
+        <tbody>
+          <tr><td>4×4</td><td>8″ × 2 ft</td><td>0.70 cu ft</td><td>2</td></tr>
+          <tr><td>4×4</td><td>12″ × 2.5 ft (~3× width)</td><td>1.96 cu ft</td><td>4</td></tr>
+          <tr><td>6×6</td><td>12″ × 3 ft</td><td>2.36 cu ft</td><td>4</td></tr>
+          <tr><td>6×6</td><td>18″ × 3 ft (~3× width)</td><td>5.30 cu ft</td><td>9</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Tape the hole you dug, then run the <a href="/calculators/concrete-calculator-post-holes/">post hole concrete calculator</a>. Neighbour stories rarely include diameter, depth, gravel base, or which bag they bought.</p>
+
       <h2>Worked example: 12 posts at 8&quot; × 2 ft</h2>
       <p>Twelve 8&quot; × 2&nbsp;ft holes ≈ 12 × 0.70 = 8.4&nbsp;cu&nbsp;ft. With 10% waste → about 9.2&nbsp;cu&nbsp;ft. At 0.60&nbsp;cu&nbsp;ft per 80&nbsp;lb bag that is ceil(9.2 ÷ 0.60) = 16 bags. At 0.45&nbsp;cu&nbsp;ft per 60&nbsp;lb bag, plan on 21 bags. Same cylinder math the post-hole calculator uses.</p>
 
@@ -199,6 +216,7 @@ export const guideBodies: Record<string, string> = {
         <thead><tr><th>Bag</th><th>Yield (approx.)</th><th>Bags / cu yd (before waste)</th></tr></thead>
         <tbody>
           <tr><td>40 lb</td><td>0.30 cu ft</td><td>~90</td></tr>
+          <tr><td>50 lb</td><td>0.375 cu ft</td><td>~72</td></tr>
           <tr><td>60 lb</td><td>0.45 cu ft</td><td>~60</td></tr>
           <tr><td>80 lb</td><td>0.60 cu ft</td><td>~45</td></tr>
         </tbody>
@@ -207,6 +225,9 @@ export const guideBodies: Record<string, string> = {
       <p>QUIKRETE Concrete Mix No. 1101 lists about 0.30 / 0.375 / 0.45 / 0.60 / 0.675&nbsp;cu&nbsp;ft for 40 / 50 / 60 / 80 / 90&nbsp;lb bags. Sakrete High Strength TDS lists about 0.30 / 0.45 / 0.6 / 0.66&nbsp;cu&nbsp;ft for 40 / 60 / 80 / 90&nbsp;lb. YardTally’s calculators use the shared 40 / 60 / 80 planning yields above.</p>
 
       <h2>How many 60 lb bags per cubic yard?</h2>
+
+      <h2>How many 50 lb bags of concrete per cubic yard?</h2>
+      <p>About 72 bags before waste at QUIKRETE Concrete Mix 1101’s published ~0.375 cu ft yield for a 50 lb bag (27 ÷ 0.375). YardTally’s live slab/post calculators still shop the shared 40 / 60 / 80 lb planning set; use 0.375 when your pallet is 50 lb—same yield cited on the Sonotube bags-per-foot chart.</p>
       <p>About 60 bags before waste at a 0.45&nbsp;cu&nbsp;ft yield (27 ÷ 0.45). After 10% waste, plan closer to 66 bags per cubic yard of placed concrete. Sixty-pound bags trade a higher bag count for easier lifting, which matters when you're mixing by hand all day.</p>
 
       <h2>How do I convert cubic feet to bags of concrete?</h2>
@@ -369,7 +390,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>How much mulch for a 4×8 garden bed?</h2>
       <p>At 3 inches deep, a 4×8 ft bed needs 8 cu ft of mulch (about 0.30 cu yd). Four 2 cu ft bags, or about three 3 cu ft bags. Drop to 2 inches and the same bed needs about 5.3 cu ft. Measure inside the frame so the lumber thickness doesn't inflate the order.</p>
-      <p>Customize odd shapes with the <a href="/calculators/mulch-calculator/">mulch calculator</a>. For trees, use the <a href="/calculators/mulch-calculator-tree-rings/">tree ring mulch calculator</a> so you subtract the trunk opening.</p>
+      <p>Customize odd shapes with the <a href="/calculators/mulch-calculator/">mulch calculator</a>. Round beds: <a href="/calculators/mulch-calculator-circular-beds/">circular bed mulch calculator</a>. For trees, use the <a href="/calculators/mulch-calculator-tree-rings/">tree ring mulch calculator</a> so you subtract the trunk opening.</p>
       <figure class="diagram">
         <img src="/diagrams/mulch-bed-dimensions.svg" width="960" height="540" alt="Diagram of a garden bed mulch layer showing length, width and depth" loading="lazy" />
       </figure>
@@ -450,6 +471,18 @@ export const guideBodies: Record<string, string> = {
   'gravel-types-for-driveways': `      <div class="takeaway"><strong>Quick answer:</strong> Best driveway gravel is <strong>angular crushed stone</strong>—dense grade / crusher run for a compacted base, plus a stable angular surface course. Pea gravel alone rolls under tires. Size orders with the <a href="/calculators/gravel-calculator/">gravel calculator for tons and cubic yards</a>. Formula: <strong>cu&nbsp;yd = L × W × (depth_in ÷ 12) ÷ 27</strong>; tons ≈ yards × (density ÷ 2,000). YardTally’s mid planning density is about 2,700&nbsp;lb/cu&nbsp;yd—confirm with your quarry.</div>
 
       <h2>What is the best gravel for a driveway?</h2>
+
+      <h2>What size gravel should I use?</h2>
+      <p>Match size to the layer. Structural base wants angular crushed stone with fines (dense grade / crusher run / DGA) that locks under a plate. Clean larger rock such as #57 drains well but may not lock as a sole base. Decorative surface stone is often a smaller angular course—not rounded pea gravel alone on a drive lane.</p>
+
+      <h2>What is the cheapest gravel for a driveway?</h2>
+      <p>Cheapest per ton is not always cheapest to own. Local quarry dense-grade / crusher run is usually the budget structural choice because it compacts and stays put. Pretty pea gravel can look cheaper on a ticket and still cost you ruts and re-raking. Ask the yard what they actually compact for drives, then size tons with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
+
+      <h2>What is DGA / dense grade aggregate?</h2>
+      <p>DGA (dense-graded aggregate), dense grade, and crusher run are regional names for angular crushed stone mixed with stone dust and fines so it locks into a firm mat when compacted in lifts. That is the usual driveway base product—not the same as open drain rock. Product names vary by quarry; ask what they compact for residential drives.</p>
+
+      <h2>Crushed rock vs gravel — does the label matter?</h2>
+      <p>In yard talk, “crushed rock” usually means angular fractured stone; “gravel” can mean rounded river stone or a loose catch-all. For a driving surface and base, angular crushed rock that locks beats rounded gravel. Pea gravel belongs in decorative beds and some drainage jobs—not as the only layer under tires. French drain trenches need clean drain rock after you subtract pipe volume—see the <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a>.</p>
       <p><strong>Angular crushed stone that locks when compacted—dense grade / crusher run for the base, then a stable angular surface course—not pea gravel alone.</strong> Rounded pea gravel looks neat. It also rolls under tires. I'd keep pea gravel for paths, not drive lanes.</p>
       <p>Think in layers. A thicker compacted base carries loads. A thinner angular surface course gives traction and a finished look. Mixing those jobs into one uncompacted lift is a common reason drives rut in the first winter. On soft clay, contractors often add geotextile under the base so stone doesn't punch into mud. Plug your length, width, and depth into the <a href="/calculators/gravel-calculator/">gravel calculator for tons and cubic yards</a> before you call the yard.</p>
 
@@ -524,6 +557,23 @@ export const guideBodies: Record<string, string> = {
   `,
   'how-to-measure-roof-pitch': `      <div class="takeaway"><strong>Key takeaway:</strong> Roof pitch is inches of rise per 12&nbsp;inches of run. Measure with a level and tape on a rafter or rake when possible. A 6-inch rise over 12&nbsp;inches of run is a 6/12 pitch (about 26.6°). Prefer attic measurements when climbing is unsafe.</div>
 
+
+      <h2>How do I calculate roof pitch (rise ÷ run over 12)?</h2>
+      <p>Pitch (X-in-12) = (rise ÷ run) × 12 when rise and run use the same units. A 6-inch rise over 12 inches of run is a 6/12 pitch. Angle ≈ arctan(rise/run); percent slope = (rise ÷ run) × 100. Convert live with the <a href="/calculators/roof-pitch-calculator/">roof pitch calculator</a>.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Pitch, degrees, and percent slope</caption>
+        <thead><tr><th>Pitch</th><th>Approx. degrees</th><th>Percent slope</th><th>Area factor</th></tr></thead>
+        <tbody>
+          <tr><td>3/12</td><td>14.0°</td><td>25%</td><td>1.031</td></tr>
+          <tr><td>4/12</td><td>18.4°</td><td>33%</td><td>1.054</td></tr>
+          <tr><td>6/12</td><td>26.6°</td><td>50%</td><td>1.118</td></tr>
+          <tr><td>8/12</td><td>33.7°</td><td>67%</td><td>1.202</td></tr>
+          <tr><td>9/12</td><td>36.9°</td><td>75%</td><td>1.250</td></tr>
+          <tr><td>12/12</td><td>45.0°</td><td>100%</td><td>1.414</td></tr>
+        </tbody>
+      </table>
+      </div>
       <h2>What does a 6/12 roof pitch mean?</h2>
       <p>Six inches of rise for every 12 inches of run. About 26.6°. Area factor near 1.118. Multiply plan (footprint) area by that factor before you talk in roofing squares. IKO uses the same 6:12 factor of 1.118 in its shingle quantity examples.</p>
       <div class="table-scroll">
@@ -552,7 +602,7 @@ export const guideBodies: Record<string, string> = {
       <p>If that vertical measurement is 5&nbsp;inches, the pitch is 5/12 (about 22.6°, area factor about 1.083). Photograph the level reading so a supplier can sanity-check your number.</p>
 
       <h2>Why does roof pitch matter for shingles?</h2>
-      <p>Pitch converts plan area to actual roof surface and affects product choice. Steeper roofs need more shingles for the same house footprint. Low slopes may need different underlayment or systems. After you know pitch, estimate squares and bundles with the <a href="/guides/how-to-estimate-roofing-shingles/">roofing shingles estimate guide</a> and the <a href="/calculators/roofing-shingles-calculator/">shingles calculator</a>.</p>
+      <p>Pitch converts plan area to actual roof surface and affects product choice. Steeper roofs need more shingles for the same house footprint. Low slopes may need different underlayment or systems. After you know pitch, estimate squares and bundles with the <a href="/guides/how-to-estimate-roofing-shingles/">roofing shingles estimate guide</a> and the <a href="/calculators/roofing-shingles-calculator/">shingles calculator</a>. Shed roof planes: <a href="/calculators/shed-materials-calculator/">shed materials calculator</a>.</p>
       <p>Example: a simple gable with 1,200&nbsp;sq&nbsp;ft of plan area at 6/12 has roof area ≈ 1,200 × 1.118 = 1,342&nbsp;sq&nbsp;ft = 13.42 squares. With about 10% waste → roughly 14.8 squares. At 3 bundles per square (common for many asphalt products per IKO and GAF), that is about 45 bundles before starter and ridge pieces.</p>
 
       <h2>Can I measure roof pitch from the ground or the roof surface?</h2>
@@ -598,6 +648,23 @@ export const guideBodies: Record<string, string> = {
       <p>YardTally’s <a href="/calculators/grass-seed-calculator/">grass seed calculator</a> uses adjustable defaults in a common cool-season blend ballpark (about 3.5 lb per 1,000 for new lawn and about 1.75 lb per 1,000 for overseed). Those defaults are planning aids only. Replace them with the PM 1072 row for your mix or the rate printed on the seed you buy.</p>
 
       <h2>Iowa PM 1072 seeding rates (lb per 1,000 sq ft)</h2>
+
+      <h2>Grass seed rates per acre (from PM 1072)</h2>
+      <p>One acre is 43,560 sq ft (43.56 × 1,000). Multiply Iowa State PM 1072’s lb-per-1,000 rates by 43.56 for a per-acre planning column. Warm-season grasses still need a Southern extension chart—don’t copy these cool-season rows onto bermuda or zoysia.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Cool-season seed from Iowa PM 1072 — per 1,000 sq ft and per acre</caption>
+        <thead><tr><th>Seed mixture</th><th>lb / 1,000 sq ft</th><th>lb / acre (×43.56)</th></tr></thead>
+        <tbody>
+          <tr><td>100% Kentucky bluegrass</td><td>1–1.5</td><td>~44–65</td></tr>
+          <tr><td>20% perennial ryegrass + 80% bluegrass</td><td>2–2.5</td><td>~87–109</td></tr>
+          <tr><td>50% perennial ryegrass + 50% bluegrass</td><td>3–3.5</td><td>~131–152</td></tr>
+          <tr><td>50% red fescue + 50% bluegrass</td><td>2.5–3</td><td>~109–131</td></tr>
+          <tr><td>100% red fescue</td><td>3.5–4.5</td><td>~152–196</td></tr>
+          <tr><td>100% tall fescue</td><td>7–9</td><td>~305–392</td></tr>
+        </tbody>
+      </table>
+      </div>
       <div class="table-scroll">
       <table>
         <caption>Exact cool-season seed rates from Iowa State Extension PM 1072</caption>
@@ -624,6 +691,20 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Cool-season timing (PM 1072)</h2>
       <p>PM 1072 says the best time to seed a lawn in Iowa is between mid-August and mid/late September. Lawns can still establish as late as late September in central Iowa and early October in southern Iowa. Late summer planting is preferred to spring because warm soil and cool nights favor seedlings. Spring seeding is possible with irrigation but often fights more annual weeds. Seeding from late May to mid-August is extremely difficult and usually unsuccessful per that publication.</p>
+
+      <h2>Overseed timing: cool-season vs warm-season</h2>
+      <p>Timing beats dumping seed on a hot, dry lawn. Use the bag’s overseed rate (often lower than new-lawn)—don’t invent a universal half-rate rule.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Planning windows (confirm local extension)</caption>
+        <thead><tr><th>Lawn type</th><th>Best overseed window</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Cool-season (PM 1072 Iowa)</td><td>Mid-August to mid/late September</td><td>Late summer preferred; spring possible with irrigation; late May–mid-August usually fails per PM 1072</td></tr>
+          <tr><td>Cool-season late edge</td><td>Into late Sept (central IA) / early Oct (southern IA)</td><td>Still from PM 1072 establishment timing</td></tr>
+          <tr><td>Warm-season (bermuda, zoysia, etc.)</td><td>Late spring / early summer after soil warms</td><td>Follow a Southern university extension sheet for species and county—rates and windows are not in PM 1072</td></tr>
+        </tbody>
+      </table>
+      </div>
 
       <p>Bag labels that claim “covers X square feet” assume a specific lb-per-1,000 rate. Recalculate from the printed rate and your measured area instead of trusting the marketing coverage claim alone.</p>
 
@@ -1953,6 +2034,18 @@ export const guideBodies: Record<string, string> = {
   `,
   'topsoil-vs-garden-soil': `      <div class="takeaway"><strong>Key takeaway:</strong> Topsoil is primarily mineral soil from the upper earth layer; bagged “garden soil” and raised-bed mixes usually blend mineral soil or composted organics for planting beds. Neither label is federally standardized in everyday retail speech, so read ingredients. Buy by cubic yards (bulk) or cubic feet (bags) after you compute volume from area × depth.</div>
 
+      <div class="table-scroll">
+      <table>
+        <caption>Quick chooser: topsoil, garden soil, or potting mix</caption>
+        <thead><tr><th>Product</th><th>Best for</th><th>Skip for</th></tr></thead>
+        <tbody>
+          <tr><td>Screened topsoil (bulk)</td><td>Grade, lawn establish, mineral fill</td><td>Pots / sealed containers</td></tr>
+          <tr><td>Bagged garden / planting soil</td><td>In-ground beds, amending borders</td><td>Deep cheap fill when you only need mineral soil</td></tr>
+          <tr><td>Potting mix</td><td>Containers and hanging baskets</td><td>Raising lawn grade in bulk</td></tr>
+        </tbody>
+      </table>
+      </div>
+
       <h2>Is garden soil the same as topsoil?</h2>
       <p>Not really. Topsoil is mostly mineral soil from the upper earth layer. Bagged “garden soil” and raised-bed mixes usually blend mineral soil or composted organics for planting beds. Neither everyday retail label is federally standardized, so read the ingredients before you trust the front of the bag.</p>
       <p><strong>Topsoil</strong> in landscape yards often means screened mineral soil with some organic matter, used to fill low spots, establish lawns, or blend into beds. Quality varies: ask about texture (sandy loam vs clay), screening, weed seeds, and contaminants.</p>
@@ -1969,6 +2062,9 @@ export const guideBodies: Record<string, string> = {
       <h2>Can I use topsoil in pots?</h2>
       <p>Heavy mineral topsoil often compacts and drains poorly in containers. Use a potting mix designed for pots unless a specific recipe says otherwise. Save screened topsoil for grade work, lawn establishment, and blending into in-ground beds where mineral soil continuity matters.</p>
       <p>On roofs, decks, and sealed patios, weight and drainage matter even more. Confirm structural load limits before placing deep wet soil on structures, and prefer lighter manufactured mixes when the container sits above grade.</p>
+
+      <h2>Potting soil vs planting soil vs topsoil</h2>
+      <p>Potting mix is built for containers—lighter, drains in a pot, and usually isn’t sold as a bulk grading fill. “Planting soil” and bagged garden soil are bed blends with more organics. Reserve screened top soil for grade work and lawn seedbeds where mineral continuity matters, then mulch after planting.</p>
 
       <h2>When to choose which product</h2>
       <p>Use screened topsoil when you need to raise grade, fill ruts, or establish a lawn seedbed where mineral soil continuity matters. Use bagged garden soil when you're amending an existing border and want convenient organic matter in small quantities. Use a raised-bed or planter mix when weight, drainage, and a manufactured blend matter more than matching native mineral soil.</p>
@@ -2052,6 +2148,9 @@ export const guideBodies: Record<string, string> = {
   'how-to-estimate-roofing-shingles': `      <div class="takeaway"><strong>Key takeaway:</strong> One roofing square covers 100&nbsp;sq&nbsp;ft of roof surface. Multiply plan length × width by the pitch area factor, divide by 100 for squares, then add about 10–15% waste. Most common asphalt products use about 3 bundles per square. Specialty laminates can need 4–5.</div>
 
       <h2>How do I estimate roofing shingles for a roof?</h2>
+
+      <h2>How do I figure shingle square footage?</h2>
+      <p>Roof square footage is plan length × width × the pitch area factor—not the attic floor alone. Divide that roof surface by 100 to get squares. Bundle coverage is usually about one-third of a square (≈33.3 sq ft) when the product is 3 bundles per square; IKO and GAF both define a square as 100 sq ft and call out specialty products that need 4–5 bundles instead. Read the wrapper for the coverage on your truck.</p>
       <p>One roofing square covers 100&nbsp;sq&nbsp;ft of roof surface. Multiply plan length × width by the pitch area factor, divide by 100 for squares, then add about 10–15% waste. Most common asphalt products use about 3 bundles per square. Specialty laminates can need 4–5. Bundle count is where DIY orders usually go wrong. Run the live math in the <a href="/calculators/roofing-shingles-calculator/">roofing shingles calculator</a>.</p>
       <ol>
         <li>Measure plan length and width of each roof plane (or the simple rectangle footprint for a basic gable).</li>
@@ -2124,6 +2223,22 @@ export const guideBodies: Record<string, string> = {
       <p>This page answers “how thick” and shows coverage for common footprints. It is not a structural design. Local code, soil, and load still win. For a 10×10-only bag chart, use the <a href="/guides/concrete-for-10x10-slab/">10×10 slab guide</a>. For live yards and bags on any size, open the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Coverage and bags-vs-yards planning: <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>. Price a patio with your plant quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Strip footings are a different shape—use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>.</p>
 
       <h2>What is the standard thickness for a concrete slab?</h2>
+
+      <h2>Concrete slab thickness by use</h2>
+      <p>Planning thicknesses from QUIKRETE patio/sidewalk notes and IRMCA / Michigan Concrete Association flatwork guidance—not a permit stamp. Local code and loads still win.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Residential thickness planning (confirm local specs)</caption>
+        <thead><tr><th>Use</th><th>Typical thickness</th><th>Source note</th></tr></thead>
+        <tbody>
+          <tr><td>Patio</td><td>≥ 4 in</td><td>QUIKRETE patio/sidewalk; IRMCA residential flatwork minimum</td></tr>
+          <tr><td>Sidewalk</td><td>≥ 4 in</td><td>QUIKRETE; IRMCA / MCA flatwork guides</td></tr>
+          <tr><td>Driveway (cars)</td><td>Often 4–5 in; 5 in when delivery/heavy loads expected</td><td>IRMCA bumps to 5 in for heavy residential traffic; MCA driveway guidance</td></tr>
+          <tr><td>Shed pad</td><td>Often ~4 in over compacted base</td><td>Same residential flatwork starting point—check shed load and frost</td></tr>
+          <tr><td>Garage floor</td><td>Often thicker or edge-thickened</td><td>Vehicle loads; confirm local detail—don’t copy a patio spec blindly</td></tr>
+        </tbody>
+      </table>
+      </div>
       <p>For residential exterior flatwork—patios, sidewalks, many shed pads—4&nbsp;inches is the usual starting point. The Illinois Ready Mixed Concrete Association guide for residential exterior flatwork states a minimum recommended thickness of 4&nbsp;inches. Where traffic includes delivery vehicles or other heavy loads, that same guide moves the minimum to 5&nbsp;inches. QUIKRETE’s Crack Resistant mix instructions say sidewalks and patios should be at least 4&nbsp;inches thick.</p>
       <p>Driveways and garage floors often run thicker or get edge thickening. Some homeowners jump straight to 6&nbsp;inches when they expect a heavy truck or RV. That can be reasonable planning, but it is not a code stamp from this page. Ask the building department before you form anything that carries vehicles or supports a structure.</p>
       <p>Thickness is only one piece. Compacted base, joints, drainage slope, and reinforcement details matter as much as the pour depth. Skip those and a “thick enough” slab still cracks or ponds water.</p>
@@ -2455,6 +2570,36 @@ export const guideBodies: Record<string, string> = {
       <p>2×10 and 2×12 use the same dressed 1½ in thickness with 9¼ and 11¼ in widths. Multiply lb/ft by stick length for a single piece, or use the interactive <a href="/calculators/lumber-calculator/">dimensional lumber weight calculator</a> when you have mixed lengths and piece counts.</p>
 
       <h2>How much does a 2×4×8 weigh?</h2>
+
+      <h2>Weight of one board (SPF KD vs wet PT)</h2>
+      <p>Multiply the lb/ft chart by stick length for a single board. Same USDA Wood Handbook densities as above (SPF KD ~28.7 lb/cu ft; southern pine green / wet PT ~53 lb/cu ft). Planning estimates only—not scale tickets.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Per-board weight (lb) — SPF kiln-dried</caption>
+        <thead><tr><th>Size</th><th>8 ft</th><th>10 ft</th><th>12 ft</th><th>16 ft</th></tr></thead>
+        <tbody>
+          <tr><td>2×4</td><td>8.4</td><td>10.5</td><td>12.6</td><td>16.8</td></tr>
+          <tr><td>2×6</td><td>13.1</td><td>16.4</td><td>19.7</td><td>26.2</td></tr>
+          <tr><td>2×8</td><td>17.4</td><td>21.7</td><td>26.0</td><td>34.7</td></tr>
+          <tr><td>2×10</td><td>22.1</td><td>27.6</td><td>33.1</td><td>44.2</td></tr>
+          <tr><td>4×4</td><td>19.5</td><td>24.4</td><td>29.3</td><td>39.0</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="table-scroll">
+      <table>
+        <caption>Per-board weight (lb) — southern pine green / wet PT</caption>
+        <thead><tr><th>Size</th><th>8 ft</th><th>10 ft</th><th>12 ft</th><th>16 ft</th></tr></thead>
+        <tbody>
+          <tr><td>2×4</td><td>15.4</td><td>19.3</td><td>23.2</td><td>30.9</td></tr>
+          <tr><td>2×6</td><td>24.3</td><td>30.4</td><td>36.5</td><td>48.6</td></tr>
+          <tr><td>2×8</td><td>32.0</td><td>40.0</td><td>48.0</td><td>64.0</td></tr>
+          <tr><td>2×10</td><td>40.9</td><td>51.1</td><td>61.3</td><td>81.8</td></tr>
+          <tr><td>4×4</td><td>36.1</td><td>45.1</td><td>54.1</td><td>72.2</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Need mixed lengths? Use the <a href="/calculators/lumber-calculator/">board weight calculator</a> (same lumber page) with the species preset that matches the rack.</p>
       <p>Same math, eight-foot length:</p>
       <div class="table-scroll">
       <table>

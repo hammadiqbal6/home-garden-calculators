@@ -664,4 +664,67 @@ export const toolHowTo: Record<string, ToolHowTo> = {
       },
     ],
   },
+  'stair-stringer-calculator': {
+    name: 'How to lay out a stair stringer',
+    steps: [
+      {
+        name: 'Measure finished-floor rise',
+        text: 'Measure from finished lower floor to finished upper floor. Enter that total rise and your max riser (often 7¾ in for planning).',
+      },
+      {
+        name: 'Set tread depth or available run',
+        text: 'Use a planning tread (often ≥10 in) or divide available total run by the tread count after risers are known.',
+      },
+      {
+        name: 'Read risers, run, stringer length, and angle',
+        text: 'Risers = ceil(rise ÷ max). Treads = risers − 1. Stringer length = √(rise² + run²). Confirm IRC planning flags before you cut.',
+      },
+      {
+        name: 'Buy board stock longer than the hypotenuse',
+        text: 'Leave room for end cuts. Size 2×12 stock with the lumber calculator; poured stairs stay on the concrete steps tool.',
+      },
+    ],
+  },
+  'fill-dirt-calculator': {
+    name: 'How to estimate fill dirt yards',
+    steps: [
+      {
+        name: 'Pick shape and measure the area',
+        text: 'Enter a rectangle, circle, or wedge. For slopes, set deep and shallow ends so depth averages correctly.',
+      },
+      {
+        name: 'Choose soil type and waste',
+        text: 'Sand/gravel, loam, or clay sets the loose factor (FM 5-434 planning ratios). Add a small waste percent for uneven grade.',
+      },
+      {
+        name: 'Read in-place vs order (loose) yards',
+        text: 'In-place yards match the hole. Order yards include compaction swell and waste. Add supplier density only when you need tons.',
+      },
+      {
+        name: 'Keep structural fill separate',
+        text: 'Foundations, road base, and engineered wall backfill need a compaction spec—this tool is a materials ticket only.',
+      },
+    ],
+  },
+  'rafter-length-calculator': {
+    name: 'How to calculate common rafter length',
+    steps: [
+      {
+        name: 'Enter span or run and pitch',
+        text: 'For a centered ridge, run = span ÷ 2. Pitch is inches of rise per 12 in of run (for example 6 for 6/12).',
+      },
+      {
+        name: 'Add overhang and ridge thickness',
+        text: 'Horizontal overhang converts along the slope. Half the ridge board thickness is deducted along the rafter.',
+      },
+      {
+        name: 'Optional: building length and spacing',
+        text: 'Enter length and 12/16/19.2/24 in spacing to count rafters per side (ceil + 1) and both sides of a simple gable.',
+      },
+      {
+        name: 'Confirm size with span tables',
+        text: 'This page is geometry only. Check AWC span tables or an engineer for rafter depth; use the shingles calculator for squares.',
+      },
+    ],
+  },
 };

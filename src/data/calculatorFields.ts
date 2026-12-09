@@ -12,6 +12,7 @@ import {
   deckMaterials,
   fenceMaterials,
   fertilizerNeeded,
+  fillDirtVolume,
   footingVolume,
   formatUsd,
   frenchDrainMaterials,
@@ -22,6 +23,7 @@ import {
   paintNeeded,
   paverCount,
   postHoleVolume,
+  rafterLength,
   raisedBedSoil,
   rebarForSlab,
   retainingWallBlocks,
@@ -35,6 +37,7 @@ import {
   mixedSonotubeVolume,
   roundUpToQuarterYard,
   sodNeeded,
+  stairStringer,
   stepsVolume,
   topsoilVolume,
   treeRingMulch,
@@ -144,6 +147,63 @@ export const ssrFields: Record<string, SsrField[]> = {
     { name: 'riser', label: 'Riser', value: '7', hint: 'inches' },
     { name: 'tread', label: 'Tread', value: '11', hint: 'inches' },
     { name: 'waste', label: 'Waste %', value: '10' },
+  ],
+  'stair-stringer': [
+    { name: 'totalRise', label: 'Total rise', value: '112', hint: 'inches (finished floor to finished floor)' },
+    { name: 'maxRiser', label: 'Max riser height', value: '7.75', hint: 'inches (IRC planning 7¾″)' },
+    { name: 'tread', label: 'Tread depth', value: '10', hint: 'inches (IRC planning ≥10″)' },
+    { name: 'treadThickness', label: 'Tread board thickness', value: '1.5', hint: 'inches (for first-riser cut)' },
+  ],
+  'fill-dirt': [
+    {
+      name: 'shape',
+      label: 'Shape',
+      type: 'select',
+      options: [
+        { value: 'rectangle', label: 'Rectangle' },
+        { value: 'circle', label: 'Circle' },
+        { value: 'wedge', label: 'Wedge / slope' },
+      ],
+      value: 'rectangle',
+    },
+    { name: 'length', label: 'Length', value: '20', hint: 'feet' },
+    { name: 'width', label: 'Width', value: '10', hint: 'feet' },
+    { name: 'diameter', label: 'Diameter (circle)', value: '20', hint: 'feet' },
+    { name: 'depth', label: 'Depth (or deep end)', value: '6', hint: 'inches' },
+    { name: 'depthShallow', label: 'Shallow end (wedge)', value: '0', hint: 'inches' },
+    {
+      name: 'soilType',
+      label: 'Soil type',
+      type: 'select',
+      options: [
+        { value: 'sandGravel', label: 'Sand / gravel (×1.17 loose)' },
+        { value: 'loam', label: 'Loam / common earth (×1.39)' },
+        { value: 'clay', label: 'Clay (×1.59)' },
+      ],
+      value: 'loam',
+    },
+    { name: 'waste', label: 'Waste %', value: '5' },
+    { name: 'density', label: 'Density (optional)', value: '0', hint: 'lb/cu yd — 0 to skip tons' },
+    { name: 'truck', label: 'Truck capacity (optional)', value: '0', hint: 'cu yd — 0 to skip' },
+  ],
+  rafter: [
+    { name: 'span', label: 'Building span', value: '12', hint: 'feet (eave to eave; run = span ÷ 2)' },
+    { name: 'pitch', label: 'Pitch (rise per 12)', value: '6', hint: 'inches rise per 12 in run' },
+    { name: 'overhang', label: 'Horizontal overhang', value: '12', hint: 'inches' },
+    { name: 'ridge', label: 'Ridge board thickness', value: '1.5', hint: 'inches' },
+    { name: 'buildingLength', label: 'Building length (optional)', value: '20', hint: 'feet — for rafter count' },
+    {
+      name: 'spacing',
+      label: 'Rafter spacing',
+      type: 'select',
+      options: [
+        { value: '16', label: '16 in O.C.' },
+        { value: '24', label: '24 in O.C.' },
+        { value: '12', label: '12 in O.C.' },
+        { value: '19.2', label: '19.2 in O.C.' },
+      ],
+      value: '16',
+    },
   ],
   'post-holes': [
     { name: 'diameter', label: 'Hole diameter', value: '10', hint: 'inches' },
@@ -754,6 +814,31 @@ const fertDefault = fertilizerNeeded({
   bagSizeLbs: 40,
 });
 const bedDefault = raisedBedSoil({ length: 8, width: 4, depthInches: 12 });
+const stairStringerDefault = stairStringer({
+  totalRise: 112,
+  totalRiseUnit: 'in',
+  maxRiserIn: 7.75,
+  treadDepthIn: 10,
+  treadThicknessIn: 1.5,
+});
+const fillDirtDefault = fillDirtVolume({
+  shape: 'rectangle',
+  length: 20,
+  width: 10,
+  depthInches: 6,
+  soilType: 'loam',
+  wastePercent: 5,
+});
+const rafterDefault = rafterLength({
+  span: 12,
+  spanUnit: 'ft',
+  pitchOver12: 6,
+  overhang: 12,
+  overhangUnit: 'in',
+  ridgeThicknessIn: 1.5,
+  buildingLength: 20,
+  spacingIn: 16,
+});
 const asphaltDefault = asphaltTons({
   length: 40,
   width: 12,
@@ -1030,5 +1115,50 @@ export const defaultResultRows: Record<string, [string, string][]> = {
     ['Add-ons total', formatUsd(slabCostDefault.addOnsTotal)],
     ['Total', formatUsd(slabCostDefault.totalCost)],
     ['Cost per sq ft', formatUsd(slabCostDefault.costPerSqFt)],
+  ],
+  'stair-stringer': [
+    ['Risers', String(stairStringerDefault.riserCount)],
+    ['Riser height', `${stairStringerDefault.riserHeightIn} in`],
+    ['Treads', String(stairStringerDefault.treadCount)],
+    ['Tread depth', `${stairStringerDefault.treadDepthIn} in`],
+    [
+      'Total run',
+      `${stairStringerDefault.totalRunIn} in (${Math.round((stairStringerDefault.totalRunIn / 12) * 100) / 100} ft)`,
+    ],
+    [
+      'Stringer length',
+      `${stairStringerDefault.stringerLengthIn} in (${Math.round((stairStringerDefault.stringerLengthIn / 12) * 100) / 100} ft)`,
+    ],
+    ['Angle', `${stairStringerDefault.angleDegrees}°`],
+    ['First-riser cut', `${stairStringerDefault.firstRiserCutIn} in`],
+    ['2R + T (rule of thumb)', `${stairStringerDefault.twoRPlusT} in`],
+    [
+      'IRC planning checks',
+      `riser ${stairStringerDefault.riserWithinMax ? 'OK' : 'over max'}; tread ${stairStringerDefault.treadMeetsMin ? 'OK' : 'under 10″'}; flight rise ${stairStringerDefault.riseWithinFlightMax ? 'OK' : '>151″'}`,
+    ],
+  ],
+  'fill-dirt': [
+    ['Area', `${fillDirtDefault.areaSqFt} sq ft`],
+    ['Avg depth', `${fillDirtDefault.depthFt} ft`],
+    [
+      'In-place volume',
+      `${fillDirtDefault.inPlaceCuFt} cu ft (${fillDirtDefault.inPlaceCuYd} cu yd / ${fillDirtDefault.inPlaceCuM} m³)`,
+    ],
+    ['Loose factor', String(fillDirtDefault.looseFactor)],
+    [
+      'Order (loose)',
+      `${fillDirtDefault.orderCuFt} cu ft (${fillDirtDefault.orderCuYd} cu yd / ${fillDirtDefault.orderCuM} m³)`,
+    ],
+  ],
+  rafter: [
+    ['Run (to ridge)', `${rafterDefault.runFt} ft`],
+    ['Slope factor', String(rafterDefault.slopeFactor)],
+    ['Rafter to ridge', `${rafterDefault.rafterToRidgeFt} ft`],
+    ['Overhang along slope', `${rafterDefault.overhangAlongSlopeFt} ft`],
+    ['Ridge deduction', `${rafterDefault.ridgeDeductionFt} ft`],
+    ['Rafter length (stock)', `${rafterDefault.rafterLengthFt} ft`],
+    ['Plumb-cut angle', `${rafterDefault.plumbCutDegrees}°`],
+    ['Rafters per side', String(rafterDefault.raftersPerSide)],
+    ['Total rafters (both sides)', String(rafterDefault.totalRafters)],
   ],
 };

@@ -207,89 +207,89 @@ export const guideFaqs: Record<string, GuideFaq[]> = {
   "raised-bed-soil-mix-4x8":   [
     {
       "question": "How much soil does a 4×8 raised bed need?",
-      "answer": "At 12 in deep, 32 cu ft (about 1.19 cu yd). At 18 in, 48 cu ft (about 1.78 cu yd). Multiply length × width × depth in feet using interior dimensions."
+      "answer": "At 12 in deep, 32 cu ft (about 1.19 cu yd)—about 22 bags at 1.5 cu ft, 16 at 2 cu ft, or 11 at 3 cu ft. At 10 in, about 26.7 cu ft. Use interior length × width × depth."
     },
     {
-      "question": "What is a good soil mix for a 4×8 bed?",
-      "answer": "Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand as an excellent mix, or about 70% topsoil and 30% compost as another option. Use mature compost and clean topsoil. There is no single mandatory recipe."
+      "question": "What is Mel’s Mix for a 4×8?",
+      "answer": "Square Foot Gardening’s Mel’s Mix is equal volumes of blended compost, peat moss (or coir), and coarse vermiculite. On a 32 cu ft (12 in) fill that’s about 10.7 cu ft of each. University of Maine Extension documents the same equal-volume recipe for Square Foot beds."
     },
     {
-      "question": "Bags or bulk: which should I buy?",
-      "answer": "Bulk usually wins on cost past roughly a yard; bags win for precise blends and small fills. Calculate cubic feet first."
+      "question": "Iowa mix or Mel’s Mix—which should I use?",
+      "answer": "Iowa State Extension’s mineral option is equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Mel’s Mix is soilless-style. Pick one coherent recipe; don’t stack both into the same box."
     },
     {
-      "question": "How deep should the soil be?",
-      "answer": "Depends on crops and whether roots can enter native soil below. Many vegetables are comfortable in about a foot of improved media; deep-rooted crops appreciate more. Verify for your plants."
+      "question": "How much for a spring top-off on a 4×8?",
+      "answer": "A 2 in top-off across 32 sq ft is about 5.3 cu ft—roughly four 1.5 cu ft bags or two 3 cu ft bags of compost-heavy mix. You’re refreshing the surface, not rebuilding the full 32 cu ft."
     },
     {
-      "question": "Do I need landscape fabric under the bed?",
-      "answer": "Optional. Fabric can limit weeds from below but can also impede earthworms and root exploration. Cardboard is a common biodegradable suppressant when installing on turf. Follow local extension preferences."
+      "question": "Bags or bulk for a 4×8?",
+      "answer": "At ~1.2 cu yd you’re near typical bulk break-even. Bags still win when Mel’s Mix vermiculite arrives bagged only, or when the truck can’t reach the yard."
     }
   ],
   "raised-bed-soil-mix-4x4": [
     {
       "question": "How much soil does a 4×4 raised bed need?",
-      "answer": "At 12 in deep, 16 cu ft (about 0.59 cu yd), roughly 11 bags at 1.5 cu ft each. At 18 in, 24 cu ft (about 0.89 cu yd), about 16 bags. Multiply length × width × depth in feet using interior dimensions."
+      "answer": "At 12 in deep, 16 cu ft (about 0.59 cu yd)—about 11 bags at 1.5 cu ft, 8 at 2 cu ft, or 6 at 3 cu ft. At 10 in, about 13.3 cu ft (9 / 7 / 5 bags). Use interior dimensions."
     },
     {
-      "question": "What is a good soil mix for a 4×4 bed?",
-      "answer": "Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand as an excellent mix, or about 70% topsoil and 30% compost as another option. Use mature compost and clean topsoil. There is no single mandatory recipe."
+      "question": "What’s a good bag-only mix for a patio 4×4?",
+      "answer": "Iowa State Extension lists equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. University of Minnesota Extension describes roughly ½–⅔ topsoil with ⅓–½ compost and warns against compost-only fills."
     },
     {
-      "question": "Bags or bulk: which should I buy?",
-      "answer": "At about 0.59 cu yd for a 12 in fill, bags are often convenient for a single 4×4. Bulk wins when you fill several beds or go deeper. Calculate cubic feet first."
+      "question": "How much for a midseason top-off?",
+      "answer": "Two inches over 16 sq ft is about 2.7 cu ft—two 1.5 cu ft compost bags with a little left, or one 3 cu ft bag. No bulk delivery needed."
     },
     {
-      "question": "How deep should the soil be?",
-      "answer": "Depends on crops and whether roots can enter native soil below. Many vegetables are comfortable in about a foot of improved media; deep-rooted crops appreciate more. Verify for your plants."
+      "question": "Is 6 inches deep enough for a Square Foot–style 4×4?",
+      "answer": "University of Maine Extension notes a 4×4 Square Foot bed at 6 in needs about 8 cu ft of mix. That depth suits the soilless Mel’s Mix approach; herbs on hardscape often run 8–10 in when you want a bit more buffer."
     },
     {
-      "question": "Do I need landscape fabric under the bed?",
-      "answer": "Optional. Fabric can limit weeds from below but can also impede earthworms and root exploration. Cardboard is a common biodegradable suppressant when installing on turf. Follow local extension preferences."
+      "question": "Bags or bulk for one 4×4?",
+      "answer": "At about half a yard, bags usually win on a single patio bed. Bulk makes sense when you fill several 4×4s the same weekend."
     }
   ],
   "raised-bed-soil-mix-3x6": [
     {
       "question": "How much soil does a 3×6 raised bed need?",
-      "answer": "At 12 in deep, 18 cu ft (about 0.67 cu yd), roughly 12 bags at 1.5 cu ft each. At 18 in, 27 cu ft (about 1.0 cu yd), about 18 bags. Use interior length × width × depth in feet."
-    },
-    {
-      "question": "What is a good soil mix for a 3×6 bed?",
-      "answer": "Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand as an excellent mix, or about 70% topsoil and 30% compost. Use mature compost and clean topsoil."
+      "answer": "At 12 in deep, 18 cu ft (about 0.67 cu yd)—about 12 bags at 1.5 cu ft, 9 at 2 cu ft, or 6 at 3 cu ft. At 8 in (common against walls), 12 cu ft—8 / 6 / 4 bags."
     },
     {
       "question": "Why choose 3×6 instead of 4×8?",
-      "answer": "A 3 ft width is easy to reach from either side without stepping on the soil. Volume is lower than a 4×8 (18 vs 32 cu ft at 12 in), so bagged mixes stay manageable. Pick the footprint that fits your path layout."
+      "answer": "Clemson HGIC keeps beds about 3–4 ft wide for reach. A 3 ft width works against a wall or balcony rail when you can tend from only one long side. Volume is lower than a 4×8 (18 vs 32 cu ft at 12 in)."
     },
     {
-      "question": "Bags or bulk: which should I buy?",
-      "answer": "Around two-thirds of a yard, bags still work for one bed; bulk often wins if you fill several beds or go to 18 in deep. Calculate cubic feet first."
+      "question": "Can I use less compost than Iowa’s 30%?",
+      "answer": "When amending on-grade soil, Clemson discusses compost nearer 10–20% of total media. That’s a lighter dose than Iowa’s ~30% full-fill recipe. Loosen native soil below a narrow bed and you may buy a thinner lift than the full table."
     },
     {
-      "question": "How deep should the soil be?",
-      "answer": "Many vegetables do well near a foot of improved media. Deep-rooted crops appreciate more. If roots can enter loosened native soil below, a 10–12 in fill can behave deeper than the same fill on a patio."
+      "question": "How much for a balcony top-off?",
+      "answer": "A 1.5 in refresh over 18 sq ft is about 2.25 cu ft—two 1.5 cu ft compost bags with a scoop left, or one 2 cu ft bag plus a leftover scoop."
+    },
+    {
+      "question": "How deep should a 3×6 be?",
+      "answer": "Alabama Extension cites about 6–12 in for drainage and rooting. Against walls or on balconies, 8–10 in is common so splash lines and wet weight stay manageable."
     }
   ],
   "raised-bed-soil-mix-4x12": [
     {
       "question": "How much soil does a 4×12 raised bed need?",
-      "answer": "At 12 in deep, 48 cu ft (about 1.78 cu yd), roughly 32 bags at 1.5 cu ft each. At 18 in, 72 cu ft (about 2.67 cu yd), about 48 bags. Use interior dimensions."
+      "answer": "At 12 in deep, 48 cu ft (about 1.78 cu yd)—about 32 bags at 1.5 cu ft, 24 at 2 cu ft, or 16 at 3 cu ft. At 8 in you’re already at 32 cu ft—the same volume as a 12 in 4×8."
     },
     {
-      "question": "What is a good soil mix for a 4×12 bed?",
-      "answer": "Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. At 48 cu ft, equal parts are about 16 cu ft each; 70/30 is about 33.6 cu ft topsoil and 14.4 cu ft compost."
+      "question": "How do I lasagna-fill a 4×12?",
+      "answer": "Oregon State Extension EM 9559 describes cardboard plus alternating greens and browns. A common first-fill split is about 24 cu ft layered organics in the lower half and 24 cu ft finished Iowa-style mix on top. Budget a spring top-off as layers settle."
     },
     {
-      "question": "Bags or bulk: which should I buy?",
-      "answer": "Near 1.8 cu yd, bulk usually wins on cost if you can stage a pile and wheelbarrow. Bags win for precise blends and sites with no truck access. Calculate cubic feet first."
+      "question": "Bags or bulk for a 4×12?",
+      "answer": "Near 1.8 cu yd, bulk usually wins if you can stage a driveway pile. University of Minnesota Extension notes cubic-yard bulk is generally cheaper than bags. Bags remain the backup when trucks can’t reach the yard."
     },
     {
-      "question": "How deep should the soil be?",
-      "answer": "Many vegetables are comfortable near a foot of improved media; deep-rooted crops appreciate more. On hardscape, plan full root depth inside the box and favor free-draining mixes."
+      "question": "How much for a spring top-off after lasagna settle?",
+      "answer": "A 3 in top-off across 48 sq ft is 12 cu ft (about 0.44 cu yd)—eight 1.5 cu ft bags, six 2 cu ft bags, or four 3 cu ft bags of finished mix."
     },
     {
-      "question": "Is a 4×12 harder to reach across than a 4×8?",
-      "answer": "Width is the same 4 ft reach; only length grows. Keep paths on both long sides so you never step on the media. Volume is 1.5× a 4×8 at the same depth (48 vs 32 cu ft at 12 in)."
+      "question": "Is a 4×12 harder to build than several shorter beds?",
+      "answer": "UMN Extension notes shorter side boards (about 6 ft or less) warp less, and multiple smaller beds help crop rotation. A 4×12 keeps one continuous row but needs more bracing and a bulk soil plan."
     }
   ],
   "how-much-paint-for-a-room": [

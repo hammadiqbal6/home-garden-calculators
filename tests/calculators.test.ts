@@ -44,6 +44,10 @@ import {
   asphaltTons,
   concreteSlabCost,
   formatUsd,
+  stairStringer,
+  fillDirtVolume,
+  FILL_LOOSE_FACTOR,
+  rafterLength,
 } from '../src/lib/calculators';
 import { cuFtToCuYd, toFeet } from '../src/lib/units';
 
@@ -913,5 +917,78 @@ describe('concrete slab cost', () => {
   it('formats money with two decimals', () => {
     expect(formatUsd(12)).toBe('$12.00');
     expect(formatUsd(12.5)).toBe('$12.50');
+  });
+});
+
+describe('stair stringer', () => {
+  it('lays out 112 in rise with 7.75 max and 10 in tread', () => {
+    // Brief worked example: 15 risers of 7.467", 14 treads, run 140", stringer 179.29"
+    const r = stairStringer({
+      totalRise: 112,
+      totalRiseUnit: 'in',
+      maxRiserIn: 7.75,
+      treadDepthIn: 10,
+      treadThicknessIn: 1.5,
+    });
+    expect(r.riserCount).toBe(15);
+    expect(r.riserHeightIn).toBeCloseTo(112 / 15, 3);
+    expect(r.treadCount).toBe(14);
+    expect(r.totalRunIn).toBeCloseTo(140, 2);
+    expect(r.stringerLengthIn).toBeCloseTo(Math.sqrt(112 ** 2 + 140 ** 2), 2);
+    expect(r.angleDegrees).toBeCloseTo((Math.atan((112 / 15) / 10) * 180) / Math.PI, 1);
+    expect(r.twoRPlusT).toBeCloseTo(2 * (112 / 15) + 10, 2);
+    expect(r.riserWithinMax).toBe(true);
+    expect(r.treadMeetsMin).toBe(true);
+    expect(r.riseWithinFlightMax).toBe(true);
+  });
+});
+
+describe('fill dirt', () => {
+  it('orders loose yards for 20×10×6 in loam with 5% waste', () => {
+    // 200 sq ft × 0.5 ft = 100 cu ft = 3.7037 yd³ × 1.39 × 1.05 ≈ 5.41
+    const r = fillDirtVolume({
+      shape: 'rectangle',
+      length: 20,
+      width: 10,
+      depthInches: 6,
+      soilType: 'loam',
+      wastePercent: 5,
+    });
+    expect(r.areaSqFt).toBeCloseTo(200, 2);
+    expect(r.inPlaceCuYd).toBeCloseTo(100 / 27, 2);
+    expect(r.looseFactor).toBe(FILL_LOOSE_FACTOR.loam);
+    expect(r.orderCuYd).toBeCloseTo((100 / 27) * 1.39 * 1.05, 2);
+  });
+
+  it('averages wedge depths', () => {
+    const r = fillDirtVolume({
+      shape: 'wedge',
+      length: 10,
+      width: 10,
+      depthInches: 12,
+      depthShallowInches: 0,
+      soilType: 'sandGravel',
+      wastePercent: 0,
+    });
+    expect(r.depthFt).toBeCloseTo(0.5, 4);
+    expect(r.inPlaceCuYd).toBeCloseTo(50 / 27, 2);
+  });
+});
+
+describe('rafter length', () => {
+  it('computes 12 ft span at 6/12 with 12 in overhang', () => {
+    const r = rafterLength({
+      span: 12,
+      spanUnit: 'ft',
+      pitchOver12: 6,
+      overhang: 12,
+      overhangUnit: 'in',
+      ridgeThicknessIn: 1.5,
+    });
+    expect(r.runFt).toBeCloseTo(6, 3);
+    expect(r.slopeFactor).toBeCloseTo(Math.sqrt(1 + 0.5 ** 2), 4);
+    expect(r.rafterToRidgeFt).toBeCloseTo(6 * r.slopeFactor, 2);
+    expect(r.overhangAlongSlopeFt).toBeCloseTo(1 * r.slopeFactor, 2);
+    expect(r.plumbCutDegrees).toBeCloseTo(26.57, 1);
   });
 });

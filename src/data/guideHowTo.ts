@@ -209,70 +209,70 @@ export const guideHowTo: Record<string, GuideHowTo> = {
     ],
   },
   'raised-bed-soil-mix-4x8': {
-    name: 'How to fill a 4×8 raised bed',
+    name: 'How to fill a 4×8 vegetable bed',
     steps: [
       {
-        name: 'Measure interior dimensions and depth',
-        text: 'Use inside length, width, and the soil depth you will fill (often 12–18 inches for many vegetable beds).',
+        name: 'Tape the interior 4×8 and pick crop depth',
+        text: 'Measure inside the boards. Many vegetable beds land near 10–12 in of media; shallow greens can run 6–8 in when roots can enter loosened native soil.',
       },
       {
-        name: 'Compute volume',
-        text: 'Cubic feet = length × width × depth in feet. A 4×8 bed 12 inches deep is 32 cu ft (about 1.19 cu yd).',
+        name: 'Compute cubic feet and bag counts',
+        text: 'At 12 in, a 4×8 holds 32 cu ft (about 1.19 cu yd)—about 22 bags at 1.5 cu ft, 16 at 2 cu ft, or 11 at 3 cu ft.',
       },
       {
-        name: 'Choose a mix',
-        text: 'Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+        name: 'Choose Mel’s Mix thirds or an Iowa-style blend',
+        text: 'Mel’s Mix–style: ~10.7 cu ft each of compost, peat or coir, and coarse vermiculite. Iowa State: equal parts topsoil / organic matter / coarse sand, or about 70% topsoil and 30% compost (~22.4 / 9.6 cu ft at 12 in).',
       },
     ],
   },
   'raised-bed-soil-mix-4x4': {
-    name: 'How to fill a 4×4 raised bed',
+    name: 'How to bag-fill a 4×4 patio bed',
     steps: [
       {
-        name: 'Measure interior dimensions and depth',
-        text: 'Use inside length, width, and the soil depth you will fill (often 12–18 inches for many vegetable beds).',
+        name: 'Confirm a true 4×4 interior on hardscape',
+        text: 'Level the square frame on pavers or a deck with drainage. Outside kit labels can overstate the liner size.',
       },
       {
-        name: 'Compute volume',
-        text: 'Cubic feet = length × width × depth in feet. A 4×4 bed 12 inches deep is 16 cu ft (about 0.59 cu yd), roughly 11 bags at 1.5 cu ft.',
+        name: 'Shop bag counts for your depth',
+        text: 'At 10 in you need about 13.3 cu ft (9 / 7 / 5 bags at 1.5 / 2 / 3 cu ft). At 12 in, 16 cu ft (11 / 8 / 6 bags).',
       },
       {
-        name: 'Choose a mix',
-        text: 'Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+        name: 'Buy one coherent patio recipe',
+        text: 'Iowa equal-parts or ~70/30, UMN-style ~60/40 topsoil/compost, or a labeled raised-bed mix—pour in lifts and stir without compacting.',
       },
     ],
   },
   'raised-bed-soil-mix-3x6': {
-    name: 'How to fill a 3×6 raised bed',
+    name: 'How to fill a narrow 3×6 bed',
     steps: [
       {
-        name: 'Measure interior dimensions and depth',
-        text: 'Use inside length, width, and the soil depth you will fill (often 12–18 inches for many vegetable beds).',
+        name: 'Dry-fit for one-sided reach',
+        text: 'Place the 3×6 where you can kneel on the open long side and still reach the back row—against a wall, fence, or balcony rail.',
       },
       {
-        name: 'Compute volume',
-        text: 'Cubic feet = length × width × depth in feet. A 3×6 bed 12 inches deep is 18 cu ft (about 0.67 cu yd), roughly 12 bags at 1.5 cu ft.',
+        name: 'Match depth to structure and splash lines',
+        text: 'Against walls or on balconies, 8–10 in is common (12 cu ft at 8 in; 15 cu ft at 10 in). Full 12 in needs 18 cu ft.',
       },
       {
-        name: 'Choose a mix',
-        text: 'Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+        name: 'Carry bagged Iowa-style mix',
+        text: 'At 8 in, Iowa 70/30 is about 8.4 cu ft topsoil-side product and 3.6 cu ft compost. Mix in the bed, not in the hallway.',
       },
     ],
   },
   'raised-bed-soil-mix-4x12': {
-    name: 'How to fill a 4×12 raised bed',
+    name: 'How to bulk- or lasagna-fill a 4×12',
     steps: [
       {
-        name: 'Measure interior dimensions and depth',
-        text: 'Use inside length, width, and the soil depth you will fill (often 12–18 inches for many vegetable beds).',
+        name: 'Measure the long interior and schedule delivery',
+        text: 'A 12 in fill is 48 cu ft (about 1.78 cu yd). Stage a tarp for the pile before the truck arrives.',
       },
       {
-        name: 'Compute volume',
-        text: 'Cubic feet = length × width × depth in feet. A 4×12 bed 12 inches deep is 48 cu ft (about 1.78 cu yd), roughly 32 bags at 1.5 cu ft.',
+        name: 'Decide full mix vs lasagna lower lifts',
+        text: 'Full Iowa-style fill uses the whole 48 cu ft. Lasagna option: ~24 cu ft layered greens/browns below and ~24 cu ft finished mix on top (OSU EM 9559 method).',
       },
       {
-        name: 'Choose a mix',
-        text: 'Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+        name: 'Wheelbarrow, settle, and budget a top-off',
+        text: 'Move bulk the day it arrives. After lasagna settle, a 3 in spring top-off is about 12 cu ft of finished mix.',
       },
     ],
   },

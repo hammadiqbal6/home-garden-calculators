@@ -14,6 +14,9 @@ export const toolBodies: Record<string, string> = {
         <li><strong>Solid steps:</strong> volume = width × tread × riser × n(n+1)/2</li>
         <li><strong>Bags:</strong> bags = ceil(volume_cu_ft ÷ bag_yield)</li>
       </ul>
+
+      <h2>How do I measure concrete in cubic yards?</h2>
+      <p>Concrete measurement starts in cubic feet: length × width × (thickness inches ÷ 12). Divide by 27 for cubic yards. A 10×10 patio “pad” (same rectangle as a slab) at 4 inches is 33.3 cu ft ≈ 1.23 cu yd before waste. Enter the same numbers above for bags. “Pad,” “slab,” and “patio” all use this rectangle math unless the pour has thickened edges or steps.</p>
       <p>Bag yields used here follow common QUIKRETE / Sakrete published coverage: about 0.30 cu ft (40 lb), 0.45 cu ft (60 lb), and 0.60 cu ft (80 lb). Always check the bag you buy—lightweight and high-strength mixes can differ.</p>
       <h2>Worked example: 10×10 patio slab</h2>
       <p>A 10 ft × 10 ft slab at 4 inches thick is 10 × 10 × (4÷12) = 33.33 cu ft ≈ 1.23 cu yd. With 10% waste → 36.7 cu ft. That is ceil(36.7 ÷ 0.60) = 62 bags of 80 lb mix or ceil(36.7 ÷ 0.45) = 82 bags of 60 lb mix (QUIKRETE Concrete Mix yields of about 0.60 / 0.45 cu ft per bag). Ready-mix starts to make sense near or above one cubic yard when access allows a truck. More sizes: <a href="/guides/concrete-for-10x10-slab/">how much concrete for a 10×10 slab</a>.</p>
@@ -70,6 +73,7 @@ export const toolBodies: Record<string, string> = {
         <li>Photograph existing conditions so you can revisit dimensions if a helper measures differently.</li>
       </ul>
       <p>I'd rather overshoot by a little than stop mid-job for another store run.</p>
+      <p>Want a second opinion on bag counts? See how popular tools disagree in our study: <a href="/studies/concrete-calculators-compared/">concrete, gravel, and mulch calculators compared</a>.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
 
 
@@ -100,7 +104,7 @@ export const toolBodies: Record<string, string> = {
         <li>Leaving a water pocket against the post by crowning concrete the wrong way.</li>
         <li>Under-digging frost depth on gates and end posts that take more load.</li>
       </ul>
-      <p>More detail: <a href="/guides/how-much-concrete-for-fence-posts/">How much concrete for fence posts</a>.</p>
+      <p>More detail: <a href="/guides/how-much-concrete-for-fence-posts/">How much concrete for fence posts</a>. Cardboard pier depth and frost notes: <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>. Coverage vs bags planning: <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>.</p>
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> Check manufacturer specs and local code before you dig or pour. Cylinder math assumes uniform diameter and depth; real holes vary. Confirm frost depth, post size, and setting method for your jurisdiction.</p>
@@ -216,6 +220,7 @@ export const toolBodies: Record<string, string> = {
   'concrete-footing-calculator': `
       <h2>What this footing calculator measures</h2>
       <p>Pick continuous/strip or spread pad. Enter length, width, depth, and how many segments or pads you are pouring. The tool multiplies those into cubic feet and cubic yards, adds your waste percent, then converts to 40 / 60 / 80 lb bags using the same QUIKRETE / Sakrete planning yields as the slab calculator (about 0.30 / 0.45 / 0.60 cu ft per bag). Turn on the optional rebar estimate if you want a rough stick count—not a structural design.</p>
+      <p>Sizing a shed pad next? Pair footing volume with the <a href="/calculators/shed-materials-calculator/">shed materials calculator</a> for wall and roof takeoffs.</p>
       <p>I'd round ready-mix orders up to the next quarter yard when the truck is coming anyway. Short loads cost more than the extra concrete, and you do not want to finish a footing pour short.</p>
 
       <h2>How is strip footing volume calculated?</h2>
@@ -329,6 +334,7 @@ export const toolBodies: Record<string, string> = {
         <li>Call your supplier for dye lot or delivery minimums; check truck access and staging space.</li>
       </ul>
       <p>Short version: round up a little. Running short mid-job costs more than the spare bag.</p>
+      <p>Bag and yard math differs across websites—we compared popular tools in <a href="/studies/concrete-calculators-compared/">concrete, gravel, and mulch calculators compared</a>.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
   'mulch-calculator-tree-rings': `
@@ -433,6 +439,9 @@ export const toolBodies: Record<string, string> = {
       <p>At 4 inches before waste: 10×10 ≈ 1.23 cu yd; 12×12 ≈ 1.78 cu yd. With 10% compaction allowance, plan about 1.35 / 1.96 cu yd. Convert to tons with your density (default ~1.35 ton/yd). Decorative #57 surface stone is often shallower than structural base.</p>
 
       <h2>How many tons of gravel per cubic yard?</h2>
+
+      <h2>How many tons fit in a dump truck of gravel?</h2>
+      <p>Most landscape dump trucks haul about <strong>10–20 tons</strong> depending on the truck and local road limits—ask the yard what their trucks actually carry. Convert your project to tons first (yards × density ÷ 2,000), then divide by the truck’s payload. A 3.7-ton patio base is one small load; a 15-ton driveway base may be one tandem or two smaller drops. Short-load fees still apply when you order under a truck’s minimum.</p>
       <p>At YardTally’s mid crushed-stone density (~2,700 lb/yd³), one cubic yard weighs about 1.35 tons. Pea gravel often lands lighter; dense-grade / crusher run can run heavier. Moisture and rock type move the number—confirm with your stone yard ticket. Tons ↔ yards convert both ways in this calculator when you enter an optional convert-tons value.</p>
       <div class="table-scroll">
       <table>
@@ -447,6 +456,9 @@ export const toolBodies: Record<string, string> = {
       </div>
 
       <h2>Base stone vs surface stone vs asphalt or concrete</h2>
+
+      <h2>Decorative stone vs driveway base</h2>
+      <p>Decorative stone (pea gravel, colored rock, thin #57 surface) is for looks and light paths. It rarely replaces dense-grade / crusher run under tires. Order decorative stone as a shallow surface course after the structural base is compacted—or keep it in beds and walkways. Match product names in <a href="/guides/gravel-types-for-driveways/">gravel types for driveways</a>, and size retaining-wall trench stone with the <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> guide when the job is a wall, not a pad.</p>
       <p>Angular crusher run locks under a plate compactor and carries loads. Clean drain rock and rounded pea gravel behave differently under tires. For a hot-mix surface course instead of loose stone, estimate tons with the <a href="/calculators/asphalt-calculator/">asphalt calculator</a> after you size the crushed-stone base here. Patio stacks often need gravel base plus a thin sand bed—pair with the <a href="/calculators/paver-calculator/">paver calculator</a>, <a href="/calculators/paver-base-calculator/">paver base calculator</a>, and <a href="/calculators/sand-calculator/">sand calculator</a>, plus <a href="/guides/paver-base-gravel-and-sand-depth/">paver base gravel and sand depth</a>.</p>
       <p>Retaining-wall trenches: <a href="/calculators/retaining-wall-calculator/">retaining wall calculator</a>. Concrete pads: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Perforated-pipe trenches: <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a> so fabric wrap and pipe displacement are included.</p>
 
@@ -485,6 +497,7 @@ export const toolBodies: Record<string, string> = {
       <h2>How do truck access and short loads change the order?</h2>
       <p>A quarry’s short-load fee can erase the savings of ordering exact yards. If the truck cannot reach the pad, budget wheelbarrow time or a smaller staging pile near the street. Ask whether the quote is per ton or per yard before you compare options in the optional price fields. Wet spring loads weigh more per cubic yard of compacted fill—confirm density on the ticket.</p>
       <p>For patio bases, keep drain rock and crusher run on separate tarps so helpers do not shovel the wrong stone into the trench. Plate-compact in lifts and re-check depth at edges, not only in the center.</p>
+      <p>Gravel tonnage assumptions vary a lot across web tools—we logged that gap in <a href="/studies/concrete-calculators-compared/">concrete, gravel, and mulch calculators compared</a>.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
   'topsoil-calculator': `
@@ -892,7 +905,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> This tool does not size beams, posts, joists, lateral bracing, or footing bells. It does not replace IRC tables, AWC DCA 6 guidance, manufacturer hardware instructions, or a permit review. Check local code for frost depth, pier diameter, and embedment before you dig or pour.</p>
-      <p>Pair framing takeoffs with the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and size lists such as <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
+      <p>Pair framing takeoffs with the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and size lists such as <a href="/guides/deck-material-list-12x12/">12×12 deck list</a>, <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
 
       <h2>Shopping checklist</h2>
       <ul>
@@ -905,11 +918,27 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
   'deck-material-calculator': `
       <h2>Simple rectangular takeoff</h2>
       <p>It estimates deck boards and joists from footprint, board face width, and joist spacing. Orientation matters. Flip which side the boards run and the stick count changes. Pair it with the size guides for 10×10, 12×12, 12×16, 12×20, 16×16, and 16×24 takeoffs.</p>
+      <h2>Common deck sizes (YardTally defaults, 12 ft boards)</h2>
+      <p>Do not scale one size list by area to get another. A <a href="/guides/deck-material-list-12x16/">12×16 rectangle (192 sq ft)</a> with boards along 12 covering 16 needs about <strong>35</strong> twelve-foot boards. A <a href="/guides/deck-material-list-16x16/">16×16 square (256 sq ft)</a> needs about <strong>70</strong> because each of those 35 rows takes two sticks. Enter your exact length × width above when the footprint differs.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Illustrative board/joist counts (5.5″ face, 16″ O.C., 12 ft stock)</caption>
+        <thead><tr><th>Footprint</th><th>Sq ft</th><th>~Deck boards</th><th>~Field joists</th><th>Size list</th></tr></thead>
+        <tbody>
+          <tr><td>10×10</td><td>100</td><td>22</td><td>8</td><td><a href="/guides/deck-material-list-10x10/">10×10 list</a></td></tr>
+          <tr><td>12×12</td><td>144</td><td>27</td><td>10</td><td><a href="/guides/deck-material-list-12x12/">12×12 list</a></td></tr>
+          <tr><td>12×16 (boards along 12)</td><td>192</td><td>35</td><td>10</td><td><a href="/guides/deck-material-list-12x16/">12×16 list</a></td></tr>
+          <tr><td>16×16 square</td><td>256</td><td>70</td><td>13</td><td><a href="/guides/deck-material-list-16x16/">16×16 list</a></td></tr>
+          <tr><td>12×20 (boards along 20)</td><td>240</td><td>54</td><td>16</td><td><a href="/guides/deck-material-list-12x20/">12×20 list</a></td></tr>
+          <tr><td>16×24 (boards along 24)</td><td>384</td><td>70</td><td>19</td><td><a href="/guides/deck-material-list-16x24/">16×24 list</a></td></tr>
+        </tbody>
+      </table>
+      </div>
       <h2>Worked example</h2>
       <p>A 16 × 12 ft deck with 5.5" face boards needs ceil(12 ÷ (5.5/12)) ≈ 27 rows. With 12 ft boards matching the length, that is 27 deck boards, plus joists at 16" o.c. along 16 ft (13 joists) and 2 rim joists. Screw counts scale with linear feet—budget extras for leftovers and misdrives.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Enter the actual face width including gap. Using nominal 6" without the gap under-orders boards.</div>
       <h2>What this tool doesn't design</h2>
-      <p>Stairs, multi-level decks, ledgers, beams, and footings need separate structural planning. Pair piers with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> when estimating footing concrete. Convert leftover framing sizes with the <a href="/calculators/lumber-calculator/">lumber / board-feet calculator</a>, and estimate stain gallons with the <a href="/calculators/paint-calculator/">paint calculator</a>.</p>
+      <p>Stairs, multi-level decks, ledgers, beams, and footings need separate structural planning. Pair piers with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>, the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>, and the <a href="/guides/sonotube-footing-and-depth/">Sonotube footing depth</a> guide. Convert leftover framing sizes with the <a href="/calculators/lumber-calculator/">lumber / board-feet calculator</a>, and estimate stain gallons with the <a href="/calculators/paint-calculator/">paint calculator</a>.</p>
       <h2>Skip these</h2>
       <ul>
         <li>Ignoring picture-frame borders that change board counts.</li>
@@ -1016,7 +1045,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p>Enter rise and run (or an angle) to get pitch as X/12 plus related factors. Use that pitch factor when you estimate shingles. Measuring in the attic beats walking a steep roof when you can.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Pitch is rise over run, not “steepness” alone. The area factor is what connects geometry to material quantity.</div>
       <h2>Measuring safely</h2>
-      <p>Prefer attic rafter measurements or drawings when possible. Roof surfaces are fall hazards—read <a href="/guides/how-to-measure-roof-pitch/">how to measure roof pitch</a> before climbing. After you know pitch, estimate bundles with the <a href="/calculators/roofing-shingles-calculator/">roofing shingles calculator</a> and convert fascia or framing leftovers with the <a href="/calculators/lumber-calculator/">lumber calculator</a>.</p>
+      <p>Prefer attic rafter measurements or drawings when possible. Roof surfaces are fall hazards—read <a href="/guides/how-to-measure-roof-pitch/">how to measure roof pitch</a> before climbing. After you know pitch, estimate bundles with the <a href="/calculators/roofing-shingles-calculator/">roofing shingles calculator</a>, size a shed takeoff with the <a href="/calculators/shed-materials-calculator/">shed materials calculator</a>, and convert fascia or framing leftovers with the <a href="/calculators/lumber-calculator/">lumber calculator</a>.</p>
       <h2>Mistakes I see a lot</h2>
       <ul>
         <li>Using degrees when a supplier asks for X-in-12 pitch.</li>
@@ -1115,7 +1144,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
   `,
   'roofing-shingles-calculator': `
       <h2>Shingle estimator: square feet to squares</h2>
-      <p>One roofing square = 100 square feet of roof surface (IKO and GAF both define a square this way). This shingle estimator first finds roof square feet (plan length × width × pitch area factor), then divides by 100 for squares. Add about 10–15% waste for cuts, hips, valleys, and ridge. Most common asphalt bundles cover about ⅓ square (3 bundles per square)—read the wrapper for exact coverage. Step-by-step narrative lives in <a href="/guides/how-to-estimate-roofing-shingles/">how to estimate roofing shingles</a>.</p>
+      <p>One roofing square = 100 square feet of roof surface (IKO and GAF both define a square this way). This shingle estimator first finds roof square feet (plan length × width × pitch area factor), then divides by 100 for squares. Add about 10–15% waste for cuts, hips, valleys, and ridge. Most common asphalt bundles cover about ⅓ square (3 bundles per square)—read the wrapper for exact coverage. Step-by-step narrative lives in <a href="/guides/how-to-estimate-roofing-shingles/">how to estimate roofing shingles</a>. Building a shed roof? Pair with the <a href="/calculators/shed-materials-calculator/">shed materials calculator</a> for sheathing counts.</p>
       <h2>Pitch area factors</h2>
       <p>Area factor = √(1 + (rise ÷ run)²). Measure rise over 12 inches of run with the <a href="/calculators/roof-pitch-calculator/">roof pitch calculator</a> or the <a href="/guides/how-to-measure-roof-pitch/">how to measure roof pitch</a> guide, then multiply plan footprint by the factor before converting to squares.</p>
       <div class="table-scroll">
@@ -1411,6 +1440,23 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
   'grass-seed-calculator': `
+      <h2>How much grass seed for a 1,000 sq ft lawn?</h2>
+      <p><strong>About 3.5 lb for a new cool-season blend at YardTally’s default rate, or about 1.75 lb to overseed</strong>—replace those rates with the lb-per-1,000 number on your bag. A 50×20 ft yard is exactly 1,000 sq ft; formula is (sq&nbsp;ft ÷ 1,000) × rate. At 4.0 lb/1,000 new you need 4.0 lb; at 3.0 lb/1,000 you need 3.0 lb. Split seed into two perpendicular spreader passes.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>1,000 sq ft lawn — seed pounds at common bag rates</caption>
+        <thead><tr><th>Job</th><th>Rate (lb/1,000)</th><th>Seed for 1,000 sq ft</th></tr></thead>
+        <tbody>
+          <tr><td>New lawn</td><td>3.0</td><td>3.0 lb</td></tr>
+          <tr><td>New lawn (default)</td><td>3.5</td><td>3.5 lb</td></tr>
+          <tr><td>New lawn</td><td>4.0</td><td>4.0 lb</td></tr>
+          <tr><td>Overseed (default)</td><td>1.75</td><td>1.75 lb</td></tr>
+          <tr><td>Overseed</td><td>2.0</td><td>2.0 lb</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>After seeding, size starter nitrogen with the <a href="/calculators/fertilizer-calculator/">fertilizer calculator</a> and the <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">N per 1,000 sq ft</a> guide. Prefer sod? Use the <a href="/calculators/sod-calculator/">sod calculator</a>.</p>
+
       <h2>Seeding rates</h2>
       <p>Lawn area ÷ 1,000 × the lb/1,000 sq ft rate from your bag or extension chart. Overlap patterns on a broadcast spreader waste seed if you double-cover by accident—calibrate once on a driveway first.</p>
       <h2>Worked example</h2>
@@ -1512,6 +1558,22 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
   'fertilizer-calculator': `
+      <h2>How much fertilizer for a 1,000 sq ft lawn?</h2>
+      <p><strong>Product pounds = desired lb N per 1,000 ÷ (N% ÷ 100).</strong> For a 1,000 sq ft lawn at 1 lb N with a 25-0-5 bag you need <strong>4 lb of product</strong>. With 30-0-4 you need about <strong>3.3 lb</strong>; with 10-10-10 you need <strong>10 lb</strong>. Enter area = 1,000 above (or 50×20 ft) and your bag’s first N-P-K number. Scale linearly for larger yards: 2,000 sq ft uses twice the product.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>1,000 sq ft lawn at 1 lb N — product pounds by analysis</caption>
+        <thead><tr><th>Analysis</th><th>Product for 1,000 sq ft</th></tr></thead>
+        <tbody>
+          <tr><td>10-10-10</td><td>10 lb</td></tr>
+          <tr><td>25-0-5 (calculator default)</td><td>4 lb</td></tr>
+          <tr><td>30-0-4</td><td>~3.3 lb</td></tr>
+          <tr><td>32-0-4</td><td>~3.1 lb</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Label math walkthrough: <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">fertilizer nitrogen per 1,000 sq ft</a>. Seeding the same yard: <a href="/calculators/grass-seed-calculator/">grass seed calculator</a>.</p>
+
       <h2>Nitrogen math</h2>
       <p>Product lb per 1,000 = desired lb N ÷ (N% ÷ 100). For 1 lb N with 10-10-10, that is 10 lb of product per 1,000. Starter bags often list coverage on the label—use that rate or enter the first N-P-K number here. Liquid concentrates work the same way when the jug lists N% by weight; still mix per the label.</p>
       <p>It backs out product pounds from the nitrogen you want per 1,000 sq ft and the bag's N%. Example path: 1 lb N with 30% N → about 3.3 lb of product per 1,000 sq ft. Local nutrient rules can cap what you're allowed to put down.</p>
@@ -1732,6 +1794,12 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </div>
       <div class="takeaway"><strong>Key takeaway:</strong> Multiply area by compacted depth in feet, multiply by mix density, divide by 2,000. Don't use loose stockpile density for a finished mat.</div>
       <h2>Driveway thickness and base</h2>
+
+      <h2>Compacted tons vs loose truck volume</h2>
+      <p>Order asphalt from <em>finished compacted thickness</em> × mix density—not the fluffy volume in the truck bed. Loose mix settles when the roller finishes the mat. The calculator’s tons already assume the compacted depth you enter and the density (default ~145 lb/cu ft). If a quote talks in loose cubic yards, convert with the plant’s compacted unit weight or you will short the driveway.</p>
+
+      <h2>Can I use asphalt millings instead?</h2>
+      <p>Millings (reclaimed asphalt pavement) can work as a driveway surface or base when graded and compacted carefully—but density, binder content, and local rules vary. Do not paste hot-mix density onto a millings ticket without asking the supplier. If the job is dirt fill under a road section rather than an asphalt mat, size that earth volume separately on the <a href="/calculators/fill-dirt-calculator/">fill dirt calculator</a>.</p>
       <p>Residential asphalt surface courses are often about 2–3 inches over a compacted stone base, but traffic, climate, and local practice change that. This calculator doesn't size structural pavement sections. Estimate crushed-stone base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>, and read <a href="/guides/gravel-types-for-driveways/">gravel types for driveways</a> before you pick base stone. For a concrete pad instead of asphalt, use the <a href="/calculators/concrete-calculator/">concrete calculator</a>.</p>
       <h2>Waste factor tips</h2>
       <p>Straight rectangular pads may only need a few percent extra. Odd-shaped drives, handwork around edges, and thin feathering burn more mix—5–10% is a practical DIY planning band. Cold joints and matched batches matter on multi-day pours; talk to the plant about minimum tonnage and staging.</p>
@@ -1835,6 +1903,23 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </ul>
 
       <h2>Mortar bags (QUIKRETE 1102)</h2>
+
+      <h2>How many bricks per square foot?</h2>
+      <p>Modular brick with a ⅜″ joint lands near <strong>6.86 bricks per sq ft</strong> (Glen-Gery planning figure). Standard brick faces run a bit lower (~6.55). Course height for modular with a ⅜″ joint is about <strong>2.625 in</strong> (2¼ + ⅜)—so an 8 ft wall is ceil(96 ÷ 2.625) = 37 courses before openings.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Bricks per sq ft (⅜″ joint planning)</caption>
+        <thead><tr><th>Unit</th><th>Face</th><th>Per sq ft</th><th>Course height</th></tr></thead>
+        <tbody>
+          <tr><td>Modular brick</td><td>7⅝ × 2¼ in</td><td>~6.86</td><td>~2.625 in</td></tr>
+          <tr><td>Standard brick</td><td>8 × 2¼ in</td><td>~6.55</td><td>~2.625 in</td></tr>
+          <tr><td>8×8×16 CMU</td><td>15⅝ × 7⅝ in</td><td>~1.13</td><td>~8 in module</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>How much mortar for 1,000 bricks?</h2>
+      <p>QUIKRETE Mortar Mix No. 1102 lists up to <strong>37 standard bricks per 80 lb bag</strong>. For 1,000 bricks: 1,000 ÷ 37 ≈ 27.0 → plan about <strong>28 bags</strong> after you round up (waste and wider joints push higher). Specialty mortars print different coverage—read the bag you buy.</p>
       <p>QUIKRETE Mortar Mix No. 1102 lists up to <strong>37 standard bricks</strong> or <strong>13 standard 8×8×16 blocks</strong> per 80 lb bag. This calculator divides units-with-waste by those yields and rounds up. Joint width and specialty mixes change coverage—read the bag. Glen-Gery modular brick with a ⅜″ joint is about 6.86 bricks per square foot before course rounding.</p>
       <p>Segmental retaining-wall blocks stay on the <a href="/calculators/retaining-wall-calculator/">retaining wall calculator</a>. Rebar mats: <a href="/calculators/rebar-calculator/">rebar calculator</a>. Footings: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Sand for mortar mixing is not the same takeoff as paver bedding—see the <a href="/calculators/sand-calculator/">sand calculator</a> only when you are ordering bulk sand by volume for another use.</p>
 
@@ -1869,7 +1954,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
   `,
   'lumber-calculator': `
       <h2>How this lumber calculator works</h2>
-      <p>It converts board counts into board feet and piece lists, then estimates planning weight from the dressed cross-section and a softwood density preset. Grade and span still come from your plan or code—not from this page. For size-by-size charts, open the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>.</p>
+      <p>It converts board counts into board feet and piece lists, then estimates <strong>board weight</strong> from the dressed cross-section and a softwood density preset. Grade and span still come from your plan or code—not from this page. For size-by-size charts, open the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>.</p>
       <h2>The math</h2>
       <ul>
         <li><strong>Board feet per piece</strong> = (nominal T × nominal W × L_ft) ÷ 12</li>
@@ -1904,6 +1989,9 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </div>
 
       <h2>Dimensional lumber weight per linear foot</h2>
+
+      <h2>What is the weight of one board?</h2>
+      <p>Board weight (one stick) = dressed thickness × width × length × density. A kiln-dried SPF 2×4×8 is about <strong>8.4 lb</strong> (~1.05 lb/ft). Wet treated southern pine can land near <strong>15.5 lb</strong> for the same stamp. That “board weight calculator” question is this page—enter size, length, count, and density preset above, or open the <a href="/guides/lumber-weight-chart/">lumber weight chart</a> for per-board tables at 8 / 10 / 12 / 16 ft.</p>
       <p>Weight uses the dressed section × USDA Wood Handbook planning density—not nominal 2×4 volume. KD density ≈ SG × 62.4 × 1.12. Same figures as the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>; use the calculator fields above for mixed lengths and piece counts.</p>
       <div class="table-scroll">
       <table>
@@ -1924,7 +2012,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p>Multiply lb/ft by stick length for one piece (SPF KD 2×4×8 ≈ 8.4 lb). Wet treated southern pine can nearly double kiln-dried weight on load-out day.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Board feet price the wood; actual section × density estimates what you'll lift. Use the <a href="/calculators/lumber-calculator/">lumber weight calculator</a> fields above for live numbers, and the <a href="/guides/lumber-weight-chart/">weight chart</a> for SPF / Doug fir / southern pine tables.</div>
       <h2>Deck projects vs general takeoffs</h2>
-      <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
+      <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
       <h2>Common mistakes</h2>
       <ul>
         <li>Using dressed 1½ × 3½ inches for a 2×4 board-foot tally (undercounts).</li>
@@ -2008,10 +2096,11 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
           <tr><td>10×10</td><td>7</td><td>140</td><td>~93</td></tr>
           <tr><td>12×12</td><td>9</td><td>216</td><td>~144</td></tr>
           <tr><td>20×20</td><td>14</td><td>560</td><td>~374</td></tr>
+          <tr><td>30×40</td><td>27 along 30 ft + 21 along 40 ft</td><td>1,650</td><td>~1,102</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Confirm stick length at the yard (20 vs 40 ft) before converting. Capture laps in waste when the detail is incomplete. Pair steel with concrete volume on the slab calculator.</p>
+      <p>A 30×40 mat at 18″ o.c. needs floor(480÷18)+1 = 27 bars at 30 ft and floor(360÷18)+1 = 21 bars at 40 ft (1,650 lin ft before waste). Confirm stick length at the yard (20 vs 40 ft) before converting. Capture laps in waste when the detail is incomplete. Pair steel with concrete volume on the slab calculator.</p>
 
       <h2>Tie wire, chairs, and pour-day habits</h2>
       <p>A beautiful stick count still fails if the mat ends up in the dirt. Set chairs or dobies so the grid sits near mid-depth (or as detailed). Tie intersections firmly enough that walking the mats does not rack them out of square. Keep spare ties and a cutter on the pour—running out mid-slab is a bad time to send someone to the store.</p>
@@ -2061,6 +2150,9 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </div>
       <div class="takeaway"><strong>Key takeaway:</strong> Volume is fixed by geometry; cost is only as good as the prices you paste in. Treat every dollar field as a quote placeholder, not a national average.</div>
       <h2>Cost per square foot by slab thickness (materials only)</h2>
+
+      <h2>How much does a concrete patio cost per sq ft?</h2>
+      <p>Materials-only patio cost per square foot ≈ (your ready-mix $/cu yd) ÷ coverage. At 4 inches, one yard covers about 81 sq ft, so $160/yd ≈ $1.98/sq ft before waste—the labeled example rate on this page, not a city bid. Add gravel, steel, forms, delivery, and labor in the fields above for an all-in patio cost per sq ft from <em>your</em> quotes.</p>
       <p>Thickness changes how far one cubic yard stretches. At a uniform thickness, coverage ≈ 27 ÷ (thickness_in ÷ 12) square feet per cubic yard before waste. Material $/sq ft ≈ (your $/cu yd) ÷ that coverage. The table uses the form’s <em>labeled example</em> ready-mix rate of <strong>$160 per cubic yard</strong> with <strong>0% waste and $0 add-ons</strong> so you can see the thickness effect alone—replace $160 with your plant quote before you budget.</p>
       <div class="table-scroll">
       <table>
@@ -2131,7 +2223,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <div class="takeaway"><strong>Key takeaway:</strong> Use this for a lumber-yard shopping list. Openings, rafters, and the slab still need their own takeoffs.</div>
 
       <h2>What to buy next</h2>
-      <p>Convert odd leftover lengths with the <a href="/calculators/lumber-calculator/">lumber calculator</a> and check stick weight on the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>. Measure pitch safely with <a href="/guides/how-to-measure-roof-pitch/">how to measure roof pitch</a>, then order asphalt with the <a href="/calculators/roofing-shingles-calculator/">roofing shingles calculator</a> and <a href="/guides/how-to-estimate-roofing-shingles/">shingles estimate guide</a>. Size a pad with the <a href="/calculators/concrete-calculator/">concrete calculator</a> or the <a href="/guides/concrete-for-10x10-slab/">10×10 slab guide</a>. Deck-style platforms use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> instead of this stud model.</p>
+      <p>Convert odd leftover lengths with the <a href="/calculators/lumber-calculator/">lumber calculator</a> and check stick weight on the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>. Measure pitch safely with <a href="/guides/how-to-measure-roof-pitch/">how to measure roof pitch</a>, then order asphalt with the <a href="/calculators/roofing-shingles-calculator/">roofing shingles calculator</a> and <a href="/guides/how-to-estimate-roofing-shingles/">shingles estimate guide</a>. Size a pad with the <a href="/calculators/concrete-calculator/">concrete calculator</a> or the <a href="/guides/concrete-for-10x10-slab/">10×10 slab guide</a>. Exterior paint gallons: <a href="/calculators/paint-calculator/">paint calculator</a>. Deck-style platforms use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> instead of this stud model.</p>
 
       <h2>Common mistakes</h2>
       <ul>
@@ -2188,6 +2280,9 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p>Fabric area is the wrap sheet: trench length × (width + 2 × depth + overlap). That is the burrito fold—bottom, both walls, plus the fold-over you enter. Pipe length matches trench length; buy a little extra for fittings and the outlet run if your layout needs them.</p>
 
       <h2>What size trench and pipe should I use?</h2>
+
+      <h2>Is pea gravel OK in a French drain?</h2>
+      <p>Usually no for the structural drain rock. French drains want clean, open-graded washed stone so water can move through voids—LSU AgCenter and similar residential sheets describe washed gravel around a perforated pipe, not dense-grade fines. Rounded pea gravel can migrate and doesn’t lock; keep it for decorative beds. Size trench stone here after subtracting pipe volume, and read material intuition in <a href="/guides/gravel-types-for-driveways/">gravel types for driveways</a>.</p>
       <p>This calculator does not pick hydraulics for you. LSU AgCenter describes residential French drains as trenches about 12–18&nbsp;inches wide and 18–24&nbsp;inches deep with a typically 4&nbsp;inch perforated pipe in washed gravel, often lined with geotextile. Norfolk’s stormwater sheet uses a similar minimum (about 12&nbsp;in wide by 18–24&nbsp;in deep) and calls for non-woven fabric. Those are planning ranges, not a design stamp. Soft soils, foundation work, and municipal discharge rules change the detail. Call 811 before you dig.</p>
 
       <h2>Worked example (40 ft run)</h2>

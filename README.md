@@ -12,10 +12,11 @@ Production-ready **static** website of free DIY / landscaping material calculato
 
 Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWTH-STATUS.md`](docs/GROWTH-STATUS.md).
 
-### Done (as of 2026-12-06)
+### Done (as of 2026-12-09)
 
-- **SEO audit follow-ups (this change):** Enriched `/studies/` hub copy (keep indexable); fixed brand-duplicated Contact/About/Methodology titles (`Contact Feedback & Bugs | YardTally`); added `/manifest.webmanifest` alongside `/site.webmanifest`; title-length audit (all branded titles ≤60).
-- Prior: GSC impression SEO + calculator LCP; GSC indexing report fixes; thin calculator body enrichment; Sonotube volume guide **301**; static ads.txt (#60); calculator disagreement study (#59); TinyLaunch (2026-12-07).
+- **Round 2 SEO/growth:** JSON-LD publisher/`isPartOf` `@id` fix on tool graphs; differentiated raised-bed `3x6`/`4x4`/`4x8`/`4x12` guides; new stair-stringer, fill-dirt, and rafter-length calculators (full SEO + inbound links); GSC cluster H2/tables + L1–L12 links; paint + concrete title tests. Yard sq-ft calculator deferred. Fazier badge left as-is. **No IndexNow / ads.txt / AdSense.**
+- **Round 1 on branch:** Redirect/noindex buckets confirmed; indexing audit mulch + Sonotube **301** aliases; CTR titles for brick/asphalt/post-holes; Sonotube footing + mulch-depth + deck 12×16 vs 16×16; 1,000 sq ft lawn examples; `calculator_first_use` GA4 event.
+- Prior: SEO audit follow-ups (studies hub, titles, webmanifest); GSC impression SEO + LCP; indexing report; TinyLaunch (2026-12-07).
 
 ## Embed this calculator
 
@@ -32,12 +33,13 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for `/studies/`, Contact/About/Methodology, plus prior slab-cost / paint / Sonotube / lumber / discovered-unknown URLs in `docs/GROWTH-STATUS.md` (validate Sonotube guide **301**). Optionally re-run `audit:ai-detect` on rewritten bodies.
+- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for new stair-stringer / fill-dirt / rafter-length calculators, raised-bed size guides, GSC cluster pages, and Round 1 CTR/content URLs (see `docs/GROWTH-STATUS.md`). In GA4 Admin → mark `calculator_first_use` (and optionally `result_copy` / `result_share` / `result_print`) as key events; do **not** mark `calculation_run`. Optionally re-run `audit:ai-detect`.
+- **Follow-up:** yard square-footage calculator only if deep-links into area tools can ship (else skip).
 - After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
 - **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.
 - AdSense still in “Getting ready”; after deploy, recheck ads.txt status in AdSense (crawler may lag). More directory submissions / embed outreach.
-- Further impression-adjacent variants (e.g. stair **stringer**) still in `docs/ideas/README.md` — do not split lumber-weight or CMU URLs.
+- Further impression-adjacent variants after stair/fill/rafter still in `docs/ideas/README.md` — do not split lumber-weight or CMU URLs.
 - Re-score bodies with `npm run audit:ai-detect` when copy changes; keep [`docs/ai-detect-scores.md`](docs/ai-detect-scores.md) in sync (not part of CI).
 
 ---

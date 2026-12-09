@@ -88,6 +88,7 @@ export const categories: Record<
         <tbody>
           <tr><td>Patio / slab</td><td><a href="/calculators/concrete-calculator/">Concrete slab calculator</a></td><td>10×10×4&quot; ≈ 1.23 yd³ (~62 × 80 lb after 10% waste)</td></tr>
           <tr><td>Solid poured steps</td><td><a href="/calculators/concrete-steps-calculator/">Concrete steps calculator</a></td><td>3 steps × 7&quot;×11&quot; × 3 ft ≈ 10.6 cu ft after 10% waste</td></tr>
+          <tr><td>Wood stair stringers (rise/run cuts)</td><td><a href="/calculators/stair-stringer-calculator/">Stair stringer calculator</a></td><td>112&quot; rise → 15 risers @ ~7.47&quot;, ~179&quot; stringer</td></tr>
           <tr><td>Strip or spread pad footings</td><td><a href="/calculators/concrete-footing-calculator/">Concrete footing calculator</a></td><td>40 ft × 16&quot; × 8&quot; ≈ 1.32 yd³ (~66 × 80 lb after 10% waste)</td></tr>
           <tr><td>Slab cost (your ready-mix or bag prices)</td><td><a href="/calculators/concrete-slab-cost-calculator/">Concrete slab cost calculator</a></td><td>Volume × your $/yd or $/bag + optional add-ons</td></tr>
           <tr><td>Fence or sign post holes</td><td><a href="/calculators/concrete-calculator-post-holes/">Post hole concrete calculator</a></td><td>8&quot;×2 ft ≈ 2 × 80 lb bags after waste</td></tr>
@@ -134,7 +135,7 @@ export const categories: Record<
       <p>Bulk yards usually win on price once you need more than about a cubic yard and have truck access. Bags win for small beds, tree rings, and sites where a dump truck cannot reach. YardTally ton estimates use mid densities (gravel/sand ≈ 2,700 lb/yd³, topsoil ≈ 2,200 lb/yd³)—moisture and rock type move those numbers, so confirm with your stone yard ticket.</p>
       <h2>Worked example: 20×10 path at 4 inches</h2>
       <p>Area = 200 sq ft. Depth = 4÷12 = 0.333 ft. Volume = 66.7 cu ft ≈ 2.47 cu yd before waste; with 10% compaction allowance ≈ 2.72 cu yd ≈ 3.67 tons at 2,700 lb/yd³. Run the same dimensions in the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
-      <p>Use the <a href="/calculators/mulch-calculator/">mulch calculator</a> (how much mulch do I need for beds), the <a href="/calculators/mulch-calculator-circular-beds/">circular bed mulch calculator</a> for round beds, and the <a href="/calculators/mulch-calculator-tree-rings/">tree ring calculator</a> for donut volumes. Depth guidance: <a href="/guides/mulch-depth-guide/">mulch depth guide</a> (typically 2–3&nbsp;inches for beds). For a perforated-pipe trench, size rock with the <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a> (trench volume minus pipe, plus fabric wrap)—not the flat-pad gravel tool. Size patio or retaining-wall base stone with the <a href="/calculators/paver-base-calculator/">paver base calculator</a>. Pair pavers with <a href="/calculators/sand-calculator/">sand</a> and gravel; see <a href="/guides/paver-base-gravel-and-sand-depth/">paver base depth</a> and <a href="/guides/gravel-types-for-driveways/">driveway gravel types</a>. For asphalt driveways, estimate tons with the <a href="/calculators/asphalt-calculator/">asphalt calculator</a> (planning density ~145 lb/cu ft compacted).</p>
+      <p>Use the <a href="/calculators/mulch-calculator/">mulch calculator</a> (how much mulch do I need for beds), the <a href="/calculators/mulch-calculator-circular-beds/">circular bed mulch calculator</a> for round beds, and the <a href="/calculators/mulch-calculator-tree-rings/">tree ring calculator</a> for donut volumes. Depth guidance: <a href="/guides/mulch-depth-guide/">mulch depth guide</a> (typically 2–3&nbsp;inches for beds). For a perforated-pipe trench, size rock with the <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a> (trench volume minus pipe, plus fabric wrap)—not the flat-pad gravel tool. Size patio or retaining-wall base stone with the <a href="/calculators/paver-base-calculator/">paver base calculator</a>. Pair pavers with <a href="/calculators/sand-calculator/">sand</a> and gravel; see <a href="/guides/paver-base-gravel-and-sand-depth/">paver base depth</a> and <a href="/guides/gravel-types-for-driveways/">driveway gravel types</a>. For asphalt driveways, estimate tons with the <a href="/calculators/asphalt-calculator/">asphalt calculator</a> (planning density ~145 lb/cu ft compacted). Leveling low spots or building grade with compaction allowance? Use the <a href="/calculators/fill-dirt-calculator/">fill dirt calculator</a> (not screened topsoil).</p>
     `,
   },
   outdoor: {
@@ -154,9 +155,10 @@ export const categories: Record<
         <thead><tr><th>If you are building…</th><th>Start here</th><th>Also estimate</th></tr></thead>
         <tbody>
           <tr><td>Fence line</td><td><a href="/calculators/fence-calculator/">Fence calculator</a></td><td><a href="/calculators/concrete-calculator-post-holes/">Post hole concrete</a></td></tr>
-          <tr><td>Deck</td><td><a href="/calculators/deck-material-calculator/">Deck materials</a></td><td><a href="/calculators/deck-footing-calculator/">Deck footings</a> · <a href="/calculators/sonotube-concrete-calculator/">Sonotube piers</a></td></tr>
-          <tr><td>Shed</td><td><a href="/calculators/shed-materials-calculator/">Shed materials</a></td><td><a href="/calculators/lumber-calculator/">Lumber / board feet</a> · <a href="/calculators/roofing-shingles-calculator/">Roof squares</a></td></tr>
-          <tr><td>Roof / re-roof</td><td><a href="/calculators/roof-pitch-calculator/">Pitch</a> → <a href="/calculators/roofing-shingles-calculator/">Shingles</a></td><td><a href="/guides/how-to-measure-roof-pitch/">Measure pitch safely</a></td></tr>
+          <tr><td>Deck</td><td><a href="/calculators/deck-material-calculator/">Deck materials</a></td><td><a href="/calculators/deck-footing-calculator/">Deck footings</a> · <a href="/calculators/stair-stringer-calculator/">Stair stringers</a> · <a href="/calculators/sonotube-concrete-calculator/">Sonotube piers</a></td></tr>
+          <tr><td>Shed</td><td><a href="/calculators/shed-materials-calculator/">Shed materials</a></td><td><a href="/calculators/lumber-calculator/">Lumber / board feet</a> · <a href="/calculators/rafter-length-calculator/">Rafter length</a> · <a href="/calculators/roofing-shingles-calculator/">Roof squares</a></td></tr>
+          <tr><td>Roof / re-roof</td><td><a href="/calculators/roof-pitch-calculator/">Pitch</a> → <a href="/calculators/rafter-length-calculator/">Rafter length</a> → <a href="/calculators/roofing-shingles-calculator/">Shingles</a></td><td><a href="/guides/how-to-measure-roof-pitch/">Measure pitch safely</a></td></tr>
+          <tr><td>Wood stairs</td><td><a href="/calculators/stair-stringer-calculator/">Stair stringer calculator</a></td><td><a href="/calculators/lumber-calculator/">2x12 stringer stock</a> · poured steps → <a href="/calculators/concrete-steps-calculator/">concrete steps</a></td></tr>
           <tr><td>Fence, deck, shed, or room paint</td><td><a href="/calculators/paint-calculator/">Paint calculator (outdoor + rooms)</a></td><td><a href="/guides/how-much-paint-for-a-room/">How many gallons of paint</a></td></tr>
           <tr><td>Segmental wall</td><td><a href="/calculators/retaining-wall-calculator/">Block calculator</a></td><td><a href="/guides/retaining-wall-blocks-and-base/">Blocks &amp; base guide</a> · <a href="/calculators/paver-base-calculator/">Paver / wall base gravel</a></td></tr>
           <tr><td>Brick or CMU masonry wall</td><td><a href="/calculators/brick-calculator/">Brick / block calculator</a></td><td>Modular brick ≈ 6.86 / sq ft with ⅜&quot; joint</td></tr>
@@ -242,10 +244,10 @@ export const tools: ToolDefinition[] = [
       'concrete calculator yards',
       'concrete calculator bags',
     ],
-    title: 'Concrete Calculator: Slab Yards & Bags',
+    title: 'Concrete Slab Calculator: Yards & Bags',
     description:
       'Free concrete slab calculator for yards and 40/60/80 lb bags. Size 10×10, 12×12, and 20×20 at 4–6 inches, add waste, and see when a ready-mix truck makes sense.',
-    h1: 'Concrete Calculator: Slab Yards & Bags',
+    h1: 'Concrete Calculator',
     answerFirst:
       'This concrete slab calculator turns length × width × thickness into cubic yards and 40/60/80 lb bags. A 10×10 slab at 4 inches is about 1.23 cu yd (≈62 × 80 lb bags after 10% waste). Add waste, compare bag vs ready-mix, and open the size table below for 12×12 and 20×20.',
     summary: 'Concrete slab calculator for yards, bags, and common patio sizes.',
@@ -333,7 +335,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -344,10 +346,10 @@ export const tools: ToolDefinition[] = [
     category: 'concrete',
     primaryKeyword: 'concrete calculator for post holes',
     secondaryKeywords: ['fence post concrete calculator', 'how much concrete per fence post'],
-    title: 'Concrete for Post Holes: Bags per Post',
+    title: 'Fence Post Concrete: Bags per Hole',
     description:
-      'Calculate concrete for fence post holes by diameter, depth, and post count. Get cubic yards and 40/60/80 lb bags per post before you dig.',
-    h1: 'Concrete for Post Holes: Bags per Post',
+      'How much concrete per fence post? Enter hole diameter, depth, and count for cu ft plus 40/60/80 lb bags. Example: 8″×2 ft ≈ two 80 lb bags after waste.',
+    h1: 'Fence Post Concrete: Bags per Hole',
     answerFirst:
       'Concrete for post holes equals the cylinder volume of each hole times the number of posts: π × (diameter÷2)² × depth. An 8-inch-wide, 2-foot-deep hole is about 0.70 cu ft—about two 60 or 80 lb bags after 10% waste. Multiply by your post count; Fast-Setting dry-pour methods may use fewer bags.',
     summary: 'Fence and sign post hole concrete by diameter, depth, and count.',
@@ -360,6 +362,8 @@ export const tools: ToolDefinition[] = [
     relatedGuideSlugs: [
       'how-much-concrete-for-fence-posts',
       'how-many-bags-of-concrete',
+      'sonotube-footing-and-depth',
+      'how-much-concrete-do-i-need',
     ],
     faq: [
       {
@@ -410,7 +414,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-calculator-post-holes'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -544,6 +548,7 @@ export const tools: ToolDefinition[] = [
       'rebar-calculator',
       'sonotube-concrete-calculator',
       'concrete-calculator-post-holes',
+      'shed-materials-calculator',
     ],
     relatedGuideSlugs: [
       'how-many-bags-of-concrete',
@@ -600,7 +605,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-footing-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -703,7 +708,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['mulch-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -791,8 +796,9 @@ export const tools: ToolDefinition[] = [
       'concrete-calculator',
       'retaining-wall-calculator',
       'paver-base-calculator',
+      'fill-dirt-calculator',
     ],
-    relatedGuideSlugs: ['gravel-types-for-driveways', 'paver-base-gravel-and-sand-depth'],
+    relatedGuideSlugs: ['gravel-types-for-driveways', 'paver-base-gravel-and-sand-depth', 'retaining-wall-blocks-and-base'],
     faq: [
       {
         question: 'How much gravel for a driveway at 4 inches?',
@@ -835,7 +841,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['gravel-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -915,7 +921,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['french-drain-gravel-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -938,6 +944,7 @@ export const tools: ToolDefinition[] = [
       'mulch-calculator',
       'raised-bed-soil-calculator',
       'sand-calculator',
+      'fill-dirt-calculator',
     ],
     relatedGuideSlugs: ['topsoil-vs-garden-soil', 'raised-bed-soil-mix-4x8', 'raised-bed-soil-mix-4x4', 'raised-bed-soil-mix-4x12', 'grass-seed-per-sq-ft'],
     faq: [
@@ -1193,6 +1200,7 @@ export const tools: ToolDefinition[] = [
     relatedGuideSlugs: [
       'sonotube-footing-and-depth',
       'how-many-bags-of-concrete',
+      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
@@ -1252,7 +1260,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['deck-footing-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1279,6 +1287,7 @@ export const tools: ToolDefinition[] = [
       'shed-materials-calculator',
       'paint-calculator',
       'roof-pitch-calculator',
+      'stair-stringer-calculator',
     ],
     relatedGuideSlugs: [
       'deck-material-list-10x10',
@@ -1322,7 +1331,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['deck-material-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1345,6 +1354,8 @@ export const tools: ToolDefinition[] = [
       'roofing-shingles-calculator',
       'deck-material-calculator',
       'lumber-calculator',
+      'shed-materials-calculator',
+      'rafter-length-calculator',
     ],
     relatedGuideSlugs: ['how-to-measure-roof-pitch', 'how-to-estimate-roofing-shingles'],
     faq: [
@@ -1379,7 +1390,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['roof-pitch-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1407,6 +1418,8 @@ export const tools: ToolDefinition[] = [
       'roof-pitch-calculator',
       'deck-material-calculator',
       'lumber-calculator',
+      'shed-materials-calculator',
+      'rafter-length-calculator',
     ],
     relatedGuideSlugs: ['how-to-estimate-roofing-shingles', 'how-to-measure-roof-pitch'],
     faq: [
@@ -1452,7 +1465,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['roofing-shingles-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1532,7 +1545,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['paint-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1558,6 +1571,7 @@ export const tools: ToolDefinition[] = [
       'brick-calculator',
       'concrete-calculator',
       'paver-base-calculator',
+      'fill-dirt-calculator',
     ],
     relatedGuideSlugs: ['retaining-wall-blocks-and-base', 'paver-base-gravel-and-sand-depth'],
     faq: [
@@ -1621,6 +1635,7 @@ export const tools: ToolDefinition[] = [
       'topsoil-calculator',
       'raised-bed-soil-calculator',
       'sod-calculator',
+      'fill-dirt-calculator',
     ],
     relatedGuideSlugs: ['grass-seed-per-sq-ft', 'fertilizer-nitrogen-per-1000-sq-ft'],
     faq: [
@@ -1666,7 +1681,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['grass-seed-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1740,7 +1755,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['fertilizer-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1763,6 +1778,7 @@ export const tools: ToolDefinition[] = [
       'topsoil-calculator',
       'mulch-calculator',
       'grass-seed-calculator',
+      'fill-dirt-calculator',
     ],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -1820,10 +1836,10 @@ export const tools: ToolDefinition[] = [
       'blacktop calculator',
       'roadway fill volume calculator',
     ],
-    title: 'Asphalt Calculator: Tons for Driveway or Lot',
+    title: 'Asphalt Tons Calculator by Area & Depth',
     description:
-      'Asphalt / blacktop calculator for tons from area and depth. Plan driveway or lot paving with compacted thickness and a practical waste allowance.',
-    h1: 'Asphalt Calculator: Tons for Driveway or Lot',
+      'Asphalt / blacktop tons from length × width × compacted depth at 145 lb/cu ft. Example: 40×12 ft drive at 3″ with 5% waste ≈ 9.14 tons.',
+    h1: 'Asphalt Tons Calculator by Area & Depth',
     answerFirst:
       'Asphalt tons ≈ area × compacted depth (ft) × density ÷ 2,000. This tool defaults to 145 lb/cu ft for compacted hot-mix asphalt—a common FHWA / industry planning density. A 40×12 ft drive at 3 inches with 5% waste is about 9.14 tons.',
     summary: 'Driveway and pad asphalt in tons from area and compacted depth.',
@@ -1835,6 +1851,7 @@ export const tools: ToolDefinition[] = [
       'sand-calculator',
       'paver-base-calculator',
       'french-drain-gravel-calculator',
+      'fill-dirt-calculator',
     ],
     relatedGuideSlugs: ['gravel-types-for-driveways', 'paver-base-gravel-and-sand-depth'],
     faq: [
@@ -1880,7 +1897,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['asphalt-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1897,10 +1914,10 @@ export const tools: ToolDefinition[] = [
       'CMU calculator',
       'cinder block calculator',
     ],
-    title: 'Brick Calculator: How Many Bricks & Mortar',
+    title: 'Brick Calculator: Count + Mortar Bags',
     description:
-      'Brick calculator for walls: count modular brick or CMU, then estimate 80 lb mortar bags (QUIKRETE 1102: up to 37 bricks or 13 blocks per bag).',
-    h1: 'Brick Calculator: How Many Bricks & Mortar',
+      'How many bricks per wall? Modular brick ≈ 6.86/sq ft (⅜″ joint) plus 80 lb mortar bags (QUIKRETE 1102: up to 37 bricks/bag). Free CMU mode too.',
+    h1: 'Brick Calculator: Count + Mortar Bags',
     answerFirst:
       'Bricks needed ≈ wall face ÷ (brick face + mortar joint), counted in full courses. Modular brick with a ⅜ inch joint uses about 6.86 bricks per square foot (Glen-Gery). Mortar bags use QUIKRETE Mortar Mix 1102: up to 37 standard bricks or 13 standard blocks per 80 lb bag—confirm the bag you buy.',
     summary: 'Clay brick or CMU counts for a wall face with mortar and waste.',
@@ -1963,7 +1980,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['brick-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -1998,9 +2015,13 @@ export const tools: ToolDefinition[] = [
       'paint-calculator',
       'raised-bed-soil-calculator',
       'brick-calculator',
+    
+      'rafter-length-calculator',
+      'stair-stringer-calculator',
     ],
     relatedGuideSlugs: [
       'lumber-weight-chart',
+      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
@@ -2061,7 +2082,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['lumber-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2141,7 +2162,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['rebar-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2241,7 +2262,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-slab-cost-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2271,6 +2292,7 @@ export const tools: ToolDefinition[] = [
       'concrete-footing-calculator',
       'rebar-calculator',
       'concrete-calculator-post-holes',
+      'stair-stringer-calculator',
     ],
     relatedGuideSlugs: ['how-many-bags-of-concrete', 'how-much-concrete-do-i-need', 'concrete-slab-thickness'],
     faq: [
@@ -2339,6 +2361,7 @@ export const tools: ToolDefinition[] = [
       'fertilizer-calculator',
       'topsoil-calculator',
       'raised-bed-soil-calculator',
+      'fill-dirt-calculator',
     ],
     relatedGuideSlugs: [
       'grass-seed-per-sq-ft',
@@ -2566,6 +2589,8 @@ export const tools: ToolDefinition[] = [
       'roofing-shingles-calculator',
       'concrete-calculator',
       'fence-calculator',
+      'paint-calculator',
+      'rafter-length-calculator',
     ],
     relatedGuideSlugs: [
       'lumber-weight-chart',
@@ -2610,10 +2635,215 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['shed-materials-calculator'],
     datePublished: '2026-11-29',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
+
+  {
+    slug: 'stair-stringer-calculator',
+    name: 'Stair Stringer Calculator',
+    shortName: 'Stair stringer',
+    category: 'outdoor',
+    primaryKeyword: 'stair stringer calculator',
+    secondaryKeywords: [
+      'stair calculator',
+      'stair rise and run calculator',
+      'how many steps do I need',
+    ],
+    title: 'Stair Stringer Calculator: Rise, Run & Cuts',
+    description:
+      'Free stair stringer calculator. Enter total rise to get riser count, riser height, tread run, stringer length and angle, checked against IRC limits.',
+    h1: 'Stair Stringer Calculator',
+    answerFirst:
+      'Risers = ceil(total rise ÷ max riser); height = rise ÷ that count; treads = risers − 1. A 112 in rise with a 7¾ in max and 10 in treads needs 15 risers of about 7.47 in, 14 treads, 140 in of run, and a ~179 in stringer (~36.7°). Confirm local IRC R311.7 limits before you cut.',
+    summary: 'Wood stair stringer rise, run, length, and IRC planning checks.',
+    calculatorId: 'stair-stringer',
+    relatedSlugs: [
+      'concrete-steps-calculator',
+      'deck-material-calculator',
+      'deck-footing-calculator',
+      'lumber-calculator',
+    ],
+    relatedGuideSlugs: [
+      'deck-material-list-12x12',
+      'deck-material-list-12x16',
+      'deck-material-list-16x16',
+    ],
+    faq: [
+      {
+        question: 'How many steps do I need for a given rise?',
+        answer:
+          'Divide finished-floor rise by your max riser (often 7¾ in for planning), then round that count up. Actual riser height is total rise ÷ that count so every riser matches.',
+      },
+      {
+        question: 'Why is there one fewer tread than risers?',
+        answer:
+          'The upper finished floor is the top step. Stringer layout uses tread count = risers − 1 for total run.',
+      },
+      {
+        question: 'What IRC checks does this tool show?',
+        answer:
+          'Planning flags only: riser ≤ 7¾ in (R311.7.5.1), tread ≥ 10 in (R311.7.5.2), and vertical rise ≤ 151 in per flight (R311.7.3). Always confirm the adopted code where you build.',
+      },
+      {
+        question: 'Is this for poured concrete stairs?',
+        answer:
+          'No. This sizes wood stringer geometry. For solid poured stair volume use the concrete steps calculator.',
+      },
+    ],
+    sources: [
+      {
+        label: 'ICC – 2021 International Residential Code R311.7 (stairways)',
+        href: 'https://codes.iccsafe.org/',
+        usedFor: 'Planning checks for max riser, min tread, and max flight rise; confirm adopted local code',
+        checked: '2026-12-09',
+      },
+      {
+        label: 'American Wood Council – Wood design resources',
+        href: 'https://www.awc.org/',
+        usedFor: 'General wood stair framing context; board length shopping is a layout estimate only',
+        checked: '2026-12-09',
+      },
+    ],
+    sectionsHtml: toolBodies['stair-stringer-calculator'],
+    datePublished: '2026-12-09',
+    dateModified: '2026-12-09',
+    applicationCategory: 'UtilitiesApplication',
+    embeddable: true,
+  },
+  {
+    slug: 'fill-dirt-calculator',
+    name: 'Fill Dirt Calculator',
+    shortName: 'Fill dirt',
+    category: 'landscape',
+    primaryKeyword: 'fill dirt calculator',
+    secondaryKeywords: [
+      'how much fill dirt do i need',
+      'fill dirt calculator with compaction',
+      'fill dirt calculator yards',
+      'fill dirt calculator tons',
+      'fill dirt calculator slope',
+    ],
+    title: 'Fill Dirt Calculator: Yards, Tons & Compaction',
+    description:
+      'Fill dirt calculator for cubic yards and tons. Add a compaction allowance by soil type and handle flat, round or sloped areas before you order.',
+    h1: 'Fill Dirt Calculator',
+    answerFirst:
+      'In-place yards = area × depth ÷ 27. Order loose yards = in-place × soil loose factor × (1 + waste). A 20×10 ft pad 6 in deep needs about 3.70 yd³ in place; loam at ×1.39 with 5% waste orders about 5.41 yd³. Tons need your supplier density—this tool never invents one.',
+    summary: 'Fill dirt yards with compaction factors for flat, round, or wedge fills.',
+    calculatorId: 'fill-dirt',
+    relatedSlugs: [
+      'topsoil-calculator',
+      'gravel-calculator',
+      'sand-calculator',
+      'raised-bed-soil-calculator',
+      'french-drain-gravel-calculator',
+      'retaining-wall-calculator',
+      'asphalt-calculator',
+      'sod-calculator',
+      'grass-seed-calculator',
+    ],
+    relatedGuideSlugs: ['topsoil-vs-garden-soil', 'retaining-wall-blocks-and-base'],
+    faq: [
+      {
+        question: 'How much fill dirt do I need?',
+        answer:
+          'Multiply area by average depth, divide by 27 for in-place cubic yards, then multiply by the loose factor for your soil and add waste. Use the wedge shape when depth changes from one end to the other.',
+      },
+      {
+        question: 'Why order more yards than the hole measures?',
+        answer:
+          'Loose truck dirt settles when you compact it. Planning factors here follow U.S. Army FM 5-434 Table 1-1 loose-per-compacted ratios (sand/gravel 1.17, loam 1.39, clay 1.59).',
+      },
+      {
+        question: 'Is fill dirt the same as topsoil?',
+        answer:
+          'No. Fill dirt is for raising grade. Screened topsoil and garden blends belong on the topsoil calculator and the topsoil vs garden soil guide.',
+      },
+      {
+        question: 'Can I use this for foundations or road base?',
+        answer:
+          'No. Those jobs need an engineer’s compaction spec and often structural fill. This page is a materials planning estimate only.',
+      },
+    ],
+    sources: [
+      {
+        label: 'U.S. Army FM 5-434 – Earthmoving Operations (Table 1-1 factors, as commonly cited)',
+        href: 'https://armypubs.army.mil/',
+        usedFor: 'Loose cubic yards needed per compacted cubic yard for sand/gravel, loam/common earth, and clay',
+        checked: '2026-12-09',
+      },
+    ],
+    sectionsHtml: toolBodies['fill-dirt-calculator'],
+    datePublished: '2026-12-09',
+    dateModified: '2026-12-09',
+    applicationCategory: 'UtilitiesApplication',
+    embeddable: true,
+  },
+  {
+    slug: 'rafter-length-calculator',
+    name: 'Rafter Length Calculator',
+    shortName: 'Rafter length',
+    category: 'outdoor',
+    primaryKeyword: 'rafter length calculator',
+    secondaryKeywords: [
+      'how to calculate rafter length',
+      'rafter length with overhang',
+      'shed rafter length',
+    ],
+    title: 'Rafter Length Calculator: Pitch, Run & Overhang',
+    description:
+      'Rafter length calculator from span, roof pitch and overhang. Get rafter length, plumb-cut angle and a rafter count at 16 or 24 inch spacing.',
+    h1: 'Rafter Length Calculator',
+    answerFirst:
+      'Run is half the building span. Slope factor s = √(1 + (pitch/12)²). Rafter stock ≈ run × s − half-ridge × s + overhang × s. A 12 ft span at 6/12 with a 12 in overhang and 1.5 in ridge is about 7.76 ft of stock (~26.57° plumb cut). Birdsmouth and span tables are out of scope.',
+    summary: 'Common rafter length from span, pitch, overhang, and spacing.',
+    calculatorId: 'rafter',
+    relatedSlugs: [
+      'roof-pitch-calculator',
+      'roofing-shingles-calculator',
+      'shed-materials-calculator',
+      'lumber-calculator',
+    ],
+    relatedGuideSlugs: ['how-to-measure-roof-pitch', 'how-to-estimate-roofing-shingles'],
+    faq: [
+      {
+        question: 'How do I calculate rafter length from pitch?',
+        answer:
+          'Find the horizontal run (usually span ÷ 2), multiply by √(1 + (pitch/12)²), subtract the ridge half-thickness along the slope, then add overhang along the slope.',
+      },
+      {
+        question: 'Does this include a birdsmouth cut?',
+        answer:
+          'No. The length is centerline geometry to the ridge with an optional ridge deduction and overhang. Seat cuts and rafter size still need span tables or an engineer.',
+      },
+      {
+        question: 'How are rafters counted?',
+        answer:
+          'When you enter building length and spacing, count per side = ceil(length_in ÷ spacing) + 1, then double for both sides of a simple gable.',
+      },
+      {
+        question: 'Where do I get pitch?',
+        answer:
+          'Use the roof pitch calculator or the how-to-measure-roof-pitch guide, then come back here for stock length.',
+      },
+    ],
+    sources: [
+      {
+        label: 'American Wood Council – Span tables / wood design',
+        href: 'https://www.awc.org/',
+        usedFor: 'Reminder that rafter size and spans need current span tables; this tool is geometry only',
+        checked: '2026-12-09',
+      },
+    ],
+    sectionsHtml: toolBodies['rafter-length-calculator'],
+    datePublished: '2026-12-09',
+    dateModified: '2026-12-09',
+    applicationCategory: 'UtilitiesApplication',
+    embeddable: true,
+  },
+
 
 ];
 

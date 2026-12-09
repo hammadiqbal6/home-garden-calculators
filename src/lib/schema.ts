@@ -114,8 +114,9 @@ export function toolPageGraph(opts: {
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       author: personRef(),
       publisher: { '@id': orgId() },
-      datePublished: opts.datePublished,
-      dateModified: opts.dateModified,
+      // Full ISO with offset so WebApplication matches WebPage dates.
+      datePublished: `${opts.datePublished}T00:00:00+05:00`,
+      dateModified: `${opts.dateModified}T00:00:00+05:00`,
     },
     {
       '@type': 'WebPage',
@@ -128,6 +129,7 @@ export function toolPageGraph(opts: {
       dateModified: `${opts.dateModified}T00:00:00+05:00`,
       lastReviewed: opts.dateModified,
       author: { '@id': siteConfig.author.canonicalPersonId },
+      publisher: { '@id': orgId() },
       citation: opts.sources.map((s) => s.href),
       ...(opts.primaryImagePath
         ? {
@@ -140,6 +142,17 @@ export function toolPageGraph(opts: {
           }
         : {}),
     },
+    // Organization + WebSite nodes so publisher / isPartOf @id refs resolve on-page
+    // (Google does not follow cross-page @id links from homeGraph alone).
+    {
+      '@type': 'WebSite',
+      '@id': websiteId(),
+      name: siteConfig.name,
+      url: `${siteConfig.siteUrl}/`,
+      publisher: { '@id': orgId() },
+    },
+    organizationNode(),
+    personNode(),
   ];
 
   if (opts.faq.length) {
@@ -207,6 +220,7 @@ export function collectionPageJsonLd(opts: {
         url: pageUrl,
         isPartOf: { '@id': websiteId() },
         mainEntity: { '@id': listId },
+        publisher: { '@id': orgId() },
       },
       {
         '@type': 'ItemList',
@@ -219,6 +233,14 @@ export function collectionPageJsonLd(opts: {
           url: absoluteUrl(item.path),
         })),
       },
+      {
+        '@type': 'WebSite',
+        '@id': websiteId(),
+        name: siteConfig.name,
+        url: `${siteConfig.siteUrl}/`,
+        publisher: { '@id': orgId() },
+      },
+      organizationNode(),
     ],
   };
 }
@@ -232,23 +254,37 @@ export function webPageJsonLd(opts: {
   dateModified?: string;
 }) {
   const pageUrl = absoluteUrl(opts.path);
-  const node: Record<string, unknown> = {
+  return {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    '@id': `${pageUrl}#webpage`,
-    name: opts.name,
-    description: opts.description,
-    url: pageUrl,
-    isPartOf: { '@id': websiteId() },
-    author: { '@id': siteConfig.author.canonicalPersonId },
-    publisher: { '@id': orgId() },
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        name: opts.name,
+        description: opts.description,
+        url: pageUrl,
+        isPartOf: { '@id': websiteId() },
+        author: { '@id': siteConfig.author.canonicalPersonId },
+        publisher: { '@id': orgId() },
+        ...(opts.datePublished
+          ? { datePublished: `${opts.datePublished}T00:00:00+05:00` }
+          : {}),
+        ...(opts.dateModified
+          ? {
+              dateModified: `${opts.dateModified}T00:00:00+05:00`,
+              lastReviewed: opts.dateModified,
+            }
+          : {}),
+      },
+      {
+        '@type': 'WebSite',
+        '@id': websiteId(),
+        name: siteConfig.name,
+        url: `${siteConfig.siteUrl}/`,
+        publisher: { '@id': orgId() },
+      },
+      organizationNode(),
+      personNode(),
+    ],
   };
-  if (opts.datePublished) {
-    node.datePublished = `${opts.datePublished}T00:00:00+05:00`;
-  }
-  if (opts.dateModified) {
-    node.dateModified = `${opts.dateModified}T00:00:00+05:00`;
-    node.lastReviewed = opts.dateModified;
-  }
-  return node;
 }

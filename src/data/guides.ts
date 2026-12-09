@@ -69,10 +69,10 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'mulch-depth-guide',
-    title: 'How Deep Should Mulch Be? Beds, Trees, Gardens',
+    title: 'Mulch Depth: 2–3 Inches for Beds & Trees',
     description:
-      'How deep should mulch be in beds, around trees, and in gardens? Typical 2–3 inch depths, a coverage table, and a free mulch calculator for bags and yards.',
-    h1: 'How Deep Should Mulch Be? Beds, Trees, Gardens',
+      'How deep should mulch be? Most beds need 2–3 inches (not 4+). Tree rings keep a bare trunk collar. Coverage table + free mulch calculator for bags and yards.',
+    h1: 'Mulch Depth: 2–3 Inches for Beds & Trees',
     primaryKeyword: 'mulch depth',
     secondaryKeywords: [
       'how deep should mulch be',
@@ -95,7 +95,7 @@ export const guides: GuideDefinition[] = [
       'raised-bed-soil-mix-4x12',
     ],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-many-bags-of-concrete',
@@ -256,18 +256,19 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'raised-bed-soil-mix-4x8',
-    title: 'Raised Bed Soil Mix for a 4x8: Ratios & Cu Ft',
+    title: '4x8 Raised Bed Soil Mix: Mel’s Mix Cu Ft',
     description:
-      'Raised bed soil mix for a 4×8 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 4x8: Ratios & Cu Ft',
+      '4×8 raised bed soil mix for vegetable beds: Mel’s Mix–style thirds, Iowa State ratios, and 1.5/2/3 cu ft bag counts at 6–12 in. Free calculator linked.',
+    h1: '4x8 Raised Bed Soil Mix: Mel’s Mix Cu Ft',
     primaryKeyword: 'raised bed soil mix 4x8',
     secondaryKeywords: [
       'how much soil for 4x8 raised bed',
       'good soil mix for raised bed',
       'raised bed soil depth',
+      'Mel’s Mix 4x8 volumes',
     ],
     answerFirst:
-      'A 4×8 ft raised bed filled 12 inches deep needs 32 cubic feet of mix (about 1.19 cubic yards). Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Adjust for crops and climate.',
+      'A 4×8 vegetable bed filled 12 inches deep needs 32 cubic feet of mix (about 1.19 cubic yards)—about 22 bags at 1.5 cu ft. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Mel’s Mix–style thirds split that 32 cu ft into ~10.7 cu ft each.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -277,22 +278,23 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'raised-bed-soil-mix-4x4',
-    title: 'Raised Bed Soil Mix for a 4x4: Ratios & Cu Ft',
+    title: '4x4 Raised Bed Soil Mix: Patio Bag List',
     description:
-      'Raised bed soil mix for a 4×4 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 4x4: Ratios & Cu Ft',
+      '4×4 raised bed soil mix for patio herb beds: bag-only shopping lists, Iowa/UMN ratios, and 1.5/2/3 cu ft bag counts for 6–12 in fills.',
+    h1: '4x4 Raised Bed Soil Mix: Patio Bag List',
     primaryKeyword: 'raised bed soil mix 4x4',
     secondaryKeywords: [
       'how much soil for 4x4 raised bed',
       'good soil mix for raised bed 4x4',
       '4x4 raised bed soil depth',
+      '4x4 raised bed soil bags',
     ],
     answerFirst:
-      'A 4×4 ft raised bed filled 12 inches deep needs 16 cubic feet of mix (about 0.59 cubic yards), roughly 11 bags at 1.5 cu ft each. Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
+      'A 4×4 patio or herb bed filled 12 inches deep needs 16 cubic feet (about 0.59 cubic yards)—roughly 11 bags at 1.5 cu ft, 8 at 2 cu ft, or 6 at 3 cu ft. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost. Bag shopping fits this footprint cleanly.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-3x6',
@@ -302,22 +304,23 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'raised-bed-soil-mix-3x6',
-    title: 'Raised Bed Soil Mix for a 3x6: Ratios & Cu Ft',
+    title: '3x6 Raised Bed Soil Mix: Narrow Access',
     description:
-      'Raised bed soil mix for a 3×6 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 3x6: Ratios & Cu Ft',
+      '3×6 raised bed soil mix for against-wall or balcony layouts: reach-friendly fill volumes, Clemson width notes, and bag counts at 6–12 in.',
+    h1: '3x6 Raised Bed Soil Mix: Narrow Access',
     primaryKeyword: 'raised bed soil mix 3x6',
     secondaryKeywords: [
       'how much soil for 3x6 raised bed',
       'good soil mix for raised bed 3x6',
       '3x6 raised bed soil calculator',
+      'narrow raised bed soil volume',
     ],
     answerFirst:
-      'A 3×6 ft raised bed filled 12 inches deep needs 18 cubic feet of mix (about 0.67 cubic yards), roughly 12 bags at 1.5 cu ft each. Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
+      'A 3×6 narrow-access bed filled 12 inches deep needs 18 cubic feet (about 0.67 cubic yards)—about 12 bags at 1.5 cu ft. The 3 ft width lets you tend from one side against a wall or balcony rail. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -327,22 +330,23 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'raised-bed-soil-mix-4x12',
-    title: 'Raised Bed Soil Mix for a 4x12: Ratios & Cu Ft',
+    title: '4x12 Raised Bed Soil Mix: Bulk Lasagna',
     description:
-      'Raised bed soil mix for a 4×12 bed: ratios and cubic feet. Plan compost, topsoil, and aeration blend volume with a free bed soil calculator.',
-    h1: 'Raised Bed Soil Mix for a 4x12: Ratios & Cu Ft',
+      '4×12 raised bed soil mix at bulk scale: 1.78 cu yd at 12 in, Iowa State volumes, OSU lasagna layering splits, and bag counts for 6–12 in.',
+    h1: '4x12 Raised Bed Soil Mix: Bulk Lasagna',
     primaryKeyword: 'raised bed soil mix 4x12',
     secondaryKeywords: [
       'how much soil for 4x12 raised bed',
       'good soil mix for raised bed 4x12',
       '4x12 raised bed soil bags',
+      'lasagna fill raised bed 4x12',
     ],
     answerFirst:
-      'A 4×12 ft raised bed filled 12 inches deep needs 48 cubic feet of mix (about 1.78 cubic yards), roughly 32 bags at 1.5 cu ft each. Volume is interior length × width × depth. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost.',
+      'A 4×12 bed filled 12 inches deep needs 48 cubic feet (about 1.78 cubic yards)—roughly 32 bags at 1.5 cu ft. Bulk usually wins past about a yard and a half. Iowa State Extension describes equal parts topsoil, organic matter, and coarse sand, or about 70% topsoil and 30% compost; lasagna layers can cut bought mix below.',
     relatedToolSlugs: ['raised-bed-soil-calculator', 'topsoil-calculator'],
     relatedGuideSlugs: [
       'raised-bed-soil-mix-4x4',
@@ -352,14 +356,14 @@ export const guides: GuideDefinition[] = [
       'mulch-depth-guide',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-much-paint-for-a-room',
-    title: 'How Many Gallons of Paint Do I Need?',
+    title: 'How Many Gallons of Paint? Coverage per Gallon',
     description:
       'How many gallons of paint do I need by room size. Typical coverage is ~250–400 sq ft per gallon; YardTally defaults to 350. Room table + free calculator.',
-    h1: 'How Many Gallons of Paint Do I Need?',
+    h1: 'How Many Gallons of Paint? Coverage per Gallon',
     primaryKeyword: 'how many gallons of paint do I need',
     secondaryKeywords: [
       'how much paint for a room',
@@ -374,7 +378,7 @@ export const guides: GuideDefinition[] = [
     relatedToolSlugs: ['paint-calculator', 'fence-calculator', 'deck-material-calculator'],
     relatedGuideSlugs: ['deck-material-list-12x16', 'retaining-wall-blocks-and-base'],
     datePublished: '2026-10-23',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'paver-base-gravel-and-sand-depth',
@@ -401,30 +405,37 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'deck-material-list-12x16',
-    title: '12x16 Deck Material List: Boards & Joists',
+    title: '12x16 Deck List: 192 Sq Ft Rectangle',
     description:
-      '12×16 deck material list for deck boards, joists, posts, and hardware. Planning takeoff with YardTally defaults—confirm spans with local code.',
-    h1: '12x16 Deck Material List: Boards & Joists',
+      '12×16 (192 sq ft) rectangular deck list: ~35 twelve-foot boards and 10 joists when boards run along 12 ft. Orientation-aware—not a scaled 16×16 square list.',
+    h1: '12x16 Deck List: 192 Sq Ft Rectangle',
     primaryKeyword: 'deck material list 12x16',
     secondaryKeywords: [
       '12x16 deck boards',
       'how many joists for 12x16 deck',
       '12x16 deck plan vs material list',
+      '12 x 16 deck material list',
     ],
     answerFirst:
-      'This is a shopping takeoff for a 12×16 ft deck (192 sq ft), not construction plans or a priced BOM. With YardTally defaults (5.5 in face, 16 in O.C. joists) and boards along 12 ft, plan about 35 twelve-foot boards and 10 field joists before waste; verify current span tables.',
-    relatedToolSlugs: ['deck-material-calculator', 'lumber-calculator', 'sonotube-concrete-calculator'],
+      'This is a shopping takeoff for a 12×16 ft rectangular deck (192 sq ft)—not construction plans, not a priced BOM, and not the square 16×16 list. With YardTally defaults (5.5 in face, 16 in O.C. joists) and boards along 12 ft, plan about 35 twelve-foot boards and 10 field joists before waste; verify current span tables.',
+    relatedToolSlugs: [
+      'deck-material-calculator',
+      'deck-footing-calculator',
+      'lumber-calculator',
+      'sonotube-concrete-calculator',
+    ],
     relatedGuideSlugs: [
       'deck-material-list-10x10',
       'deck-material-list-12x12',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
       'deck-material-list-16x24',
+      'sonotube-footing-and-depth',
       'lumber-weight-chart',
       'how-much-concrete-for-fence-posts',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'deck-material-list-16x24',
@@ -531,28 +542,35 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'deck-material-list-16x16',
-    title: '16x16 Deck Material List: Boards & Joists',
+    title: '16x16 Square Deck Material List',
     description:
-      '16×16 deck material list for boards, joists, posts, and hardware. Square-deck lumber takeoff with YardTally defaults before you buy.',
-    h1: '16x16 Deck Material List: Boards & Joists',
+      '16×16 square deck (256 sq ft) list: ~70 twelve-foot boards and 13 joists with YardTally defaults. Two sticks per row—do not scale the 12×16 rectangle list.',
+    h1: '16x16 Square Deck Material List',
     primaryKeyword: 'deck material list 16x16',
     secondaryKeywords: [
       '16x16 deck boards',
       'how many joists for 16x16 deck',
       '16 by 16 deck lumber list',
+      '16 x 16 deck',
     ],
     answerFirst:
-      'A 16×16 ft deck is 256 sq ft. With YardTally defaults (5.5 in face, 12 ft boards, 16 in O.C. joists), plan about 70 twelve-foot deck boards and 13 field joists before waste. Square footprint, same board count either way—still verify spans with AWC or DCA tables before you buy.',
-    relatedToolSlugs: ['deck-material-calculator', 'lumber-calculator', 'sonotube-concrete-calculator'],
+      'A 16×16 ft square deck is 256 sq ft—larger and square, not a scaled 12×16 rectangle. With YardTally defaults (5.5 in face, 12 ft boards, 16 in O.C. joists), plan about 70 twelve-foot deck boards and 13 field joists before waste. Same board count either way on a square; still verify spans with AWC or DCA tables before you buy.',
+    relatedToolSlugs: [
+      'deck-material-calculator',
+      'deck-footing-calculator',
+      'lumber-calculator',
+      'sonotube-concrete-calculator',
+    ],
     relatedGuideSlugs: [
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x24',
+      'sonotube-footing-and-depth',
       'lumber-weight-chart',
       'how-much-concrete-for-fence-posts',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'retaining-wall-blocks-and-base',
@@ -610,7 +628,7 @@ export const guides: GuideDefinition[] = [
       'grass-seed-per-sq-ft',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-to-estimate-roofing-shingles',
@@ -626,10 +644,10 @@ export const guides: GuideDefinition[] = [
     ],
     answerFirst:
       'One roofing square covers 100 square feet of roof surface. Multiply plan length × width by the pitch area factor, divide by 100 for squares, then add about 10–15% waste. Most common asphalt products use about 3 bundles per square; specialty products can need 4–5.',
-    relatedToolSlugs: ['roofing-shingles-calculator', 'roof-pitch-calculator'],
+    relatedToolSlugs: ['roofing-shingles-calculator', 'roof-pitch-calculator', 'shed-materials-calculator'],
     relatedGuideSlugs: ['how-to-measure-roof-pitch'],
     datePublished: '2026-11-13',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'concrete-slab-thickness',
@@ -660,7 +678,7 @@ export const guides: GuideDefinition[] = [
       'how-many-bags-of-concrete',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-much-concrete-do-i-need',
@@ -696,10 +714,10 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'sonotube-footing-and-depth',
-    title: 'Sonotube Footing Size & Depth: Frost Rules',
+    title: 'Sonotube Footing Depth: Frost & Bags',
     description:
-      'Sonotube footing size and depth with frost-line guidance by US region (confirm local code). Diameter, embedment, and a free Sonotube concrete calculator.',
-    h1: 'Sonotube Footing Size & Depth: Frost Rules',
+      'How deep should a Sonotube be? Frost-line bands by US region (confirm code), when you need a pad under the tube, and bags per foot + free calculator.',
+    h1: 'Sonotube Footing Depth: Frost & Bags',
     primaryKeyword: 'sonotube footing',
     secondaryKeywords: [
       'do I need a footing under a Sonotube',
@@ -722,9 +740,11 @@ export const guides: GuideDefinition[] = [
       'how-much-concrete-do-i-need',
       'how-much-concrete-for-fence-posts',
       'deck-material-list-12x16',
+      'deck-material-list-16x16',
+      'deck-material-list-16x24',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'lumber-weight-chart',
@@ -753,7 +773,7 @@ export const guides: GuideDefinition[] = [
       'deck-material-list-16x24',
     ],
     datePublished: '2026-11-22',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
   }),
 ];
 

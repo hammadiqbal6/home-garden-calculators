@@ -249,4 +249,130 @@ export const toolBodyVariants: Record<string, string> = {
 
 
   `,
+  'stair-stringer-calculator': `
+      <h2>How many steps do I need?</h2>
+      <p>Count risers as ceil(total rise ÷ max riser), then set every riser to total rise ÷ that count so they match. Treads = risers − 1 because the upper floor is the last step. A 112 in rise with a 7¾ in max needs 15 risers of about 7.47 in and 14 treads.</p>
+
+      <h2>The math</h2>
+      <ul>
+        <li><strong>Risers:</strong> n = ceil(rise ÷ max riser); R = rise ÷ n</li>
+        <li><strong>Run:</strong> treads × tread depth (or tread = available run ÷ treads)</li>
+        <li><strong>Stringer length:</strong> √(rise² + run²) — layout length along the board before end cuts</li>
+        <li><strong>Angle:</strong> atan(R ÷ tread)</li>
+        <li><strong>First-riser cut:</strong> R − tread thickness when tread boards sit on the notches</li>
+        <li><strong>Comfort check:</strong> 2R + T near 24–25 in is a common rule of thumb, not code</li>
+      </ul>
+
+      <h2>Worked example: 112 in rise, 7.75 in max, 10 in tread</h2>
+      <p>15 risers × 7.467 in, 14 treads, total run 140 in (11 ft 8 in), stringer √(112² + 140²) = <strong>179.29 in</strong> (~14 ft 11 in). Angle ≈ 36.7°. First-riser cut with 1.5 in tread stock ≈ 5.97 in. 2R + T ≈ 24.93 in.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Board length shopping (layout 179.29 in)</caption>
+        <thead><tr><th>Stock length</th><th>Fits one stringer?</th></tr></thead>
+        <tbody>
+          <tr><td>8 ft (96 in)</td><td>No</td></tr>
+          <tr><td>10 ft (120 in)</td><td>No</td></tr>
+          <tr><td>12 ft (144 in)</td><td>No</td></tr>
+          <tr><td>14 ft (168 in)</td><td>No — short by ~11 in</td></tr>
+          <tr><td>16 ft (192 in)</td><td>Yes — leaves trim for end cuts</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="takeaway"><strong>Key takeaway:</strong> Round the riser count <em>up</em>, keep every riser identical, and buy stringer stock longer than the hypotenuse so you can square the ends.</div>
+
+      <h2>Riser and tread rules in the IRC</h2>
+      <p>Planning flags on this page follow 2021 IRC R311.7: riser ≤ 7¾ in (R311.7.5.1), tread ≥ 10 in (R311.7.5.2), and ≤ 151 in (12 ft 7 in) vertical rise per flight (R311.7.3). Headroom ≥ 6 ft 8 in (R311.7.2) is mentioned only—v1 does not compute it. Confirm the code your city adopted before you cut.</p>
+
+      <h2>How long should the stringer board be?</h2>
+      <p>Use the hypotenuse as the minimum layout length, then add for plumb and level cuts at each end. The table above maps the worked example to common 8–16 ft boards. Size 2×12 stock with the <a href="/calculators/lumber-calculator/">lumber calculator</a> when you need board feet or weight.</p>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li>Rounding each riser instead of dividing rise by the ceil count.</li>
+        <li>Counting the same number of treads as risers.</li>
+        <li>Measuring rough framing instead of finished floor to finished floor.</li>
+        <li>Ordering a board exactly equal to the hypotenuse with no cut allowance.</li>
+      </ul>
+
+      <h2>Stringers for poured concrete steps</h2>
+      <p>Wood stairs and solid poured stairs are different jobs. For poured volume use the <a href="/calculators/concrete-steps-calculator/">concrete steps calculator</a>. Deck stair stringers often sit next to a <a href="/calculators/deck-material-calculator/">deck material</a> takeoff and <a href="/calculators/deck-footing-calculator/">deck footings</a>.</p>
+
+      <h2>Assumptions and limits</h2>
+      <p><strong>Planning estimate only.</strong> Straight wood stringer geometry with uniform risers and treads. No winders, no spiral stairs, no structural sizing. IRC checks are planning flags—verify local amendments.</p>
+      <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
+  `,
+  'fill-dirt-calculator': `
+      <h2>How much fill dirt do I need?</h2>
+      <p>In-place cubic yards = area × depth ÷ 27. Order (loose) yards = in-place × soil loose factor × (1 + waste%). A 20×10 ft pad 6 in deep is 100 cu ft ≈ 3.70 yd³ in place; loam at ×1.39 with 5% waste orders about <strong>5.41 yd³</strong>.</p>
+
+      <h2>Bank vs loose vs compacted yards</h2>
+      <p>The hole measures compacted (in-place) volume. Truck dirt is loose. Compaction brings it back toward the in-place number. Planning factors here follow U.S. Army FM 5-434 Table 1-1 loose-per-compacted ratios:</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Loose yd³ needed per compacted yd³ (FM 5-434 Table 1-1, as commonly cited)</caption>
+        <thead><tr><th>Soil</th><th>Loose factor</th></tr></thead>
+        <tbody>
+          <tr><td>Sand / gravel</td><td>1.17</td></tr>
+          <tr><td>Loam / common earth</td><td>1.39</td></tr>
+          <tr><td>Clay</td><td>1.59</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Sloped yards: the wedge shortcut</h2>
+      <p>When depth changes from one end to the other, average the deep and shallow ends, then multiply by area. That wedge model is a shopping estimate—not a grading plan.</p>
+
+      <h2>Worked example: 20×10 ft, 6 in, loam, 5% waste</h2>
+      <p>Area = 200 sq ft. Depth = 0.5 ft. In-place = 100 cu ft = 3.70 yd³. Loose = 3.70 × 1.39 = 5.15 yd³; with 5% waste → <strong>5.41 yd³</strong>. Tons appear only when you enter a supplier density.</p>
+      <div class="takeaway"><strong>Key takeaway:</strong> Order loose yards for the truck, compact in lifts, and leave screened topsoil or garden mix for the final surface.</div>
+
+      <h2>Fill dirt vs topsoil vs structural fill</h2>
+      <p>Fill dirt raises grade. Screened topsoil and garden blends finish lawns and beds—use the <a href="/calculators/topsoil-calculator/">topsoil calculator</a> and <a href="/guides/topsoil-vs-garden-soil/">topsoil vs garden soil</a> guide. Structural fill under foundations, retaining walls, or road base needs an engineer’s compaction spec; do not treat this page as that design.</p>
+
+      <h2>Ordering by the yard or by the ton</h2>
+      <p>Many yards sell fill by the cubic yard. If they quote tons, enter their lb/cu yd (or tons per yard) so the tool can convert—YardTally does not invent a fill density. Optional truck capacity turns loose yards into load counts from <em>your</em> truck size.</p>
+
+      <h2>Related jobs</h2>
+      <p>Aggregate pads: <a href="/calculators/gravel-calculator/">gravel</a> or <a href="/calculators/sand-calculator/">sand</a>. Backfill behind a wall still belongs with the wall plan—see the <a href="/calculators/retaining-wall-calculator/">retaining wall calculator</a> and <a href="/guides/retaining-wall-blocks-and-base/">blocks and base guide</a>. French drain rock is a different product: <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a>. Raised boxes: <a href="/calculators/raised-bed-soil-calculator/">raised bed soil</a>. Grade before turf: <a href="/calculators/sod-calculator/">sod</a> or <a href="/calculators/grass-seed-calculator/">grass seed</a>. Roadway fill volume that landed on asphalt belongs here, not on the <a href="/calculators/asphalt-calculator/">asphalt calculator</a>.</p>
+
+      <h2>Limits</h2>
+      <p><strong>Planning estimate only.</strong> Not for foundations, engineered retaining-wall backfill, or road base. Factors are published planning ratios—confirm with your soil yard when they publish their own swell/shrink numbers.</p>
+      <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
+  `,
+  'rafter-length-calculator': `
+      <h2>How do I calculate rafter length?</h2>
+      <p>Run is half the building span (ridge at the center). Slope factor s = √(1 + (pitch/12)²). Rafter to the ridge centerline = run × s. Subtract half the ridge board thickness along the slope, then add overhang along the slope. A 12 ft span at 6/12 with a 12 in overhang and 1.5 in ridge needs about <strong>7.76 ft</strong> of stock (~26.57° plumb cut).</p>
+
+      <h2>The math</h2>
+      <ul>
+        <li><strong>s</strong> = √(1 + (pitch/12)²)</li>
+        <li><strong>To ridge:</strong> run × s</li>
+        <li><strong>Overhang along slope:</strong> horizontal overhang × s</li>
+        <li><strong>Ridge deduction:</strong> (ridge thickness ÷ 2) × s</li>
+        <li><strong>Plumb-cut angle:</strong> atan(pitch/12)</li>
+        <li><strong>Count per side:</strong> ceil(building length × 12 ÷ spacing) + 1</li>
+      </ul>
+
+      <h2>Worked example: 12 ft span, 6/12, 12 in overhang</h2>
+      <p>Run = 6 ft. s ≈ 1.118. To ridge ≈ 6.71 ft. Overhang along slope ≈ 1.12 ft. Ridge deduction ≈ 0.07 ft. Stock ≈ <strong>7.76 ft</strong>. At 20 ft building length and 16 in o.c., plan 16 rafters per side (32 total).</p>
+      <div class="takeaway"><strong>Key takeaway:</strong> Pitch sets the factor; span sets the run. Get pitch first with the <a href="/calculators/roof-pitch-calculator/">roof pitch calculator</a> or <a href="/guides/how-to-measure-roof-pitch/">how to measure roof pitch</a>.</div>
+
+      <h2>What this tool does not size</h2>
+      <p>Birdsmouth seat cuts, rafter depth, and span tables are out of scope. Use current AWC span tables or an engineer for member size. Shingle squares stay on the <a href="/calculators/roofing-shingles-calculator/">roofing shingles calculator</a> and <a href="/guides/how-to-estimate-roofing-shingles/">how to estimate roofing shingles</a>.</p>
+
+      <h2>Shed roofs and stock</h2>
+      <p>Many sheds use the same geometry with a lower pitch. Pair this page with the <a href="/calculators/shed-materials-calculator/">shed materials calculator</a> for studs and sheathing, and the <a href="/calculators/lumber-calculator/">lumber calculator</a> for board feet and weight of rafter stock.</p>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li>Using full span instead of half-span run on a centered ridge.</li>
+        <li>Adding horizontal overhang without multiplying by the slope factor.</li>
+        <li>Forgetting the ridge board eats half its thickness on each rafter.</li>
+        <li>Ordering exact hypotenuse length with no cut or waste allowance.</li>
+      </ul>
+
+      <h2>Assumptions and limits</h2>
+      <p><strong>Planning estimate only.</strong> Common rafters to a ridge. No hip/valley, gambrel, or truss design. Spacing count assumes a simple rectangular plan.</p>
+      <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
+  `,
 };

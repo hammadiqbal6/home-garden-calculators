@@ -50,6 +50,10 @@ const REDIRECT_ALIAS_PATHS = new Set([
   '/sitemap.xml/',
   '/guides/16x24-deck-material-list',
   '/guides/16x24-deck-material-list/',
+  '/guides/how-much-mulch-do-i-need',
+  '/guides/how-much-mulch-do-i-need/',
+  '/guides/how-much-concrete-in-a-sonotube',
+  '/guides/how-much-concrete-in-a-sonotube/',
 ]);
 
 const EMBED_ALIAS_RE = /^\/calculators\/[^/]+\/embed\/?$/;

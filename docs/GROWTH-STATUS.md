@@ -1,6 +1,6 @@
 # Growth / SEO status (living)
 
-**Last updated:** 2026-12-06 (SEO audit follow-ups: studies hub, titles, manifest)
+**Last updated:** 2026-12-09 (GSC SEO/growth: CTR titles, near-page-1 content, GA4 first-use)
 
 Read this before planning growth, SEO, or content work. Update it in the **same PR** when you complete, start, or add an item. Do **not** invent metrics, directory confirmations, or off-repo actions — only record owner-confirmed facts.
 
@@ -28,7 +28,8 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Done
 
-- **2026-12-06 — SEO audit follow-ups (this change):** Enriched `/studies/` hub intro (methodology + headline findings; **kept indexable**—real research collection with a completed study, not empty). Fixed brand-duplicated titles (`Contact Feedback & Bugs` / `About the Calculators` / `How the Calculators Work`; `formatPageTitle` strips brand from the title body). Added `public/manifest.webmanifest` (same payload as working `site.webmanifest`; nothing in-repo linked to `/manifest.webmanifest`—`<link rel="manifest">` stays `/site.webmanifest`). Audited all tool/guide/hub titles: none exceeded 60 branded chars after the brand-dupe fixes. **No IndexNow (pre-deploy).**
+- **2026-12-09 — GSC SEO/growth fixes (this change):** Verified GSC “Page with redirect” / “Excluded by noindex” match intentional aliases (`www`/trailing-slash/http, `/guides/how-much-mulch-do-i-need/` → mulch calculator, `/guides/how-much-concrete-in-a-sonotube/` → Sonotube calculator) plus embeds/privacy/cookies/terms `noindex`. Added those guide aliases to `scripts/audit/indexing.mjs` `REDIRECT_ALIAS_PATHS` so sitemap/internal-link leaks fail CI. CTR title/meta rewrites for brick, asphalt, post-hole calculators (impressions, 0 clicks). Strengthened near-page-1 `/guides/sonotube-footing-and-depth/` (pos ~13) + mulch-depth; differentiated `/guides/deck-material-list-12x16/` (192 sq ft rectangle) vs `/guides/deck-material-list-16x16/` (256 sq ft square) titles/intent + reciprocal links from deck-material/deck-footing/Sonotube footing. Long-tail **1,000 sq ft lawn** sections on grass-seed + fertilizer calculators (no new thin URLs). GA4: added `calculator_first_use` (once per calculator mount after first user-driven calc); keep `calculation_run` for volume only. Policy brief stay-current: Dec 8 **December 2026 spam update** noted; spam policies last updated still 2026-11-23. **No IndexNow / ads.txt / AdSense edits.**
+- **2026-12-06 — SEO audit follow-ups:** Enriched `/studies/` hub intro (methodology + headline findings; **kept indexable**—real research collection with a completed study, not empty). Fixed brand-duplicated titles (`Contact Feedback & Bugs` / `About the Calculators` / `How the Calculators Work`; `formatPageTitle` strips brand from the title body). Added `public/manifest.webmanifest` (same payload as working `site.webmanifest`; nothing in-repo linked to `/manifest.webmanifest`—`<link rel="manifest">` stays `/site.webmanifest`). Audited all tool/guide/hub titles: none exceeded 60 branded chars after the brand-dupe fixes. **No IndexNow (pre-deploy).**
 - **2026-12-06 — GSC impression SEO + calculator LCP:** Targeted GSC/claude-seo impression pages: slab-cost title/H1 exact-match + short 10×10×4″ yards→bags→$ worked example; paint guide direct coverage answer (250–400 / default 350) + expanded room-size→gallons table; Sonotube footing guide bags-per-foot table (8–24″) + prominent calculator link; lumber calculator weight-per-linear-foot table (SPF/DF/SP/wet PT); calculator diagram images `loading="eager"` + `fetchpriority="high"` for LCP. `dateModified` **2026-12-06** on touched tools/guides. **No IndexNow (pre-deploy).**
 - **2026-12-04 — GSC indexing report + content enrichment:** Applied [`docs/getyardtally-indexing.md`](getyardtally-indexing.md) (72 sitemap URLs inspected: **57** indexed, **12** discovered-not-indexed, **2** unknown, **1** crawled-not-indexed). Fixes: unique enriched calculator bodies (thin boilerplate removed; ~740–1,690 words); **301** `/guides/how-much-concrete-in-a-sonotube/` → `/calculators/sonotube-concrete-calculator/` (removed from guides registry/sitemap; footing guide kept); paint calculator **kept** and reframed as fence/deck/shed + rooms (outdoor hub); fertilizer guide retitled to N-P-K label math vs area takeoff calculator; homepage popular + hub/guide inbound for concrete-steps, sod, topsoil, deck-material, paint; `dateModified` **2026-12-04** on changed tools/guides; `indexable` hide plumbing + [`docs/hidden-pages.md`](hidden-pages.md) / [`docs/seo-issues.md`](seo-issues.md) / [`docs/google-policy-brief.md`](google-policy-brief.md). **No IndexNow (pre-deploy).**
 - **2026-12-04 — GSC thin calculator body enrichment (same PR):** Rewrote/enriched priority `toolBodies.ts` pages plus variants (`mulch-calculator-circular-beds`, `paver-base-calculator`, `sod-calculator`; concrete-steps). Unique formula H2, worked examples, tables, checklists; FAQs 4–6 where thin.
@@ -85,9 +86,23 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 | Alternate page with proper canonical | Embed pages canonicalize to `/calculators/<slug>/` | Intentional widget pattern. |
 | Discovered - currently not indexed (~13) | Weak internal linking historically | PR #33 + this PR (home/hub/related inbound to GSC impression pages); request indexing after deploy. |
 
+## GA4 key events (owner Admin action)
+
+Measurement ID `G-N4VRDDEVLP`. Mark in GA4 Admin → Data display → Events → Mark as key event:
+
+| Event | Mark as key event? | Why |
+|---|---|---|
+| `calculator_first_use` | **Yes** | Once per calculator mount after the first user-driven calculation — engagement signal without auto-calc noise |
+| `result_copy` | **Yes (optional)** | Explicit copy of results |
+| `result_share` | **Yes (optional)** | Explicit share |
+| `result_print` | **Yes (optional)** | Explicit print |
+| `calculation_run` | **No** | Fires on every auto-calc after boot — unsuitable as a key event |
+| `unit_toggle` | **No** | Low-signal preference change |
+| `outbound_reference_click` | Optional | Source/link click-outs |
+
 ## Remaining / risks
 
-1. **After deploy (SEO audit follow-ups + GSC impression SEO — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for: `/studies/`, `/contact/`, `/about/`, `/methodology/`, `/calculators/concrete-slab-cost-calculator/`, `/guides/how-much-paint-for-a-room/`, `/guides/sonotube-footing-and-depth/`, `/calculators/lumber-calculator/`, `/guides/lumber-weight-chart/`. Re-check mobile LCP on a diagram calculator page after deploy; confirm `/manifest.webmanifest` returns 200.
+1. **After deploy (2026-12-09 GSC SEO/growth + prior — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for: `/calculators/brick-calculator/`, `/calculators/asphalt-calculator/`, `/calculators/concrete-calculator-post-holes/`, `/guides/sonotube-footing-and-depth/`, `/guides/mulch-depth-guide/`, `/guides/deck-material-list-12x16/`, `/guides/deck-material-list-16x16/`, `/calculators/deck-material-calculator/`, `/calculators/grass-seed-calculator/`, `/calculators/fertilizer-calculator/`, plus `/studies/`, `/contact/`, `/about/`, `/methodology/`, `/calculators/concrete-slab-cost-calculator/`, `/guides/how-much-paint-for-a-room/`, `/calculators/lumber-calculator/`, `/guides/lumber-weight-chart/`. In GA4 Admin, mark `calculator_first_use` (and optionally copy/share/print) as key events; do **not** mark `calculation_run`. Re-check mobile LCP on a diagram calculator page after deploy; confirm `/manifest.webmanifest` returns 200.
 2. **After deploy (prior GSC indexing PR — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for these live URLs (unknown first, then discovered; validate Sonotube guide **301** instead of re-requesting the old guide):
    1. `/calculators/deck-material-calculator/` *(unknown)*
    2. `/calculators/topsoil-calculator/` *(unknown)*
@@ -122,7 +137,7 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## In progress
 
-- None for this GSC impression SEO PR; off-repo directory/embed/Product Hunt work remains below. Wait for post-deploy Request indexing + crawl.
+- None for this GSC SEO/growth PR; off-repo directory/embed/Product Hunt + WAF work remains below. Wait for post-deploy Request indexing + GA4 key-event marking + crawl.
 
 ## Off-repo work
 
@@ -130,6 +145,7 @@ Things done outside this repo (consoles, social, ads, directories). Confirm befo
 
 | Date | What | Notes |
 |---|---|---|
+| 2026-12-09 | Cloudflare WAF (recommended) | Add a WAF custom rule to challenge/block **FlawPilotScanner** UA and generic scanner paths (off-repo; not expressible in this Worker static site PR) |
 | Nov 2026 | Google AdSense applied | Status **Getting ready** |
 | 2026-11-19 | TinyLaunch approved | Launch **2026-12-07** — https://tinylaunch.com/launch/30955 · footer badge via `PUBLIC_DIRECTORY_BADGES` in Workers Builds |
 | 2026-11-19 | Reddit promotion **paused** | New account filter risk; see Remaining / risks #6 |

@@ -2405,6 +2405,8 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
     const err = root.querySelector('.calc-error') as HTMLElement;
     let units: Units = 'imperial';
     let skipTrack = true;
+    /** Fires once per calculator mount (page view) on the first user-driven calc. */
+    let firstUseTracked = false;
     const params = new URLSearchParams(window.location.search);
     if (params.get('units') === 'metric') units = 'metric';
 
@@ -2666,10 +2668,20 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
         // polluted GA4 landing pages (Enhanced Measurement history page_views).
         // Shareable query strings are written only when the user clicks Share.
         if (!skipTrack) {
+          // Fires on every auto-calc after the initial SSR sync — useful for
+          // volume debugging, but do NOT mark as a GA4 key event.
           track('calculation_run', {
             calculator_id: id,
             unit_system: units,
           });
+          if (!firstUseTracked) {
+            firstUseTracked = true;
+            // Once per page view / calculator mount — mark as a GA4 key event.
+            track('calculator_first_use', {
+              calculator_id: id,
+              unit_system: units,
+            });
+          }
         }
       } catch (e) {
         markInvalidFields(e instanceof Error ? e.message : 'Check your inputs.');

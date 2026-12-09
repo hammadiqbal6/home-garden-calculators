@@ -69,10 +69,10 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'mulch-depth-guide',
-    title: 'How Deep Should Mulch Be? Beds, Trees, Gardens',
+    title: 'Mulch Depth: 2–3 Inches for Beds & Trees',
     description:
-      'How deep should mulch be in beds, around trees, and in gardens? Typical 2–3 inch depths, a coverage table, and a free mulch calculator for bags and yards.',
-    h1: 'How Deep Should Mulch Be? Beds, Trees, Gardens',
+      'How deep should mulch be? Most beds need 2–3 inches (not 4+). Tree rings keep a bare trunk collar. Coverage table + free mulch calculator for bags and yards.',
+    h1: 'Mulch Depth: 2–3 Inches for Beds & Trees',
     primaryKeyword: 'mulch depth',
     secondaryKeywords: [
       'how deep should mulch be',
@@ -95,7 +95,7 @@ export const guides: GuideDefinition[] = [
       'raised-bed-soil-mix-4x12',
     ],
     datePublished: '2026-10-19',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'how-many-bags-of-concrete',
@@ -401,30 +401,37 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'deck-material-list-12x16',
-    title: '12x16 Deck Material List: Boards & Joists',
+    title: '12x16 Deck List: 192 Sq Ft Rectangle',
     description:
-      '12×16 deck material list for deck boards, joists, posts, and hardware. Planning takeoff with YardTally defaults—confirm spans with local code.',
-    h1: '12x16 Deck Material List: Boards & Joists',
+      '12×16 (192 sq ft) rectangular deck list: ~35 twelve-foot boards and 10 joists when boards run along 12 ft. Orientation-aware—not a scaled 16×16 square list.',
+    h1: '12x16 Deck List: 192 Sq Ft Rectangle',
     primaryKeyword: 'deck material list 12x16',
     secondaryKeywords: [
       '12x16 deck boards',
       'how many joists for 12x16 deck',
       '12x16 deck plan vs material list',
+      '12 x 16 deck material list',
     ],
     answerFirst:
-      'This is a shopping takeoff for a 12×16 ft deck (192 sq ft), not construction plans or a priced BOM. With YardTally defaults (5.5 in face, 16 in O.C. joists) and boards along 12 ft, plan about 35 twelve-foot boards and 10 field joists before waste; verify current span tables.',
-    relatedToolSlugs: ['deck-material-calculator', 'lumber-calculator', 'sonotube-concrete-calculator'],
+      'This is a shopping takeoff for a 12×16 ft rectangular deck (192 sq ft)—not construction plans, not a priced BOM, and not the square 16×16 list. With YardTally defaults (5.5 in face, 16 in O.C. joists) and boards along 12 ft, plan about 35 twelve-foot boards and 10 field joists before waste; verify current span tables.',
+    relatedToolSlugs: [
+      'deck-material-calculator',
+      'deck-footing-calculator',
+      'lumber-calculator',
+      'sonotube-concrete-calculator',
+    ],
     relatedGuideSlugs: [
       'deck-material-list-10x10',
       'deck-material-list-12x12',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
       'deck-material-list-16x24',
+      'sonotube-footing-and-depth',
       'lumber-weight-chart',
       'how-much-concrete-for-fence-posts',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'deck-material-list-16x24',
@@ -531,28 +538,35 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'deck-material-list-16x16',
-    title: '16x16 Deck Material List: Boards & Joists',
+    title: '16x16 Square Deck Material List',
     description:
-      '16×16 deck material list for boards, joists, posts, and hardware. Square-deck lumber takeoff with YardTally defaults before you buy.',
-    h1: '16x16 Deck Material List: Boards & Joists',
+      '16×16 square deck (256 sq ft) list: ~70 twelve-foot boards and 13 joists with YardTally defaults. Two sticks per row—do not scale the 12×16 rectangle list.',
+    h1: '16x16 Square Deck Material List',
     primaryKeyword: 'deck material list 16x16',
     secondaryKeywords: [
       '16x16 deck boards',
       'how many joists for 16x16 deck',
       '16 by 16 deck lumber list',
+      '16 x 16 deck',
     ],
     answerFirst:
-      'A 16×16 ft deck is 256 sq ft. With YardTally defaults (5.5 in face, 12 ft boards, 16 in O.C. joists), plan about 70 twelve-foot deck boards and 13 field joists before waste. Square footprint, same board count either way—still verify spans with AWC or DCA tables before you buy.',
-    relatedToolSlugs: ['deck-material-calculator', 'lumber-calculator', 'sonotube-concrete-calculator'],
+      'A 16×16 ft square deck is 256 sq ft—larger and square, not a scaled 12×16 rectangle. With YardTally defaults (5.5 in face, 12 ft boards, 16 in O.C. joists), plan about 70 twelve-foot deck boards and 13 field joists before waste. Same board count either way on a square; still verify spans with AWC or DCA tables before you buy.',
+    relatedToolSlugs: [
+      'deck-material-calculator',
+      'deck-footing-calculator',
+      'lumber-calculator',
+      'sonotube-concrete-calculator',
+    ],
     relatedGuideSlugs: [
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x24',
+      'sonotube-footing-and-depth',
       'lumber-weight-chart',
       'how-much-concrete-for-fence-posts',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'retaining-wall-blocks-and-base',
@@ -696,10 +710,10 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'sonotube-footing-and-depth',
-    title: 'Sonotube Footing Size & Depth: Frost Rules',
+    title: 'Sonotube Footing Depth: Frost & Bags',
     description:
-      'Sonotube footing size and depth with frost-line guidance by US region (confirm local code). Diameter, embedment, and a free Sonotube concrete calculator.',
-    h1: 'Sonotube Footing Size & Depth: Frost Rules',
+      'How deep should a Sonotube be? Frost-line bands by US region (confirm code), when you need a pad under the tube, and bags per foot + free calculator.',
+    h1: 'Sonotube Footing Depth: Frost & Bags',
     primaryKeyword: 'sonotube footing',
     secondaryKeywords: [
       'do I need a footing under a Sonotube',
@@ -722,9 +736,11 @@ export const guides: GuideDefinition[] = [
       'how-much-concrete-do-i-need',
       'how-much-concrete-for-fence-posts',
       'deck-material-list-12x16',
+      'deck-material-list-16x16',
+      'deck-material-list-16x24',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-09',
   }),
   g({
     slug: 'lumber-weight-chart',

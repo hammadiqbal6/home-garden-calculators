@@ -16,7 +16,7 @@
 
 1. Check the brief §8 URLs (Search Status Dashboard, Search Central docs changelog, spam policies “Last updated”, AdSense / Publisher policies) for anything **newer than the brief date**.
 2. If anything material changed, update `docs/google-policy-brief.md` **and** this file in the **same PR** (cite URL + date).
-3. Avoid large content ships during an **active** core or spam rollout. A December 2026 core update was **preannounced** (not necessarily live)—prefer finishing before rollout, not during it.
+3. Avoid large content ships during an **active** core or spam rollout. A December 2026 core update was **preannounced** (not necessarily live); a **December 2026 spam update** was posted on the Search Status Dashboard **2026-12-08**—prefer enriching existing URLs over new page farms while spam updates are active (brief updated 2026-12-09).
 
 ### Hard rules (MUST NOT)
 

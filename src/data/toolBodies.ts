@@ -905,11 +905,27 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
   'deck-material-calculator': `
       <h2>Simple rectangular takeoff</h2>
       <p>It estimates deck boards and joists from footprint, board face width, and joist spacing. Orientation matters. Flip which side the boards run and the stick count changes. Pair it with the size guides for 10×10, 12×12, 12×16, 12×20, 16×16, and 16×24 takeoffs.</p>
+      <h2>Common deck sizes (YardTally defaults, 12 ft boards)</h2>
+      <p>Do not scale one size list by area to get another. A <a href="/guides/deck-material-list-12x16/">12×16 rectangle (192 sq ft)</a> with boards along 12 covering 16 needs about <strong>35</strong> twelve-foot boards. A <a href="/guides/deck-material-list-16x16/">16×16 square (256 sq ft)</a> needs about <strong>70</strong> because each of those 35 rows takes two sticks. Enter your exact length × width above when the footprint differs.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Illustrative board/joist counts (5.5″ face, 16″ O.C., 12 ft stock)</caption>
+        <thead><tr><th>Footprint</th><th>Sq ft</th><th>~Deck boards</th><th>~Field joists</th><th>Size list</th></tr></thead>
+        <tbody>
+          <tr><td>10×10</td><td>100</td><td>22</td><td>8</td><td><a href="/guides/deck-material-list-10x10/">10×10 list</a></td></tr>
+          <tr><td>12×12</td><td>144</td><td>27</td><td>10</td><td><a href="/guides/deck-material-list-12x12/">12×12 list</a></td></tr>
+          <tr><td>12×16 (boards along 12)</td><td>192</td><td>35</td><td>10</td><td><a href="/guides/deck-material-list-12x16/">12×16 list</a></td></tr>
+          <tr><td>16×16 square</td><td>256</td><td>70</td><td>13</td><td><a href="/guides/deck-material-list-16x16/">16×16 list</a></td></tr>
+          <tr><td>12×20 (boards along 20)</td><td>240</td><td>54</td><td>16</td><td><a href="/guides/deck-material-list-12x20/">12×20 list</a></td></tr>
+          <tr><td>16×24 (boards along 24)</td><td>384</td><td>70</td><td>19</td><td><a href="/guides/deck-material-list-16x24/">16×24 list</a></td></tr>
+        </tbody>
+      </table>
+      </div>
       <h2>Worked example</h2>
       <p>A 16 × 12 ft deck with 5.5" face boards needs ceil(12 ÷ (5.5/12)) ≈ 27 rows. With 12 ft boards matching the length, that is 27 deck boards, plus joists at 16" o.c. along 16 ft (13 joists) and 2 rim joists. Screw counts scale with linear feet—budget extras for leftovers and misdrives.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Enter the actual face width including gap. Using nominal 6" without the gap under-orders boards.</div>
       <h2>What this tool doesn't design</h2>
-      <p>Stairs, multi-level decks, ledgers, beams, and footings need separate structural planning. Pair piers with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> when estimating footing concrete. Convert leftover framing sizes with the <a href="/calculators/lumber-calculator/">lumber / board-feet calculator</a>, and estimate stain gallons with the <a href="/calculators/paint-calculator/">paint calculator</a>.</p>
+      <p>Stairs, multi-level decks, ledgers, beams, and footings need separate structural planning. Pair piers with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>, the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>, and the <a href="/guides/sonotube-footing-and-depth/">Sonotube footing depth</a> guide. Convert leftover framing sizes with the <a href="/calculators/lumber-calculator/">lumber / board-feet calculator</a>, and estimate stain gallons with the <a href="/calculators/paint-calculator/">paint calculator</a>.</p>
       <h2>Skip these</h2>
       <ul>
         <li>Ignoring picture-frame borders that change board counts.</li>
@@ -1411,6 +1427,23 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
   'grass-seed-calculator': `
+      <h2>How much grass seed for a 1,000 sq ft lawn?</h2>
+      <p><strong>About 3.5 lb for a new cool-season blend at YardTally’s default rate, or about 1.75 lb to overseed</strong>—replace those rates with the lb-per-1,000 number on your bag. A 50×20 ft yard is exactly 1,000 sq ft; formula is (sq&nbsp;ft ÷ 1,000) × rate. At 4.0 lb/1,000 new you need 4.0 lb; at 3.0 lb/1,000 you need 3.0 lb. Split seed into two perpendicular spreader passes.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>1,000 sq ft lawn — seed pounds at common bag rates</caption>
+        <thead><tr><th>Job</th><th>Rate (lb/1,000)</th><th>Seed for 1,000 sq ft</th></tr></thead>
+        <tbody>
+          <tr><td>New lawn</td><td>3.0</td><td>3.0 lb</td></tr>
+          <tr><td>New lawn (default)</td><td>3.5</td><td>3.5 lb</td></tr>
+          <tr><td>New lawn</td><td>4.0</td><td>4.0 lb</td></tr>
+          <tr><td>Overseed (default)</td><td>1.75</td><td>1.75 lb</td></tr>
+          <tr><td>Overseed</td><td>2.0</td><td>2.0 lb</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>After seeding, size starter nitrogen with the <a href="/calculators/fertilizer-calculator/">fertilizer calculator</a> and the <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">N per 1,000 sq ft</a> guide. Prefer sod? Use the <a href="/calculators/sod-calculator/">sod calculator</a>.</p>
+
       <h2>Seeding rates</h2>
       <p>Lawn area ÷ 1,000 × the lb/1,000 sq ft rate from your bag or extension chart. Overlap patterns on a broadcast spreader waste seed if you double-cover by accident—calibrate once on a driveway first.</p>
       <h2>Worked example</h2>
@@ -1512,6 +1545,22 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
   'fertilizer-calculator': `
+      <h2>How much fertilizer for a 1,000 sq ft lawn?</h2>
+      <p><strong>Product pounds = desired lb N per 1,000 ÷ (N% ÷ 100).</strong> For a 1,000 sq ft lawn at 1 lb N with a 25-0-5 bag you need <strong>4 lb of product</strong>. With 30-0-4 you need about <strong>3.3 lb</strong>; with 10-10-10 you need <strong>10 lb</strong>. Enter area = 1,000 above (or 50×20 ft) and your bag’s first N-P-K number. Scale linearly for larger yards: 2,000 sq ft uses twice the product.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>1,000 sq ft lawn at 1 lb N — product pounds by analysis</caption>
+        <thead><tr><th>Analysis</th><th>Product for 1,000 sq ft</th></tr></thead>
+        <tbody>
+          <tr><td>10-10-10</td><td>10 lb</td></tr>
+          <tr><td>25-0-5 (calculator default)</td><td>4 lb</td></tr>
+          <tr><td>30-0-4</td><td>~3.3 lb</td></tr>
+          <tr><td>32-0-4</td><td>~3.1 lb</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Label math walkthrough: <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">fertilizer nitrogen per 1,000 sq ft</a>. Seeding the same yard: <a href="/calculators/grass-seed-calculator/">grass seed calculator</a>.</p>
+
       <h2>Nitrogen math</h2>
       <p>Product lb per 1,000 = desired lb N ÷ (N% ÷ 100). For 1 lb N with 10-10-10, that is 10 lb of product per 1,000. Starter bags often list coverage on the label—use that rate or enter the first N-P-K number here. Liquid concentrates work the same way when the jug lists N% by weight; still mix per the label.</p>
       <p>It backs out product pounds from the nitrogen you want per 1,000 sq ft and the bag's N%. Example path: 1 lb N with 30% N → about 3.3 lb of product per 1,000 sq ft. Local nutrient rules can cap what you're allowed to put down.</p>

@@ -66,12 +66,12 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/guides/raised-bed-soil-mix-4x12/` | raised bed soil mix 4x12 | how much soil for 4x12 raised bed, 4x12 raised bed soil bags |
 | `/guides/how-much-paint-for-a-room/` | how many gallons of paint do I need | how much paint for a room, how many square feet does a gallon of paint cover, paint coverage per gallon, paint gallons for a room, how much paint for small bathroom, how much paint for a 12x12 room |
 | `/guides/paver-base-gravel-and-sand-depth/` | paver base gravel and sand depth | how deep should paver base gravel be, paver base thickness, bedding sand depth for pavers, how much sand under pavers |
-| `/guides/deck-material-list-12x16/` | deck material list 12x16 | 12x16 deck boards, how many joists for 12x16 deck, 12x16 deck plan vs material list |
+| `/guides/deck-material-list-12x16/` | deck material list 12x16 | 12x16 deck boards, how many joists for 12x16 deck, 12x16 deck plan vs material list, 12 x 16 deck material list |
 | `/guides/deck-material-list-16x24/` | 16x24 deck material list | 16x24 deck boards, how many joists for 16x24 deck, is 16x24 deck list same as 12x16 scaled |
 | `/guides/deck-material-list-10x10/` | deck material list 10x10 | 10x10 deck boards, how many joists for 10x10 deck, 10x10 deck plan vs material list |
 | `/guides/deck-material-list-12x12/` | deck material list 12x12 | 12x12 deck boards, how many joists for 12x12 deck, 12x12 deck lumber list |
 | `/guides/deck-material-list-12x20/` | deck material list 12x20 | 12x20 deck boards, how many joists for 12x20 deck, 12 by 20 deck lumber list |
-| `/guides/deck-material-list-16x16/` | deck material list 16x16 | 16x16 deck boards, how many joists for 16x16 deck, 16 by 16 deck lumber list |
+| `/guides/deck-material-list-16x16/` | deck material list 16x16 | 16x16 deck boards, how many joists for 16x16 deck, 16 by 16 deck lumber list, 16 x 16 deck |
 | `/guides/retaining-wall-blocks-and-base/` | retaining wall blocks and base | how many retaining wall blocks, retaining wall gravel base, can I use paver base under a retaining wall, typical retaining wall block dimensions |
 | `/guides/topsoil-vs-garden-soil/` | topsoil vs garden soil | garden soil vs topsoil, how many yards of topsoil, can I use topsoil in pots, is garden soil the same as topsoil |
 | `/about/` | about YardTally | maintainer Hammad Iqbal |
@@ -103,5 +103,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 - **Concrete slab thickness** (how thick / 12×12·20×20·30×40 yards) ≠ **10×10 slab** size chart ≠ **how much concrete do I need** (1-yard / 3-yard coverage + bags vs yards) ≠ **how many bags of concrete** (bag-yield tables) ≠ main concrete calculator primary.
 - **Sonotube footing & depth** (do I need a footing / frost depth) ≠ Sonotube **volume/bags** (πr²h)—volume lives on `/calculators/sonotube-concrete-calculator/`. Legacy `/guides/how-much-concrete-in-a-sonotube/` **301** → that calculator (do not recreate).
 - **How much mulch do I need** lives on `/calculators/mulch-calculator/` (merged; do not recreate the guide). Still ≠ **mulch depth** ≠ **common garden bed** quantity chart.
+- **12×16 deck list** owns the **192 sq ft rectangle** (orientation-aware board runs). **16×16 deck list** owns the **256 sq ft square** (two 12 ft sticks per row). Do not let titles/metas swap “rectangle vs square”; never invent a thin `/guides/deck-material-list-10x16/` doorway—extend the calculator + existing size lists instead.
+- **1,000 sq ft lawn** seed/fertilizer long-tails live on `/calculators/grass-seed-calculator/` and `/calculators/fertilizer-calculator/` (plus the N-rate guide)—do not create `/1000-sq-ft-lawn-calculator/` clones.
 - **Calculator comparison study** (`/studies/concrete-calculators-compared/`) owns compare/disagreement intent across concrete/gravel/mulch tools—do not retarget those queries on calculator title/meta; link tools ↔ study instead. Do not invent competitor outputs.
 - Expanded guide bodies live in `src/data/guideExpansions.ts`. Related tools must be **topic-matched** (fence→post-hole/fence; mulch→mulch tools; gravel→gravel/sand/paver; roof→pitch/shingles)—never a fixed concrete/gravel/mulch set on every guide.

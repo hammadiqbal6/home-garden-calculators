@@ -183,6 +183,9 @@ export const toolBodies: Record<string, string> = {
       <p>When plans call for a footing bell or round pad under the tube, choose that base type in the calculator. The bell uses a frustum (tube diameter at the top, larger base diameter at the bottom); the pad is a cylinder under the shaft. Narrative charts also live in the <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags by diameter</a>.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Measure inside diameter, multiply by pier count (and a second size if needed), add optional bell or pad volume, convert with the yield on your bag, and keep a small waste factor for spillage.</div>
 
+      <h2>How much concrete in a Sonotube?</h2>
+      <p>Volume = π × (inside radius)² × height × tube count, then add waste and convert with QUIKRETE bag yields. This calculator owns that quantity takeoff—including mixed diameters and optional bell/pad bases. Frost depth, “do I need a footing under the tube?”, and regional planning bands live on the <a href="/guides/sonotube-footing-and-depth/">Sonotube footing size and depth</a> guide, not here.</p>
+
       <h2>Sonotube vs slab vs fence post holes</h2>
       <p>Cardboard tube forms (deck piers, round columns) belong here. Rectangular pads and steps belong on the <a href="/calculators/concrete-calculator/">concrete calculator for slabs and yards</a> (and the <a href="/guides/concrete-for-10x10-slab/">10×10 slab concrete guide</a>). Dug fence or sign post holes without a tube belong on the <a href="/calculators/concrete-calculator-post-holes/">post hole concrete calculator</a> and the <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a> guide—same cylinder math, different default waste and job details. Bag yields: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete do I need</a>.</p>
 
@@ -278,7 +281,7 @@ export const toolBodies: Record<string, string> = {
   'mulch-calculator': `
       <h2>How do I calculate how much mulch I need?</h2>
       <p>Cubic feet = area (sq ft) × (depth inches ÷ 12). Enter length, width, and depth; you get cubic feet, yards, and bag counts for common 2 and 3 cu ft bags. At 3 inches, every 100 sq ft needs 25 cu ft (about 0.93 cu yd). UF/IFAS’s check figure—about 108 sq ft per cubic yard at 3 inches—matches that math: 27 ÷ 0.25 = 108. Depth is the big lever—jumping from 2 inches to 3 inches adds about 50% more material.</p>
-      <p>Odd shapes? Split them into rectangles, or run this calculator twice and add. Tree rings need the <a href="/calculators/mulch-calculator-tree-rings/">tree ring mulch calculator</a> so you subtract the bare collar at the trunk.</p>
+      <p>Shape chooser: rectangles stay here. True round planter beds use the <a href="/calculators/mulch-calculator-circular-beds/">circular bed mulch calculator</a> (πr² × depth). Tree wells with a bare trunk collar use the <a href="/calculators/mulch-calculator-tree-rings/">tree ring mulch calculator</a> (outer − trunk). Odd polygons? Split into rectangles and add, or run this tool twice.</p>
 
       <h2>Worked example: front bed plus one tree</h2>
       <p>Front bed: 20×10 ft at 3 inches. Area = 200 sq ft. Volume = 200 × 0.25 = 50 cu ft ≈ 1.85 cu yd. That is twenty-five 2 cu ft bags or seventeen 3 cu ft bags after rounding up—same numbers this calculator returns. At this size I’d price a bulk scoop before I fill the SUV with bags.</p>

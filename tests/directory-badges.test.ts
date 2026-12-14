@@ -104,21 +104,22 @@ describe('resolveDirectoryBadges', () => {
       fazierEnabled: false,
     });
     expect(badges).toHaveLength(1);
-    expect(badges[0]?.href).toBe('https://fazier.com');
+    expect(badges[0]?.href).toBe('https://fazier.com/launches/yardtally');
     expect(badges[0]?.imgDark).toBeUndefined();
-    expect(badges[0]?.width).toBe(182);
+    expect(badges[0]?.width).toBe(270);
   });
 
-  it('keeps featured badges and strips launching-soon entries from env JSON', () => {
+  it('keeps daily Fazier badges and strips launching-soon entries from env JSON', () => {
     const warn = vi.fn();
     const badges = resolveDirectoryBadges({
       jsonEnv: JSON.stringify([
         {
-          href: 'https://fazier.com',
-          img: 'https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light',
+          href: 'https://fazier.com/launches/yardtally',
+          img: 'https://fazier.com/api/v1/public/badges/embed_image.svg?launch_id=17397&badge_type=daily&theme=light',
           alt: 'Fazier badge',
-          width: 182,
-          height: 43,
+          width: 270,
+          height: 57,
+          rel: 'noopener',
         },
         {
           href: 'https://tinylaunch.com',
@@ -133,8 +134,16 @@ describe('resolveDirectoryBadges', () => {
       warn,
     });
     expect(badges).toHaveLength(1);
-    expect(badges[0]?.href).toBe('https://fazier.com');
+    expect(badges[0]?.href).toBe('https://fazier.com/launches/yardtally');
     expect(warn).toHaveBeenCalled();
+  });
+
+  it('ships Product of the Day defaults on FAZIER_BADGE', () => {
+    expect(FAZIER_BADGE.href).toBe('https://fazier.com/launches/yardtally');
+    expect(FAZIER_BADGE.img).toContain('badge_type=daily');
+    expect(FAZIER_BADGE.img).toContain('launch_id=17397');
+    expect(FAZIER_BADGE.width).toBe(270);
+    expect(FAZIER_BADGE.rel).toBe('noopener');
   });
 
   it('renders none on invalid JSON even when Fazier fallback would be on', () => {

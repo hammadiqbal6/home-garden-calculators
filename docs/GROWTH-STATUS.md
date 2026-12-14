@@ -1,6 +1,6 @@
 # Growth / SEO status (living)
 
-**Last updated:** 2026-12-09 (Round 2: schema @id, raised-bed differentiation, 3 new calculators, GSC clusters + L1–L12)
+**Last updated:** 2026-12-14 (GSC Page indexing report fixes: under-indexed inbound, Sonotube title restore, outbound/Fazier)
 
 Read this before planning growth, SEO, or content work. Update it in the **same PR** when you complete, start, or add an item. Do **not** invent metrics, directory confirmations, or off-repo actions — only record owner-confirmed facts.
 
@@ -28,7 +28,8 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Done
 
-- **2026-12-09 — Round 2 SEO/growth (this PR):** JSON-LD `toolPageGraph` / collection / webPage graphs now include on-page Organization + WebSite (+ Person on tools) so publisher/`isPartOf` `@id` refs resolve; WebApplication dates use full ISO with offset. Differentiated raised-bed size guides `3x6` / `4x4` / `4x8` / `4x12` (unique angles, depth/bag tables, top-off vs first fill—no deletes/redirects). New calculators: `/calculators/stair-stringer-calculator/`, `/calculators/fill-dirt-calculator/`, `/calculators/rafter-length-calculator/` (math + Vitest + SSR defaults + bodies/HowTo + hub/home/related inbound + OG). GSC cluster additive H2/tables (paint + concrete title tests; fence-post bag discrepancy; lumber board weight; roofing square footage; roof pitch; gravel/asphalt/French drain; topsoil; grass per-acre; 50 lb bags; slab thickness-by-use; brick/rebar; slab-cost) + internal links L1–L12. **Yard square-footage calculator deferred** (follow-up below). Fazier footer badge left as-is (owner decision). **No FAQ schema chase / IndexNow / ads.txt / AdSense.**
+- **2026-12-14 — GSC Page indexing report (Dec 11 notes) + Fazier PotD + Directree verify:** Inspected live GSC. **Discovered-not-indexed** fertilizer / circular mulch / tree-ring mulch / fertilizer-N guide still only (or mostly) referred from homepage; **sod** was **URL unknown**. Kept all five as distinct tools/guides (unique formulas—not consolidated). Strengthened contextual inbound from indexed mulch calculator + grass-seed guide + homepage popular/prose (tree rings + fertilizer N). **Crawled-not-indexed** `/guides/how-much-concrete-in-a-sonotube/` still shows pre-301 crawl (2026-11-17); live **301 → Sonotube calculator** confirmed; clarified calculator owns quantity vs footing guide owns size/frost; restored pre–PR #62 title/H1 **Sonotube Footing Size & Depth: Frost Rules** (PR #62 had shortened to “Depth: Frost & Bags”). Redirect aliases / no query-param internal hrefs verified; embed “Open preview” is a button (not a crawlable `/embed/` href); study exclusions + excluded competitor rows render dead URLs as `<code>` (not links); dead calculator.net soil noted with Inch Calculator equivalent; replaced other 404 source hrefs (PSU mulch, Iowa 4210, UMN establishing-lawn); added `npm run check:outbound`. Fazier footer → Product of the Day badge (`launch_id=17397`, lazy-loaded; CSP `img-src https:` already OK). **Directree** ownership meta site-wide via `BaseLayout`: `<meta name="directree-verify" content="directree-verify=966931b8fe806bff8dfdc57bb9509f1c">` — free listing claim with a **nofollow** link and **no reciprocal badge**. Policy brief stay-current **2026-12-14** (Dec spam update completed; spam policies still 2026-11-23). **No IndexNow / ads.txt / AdSense / FAQ schema for ranking.**
+- **2026-12-09 — Round 2 SEO/growth:** JSON-LD `toolPageGraph` / collection / webPage graphs now include on-page Organization + WebSite (+ Person on tools) so publisher/`isPartOf` `@id` refs resolve; WebApplication dates use full ISO with offset. Differentiated raised-bed size guides `3x6` / `4x4` / `4x8` / `4x12` (unique angles, depth/bag tables, top-off vs first fill—no deletes/redirects). New calculators: `/calculators/stair-stringer-calculator/`, `/calculators/fill-dirt-calculator/`, `/calculators/rafter-length-calculator/` (math + Vitest + SSR defaults + bodies/HowTo + hub/home/related inbound + OG). GSC cluster additive H2/tables (paint + concrete title tests; fence-post bag discrepancy; lumber board weight; roofing square footage; roof pitch; gravel/asphalt/French drain; topsoil; grass per-acre; 50 lb bags; slab thickness-by-use; brick/rebar; slab-cost) + internal links L1–L12. **Yard square-footage calculator deferred** (follow-up below). **No FAQ schema chase / IndexNow / ads.txt / AdSense.**
 - **2026-12-09 — GSC SEO/growth fixes (Round 1 on branch):** Verified GSC “Page with redirect” / “Excluded by noindex” match intentional aliases (`www`/trailing-slash/http, `/guides/how-much-mulch-do-i-need/` → mulch calculator, `/guides/how-much-concrete-in-a-sonotube/` → Sonotube calculator) plus embeds/privacy/cookies/terms `noindex`. Added those guide aliases to `scripts/audit/indexing.mjs` `REDIRECT_ALIAS_PATHS` so sitemap/internal-link leaks fail CI. CTR title/meta rewrites for brick, asphalt, post-hole calculators (impressions, 0 clicks). Strengthened near-page-1 `/guides/sonotube-footing-and-depth/` (pos ~13) + mulch-depth; differentiated `/guides/deck-material-list-12x16/` (192 sq ft rectangle) vs `/guides/deck-material-list-16x16/` (256 sq ft square) titles/intent + reciprocal links from deck-material/deck-footing/Sonotube footing. Long-tail **1,000 sq ft lawn** sections on grass-seed + fertilizer calculators (no new thin URLs). GA4: added `calculator_first_use` (once per calculator mount after first user-driven calc); keep `calculation_run` for volume only. Policy brief stay-current: Dec 8 **December 2026 spam update** noted; spam policies last updated still 2026-11-23. **No IndexNow / ads.txt / AdSense edits.**
 - **2026-12-06 — SEO audit follow-ups:** Enriched `/studies/` hub intro (methodology + headline findings; **kept indexable**—real research collection with a completed study, not empty). Fixed brand-duplicated titles (`Contact Feedback & Bugs` / `About the Calculators` / `How the Calculators Work`; `formatPageTitle` strips brand from the title body). Added `public/manifest.webmanifest` (same payload as working `site.webmanifest`; nothing in-repo linked to `/manifest.webmanifest`—`<link rel="manifest">` stays `/site.webmanifest`). Audited all tool/guide/hub titles: none exceeded 60 branded chars after the brand-dupe fixes. **No IndexNow (pre-deploy).**
 - **2026-12-06 — GSC impression SEO + calculator LCP:** Targeted GSC/claude-seo impression pages: slab-cost title/H1 exact-match + short 10×10×4″ yards→bags→$ worked example; paint guide direct coverage answer (250–400 / default 350) + expanded room-size→gallons table; Sonotube footing guide bags-per-foot table (8–24″) + prominent calculator link; lumber calculator weight-per-linear-foot table (SPF/DF/SP/wet PT); calculator diagram images `loading="eager"` + `fetchpriority="high"` for LCP. `dateModified` **2026-12-06** on touched tools/guides. **No IndexNow (pre-deploy).**
@@ -103,7 +104,17 @@ Measurement ID `G-N4VRDDEVLP`. Mark in GA4 Admin → Data display → Events →
 
 ## Remaining / risks
 
-1. **After deploy (2026-12-09 Round 2 + prior — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for new tools `/calculators/stair-stringer-calculator/`, `/calculators/fill-dirt-calculator/`, `/calculators/rafter-length-calculator/` plus raised-bed guides `3x6`/`4x4`/`4x8`/`4x12`, touched cluster pages (`/guides/how-much-paint-for-a-room/`, fence-post, lumber-weight-chart, roofing/pitch, gravel-types, topsoil-vs-garden-soil, grass-seed guide, how-many-bags, slab-thickness, concrete/slab-cost/lumber/gravel/asphalt/brick/rebar/french-drain calculators), and prior Round 1 list (post-holes, Sonotube footing, mulch-depth, deck 12×16/16×16, grass-seed/fertilizer calcs, `/studies/`, contact/about/methodology). In GA4 Admin, mark `calculator_first_use` (and optionally copy/share/print) as key events; do **not** mark `calculation_run`. Re-check mobile LCP on a diagram calculator page after deploy; confirm `/manifest.webmanifest` returns 200.
+1. **After deploy (2026-12-14 GSC indexing PR — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for:
+   1. `/calculators/fertilizer-calculator/`
+   2. `/calculators/sod-calculator/` *(was unknown to Google)*
+   3. `/calculators/mulch-calculator-circular-beds/`
+   4. `/calculators/mulch-calculator-tree-rings/`
+   5. `/guides/fertilizer-nitrogen-per-1000-sq-ft/`
+   6. `/guides/sonotube-footing-and-depth/` *(title/H1 restored)*
+   7. `/calculators/sonotube-concrete-calculator/`
+   8. `/guides/grass-seed-per-sq-ft/` *(inbound strengthened)*
+   9. `/calculators/mulch-calculator/`
+   Also **Validate fix** for: `/guides/how-much-concrete-in-a-sonotube/` → Sonotube calculator 301; `/guides/how-much-mulch-do-i-need/` → mulch calculator 301; Excluded-by-noindex embeds + `/privacy/` `/terms/` `/cookies/`. Prior Round 2 tools/guides still worth Request indexing if not yet submitted. In GA4 Admin, mark `calculator_first_use` (and optionally copy/share/print) as key events; do **not** mark `calculation_run`.
 1b. **Follow-up (not in this PR):** optional `/calculators/yard-square-footage-calculator/` only if deep-links/prefill into area-based tools can be built; otherwise skip (thin generic area calc).
 2. **After deploy (prior GSC indexing PR — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for these live URLs (unknown first, then discovered; validate Sonotube guide **301** instead of re-requesting the old guide):
    1. `/calculators/deck-material-calculator/` *(unknown)*
@@ -128,7 +139,7 @@ Measurement ID `G-N4VRDDEVLP`. Mark in GA4 Admin → Data display → Events →
 6. **`PUBLIC_BING_SITE_VERIFICATION` unset** in Workers Builds — Bing HTML meta tag not emitted until set (Bing Webmaster itself was previously verified; confirm if meta tag is still desired).
 7. **Editorial backlinks** — essentially none yet; embed outreach + directories still open.
 8. **Reddit promotion paused (2026-11-19, owner decision).** Build karma with plain, **link-free** helpful comments before posting again. Do **not** mark the YardTally `r/SideProject` post as removed unless verified.
-9. Free-tool / calculator **directory submissions** beyond TinyLaunch (Agathox ownership tokens shipped 2026-11-20; listing URL unconfirmed until Agathox accepts).
+9. Free-tool / calculator **directory submissions** beyond TinyLaunch (Agathox ownership tokens shipped 2026-11-20; listing URL unconfirmed until Agathox accepts). **Directree** verify meta shipped 2026-12-14 (nofollow listing claim, no reciprocal badge); record listing URL here only when owner-confirmed.
 10. **Embed-widget outreach** to DIY / landscaping bloggers.
 11. Further impression-adjacent variants still open after stair stringer / fill dirt / rafter—see `docs/ideas/README.md` (yard square footage gated on deep-links). Avoid lumber-weight or CMU split URLs.
 12. **Weekly GSC check** and refresh baseline metrics in this file.
@@ -139,7 +150,7 @@ Measurement ID `G-N4VRDDEVLP`. Mark in GA4 Admin → Data display → Events →
 
 ## In progress
 
-- None for this GSC SEO/growth PR; off-repo directory/embed/Product Hunt + WAF work remains below. Wait for post-deploy Request indexing + GA4 key-event marking + crawl.
+- None for this GSC indexing PR; wait for post-deploy Request indexing + Validate fix + GA4 key-event marking. Off-repo directory/embed/Product Hunt + WAF work remains below.
 
 ## Off-repo work
 
@@ -152,7 +163,8 @@ Things done outside this repo (consoles, social, ads, directories). Confirm befo
 | 2026-11-19 | TinyLaunch approved | Launch **2026-12-07** — https://tinylaunch.com/launch/30955 · footer badge via `PUBLIC_DIRECTORY_BADGES` in Workers Builds |
 | 2026-11-19 | Reddit promotion **paused** | New account filter risk; see Remaining / risks #6 |
 | 2026-11-18 | Reddit YardTally `r/SideProject` launch (`u/ihammadiqbal117`) | https://www.reddit.com/r/SideProject/comments/1xz9yzs/ — **not** marked removed (unverified). Advice-only comments in `r/landscaping` / `r/gardening` |
-| — | Directory submissions | TinyLaunch confirmed; Agathox ownership tokens in site (2026-11-20), listing URL pending acceptance; others unconfirmed by name |
+| — | Directory submissions | TinyLaunch confirmed; Agathox ownership tokens in site (2026-11-20), listing URL pending acceptance; Directree verify meta shipped 2026-12-14 (nofollow claim, no badge), listing URL pending; others unconfirmed by name |
+| 2026-12-14 | Directree ownership verify | Site-wide `<meta name="directree-verify" content="directree-verify=966931b8fe806bff8dfdc57bb9509f1c">` in `BaseLayout` for free listing claim; **nofollow** link, **no reciprocal badge** |
 
 Also historically confirmed (see AGENTS.md): Bing Webmaster + GSC verified; IndexNow active in Bing (~336 URLs, 2026-11-13).
 

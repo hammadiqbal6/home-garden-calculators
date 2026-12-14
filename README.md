@@ -12,11 +12,11 @@ Production-ready **static** website of free DIY / landscaping material calculato
 
 Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWTH-STATUS.md`](docs/GROWTH-STATUS.md).
 
-### Done (as of 2026-12-09)
+### Done (as of 2026-12-14)
 
-- **Round 2 SEO/growth:** JSON-LD publisher/`isPartOf` `@id` fix on tool graphs; differentiated raised-bed `3x6`/`4x4`/`4x8`/`4x12` guides; new stair-stringer, fill-dirt, and rafter-length calculators (full SEO + inbound links); GSC cluster H2/tables + L1–L12 links; paint + concrete title tests. Yard sq-ft calculator deferred. Fazier badge left as-is. **No IndexNow / ads.txt / AdSense.**
-- **Round 1 on branch:** Redirect/noindex buckets confirmed; indexing audit mulch + Sonotube **301** aliases; CTR titles for brick/asphalt/post-holes; Sonotube footing + mulch-depth + deck 12×16 vs 16×16; 1,000 sq ft lawn examples; `calculator_first_use` GA4 event.
-- Prior: SEO audit follow-ups (studies hub, titles, webmanifest); GSC impression SEO + LCP; indexing report; TinyLaunch (2026-12-07).
+- **GSC Page indexing fixes (this PR):** Strengthened inbound links for discovered-not-indexed fertilizer / sod / circular+tree-ring mulch / N-per-1000 guide; restored Sonotube footing **Size & Depth** title/H1 after PR #62 rename; kept `/guides/how-much-concrete-in-a-sonotube/` → calculator **301** (quantity vs frost intent split); embed preview is a button (no crawlable `/embed/` href); study exclusions no longer hyperlink 404 URLs; Fazier **Product of the Day** footer badge; Directree ownership verify meta (nofollow listing claim, no badge); `npm run check:outbound`. **No IndexNow / ads.txt / AdSense / FAQ schema chase.**
+- **Round 2 SEO/growth:** JSON-LD `@id` fix; raised-bed differentiation; stair-stringer / fill-dirt / rafter calculators; GSC cluster H2s.
+- **Round 1:** Redirect/noindex buckets; CTR titles; deck 12×16 vs 16×16; `calculator_first_use`.
 
 ## Embed this calculator
 
@@ -33,14 +33,11 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (do not run from agents pre-deploy):** `npm run indexnow` (IndexNow key unchanged) **and** GSC URL Inspection → **Request indexing** for new stair-stringer / fill-dirt / rafter-length calculators, raised-bed size guides, GSC cluster pages, and Round 1 CTR/content URLs (see `docs/GROWTH-STATUS.md`). In GA4 Admin → mark `calculator_first_use` (and optionally `result_copy` / `result_share` / `result_print`) as key events; do **not** mark `calculation_run`. Optionally re-run `audit:ai-detect`.
+- **After deploy (this PR — do not run IndexNow from agents pre-deploy):** `npm run indexnow` **and** GSC → **Request indexing** for `/calculators/fertilizer-calculator/`, `/calculators/sod-calculator/`, `/calculators/mulch-calculator-circular-beds/`, `/calculators/mulch-calculator-tree-rings/`, `/guides/fertilizer-nitrogen-per-1000-sq-ft/`, `/guides/sonotube-footing-and-depth/`, `/calculators/sonotube-concrete-calculator/`, plus **Validate fix** on redirect/noindex buckets (`/guides/how-much-concrete-in-a-sonotube/`, `/guides/how-much-mulch-do-i-need/`, embeds/privacy/cookies/terms). Full list in `docs/GROWTH-STATUS.md`.
 - **Follow-up:** yard square-footage calculator only if deep-links into area tools can ship (else skip).
-- After deploy: confirm Agathox ownership; record listing URL in `docs/GROWTH-STATUS.md` when confirmed.
-- Optional real LinkedIn/X/Product Hunt `sameAs` via env only; `PUBLIC_BING_SITE_VERIFICATION` still unset; editorial backlinks still essentially none.
-- **Reddit promotion paused** (2026-11-19): build karma with link-free helpful comments before posting again.
-- AdSense still in “Getting ready”; after deploy, recheck ads.txt status in AdSense (crawler may lag). More directory submissions / embed outreach.
-- Further impression-adjacent variants after stair/fill/rafter still in `docs/ideas/README.md` — do not split lumber-weight or CMU URLs.
-- Re-score bodies with `npm run audit:ai-detect` when copy changes; keep [`docs/ai-detect-scores.md`](docs/ai-detect-scores.md) in sync (not part of CI).
+- After deploy: confirm Agathox ownership; GA4 mark `calculator_first_use` as key event (not `calculation_run`).
+- Optional real LinkedIn/X/Product Hunt `sameAs` via env only; editorial backlinks still essentially none.
+- AdSense still in “Getting ready”; directory/embed outreach still open.
 
 ---
 

@@ -20,30 +20,28 @@ export type DirectoryBadge = {
   imgDark?: string;
 };
 
-export const DEFAULT_BADGE_WIDTH = 182;
-export const DEFAULT_BADGE_HEIGHT = 43;
+export const DEFAULT_BADGE_WIDTH = 270;
+export const DEFAULT_BADGE_HEIGHT = 57;
 
 /**
- * Built-in Fazier “Featured” badge (official embed path keeps the double slash).
+ * Built-in Fazier Product of the Day badge (#4 for YardTally).
  * Used when `PUBLIC_DIRECTORY_BADGES` is unset.
  */
 export const FAZIER_BADGE: DirectoryBadge = {
-  href: 'https://fazier.com',
-  img: 'https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light',
-  imgDark:
-    'https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=dark',
+  href: 'https://fazier.com/launches/yardtally',
+  img: 'https://fazier.com/api/v1/public/badges/embed_image.svg?launch_id=17397&badge_type=daily&theme=light',
   alt: 'Fazier badge',
   width: DEFAULT_BADGE_WIDTH,
   height: DEFAULT_BADGE_HEIGHT,
+  rel: 'noopener',
 };
 
 /**
- * JSON value equivalent to the current Fazier fallback (light theme only —
- * dark `picture` source is fallback-only). Paste into Cloudflare as
+ * JSON value equivalent to the current Fazier fallback. Paste into Cloudflare as
  * `PUBLIC_DIRECTORY_BADGES` when migrating off the hardcoded badge.
  */
 export const FAZIER_DIRECTORY_BADGES_JSON =
-  '[{"href":"https://fazier.com","img":"https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light","alt":"Fazier badge","width":182,"height":43}]';
+  '[{"href":"https://fazier.com/launches/yardtally","img":"https://fazier.com/api/v1/public/badges/embed_image.svg?launch_id=17397&badge_type=daily&theme=light","alt":"Fazier badge","width":270,"height":57,"rel":"noopener"}]';
 
 type WarnFn = (message: string) => void;
 

@@ -72,7 +72,7 @@ interface ImportMetaEnv {
    */
   readonly PUBLIC_DIRECTORY_BADGES?: string;
   /**
-   * Footer "Featured on Fazier" badge fallback when PUBLIC_DIRECTORY_BADGES
+   * Footer Fazier Product of the Day badge fallback when PUBLIC_DIRECTORY_BADGES
    * is unset. Default on (empty/true). Set to "false" to hide.
    */
   readonly PUBLIC_FAZIER_BADGE_ENABLED?: string;

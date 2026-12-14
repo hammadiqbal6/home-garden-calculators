@@ -232,7 +232,7 @@ export const guides: GuideDefinition[] = [
       'topsoil-vs-garden-soil',
     ],
     datePublished: '2026-10-23',
-    dateModified: '2026-12-04',
+    dateModified: '2026-12-14',
   }),
   g({
     slug: 'fertilizer-nitrogen-per-1000-sq-ft',
@@ -252,7 +252,7 @@ export const guides: GuideDefinition[] = [
     relatedToolSlugs: ['fertilizer-calculator', 'grass-seed-calculator', 'sod-calculator'],
     relatedGuideSlugs: ['grass-seed-per-sq-ft', 'topsoil-vs-garden-soil'],
     datePublished: '2026-10-23',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-14',
   }),
   g({
     slug: 'raised-bed-soil-mix-4x8',
@@ -714,10 +714,10 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'sonotube-footing-and-depth',
-    title: 'Sonotube Footing Depth: Frost & Bags',
+    title: 'Sonotube Footing Size & Depth: Frost Rules',
     description:
-      'How deep should a Sonotube be? Frost-line bands by US region (confirm code), when you need a pad under the tube, and bags per foot + free calculator.',
-    h1: 'Sonotube Footing Depth: Frost & Bags',
+      'Sonotube footing size & depth: frost bands by US region (confirm code), diameter, bags per foot, and free calculator.',
+    h1: 'Sonotube Footing Size & Depth: Frost Rules',
     primaryKeyword: 'sonotube footing',
     secondaryKeywords: [
       'do I need a footing under a Sonotube',
@@ -727,7 +727,7 @@ export const guides: GuideDefinition[] = [
       'frost depth for deck footings',
     ],
     answerFirst:
-      'A Sonotube is a cardboard form; the pier poured inside is often the footing—local frost and soil still set diameter and depth. QUIKRETE says footings typically must extend below frost. A 12″ tube needs about two 80 lb bags per foot before waste (~six for 4 ft after 5% waste). Use the Sonotube calculator for live totals.',
+      'A Sonotube is a cardboard form; the pier poured inside is often the footing—local frost and soil still set diameter and depth. QUIKRETE says footings typically must extend below frost. A 12″ tube needs about two 80 lb bags per foot before waste (~six for 4 ft after 5% waste). Live bags: Sonotube calculator.',
     relatedToolSlugs: [
       'sonotube-concrete-calculator',
       'deck-footing-calculator',
@@ -744,7 +744,7 @@ export const guides: GuideDefinition[] = [
       'deck-material-list-16x24',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-14',
   }),
   g({
     slug: 'lumber-weight-chart',

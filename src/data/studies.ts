@@ -164,7 +164,7 @@ export const studies: StudyDefinition[] = [
     answerFirst:
       'Checked 2026-11-29: a 10×10×4″ slab is 56×80 lb bags at QUIKRETE/Sakrete yield; Omni printed 62 (~11% more) via set-concrete density. Gravel tons for 12×20×4″ spanned 3.6–5.04 t (~40%). Mulch matched across tools. YardTally’s 10% waste (62/82) matches Sakrete’s +10% column.',
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-14',
     primaryKeyword: 'concrete calculator comparison',
     competitorDataStatus: 'complete',
     dataCollectedAt: '2026-11-29',

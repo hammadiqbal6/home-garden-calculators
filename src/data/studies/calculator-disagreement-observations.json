@@ -435,7 +435,7 @@
       "calculatorId": "calculator-net-soil",
       "name": "Calculator.net soil calculator",
       "url": "https://www.calculator.net/soil-calculator.html",
-      "reason": "404 – no soil calculator on calculator.net; raised-bed scenario not run there."
+      "reason": "404 – no soil calculator on calculator.net. Raised-bed soil comparison used the working Inch Calculator soil tool instead (https://www.inchcalculator.com/soil-calculator/, recorded above)."
     },
     {
       "calculatorId": "quikrete-sakrete-other-scenarios",

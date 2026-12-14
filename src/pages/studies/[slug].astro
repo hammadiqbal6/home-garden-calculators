@@ -311,7 +311,9 @@ function formatBags(obs: (typeof study.observations)[0]) {
                   {c.status === 'excluded' && <>Excluded</>}
                 </td>
                 <td>
-                  {c.url.startsWith('/') ? (
+                  {c.status === 'excluded' ? (
+                    c.url ? <code>{c.url}</code> : null
+                  ) : c.url.startsWith('/') ? (
                     <a href={c.url}>{c.url}</a>
                   ) : (
                     <a href={c.url} rel="noopener noreferrer">
@@ -329,14 +331,27 @@ function formatBags(obs: (typeof study.observations)[0]) {
     <h2 id="excluded">Excluded (could not run)</h2>
     <ul>
       {
-        study.excluded.map((e) => (
-          <li>
-            <strong>{e.name}</strong> — {e.reason}{' '}
-            <a href={e.url} rel="noopener noreferrer">
-              URL
-            </a>
-          </li>
-        ))
+        study.excluded.map((e) => {
+          const dead =
+            /404|not loadable|blank|ERR_CERT|Access Denied|not applicable/i.test(e.reason) ||
+            !e.url;
+          return (
+            <li>
+              <strong>{e.name}</strong> — {e.reason}{' '}
+              {dead ? (
+                e.url ? (
+                  <code>{e.url}</code>
+                ) : null
+              ) : e.url.startsWith('/') ? (
+                <a href={e.url}>{e.url}</a>
+              ) : (
+                <a href={e.url} rel="noopener noreferrer">
+                  URL
+                </a>
+              )}
+            </li>
+          );
+        })
       }
     </ul>
 

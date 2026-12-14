@@ -27,7 +27,10 @@ const snippet = `<iframe src="${embedUrl}" title="${name} – ${siteConfig.name}
     <button type="button" class="btn btn-secondary" data-copy-embed={`embed-code-${slug}`}>
       Copy embed code
     </button>
-    <a class="btn btn-secondary" href={`/embed/${slug}/`} target="_blank" rel="noopener">Open embed</a>
+    {/* Button (not <a>) so /embed/ is not a crawlable internal link from tool pages. */}
+    <button type="button" class="btn btn-secondary" data-open-embed={`/embed/${slug}/`}>
+      Open embed preview
+    </button>
   </div>
 </section>
 <script is:inline>
@@ -46,6 +49,12 @@ const snippet = `<iframe src="${embedUrl}" title="${name} – ${siteConfig.name}
         el.focus();
         el.select();
       }
+    });
+  });
+  document.querySelectorAll('[data-open-embed]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var href = btn.getAttribute('data-open-embed');
+      if (href) window.open(href, '_blank', 'noopener');
     });
   });
 </script>

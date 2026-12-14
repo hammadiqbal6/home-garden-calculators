@@ -130,8 +130,8 @@ const adsenseEnabled =
  * Fazier badge gated by `PUBLIC_FAZIER_BADGE_ENABLED` (default on). Invalid
  * JSON warns and renders none — never fails the build.
  *
- * Official Fazier embed uses a doubled slash in `/api/v1//public/badges/` —
- * keep it; "tidying" the path can 404.
+ * Built-in fallback is the Fazier Product of the Day badge (launch_id 17397).
+ * CSP `img-src` already allows `https:` so fazier.com images load.
  */
 const directoryBadges = resolveDirectoryBadges({
   jsonEnv: readPublicEnv('PUBLIC_DIRECTORY_BADGES'),

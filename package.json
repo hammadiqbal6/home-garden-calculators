@@ -17,6 +17,7 @@
     "test:watch": "vitest",
     "og": "node scripts/generate-og.mjs",
     "check:links": "node scripts/check-links.mjs",
+    "check:outbound": "node scripts/audit/outbound.mjs",
     "audit:seo": "node scripts/audit/seo.mjs",
     "audit:indexing": "node scripts/audit/indexing.mjs",
     "audit:adsense": "node scripts/audit/adsense.mjs",

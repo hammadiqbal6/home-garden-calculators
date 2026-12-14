@@ -103,6 +103,8 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
     {bing && <meta name="msvalidate.01" content={bing} />}
     {/* Agathox directory ownership — also at /.well-known/agathox-verification.txt */}
     <meta name="agathox-verification" content="agathox-verify-ebf97075afd69f9a" />
+    {/* Directree free listing ownership (nofollow listing claim; no reciprocal badge) */}
+    <meta name="directree-verify" content="directree-verify=966931b8fe806bff8dfdc57bb9509f1c" />
     {
       schemas.map((schema) => (
         <script type="application/ld+json" set:html={JSON.stringify(schema)} />

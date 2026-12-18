@@ -60,7 +60,7 @@ export const toolBodies: Record<string, string> = {
         <li>Using this slab tool for fence post holes or Sonotubes—use the dedicated calculators instead.</li>
       </ul>
       <h2>Related jobs</h2>
-      <p>For fence posts use the <a href="/calculators/concrete-calculator-post-holes/">post hole concrete calculator</a> and the <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a> guide. Strip and pad runs belong on the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Price a patio with your quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Coverage (“how much will one yard cover?”) is in <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>; thickness norms live in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. For cardboard pier forms use the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>, <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags by diameter</a>, and <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>. Deck pier grids: <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Bag charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete do I need</a>.</p>
+      <p>For fence posts use the <a href="/calculators/concrete-calculator-post-holes/">post hole concrete calculator</a> and the <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a> guide. Strip and pad runs belong on the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Price a patio with your quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a> (see the 2026 cost-by-size table there). Coverage (“how much will one yard cover?”) is in <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>; a fixed 10-yard load: <a href="/guides/how-many-sq-ft-10-yards-concrete/">how many sq ft does 10 yards cover</a>; thickness norms live in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. For cardboard pier forms use the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> and <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>. Deck pier grids: <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Bag charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete do I need</a>.</p>
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> Check manufacturer specs and local code before you pour or order. Results assume rectangular or cylindrical shapes with uniform depth. Real sites have slopes, voids, and product variation. This tool doesn't size structural thickness, rebar, or frost depth.</p>
@@ -184,7 +184,7 @@ export const toolBodies: Record<string, string> = {
       <div class="takeaway"><strong>Key takeaway:</strong> Measure inside diameter, multiply by pier count (and a second size if needed), add optional bell or pad volume, convert with the yield on your bag, and keep a small waste factor for spillage.</div>
 
       <h2>How much concrete in a Sonotube?</h2>
-      <p>Volume = π × (inside radius)² × height × tube count, then add waste and convert with QUIKRETE bag yields. This calculator owns that quantity takeoff—including mixed diameters and optional bell/pad bases. Frost depth, “do I need a footing under the tube?”, and regional planning bands live on the <a href="/guides/sonotube-footing-and-depth/">Sonotube footing size and depth</a> guide, not here.</p>
+      <p>Volume = π × (inside radius)² × height × tube count, then add waste and convert with QUIKRETE bag yields. This calculator owns that quantity takeoff—including mixed diameters and optional bell/pad bases. Frost depth, “do I need a footing under the tube?”, 4×4 / 6×6 planning diameters, and regional bands live on <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>. Bell / Bigfoot-style added volume: <a href="/guides/sonotube-bell-spread-footing/">Sonotube bell &amp; spread footing</a>.</p>
 
       <h2>Sonotube vs slab vs fence post holes</h2>
       <p>Cardboard tube forms (deck piers, round columns) belong here. Rectangular pads and steps belong on the <a href="/calculators/concrete-calculator/">concrete calculator for slabs and yards</a> (and the <a href="/guides/concrete-for-10x10-slab/">10×10 slab concrete guide</a>). Dug fence or sign post holes without a tube belong on the <a href="/calculators/concrete-calculator-post-holes/">post hole concrete calculator</a> and the <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a> guide—same cylinder math, different default waste and job details. Bag yields: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete do I need</a>.</p>
@@ -1998,22 +1998,30 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p>Weight uses the dressed section × USDA Wood Handbook planning density—not nominal 2×4 volume. KD density ≈ SG × 62.4 × 1.12. Same figures as the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>; use the calculator fields above for mixed lengths and piece counts.</p>
       <div class="table-scroll">
       <table>
-        <caption>Weight per linear foot (lb/ft), planning estimates</caption>
+        <caption>Dimensional Lumber Weight Table (Size × Species) — lb per linear foot, planning estimates</caption>
         <thead>
-          <tr><th>Size</th><th>SPF KD</th><th>Doug fir-larch KD</th><th>Southern pine KD</th><th>SP green / wet PT</th></tr>
+          <tr>
+            <th>Size</th>
+            <th>SPF KD</th>
+            <th>Doug fir-larch KD</th>
+            <th>Southern pine KD</th>
+            <th>Dry PT mid (~37.5 pcf)</th>
+            <th>Wet PT / SP green (~53 pcf)</th>
+          </tr>
         </thead>
         <tbody>
-          <tr><td>2×4</td><td>1.05</td><td>1.22</td><td>1.30</td><td>1.93</td></tr>
-          <tr><td>2×6</td><td>1.64</td><td>1.92</td><td>2.04</td><td>3.04</td></tr>
-          <tr><td>2×8</td><td>2.17</td><td>2.53</td><td>2.69</td><td>4.00</td></tr>
-          <tr><td>2×10</td><td>2.76</td><td>3.23</td><td>3.43</td><td>5.11</td></tr>
-          <tr><td>2×12</td><td>3.36</td><td>3.92</td><td>4.17</td><td>6.21</td></tr>
-          <tr><td>4×4</td><td>2.44</td><td>2.85</td><td>3.03</td><td>4.51</td></tr>
+          <tr><td>2×4</td><td>1.05</td><td>1.22</td><td>1.30</td><td>1.37</td><td>1.93</td></tr>
+          <tr><td>2×6</td><td>1.64</td><td>1.92</td><td>2.04</td><td>2.15</td><td>3.04</td></tr>
+          <tr><td>2×8</td><td>2.17</td><td>2.53</td><td>2.69</td><td>2.83</td><td>4.00</td></tr>
+          <tr><td>2×10</td><td>2.76</td><td>3.23</td><td>3.43</td><td>3.61</td><td>5.11</td></tr>
+          <tr><td>2×12</td><td>3.36</td><td>3.92</td><td>4.17</td><td>4.39</td><td>6.21</td></tr>
+          <tr><td>4×4</td><td>2.44</td><td>2.85</td><td>3.03</td><td>3.19</td><td>4.51</td></tr>
+          <tr><td>6×6</td><td>6.03</td><td>7.04</td><td>7.48</td><td>7.88</td><td>11.13</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Multiply lb/ft by stick length for one piece (SPF KD 2×4×8 ≈ 8.4 lb). Wet treated southern pine can nearly double kiln-dried weight on load-out day.</p>
-      <div class="takeaway"><strong>Key takeaway:</strong> Board feet price the wood; actual section × density estimates what you'll lift. Use the <a href="/calculators/lumber-calculator/">lumber weight calculator</a> fields above for live numbers, and the <a href="/guides/lumber-weight-chart/">weight chart</a> for SPF / Doug fir / southern pine tables.</div>
+      <p>Multiply lb/ft by stick length for one piece (SPF KD 2×4×8 ≈ 8.4&nbsp;lb; wet PT 2×4×8 ≈ 15.5&nbsp;lb; wet PT 6×6×8 ≈ 89&nbsp;lb). Dry PT mid (~37.5&nbsp;lb/cu&nbsp;ft) is a planning midpoint inside a ~35–40 band for seasoned treated southern pine; wet / green uses handbook ~53&nbsp;lb/cu&nbsp;ft. Full wet-vs-dry stick charts: <a href="/guides/pressure-treated-lumber-weight/">pressure-treated lumber weight</a>. Softwood species tables: <a href="/guides/lumber-weight-chart/">lumber weight chart</a>.</p>
+      <div class="takeaway"><strong>Key takeaway:</strong> Board feet price the wood; actual section × density estimates what you'll lift. Use the fields above for live numbers, the <a href="/guides/lumber-weight-chart/">weight chart</a> for SPF / Doug fir / southern pine, and the <a href="/guides/pressure-treated-lumber-weight/">PT wet vs dry chart</a> for treated stock.</div>
       <h2>Deck projects vs general takeoffs</h2>
       <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
       <h2>Common mistakes</h2>
@@ -2131,6 +2139,41 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       </div>
       <p>Short-load and delivery fees often dominate small patio tickets—ask the plant for minimum yards and fees before comparing bags. Bagged 60/80 lb shelf prices vary by store; run bag mode with the tag on the pallet you will buy.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Use the ranges above only to sanity-check a quote. The calculator total is only as good as the $/yd or $/bag you enter, plus any add-ons you paste in.</div>
+
+      <h2>2026 Concrete Slab Cost-by-Size Table</h2>
+      <p><strong>Labeled planning bands only—not bids and not market quotes.</strong> Materials-only planning often lands near <strong>~$2.50–$4.50 per sq&nbsp;ft</strong>; installed contractor quotes commonly run about <strong>~$7–$13 per sq&nbsp;ft</strong>. The calculator below uses the $/yd or $/bag <em>you</em> enter (plus optional add-ons)—overwrite any labeled example rates with your plant ticket.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>2026 Concrete Slab Cost-by-Size Table (materials-only ~$2.50–$4.50/sq ft · installed ~$7–$13/sq ft)</caption>
+        <thead>
+          <tr>
+            <th>Size</th>
+            <th>Area</th>
+            <th>Thickness</th>
+            <th>Cu yd (before waste)</th>
+            <th>Materials-only band</th>
+            <th>Installed band</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>10×10</td><td>100 sq ft</td><td>4&quot;</td><td>~1.23</td><td>~$250–$450</td><td>~$700–$1,300</td></tr>
+          <tr><td>10×10</td><td>100 sq ft</td><td>6&quot;</td><td>~1.85</td><td>~$250–$450*</td><td>~$700–$1,300*</td></tr>
+          <tr><td>12×12</td><td>144 sq ft</td><td>4&quot;</td><td>~1.78</td><td>~$360–$650</td><td>~$1,010–$1,870</td></tr>
+          <tr><td>12×12</td><td>144 sq ft</td><td>6&quot;</td><td>~2.67</td><td>~$360–$650*</td><td>~$1,010–$1,870*</td></tr>
+          <tr><td>12×20</td><td>240 sq ft</td><td>4&quot;</td><td>~2.96</td><td>~$600–$1,080</td><td>~$1,680–$3,120</td></tr>
+          <tr><td>12×20</td><td>240 sq ft</td><td>6&quot;</td><td>~4.44</td><td>~$600–$1,080*</td><td>~$1,680–$3,120*</td></tr>
+          <tr><td>20×20</td><td>400 sq ft</td><td>4&quot;</td><td>~4.94</td><td>~$1,000–$1,800</td><td>~$2,800–$5,200</td></tr>
+          <tr><td>20×20</td><td>400 sq ft</td><td>6&quot;</td><td>~7.41</td><td>~$1,000–$1,800*</td><td>~$2,800–$5,200*</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>*Same $/sq&nbsp;ft planning bands applied to area for a quick envelope; thicker slabs use more concrete, so real materials tickets rise with yards—paste your $/yd into the calculator rather than trusting the envelope alone. Volume rows match YardTally slab math (L×W×thickness÷12÷27) before waste.</p>
+      <ul>
+        <li><strong>Short-load fees</strong> often dominate small patio tickets—ask the plant for minimum yards before comparing bags vs truck.</li>
+        <li><strong>Pumping</strong> around a fence or house can cost more than the extra concrete on the load.</li>
+        <li><strong>Site prep</strong> (excavation, haul-off, compacted gravel base) is usually a separate line—estimate base with the <a href="/calculators/gravel-calculator/">gravel calculator</a>, then paste the quote into add-ons.</li>
+      </ul>
+      <p>Size-specific bag charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
 
       <h2>What this slab cost calculator does</h2>
       <p>It prices a rectangular slab from dimensions you already trust. Volume comes first—same length × width × thickness math as the <a href="/calculators/concrete-calculator/">concrete calculator</a>—then the tool multiplies by the ready-mix or bag price <em>you</em> type in. Optional add-ons (gravel base, rebar or mesh, forms, delivery / short-load fee, labor per sq ft) are blank dollar fields so you can paste quotes without pretending YardTally knows your market.</p>

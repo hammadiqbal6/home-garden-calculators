@@ -43,8 +43,9 @@ Do **not** put `PUBLIC_*` in top-level wrangler `vars` (breaks `npx wrangler pre
 | `PUBLIC_GSC_VERIFICATION` | _(current GSC token)_ | Search Console meta |
 | `PUBLIC_BING_SITE_VERIFICATION` | _(empty)_ | Bing meta |
 | `PUBLIC_INDEXNOW_KEY` / `INDEXNOW_KEY` | _(current key)_ | IndexNow |
-| `PUBLIC_ADSENSE_PUBLISHER_ID` | _(empty)_ | Ad client id (`ca-pub-…`); ads stay off until set + `ENABLED=true`. **`public/ads.txt` is committed static** (not from this env). |
-| `PUBLIC_ADSENSE_ENABLED` | _(empty/false)_ | Ad slots stay off until `true` + real pub id |
+| `PUBLIC_ADSENSE_PUBLISHER_ID` | _(empty)_ | Ad client id (`ca-pub-…`); ads stay off until set + `ENABLED=true` + repo allowlist. **`public/ads.txt` is committed static** (not from this env). |
+| `PUBLIC_ADSENSE_ENABLED` | _(empty/false)_ | Ad slots stay off until `true` + real pub id + `DEFAULT_ADSENSE_SCRIPT_ALLOWED` in `siteDefaults.mjs` |
+| `DEFAULT_ADSENSE_SCRIPT_ALLOWED` (code) | `false` | Repo kill switch in `src/config/siteDefaults.mjs` — flip to `true` only after AdSense approval |
 | `PUBLIC_ADSENSE_SLOT_DISPLAY` | _(empty)_ | Numeric ad unit id for the fixed calculator display slot; empty → no fixed `<ins>` (Auto ads OK) |
 | `PUBLIC_ADSENSE_SLOT_TOP` / `_MID` / `_BOTTOM` | _(empty)_ | Optional per-placement numeric overrides; each falls back to `DISPLAY` |
 | `PUBLIC_DIRECTORY_BADGES` | _(unset)_ | Footer directory badges as a JSON array of `{href,img,alt,width?,height?,rel?}`. Invalid JSON → warn, render none. When unset, Fazier fallback applies. “Launching soon” / pending-listing badges are always filtered out in code (img/alt match) even if still present in this JSON |

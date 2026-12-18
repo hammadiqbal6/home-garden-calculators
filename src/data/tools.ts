@@ -101,7 +101,7 @@ export const categories: Record<
       <h2>How to choose bag mix vs ready-mix</h2>
       <p>Bagged QUIKRETE / Sakrete-style mixes suit posts, small pads, and repairs you can place in batches. Past about one cubic yard—or any pour that must be continuous across a large slab—compare the cost and labor of ready-mix delivery with the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a> (your prices only). YardTally bag counts use published standard-mix yields of about 0.30 / 0.45 / 0.60 cu ft for 40 / 60 / 80 lb bags; lightweight and high-yield products differ, so read the label. Coverage planning (“how much will one yard cover?”) lives in <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>.</p>
       <h2>Worked example: 10×10 patio</h2>
-      <p>Volume = 10 × 10 × (4÷12) = 33.33 cu ft ≈ 1.23 cu yd. With the default 10% waste factor that becomes 36.7 cu ft → 62 bags of 80 lb mix or 82 bags of 60 lb mix. Order gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>. Strip and pad runs use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Thickness norms (about 4 inches for many patios) are in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Full charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, <a href="/guides/concrete-for-10x10-slab/">concrete for a 10×10 slab</a>, <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for fence posts</a>, <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags by diameter</a>, and <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>.</p>
+      <p>Volume = 10 × 10 × (4÷12) = 33.33 cu ft ≈ 1.23 cu yd. With the default 10% waste factor that becomes 36.7 cu ft → 62 bags of 80 lb mix or 82 bags of 60 lb mix. Order gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>. Strip and pad runs use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Thickness norms (about 4 inches for many patios) are in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Full charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>, <a href="/guides/how-many-sq-ft-10-yards-concrete/">how many sq ft 10 yards cover</a>, <a href="/guides/how-much-concrete-for-fence-posts/">fence posts</a>, <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags</a>, <a href="/guides/sonotube-footing-and-depth/">Sonotube depth &amp; frost</a>, and price the pour with the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>.</p>
       <h2>Waste, frost, and regional caveats</h2>
       <p>Uneven subgrade and spillage routinely consume 5–10% extra on DIY bag mixes. Frost-line depth, soil type, and local code control hole depth and slab thickness—this hub estimates volume only. Confirm reinforcement, joints, and base with local practice before you pour. Deck pier grids that still need a footing count belong on the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>.</p>
       <h2>Related materials outside this hub</h2>
@@ -159,10 +159,10 @@ export const categories: Record<
           <tr><td>Shed</td><td><a href="/calculators/shed-materials-calculator/">Shed materials</a></td><td><a href="/calculators/lumber-calculator/">Lumber / board feet</a> · <a href="/calculators/rafter-length-calculator/">Rafter length</a> · <a href="/calculators/roofing-shingles-calculator/">Roof squares</a></td></tr>
           <tr><td>Roof / re-roof</td><td><a href="/calculators/roof-pitch-calculator/">Pitch</a> → <a href="/calculators/rafter-length-calculator/">Rafter length</a> → <a href="/calculators/roofing-shingles-calculator/">Shingles</a></td><td><a href="/guides/how-to-measure-roof-pitch/">Measure pitch safely</a></td></tr>
           <tr><td>Wood stairs</td><td><a href="/calculators/stair-stringer-calculator/">Stair stringer calculator</a></td><td><a href="/calculators/lumber-calculator/">2x12 stringer stock</a> · poured steps → <a href="/calculators/concrete-steps-calculator/">concrete steps</a></td></tr>
-          <tr><td>Fence, deck, shed, or room paint</td><td><a href="/calculators/paint-calculator/">Paint calculator (outdoor + rooms)</a></td><td><a href="/guides/how-much-paint-for-a-room/">How many gallons of paint</a></td></tr>
+          <tr><td>Fence, deck, shed, or room paint</td><td><a href="/calculators/paint-calculator/">Paint calculator (outdoor + rooms)</a></td><td><a href="/guides/how-much-paint-for-a-room/">Gallon coverage</a> · <a href="/guides/paint-for-12x12-room/">12×12 room</a> · <a href="/guides/paint-for-12x14-room/">12×14 room</a></td></tr>
           <tr><td>Segmental wall</td><td><a href="/calculators/retaining-wall-calculator/">Block calculator</a></td><td><a href="/guides/retaining-wall-blocks-and-base/">Blocks &amp; base guide</a> · <a href="/calculators/paver-base-calculator/">Paver / wall base gravel</a></td></tr>
           <tr><td>Brick or CMU masonry wall</td><td><a href="/calculators/brick-calculator/">Brick / block calculator</a></td><td>Modular brick ≈ 6.86 / sq ft with ⅜&quot; joint</td></tr>
-          <tr><td>General lumber takeoff</td><td><a href="/calculators/lumber-calculator/">Lumber / board feet &amp; weight</a></td><td><a href="/guides/lumber-weight-chart/">Weight per foot chart</a> (SPF / DF / SP)</td></tr>
+          <tr><td>General lumber takeoff</td><td><a href="/calculators/lumber-calculator/">Lumber / board feet &amp; weight</a></td><td><a href="/guides/lumber-weight-chart/">Softwood chart</a> · <a href="/guides/pressure-treated-lumber-weight/">PT wet vs dry</a></td></tr>
         </tbody>
       </table>
       </div>
@@ -172,7 +172,7 @@ export const categories: Record<
       <ul>
         <li><strong>48 ft fence at 8 ft spacing:</strong> 6 sections, 7 posts, 18 rails (3 per bay). For 10&quot; × 2.5 ft holes filled solid, plan ~15 × 80 lb bags after 10% waste—use the post-hole tool, not a flat “one bag per post” rule for cylinder fills.</li>
         <li><strong>10×10 / 12×12 deck:</strong> square takeoffs in the <a href="/guides/deck-material-list-10x10/">10×10</a> and <a href="/guides/deck-material-list-12x12/">12×12</a> deck material lists.</li>
-        <li><strong>12×16 deck:</strong> board and joist takeoff in the <a href="/guides/deck-material-list-12x16/">12×16 deck material list</a>; footing count and bags via the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>, then pier concrete via Sonotube diameter × height.</li>
+        <li><strong>12×16 deck:</strong> board and joist takeoff in the <a href="/guides/deck-material-list-12x16/">12×16 deck material list</a>; footing count and bags via the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>, then pier concrete via Sonotube diameter × height—confirm frost depth in <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>.</li>
         <li><strong>12×20 / 16×16 deck:</strong> orientation-aware lists for <a href="/guides/deck-material-list-12x20/">12×20</a> and <a href="/guides/deck-material-list-16x16/">16×16</a>.</li>
         <li><strong>16×24 deck:</strong> larger rectangular takeoff in the <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a> (boards, joists, beams, posts, footings).</li>
         <li><strong>40×25 plan roof at 6/12:</strong> area factor ≈ 1.118 → ~11.2 squares before waste; with 10% waste and 3 bundles/square, order about 37 bundles.</li>
@@ -265,8 +265,12 @@ export const tools: ToolDefinition[] = [
     relatedGuideSlugs: [
       'how-many-bags-of-concrete',
       'how-much-concrete-do-i-need',
+      'how-many-sq-ft-10-yards-concrete',
       'concrete-slab-thickness',
       'concrete-for-10x10-slab',
+      'concrete-for-12x12-slab',
+      'concrete-for-12x20-slab',
+      'concrete-for-20x20-slab',
       'how-much-concrete-for-fence-posts',
       'sonotube-footing-and-depth',
     ],
@@ -449,6 +453,7 @@ export const tools: ToolDefinition[] = [
     ],
     relatedGuideSlugs: [
       'sonotube-footing-and-depth',
+      'sonotube-bell-spread-footing',
       'how-much-concrete-for-fence-posts',
       'how-many-bags-of-concrete',
       'deck-material-list-16x24',
@@ -1496,7 +1501,11 @@ export const tools: ToolDefinition[] = [
       'shed-materials-calculator',
       'lumber-calculator',
     ],
-    relatedGuideSlugs: ['how-much-paint-for-a-room'],
+    relatedGuideSlugs: [
+      'how-much-paint-for-a-room',
+      'paint-for-12x12-room',
+      'paint-for-12x14-room',
+    ],
     faq: [
       {
         question: 'What coverage should I enter?',
@@ -1999,12 +2008,12 @@ export const tools: ToolDefinition[] = [
       'dimensional lumber weight calculator',
       'square foot lumber calculator',
     ],
-    title: 'Lumber Weight & Board Feet Calculator',
+    title: 'Dimensional Lumber Weight & Board Feet',
     description:
-      'Lumber weight and board feet calculator: piece counts plus softwood weight from dressed size × USDA density. Per-foot charts on the weight guide.',
-    h1: 'Lumber Weight & Board Feet Calculator',
+      'Dimensional lumber weight calculator and board feet: SPF, Douglas fir, southern pine, and pressure-treated wet vs dry planning weights.',
+    h1: 'Dimensional Lumber Weight Calculator & Board Feet',
     answerFirst:
-      'Board feet = (nominal thickness × nominal width × length in feet) ÷ 12. Ten 2×4×8s are 53.3 board feet. Weight uses the dressed section (a 2×4 is 1½×3½) × USDA Wood Handbook density—about 8.4 lb for one kiln-dried SPF 2×4×8 as a planning estimate.',
+      'Board feet = (nominal thickness × nominal width × length in feet) ÷ 12. Ten 2×4×8s are 53.3 board feet. Weight uses the dressed section (a 2×4 is 1½×3½) × USDA Wood Handbook density—about 8.4 lb for one kiln-dried SPF 2×4×8; wet treated can near 15.5 lb as a planning estimate.',
     summary: 'Softwood board feet, piece counts, and planning weight from nominal sizes.',
     calculatorId: 'lumber',
     relatedSlugs: [
@@ -2015,12 +2024,12 @@ export const tools: ToolDefinition[] = [
       'paint-calculator',
       'raised-bed-soil-calculator',
       'brick-calculator',
-    
       'rafter-length-calculator',
       'stair-stringer-calculator',
     ],
     relatedGuideSlugs: [
       'lumber-weight-chart',
+      'pressure-treated-lumber-weight',
       'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
@@ -2082,7 +2091,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['lumber-calculator'],
     datePublished: '2026-11-13',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-18',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2178,12 +2187,12 @@ export const tools: ToolDefinition[] = [
       'concrete patio cost calculator',
       'ready mix concrete cost calculator',
     ],
-    title: 'Concrete Slab Cost Calculator',
+    title: 'Concrete Slab Cost: Yards & Bags',
     description:
-      'Concrete slab cost calculator for yards, bags, and $/sq ft from your ready-mix or bag prices. Example: 10×10×4″ ≈ 1.36 cu yd after 10% waste.',
-    h1: 'Concrete Slab Cost Calculator',
+      'Estimate slab cost from size: cubic yards, bags, $/sq ft and materials vs installed ranges, with a cost-by-size table.',
+    h1: 'Concrete Slab Cost Calculator: Price, Yards & Bags (2026)',
     answerFirst:
-      'This concrete slab cost calculator turns size into yards or bags, then multiplies by your ready-mix or bag price. A 10×10×4″ patio is ~1.23 cu yd before waste (~1.36 cu yd / ~62 × 80 lb bags after 10%). At a labeled $160/yd example, materials land near $217 (~$2.17/sq ft)—replace with your plant quote.',
+      'Estimate slab cost from size: yards or bags × your ready-mix or bag price. A 10×10×4″ patio is ~1.23 cu yd before waste (~1.36 cu yd / ~62 × 80 lb bags after 10%). Planning bands often cite ~$2.50–$4.50/sq ft materials-only vs ~$7–$13 installed—paste your plant quote into the fields below.',
     summary: 'Slab volume priced with your ready-mix or bag quotes plus optional add-ons.',
     calculatorId: 'concrete-slab-cost',
     relatedSlugs: [
@@ -2197,8 +2206,12 @@ export const tools: ToolDefinition[] = [
     ],
     relatedGuideSlugs: [
       'how-much-concrete-do-i-need',
+      'how-many-sq-ft-10-yards-concrete',
       'concrete-slab-thickness',
       'concrete-for-10x10-slab',
+      'concrete-for-12x12-slab',
+      'concrete-for-12x20-slab',
+      'concrete-for-20x20-slab',
       'how-many-bags-of-concrete',
     ],
     faq: [
@@ -2262,7 +2275,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-slab-cost-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-18',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },

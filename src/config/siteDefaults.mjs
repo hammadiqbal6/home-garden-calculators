@@ -98,6 +98,14 @@ export const DEFAULT_LOGO_PATH = '/logo-512.png';
 export const DEFAULT_INDEXNOW_KEY = 'c2a68b8b8e7e6ba2253b408fa0fe2c4c';
 
 /**
+ * Repo-level AdSense script allowlist (default OFF).
+ * Even when Workers Builds sets PUBLIC_ADSENSE_ENABLED=true and a real ca-pub id,
+ * adsbygoogle.js stays off until this is flipped to true after AdSense approval.
+ * Flip in a dedicated PR once the account is approved — do not enable “to test.”
+ */
+export const DEFAULT_ADSENSE_SCRIPT_ALLOWED = false;
+
+/**
  * Exact hostnames that 301 → CANONICAL_ORIGIN (Worker runtime).
  * Comma-separated. www → apex only (workers.dev subdomain is retired/disabled).
  * Preview hosts (`<version>-…workers.dev`) must NOT be listed.

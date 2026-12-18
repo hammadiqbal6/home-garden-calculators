@@ -8,6 +8,7 @@
  */
 
 import {
+  DEFAULT_ADSENSE_SCRIPT_ALLOWED,
   DEFAULT_AUTHOR_BIO,
   DEFAULT_AUTHOR_NAME,
   DEFAULT_AUTHOR_ROLE,
@@ -120,7 +121,15 @@ function isRealAdsensePublisherId(id: string): boolean {
   );
 }
 
+/**
+ * AdSense scripts load only when ALL of:
+ * 1) DEFAULT_ADSENSE_SCRIPT_ALLOWED is true in siteDefaults (repo kill switch; default false)
+ * 2) PUBLIC_ADSENSE_ENABLED === "true" at build time
+ * 3) PUBLIC_ADSENSE_PUBLISHER_ID is a real ca-pub-… id
+ * Production previously had ENABLED=true before approval; the repo switch keeps ads off.
+ */
 const adsenseEnabled =
+  DEFAULT_ADSENSE_SCRIPT_ALLOWED &&
   isRealAdsensePublisherId(adsensePublisherId) &&
   readPublicEnv('PUBLIC_ADSENSE_ENABLED').toLowerCase() === 'true';
 
@@ -244,7 +253,8 @@ export const siteConfig = {
   adsense: {
     /**
      * Publisher ID from PUBLIC_ADSENSE_PUBLISHER_ID (e.g. ca-pub-…).
-     * Ads stay off unless this is a real id AND PUBLIC_ADSENSE_ENABLED=true.
+     * Ads stay off unless DEFAULT_ADSENSE_SCRIPT_ALLOWED, a real id, AND
+     * PUBLIC_ADSENSE_ENABLED=true (see siteDefaults.mjs).
      */
     publisherId: adsensePublisherId,
     enabled: adsenseEnabled,

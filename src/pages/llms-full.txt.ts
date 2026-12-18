@@ -45,6 +45,15 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - Does a 4-inch concrete slab need rebar? → ${origin}/guides/concrete-slab-thickness/
 - How many yards for a 30x40 slab at 4 inches? → ${origin}/guides/concrete-slab-thickness/
 - How much concrete for a 10x10 slab at 4 inches? → ${origin}/guides/concrete-for-10x10-slab/
+- How much concrete for a 12x12 slab? → ${origin}/guides/concrete-for-12x12-slab/
+- How much concrete for a 12x20 slab? → ${origin}/guides/concrete-for-12x20-slab/
+- How much concrete for a 20x20 slab? → ${origin}/guides/concrete-for-20x20-slab/
+- How many square feet does 10 yards of concrete cover? → ${origin}/guides/how-many-sq-ft-10-yards-concrete/
+- Concrete slab cost calculator? → ${origin}/calculators/concrete-slab-cost-calculator/
+- Sonotube bell / Bigfoot spread footing volume? → ${origin}/guides/sonotube-bell-spread-footing/
+- How much paint for a 12x12 room? → ${origin}/guides/paint-for-12x12-room/
+- How much paint for a 12x14 room? → ${origin}/guides/paint-for-12x14-room/
+- Pressure-treated lumber weight wet vs dry? → ${origin}/guides/pressure-treated-lumber-weight/
 - How much concrete for a strip footing? → ${origin}/calculators/concrete-footing-calculator/
 - How much concrete for pad footings? → ${origin}/calculators/concrete-footing-calculator/
 - Concrete footing calculator (yards, bags, optional rebar)? → ${origin}/calculators/concrete-footing-calculator/

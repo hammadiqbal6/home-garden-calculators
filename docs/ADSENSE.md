@@ -23,7 +23,8 @@ Apply after launch content is live, Search Console shows impressions, and you ha
    google.com, pub-9917549241084882, DIRECT, f08c47fec0942fa0
    ```
    Do **not** re-add `src/pages/ads.txt.ts` — a dynamic route colliding with `public/ads.txt` is undefined. Apex serves the file at `/ads.txt` (200, `text/plain`); `www` **301**s to the apex URL (path preserved). AdSense follows that single-hop host redirect.
-3. Set build env (Workers Builds / `.env`) to load ad scripts (separate from ads.txt):
+3. **Repo kill switch (required):** set `DEFAULT_ADSENSE_SCRIPT_ALLOWED = true` in `src/config/siteDefaults.mjs` in a dedicated PR after AdSense approval. It defaults to **`false`**, so `adsbygoogle.js` stays off even if Workers Builds already has `PUBLIC_ADSENSE_ENABLED=true`.
+4. Set build env (Workers Builds / `.env`) to load ad scripts (separate from ads.txt):
    ```bash
    PUBLIC_ADSENSE_PUBLISHER_ID=ca-pub-9917549241084882
    PUBLIC_ADSENSE_ENABLED=true
@@ -31,7 +32,7 @@ Apply after launch content is live, Search Console shows impressions, and you ha
    PUBLIC_ADSENSE_SLOT_DISPLAY=1234567890
    ```
    Leave `PUBLIC_ADSENSE_SLOT_DISPLAY` empty to skip fixed `<ins>` units so **Auto ads** alone can fill. Optional overrides: `PUBLIC_ADSENSE_SLOT_TOP`, `PUBLIC_ADSENSE_SLOT_MID`, `PUBLIC_ADSENSE_SLOT_BOTTOM` (each falls back to `DISPLAY`).
-4. Redeploy. When a numeric slot id is set, reserved CSS (`--ad-slot-h`) protects CLS for that fixed unit.
+5. Redeploy. Scripts load only when **all three** are true: repo allowlist + `ENABLED=true` + real `ca-pub-` id. When a numeric slot id is set, reserved CSS (`--ad-slot-h`) protects CLS for that fixed unit.
 
 ## CMP (EEA / UK / CH)
 

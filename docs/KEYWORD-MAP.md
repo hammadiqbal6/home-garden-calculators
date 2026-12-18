@@ -47,27 +47,35 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/calculators/raised-bed-soil-calculator/` | raised bed soil calculator | garden box soil calculator |
 | `/calculators/asphalt-calculator/` | asphalt calculator | asphalt driveway calculator, how much asphalt do I need, asphalt tons calculator, blacktop calculator |
 | `/calculators/brick-calculator/` | brick calculator | brick estimator, how many bricks do I need, concrete block calculator, CMU calculator, cinder block calculator |
-| `/calculators/lumber-calculator/` | lumber calculator | lumber weight & board feet calculator, board feet calculator, how many board feet, what is a board foot, how much lumber do I need, lumber weight calculator, dimensional lumber weight calculator, square foot lumber calculator |
-| `/guides/lumber-weight-chart/` | lumber weight chart | 2x4 weight, 2x4 weight per foot, how much does a 2x4x8 weigh, lumber weight per foot, dimensional lumber weight per foot, pressure treated lumber weight |
+| `/calculators/lumber-calculator/` | lumber calculator | dimensional lumber weight calculator & board feet, board feet calculator, how many board feet, what is a board foot, how much lumber do I need, lumber weight calculator, square foot lumber calculator |
+| `/guides/lumber-weight-chart/` | lumber weight chart | 2x4 weight, 2x4 weight per foot, how much does a 2x4x8 weigh, lumber weight per foot, dimensional lumber weight per foot |
+| `/guides/pressure-treated-lumber-weight/` | pressure treated lumber weight | wet vs dry treated lumber weight, how much does pressure treated 2x4 weigh, pressure treated 6x6 weight |
 | `/calculators/rebar-calculator/` | rebar calculator | how much rebar for a slab, concrete slab rebar, rebar spacing calculator, rebar for 20x20 slab |
 | `/guides/how-much-concrete-for-fence-posts/` | how much concrete for fence posts | bags of concrete for fence posts |
 | `/guides/mulch-depth-guide/` | mulch depth | how deep should mulch be, mulch depth for gardens |
 | `/guides/how-many-bags-of-concrete/` | how many bags of concrete do I need | 80 lb bags of concrete per yard |
 | `/guides/concrete-for-10x10-slab/` | how much concrete for a 10x10 slab | 10x10 concrete slab bags |
+| `/guides/concrete-for-12x12-slab/` | how much concrete for a 12x12 slab | 12x12 concrete slab bags, 12x12 patio concrete yards |
+| `/guides/concrete-for-12x20-slab/` | how much concrete for a 12x20 slab | 12x20 concrete slab bags, 12x20 patio concrete |
+| `/guides/concrete-for-20x20-slab/` | how much concrete for a 20x20 slab | 20x20 concrete slab bags, 20x20 patio concrete yards |
+| `/guides/how-many-sq-ft-10-yards-concrete/` | how many square feet does 10 yards of concrete cover | 10 yards of concrete coverage, 10 cubic yards concrete sq ft |
 | `/guides/mulch-for-common-garden-beds/` | mulch for garden bed sizes | how much mulch for a 4x8 garden bed, mulch bags vs bulk |
 | `/guides/gravel-types-for-driveways/` | gravel types for driveways | best gravel for driveway, dense grade gravel |
 | `/guides/how-to-measure-roof-pitch/` | how to measure roof pitch | measure roof slope |
 | `/guides/how-to-estimate-roofing-shingles/` | how to estimate roofing shingles | how to figure shingles for a roof, roofing squares vs square feet |
 | `/guides/concrete-slab-thickness/` | concrete slab thickness | what is the standard thickness for a concrete slab, how thick should a concrete slab be, does a 4 inch concrete slab need rebar, how many yards for 30x40 slab |
 | `/guides/how-much-concrete-do-i-need/` | how much concrete do I need | how much will 1 yard of concrete cover, how much does 3 yards of concrete cover, bags vs ready mix concrete |
-| `/guides/sonotube-footing-and-depth/` | sonotube footing | do I need a footing under a Sonotube, how deep should a Sonotube be, bags for a 4 foot sonotube, sonotube bags per foot |
+| `/guides/sonotube-footing-and-depth/` | how deep should a Sonotube be | sonotube footing, do I need a footing under a Sonotube, bags for a 4 foot sonotube, sonotube bags per foot, sonotube size for 4x4 post |
+| `/guides/sonotube-bell-spread-footing/` | sonotube bell footing | bigfoot footing volume, flared sonotube base, spread footing under sonotube |
 | `/guides/grass-seed-per-sq-ft/` | grass seed per square foot | how much grass seed per 1000 sq ft, grass seed rate per 1000 sq ft |
 | `/guides/fertilizer-nitrogen-per-1000-sq-ft/` | fertilizer nitrogen per 1000 sq ft | what does 30-0-4 mean, N-P-K label math, how much fertilizer per 1000 sq ft, lawn fertilizer rate |
 | `/guides/raised-bed-soil-mix-4x8/` | raised bed soil mix 4x8 | how much soil for 4x8 raised bed, good soil mix for raised bed |
 | `/guides/raised-bed-soil-mix-4x4/` | raised bed soil mix 4x4 | how much soil for 4x4 raised bed, good soil mix for raised bed 4x4 |
 | `/guides/raised-bed-soil-mix-3x6/` | raised bed soil mix 3x6 | how much soil for 3x6 raised bed, 3x6 raised bed soil calculator |
 | `/guides/raised-bed-soil-mix-4x12/` | raised bed soil mix 4x12 | how much soil for 4x12 raised bed, 4x12 raised bed soil bags |
-| `/guides/how-much-paint-for-a-room/` | how many gallons of paint do I need | how much paint for a room, how many square feet does a gallon of paint cover, paint coverage per gallon, paint gallons for a room, how much paint for small bathroom, how much paint for a 12x12 room |
+| `/guides/how-much-paint-for-a-room/` | how much does a gallon of paint cover | how many gallons of paint do I need, how much paint for a room, paint coverage per gallon, paint gallons for a room, how much paint for small bathroom |
+| `/guides/paint-for-12x12-room/` | how much paint for a 12x12 room | 12x12 room paint gallons, paint for 12x12 bedroom |
+| `/guides/paint-for-12x14-room/` | how much paint for a 12x14 room | 12x14 room paint gallons, paint for 12x14 bedroom |
 | `/guides/paver-base-gravel-and-sand-depth/` | paver base gravel and sand depth | how deep should paver base gravel be, paver base thickness, bedding sand depth for pavers, how much sand under pavers |
 | `/guides/deck-material-list-12x16/` | deck material list 12x16 | 12x16 deck boards, how many joists for 12x16 deck, 12x16 deck plan vs material list, 12 x 16 deck material list |
 | `/guides/deck-material-list-16x24/` | 16x24 deck material list | 16x24 deck boards, how many joists for 16x24 deck, is 16x24 deck list same as 12x16 scaled |

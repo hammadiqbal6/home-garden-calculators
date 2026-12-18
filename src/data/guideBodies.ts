@@ -305,40 +305,29 @@ export const guideBodies: Record<string, string> = {
       </table>
       </div>
 
-      <h2>How much concrete for a 12×12 slab?</h2>
-      <p>Same formula, bigger footprint. At 4 inches: 12 × 12 × (4÷12) = 48 cu ft ≈ 1.78 cu yd before waste. With 10% waste ≈ 52.8 cu ft → about 89 bags of 80 lb mix (0.60 cu ft) or 118 bags of 60 lb. At 6 inches: 72 cu ft ≈ 2.67 cu yd before waste → about 132 / 176 bags after 10% waste. Plug 12×12 into the <a href="/calculators/concrete-calculator/">concrete calculator</a> for live bag counts.</p>
-
-      <h2>How much concrete for a 20×20 slab?</h2>
-      <p>At 4 inches: 20 × 20 × (4÷12) = 133.3 cu ft ≈ 4.94 cu yd before waste. With 10% waste ≈ 146.7 cu ft → about 245 bags of 80 lb mix—ready-mix territory for almost every crew. At 6 inches: 200 cu ft ≈ 7.41 cu yd before waste. Call the plant about short-load fees before you assume bags are cheaper.</p>
-
-      <h2>12×12 and 20×20 chart (with 10% waste)</h2>
+      <h2>Other common patio sizes (link out for full charts)</h2>
+      <p>This page owns the <strong>10×10</strong> footprint. Full yards, bags, and labeled cost bands for larger pads live on their own guides:</p>
+      <ul>
+        <li><a href="/guides/concrete-for-12x12-slab/">How much concrete for a 12×12 slab</a> (~1.78 cu yd at 4&quot; before waste)</li>
+        <li><a href="/guides/concrete-for-12x20-slab/">How much concrete for a 12×20 slab</a> (~2.96 cu yd at 4&quot;)</li>
+        <li><a href="/guides/concrete-for-20x20-slab/">How much concrete for a 20×20 slab</a> (~4.94 cu yd at 4&quot;)</li>
+      </ul>
+      <p>Price any size with your plant or shelf quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Live any-size math: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Compact a gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
       <div class="table-scroll">
       <table>
-        <caption>Larger patio pads—yards before waste and ~80 lb bags after 10% waste</caption>
-        <thead><tr><th>Size</th><th>Thickness</th><th>Cu yd (before)</th><th>~80 lb bags (+10%)</th></tr></thead>
-        <tbody>
-          <tr><td>12×12</td><td>4&quot;</td><td>1.78</td><td>~89</td></tr>
-          <tr><td>12×12</td><td>6&quot;</td><td>2.67</td><td>~132</td></tr>
-          <tr><td>20×20</td><td>4&quot;</td><td>4.94</td><td>~245</td></tr>
-          <tr><td>20×20</td><td>6&quot;</td><td>7.41</td><td>~367</td></tr>
-        </tbody>
-      </table>
-      </div>
-
-      <h2>Other common patio sizes (4&quot; thick, before waste)</h2>
-      <div class="table-scroll">
-      <table>
-        <caption>Patio slab volume at 4 inches before waste</caption>
+        <caption>Quick compare — cu yd before waste at 4 inches (detail pages linked above)</caption>
         <thead><tr><th>Size</th><th>Cu ft</th><th>Cu yd</th></tr></thead>
         <tbody>
           <tr><td>8×8</td><td>21.3</td><td>0.79</td></tr>
+          <tr><td>10×10 (this page)</td><td>33.3</td><td>1.23</td></tr>
           <tr><td>10×12</td><td>40.0</td><td>1.48</td></tr>
           <tr><td>12×12</td><td>48.0</td><td>1.78</td></tr>
+          <tr><td>12×20</td><td>80.0</td><td>2.96</td></tr>
           <tr><td>20×20</td><td>133.3</td><td>4.94</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Near or above one cubic yard, ready-mix often wins on labor if a truck can access the site. Compact a gravel base separately. Estimate base with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
+      <p>Near or above one cubic yard, ready-mix often wins on labor if a truck can access the site.</p>
 
       <h2>How do I order concrete for a 10×10 pad?</h2>
       <p>Measure the formed length and width, lock the slab thickness, convert to cubic feet, add about 10% waste, then divide by bag yield or call for ready-mix yards. Order gravel as a second line item. Forms, joints, and any thickened edges aren't free volume. Sketch those extras before you shop.</p>
@@ -1119,7 +1108,7 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://yardandgarden.extension.iastate.edu/how-to/creating-raised-bed-planters" rel="noopener noreferrer">Iowa State Extension – Creating raised bed planters (volume = L × W × wall height; leave room for mulch)</a></li>
       </ul>
   `,
-  'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Direct answer:</strong> One gallon typically covers about <strong>250–400 sq ft per coat</strong> on interior walls (BEHR ULTRA / PREMIUM PLUS published band). YardTally’s default is <strong>350 sq ft/gal</strong>. Gallons ≈ paintable wall area × coats ÷ coverage. Subtract doors and windows, multiply by coats, and read your can—then run the <a href="/calculators/paint-calculator/">paint calculator</a>.</div>
+  'how-much-paint-for-a-room': `      <div class="takeaway"><strong>Direct answer:</strong> <strong>1 gallon covers roughly 350–400&nbsp;sq&nbsp;ft</strong> on smooth, primed interior walls (high end of common label bands; YardTally defaults to <strong>350&nbsp;sq&nbsp;ft/gal</strong>). Behr publishes about <strong>250–400&nbsp;sq&nbsp;ft/gal</strong> for several ULTRA / PREMIUM PLUS interiors—use the low end on texture or big color changes. Gallons ≈ paintable area × coats ÷ coverage, then run the <a href="/calculators/paint-calculator/">paint calculator</a>.</div>
 
       <h2>Paint coverage per gallon (start here)</h2>
       <p>Use the label on the can you buy. Until then, plan inside BEHR’s published interior band of about <strong>250–400 sq ft per gallon per coat</strong> for several ULTRA and PREMIUM PLUS products. YardTally’s <a href="/calculators/paint-calculator/">paint calculator</a> defaults to <strong>350 sq ft/gal</strong>.</p>
@@ -1134,6 +1123,39 @@ export const guideBodies: Record<string, string> = {
         </tbody>
       </table>
       </div>
+      <h2>Paint coverage by major brand</h2>
+      <p>Published coverage bands from manufacturer product data / how-to pages. Always override with the can in your hand—color, porosity, and application method move real spread rate.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Paint Coverage by Major Brand — typical published interior bands (per gallon, per coat)</caption>
+        <thead>
+          <tr><th>Brand / line (examples)</th><th>Published coverage</th><th>Source</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>BEHR ULTRA / PREMIUM PLUS interior</td>
+            <td>250–400 sq ft/gal</td>
+            <td><a href="https://www.behr.com/how-to/interior/determine-how-much-interior-paint-to-buy" rel="noopener noreferrer">BEHR how-to</a></td>
+          </tr>
+          <tr>
+            <td>Sherwin-Williams Duration Home interior</td>
+            <td>350–400 sq ft/gal @ recommended film thickness</td>
+            <td><a href="https://www.sherwin-williams.com/document/PDS/en/035777883068" rel="noopener noreferrer">Duration Home PDS</a></td>
+          </tr>
+          <tr>
+            <td>Benjamin Moore Regal Select interior</td>
+            <td>400–450 sq ft/gal at recommended film thickness</td>
+            <td><a href="https://media.benjaminmoore.com/WebServices/prod/assets/production/datasheets/TDS_0547/N547_TDS_US.pdf" rel="noopener noreferrer">Regal Select Flat TDS</a></td>
+          </tr>
+          <tr>
+            <td>Glidden Premium interior (PPG)</td>
+            <td>Up to 400 sq ft/gal on primed, smooth, nonporous surfaces</td>
+            <td><a href="https://buyat.ppg.com/rep_pafpainttools_files/GLIDDEN/GLN9011N.pdf" rel="noopener noreferrer">Glidden Premium Flat TDS</a></td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <p>YardTally’s default <strong>350&nbsp;sq&nbsp;ft/gal</strong> sits inside Behr’s band and near the low end of Duration Home’s 350–400 range—sensible mid planning until you override. Room-size takeoffs: <a href="/guides/paint-for-12x12-room/">12×12 room</a>, <a href="/guides/paint-for-12x14-room/">12×14 room</a>.</p>
       <div class="table-scroll">
       <table>
         <caption>Common room sizes → gallons needed (8 ft ceilings, 2 coats @ 350 sq ft/gal)</caption>
@@ -1573,7 +1595,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Is this a 10×10 deck plan or a material list?</h2>
       <p>It's a material-list starting point for shopping, not construction plans and not a priced BOM. Board, joist, and fastener counts help you order lumber. Verify joist and beam sizes against current AWC or DCA span tables, the decking brand, and local permits before you build.</p>
       <p>The <a href="/calculators/deck-material-calculator/">deck material calculator</a> encodes that simplified model with defaults of 5.5 in board width (dimensional 6 in decking allowance for gap), 12 ft board length, 16 in joist spacing, and about two screws per board-foot. Real decks also need beams, posts, footings, ledger details, flashing, railings, and lateral bracing. None of those are fully designed here.</p>
-      <p>Compare sister takeoffs for a <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck when you're sizing up or down. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> when estimating footing mix.</p>
+      <p>Compare sister takeoffs for a <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck when you're sizing up or down. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>, and <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a> for frost depth and tube diameter when estimating footing mix.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>For a rectangular deck with boards running along the length dimension:</p>
@@ -1662,7 +1684,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Is this a 12×12 deck plan or a material list?</h2>
       <p>It's a shopping takeoff, not plans and not a priced bill of materials. Use it to ballpark boards, joists, and screws. Structural sizes still come from current AWC or DCA span tables, the decking brand, and local permits.</p>
       <p>Run live numbers in the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your face width or joist spacing differs from YardTally defaults (5.5 in face, 12 ft stock, 16 in O.C.). Beams, posts, footings, ledgers, railings, and bracing are outside this simplified board-and-joist model.</p>
-      <p>Sibling size lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Footing mix belongs with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> and <a href="/guides/how-many-bags-of-concrete/">bag charts</a>.</p>
+      <p>Sibling size lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Footing mix belongs with the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>; frost depth and tube diameter for 4×4 / 6×6 posts: <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>. Bag charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>Boards run along length; count across width:</p>
@@ -1754,7 +1776,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Is a 12×20 list just a 12×16 scaled up?</h2>
       <p>No. Same takeoff method, but you can't multiply the <a href="/guides/deck-material-list-12x16/">12×16</a> counts by area and call it done. Orientation, stock splices on a 20 ft run, and joist span direction change the math. Use these numbers or set length = 20 and width = 12 in the <a href="/calculators/deck-material-calculator/">deck material calculator</a>.</p>
-      <p>Also compare <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> when you're weighing footprints. Pier concrete still lives on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>.</p>
+      <p>Also compare <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> when you're weighing footprints. Pier concrete still lives on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>; frost line and diameter sizing: <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>.</p>
 
       <h2>Clear assumptions for this material list</h2>
       <ul>
@@ -1803,7 +1825,7 @@ export const guideBodies: Record<string, string> = {
         <li>Choose decking direction; this page’s primary numbers assume boards along 20 ft.</li>
         <li>Run the <a href="/calculators/deck-material-calculator/">deck material calculator</a> with your board width and stock length.</li>
         <li>Size beams and posts from current AWC/DCA span tables or an engineer.</li>
-        <li>Plan footings below frost where required; estimate concrete with the Sonotube tools.</li>
+        <li>Plan footings below frost where required; estimate concrete with the Sonotube tools and read <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>.</li>
         <li>Order fasteners rated for the lumber or composite system.</li>
         <li>Dry-fit patterns (especially butt joints on the 20 ft run), then fasten per the brand diagram.</li>
       </ol>
@@ -2315,7 +2337,7 @@ export const guideBodies: Record<string, string> = {
 
   'how-much-concrete-do-i-need': `      <div class="takeaway"><strong>Key takeaway:</strong> One cubic yard covers about 81&nbsp;sq&nbsp;ft at 4&nbsp;inches thick, or about 54&nbsp;sq&nbsp;ft at 6&nbsp;inches. Three yards cover about 243&nbsp;sq&nbsp;ft at 4&nbsp;inches. Past roughly one yard, ready-mix usually beats mixing bags all day. Stay on bags? Convert with QUIKRETE 1101 yields and the bags guide.</div>
 
-      <p>Searchers type “how much concrete do I need” when they want coverage and a yards-vs-bags decision, not only a bag chart. This page owns that planning view. For pure bag conversion tables, use <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>. For a live takeoff, open the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Thickness norms: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Price the pour with your quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Continuous strip or pad footings: <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>.</p>
+      <p>Searchers type “how much concrete do I need” when they want coverage and a yards-vs-bags decision, not only a bag chart. This page owns that planning view. For pure bag conversion tables, use <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>. For a live takeoff, open the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Thickness norms: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Price the pour with your quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Continuous strip or pad footings: <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Fixed <strong>10-yard</strong> coverage by thickness: <a href="/guides/how-many-sq-ft-10-yards-concrete/">how many sq ft does 10 yards of concrete cover</a>.</p>
 
       <h2>How much will 1 yard of concrete cover?</h2>
       <p>Coverage depends on thickness. One cubic yard is 27 cubic feet. At a uniform 4-inch depth (4÷12 = 1/3&nbsp;ft), area = 27 ÷ (1/3) = 81&nbsp;sq&nbsp;ft. At 6&nbsp;inches, the same yard covers 54&nbsp;sq&nbsp;ft. At 5&nbsp;inches you get about 64.8&nbsp;sq&nbsp;ft. Those are flat, even pours with no thickened edges or steps.</p>
@@ -2382,7 +2404,7 @@ export const guideBodies: Record<string, string> = {
       </ul>
   `,
 
-  'sonotube-footing-and-depth': `      <div class="takeaway"><strong>Key takeaway:</strong> A Sonotube is a cardboard form. For many deck posts the concrete poured inside the tube <em>is</em> the footing, so you do not automatically pour a separate pad under every tube—local frost depth, soil bearing, and the permit still control diameter and depth. QUIKRETE’s deck-footing steps say footings typically must extend below frost. A 12-inch tube needs about <strong>two 80&nbsp;lb bags per foot</strong> before waste (~six bags for a 4&nbsp;ft tube after 5% waste).</div>
+  'sonotube-footing-and-depth': `      <div class="takeaway"><strong>How deep should a Sonotube be?</strong> Dig to <em>local frost depth</em> (your AHJ’s fill-in on IRC Table R301.2)—not a tube catalog length. Footings typically must extend below frost; many warm sites still keep the IRC-style 12&nbsp;in minimum below undisturbed ground when frost is shallow. A 12-inch tube needs about <strong>two 80&nbsp;lb bags per foot</strong> before waste. Confirm depth with the building department before you cut cardboard.</div>
 
       <p><strong>This guide vs the calculator:</strong> Use this page for frost-line depth, tube diameter sizing, and whether you need a pad or bell under the form. Use the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> when you already know diameter × height × count and need live πr²h yards and bags (including mixed sizes). Quantity “how much concrete in a Sonotube?” resolves on the calculator—the old guide URL 301s there. Still need a pier count from deck size and spacing? Start with the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Continuous strip or pad footings under walls belong on the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>, not this tube page.</p>
 
@@ -2418,6 +2440,22 @@ export const guideBodies: Record<string, string> = {
       </div>
       <p>Example: 12″ × 4 ft → 0.785 × 4 ≈ 3.14 cu ft → six 80 lb bags before waste (ceil(3.14 ÷ 0.60)). With the calculator’s default 5% waste, the same pour still rounds to six 80 lb bags. Enter diameter, height, and pier count on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a> for live totals.</p>
 
+      <h2>Sonotube size for 4×4 and 6×6 posts</h2>
+      <p><strong>Common DIY practice—not a code table and not a structural design.</strong> Local frost depth, soil bearing, tributary load, and the permit control diameter. Many backyard decks use a tube diameter larger than the post so the post base connector sits on the pier with cover around the hardware. When in doubt, follow the plan or ask the building department—don’t upsize from a forum photo.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>Sonotube Size for 4×4 &amp; 6×6 Posts — common planning diameters (practice only; confirm local code)</caption>
+        <thead>
+          <tr><th>Post (nominal)</th><th>Common planning tube Ø</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>4×4</td><td>often 8–12&quot;</td><td>8&quot; shows up on light loads / some handouts; 10–12&quot; is a frequent DIY choice for deck piers—verify permit</td></tr>
+          <tr><td>6×6</td><td>often 10–12&quot;+</td><td>Larger tributary areas and 6×6 posts commonly want more bearing; some details go wider with a bell/pad</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Bags still come from inside diameter × height. A 12&quot; tube is about two 80&nbsp;lb bags per foot before waste (QUIKRETE 1101). Run live totals on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>. Wider bearing than the tube? See <a href="/guides/sonotube-bell-spread-footing/">Sonotube bell &amp; spread footing volume</a> for frustum planning math only.</p>
+
       <h2>Do I need a footing under a Sonotube?</h2>
       <p>Often, no separate “footing under the tube” is required because the poured pier itself is the footing. The tube shapes the column; the concrete bears on firm soil at the bottom of the hole. Some jobs still use a wider poured bell, a Bigfoot-style base form, or a pad poured first with the tube set into plastic concrete when soil is weak or the post carries a large tributary area.</p>
       <p>Building departments care about bearing area and frost depth, not the brand printed on the cardboard. Lake County, Indiana’s deck handout (citing IRC-style deck footing language) notes posts can sit on concrete columns such as Sonotube pours, and it points readers to minimum footing sizes and frost depth. Your county’s table may differ. Pull the local deck footing sheet before you dig a grid of holes from a forum sketch.</p>
@@ -2432,7 +2470,7 @@ export const guideBodies: Record<string, string> = {
       <p><strong>These are illustrative planning bands</strong> drawn from commonly adopted local figures—not a permit depth and not a substitute for your AHJ’s Table R301.2 entry. Counties next door can differ by a foot. Confirm before you order tubes or bags.</p>
       <div class="table-scroll">
       <table>
-        <caption>Illustrative frost / footing depth bands by US region (confirm local code)</caption>
+        <caption>Frost Depth by US State/Region — illustrative planning bands only (confirm local code / IRC Table R301.2)</caption>
         <thead>
           <tr><th>US region (examples)</th><th>Typical adopted range</th><th>How to use this</th></tr>
         </thead>
@@ -2516,7 +2554,7 @@ export const guideBodies: Record<string, string> = {
         <li><strong>Weight per foot</strong> = weight ÷ length_ft</li>
       </ul>
       <p>Kiln-dried planning density ≈ specific gravity × 62.4 × 1.12 (about 12% moisture), using Wood Handbook SG values. Green or freshly treated stock needs a wetter density—southern pine green is published near 53 lb/cu ft for loblolly-class material.</p>
-      <p>Live inputs live on the <a href="/calculators/lumber-calculator/">lumber weight calculator</a> (same page as board feet). This guide is the chart.</p>
+      <p>Live inputs live on the <a href="/calculators/lumber-calculator/">lumber weight calculator</a> (same page as board feet). This guide is the softwood species chart. Pressure-treated wet vs dry stick tables: <a href="/guides/pressure-treated-lumber-weight/">pressure-treated lumber weight</a>.</p>
 
       <h2>What are the actual sizes for 2×4, 2×6, 2×8, and 4×4?</h2>
       <p>American Softwood Lumber Standard (PS 20) dressed sizes for common framing:</p>
@@ -2647,6 +2685,698 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://www.fpl.fs.usda.gov/documnts/fplgtr/fpl_gtr282.pdf" rel="noopener noreferrer">USDA Forest Service – Wood Handbook FPL-GTR-282</a> (updated Wood Handbook edition; same SG / density basis)</li>
         <li><a href="https://alsc.org/greenbook%20collection/ps20.pdf" rel="noopener noreferrer">ALSC – PS 20 American Softwood Lumber Standard</a> (dressed sizes; board measure)</li>
         <li><a href="https://www.ecfr.gov/current/title-7/subtitle-B/chapter-XI/part-1217/subpart-A/subject-group-ECFR2f9f8517fff2bc4/section-1217.4" rel="noopener noreferrer">eCFR – 7 CFR 1217.4 Board foot</a></li>
+      </ul>
+  `,
+  'concrete-for-12x12-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×12&nbsp;ft slab at 4&nbsp;inches is about 1.78&nbsp;cu&nbsp;yd (48&nbsp;cu&nbsp;ft) before waste. With YardTally’s 10% waste factor, plan on roughly 89 bags of 80&nbsp;lb mix or 118 bags of 60&nbsp;lb mix. At 6&nbsp;inches you’re near 2.67&nbsp;cu&nbsp;yd before waste (~132 / 176 bags). Gravel base is a separate order.</div>
+
+      <p>This page owns the 12×12 footprint chart. For live yards and bags on any size, open the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Price the pour with your plant or shelf quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Smaller 10×10 pads: <a href="/guides/concrete-for-10x10-slab/">concrete for a 10×10 slab</a>. Related sizes: <a href="/guides/concrete-for-20x20-slab/">20×20</a> and <a href="/guides/concrete-for-12x20-slab/">12×20</a>.</p>
+      <figure class="diagram">
+        <img src="/diagrams/slab-dimensions.svg" width="960" height="540" alt="Diagram of a rectangular concrete slab showing length, width and thickness" loading="lazy" />
+      </figure>
+
+      <h2>How much concrete for a 12×12 slab at 4 inches?</h2>
+      <p>You’re looking at 48&nbsp;cu&nbsp;ft—1.78&nbsp;cu&nbsp;yd—before waste. Fold in YardTally’s 10% and you’re at 52.8&nbsp;cu&nbsp;ft. That’s ceil(52.8 ÷ 0.60) = 89 bags of 80&nbsp;lb mix or ceil(52.8 ÷ 0.45) = 118 bags of 60&nbsp;lb. Those yields track QUIKRETE Concrete Mix No. 1101 and Sakrete High Strength planning numbers. Still: check the label on the bags in the cart.</p>
+      <p><strong>Volume (cu&nbsp;ft) = 12 × 12 × (thickness_inches ÷ 12).</strong> Yards = cu&nbsp;ft ÷ 27. With waste: bags = ceil(cu&nbsp;ft × 1.10 ÷ yield). At 4&nbsp;inches, thickness in feet is 4÷12 ≈ 0.333&nbsp;ft, so volume = 144 × 0.333 = 48&nbsp;cu&nbsp;ft.</p>
+
+      <h2>How much concrete for a 12×12 slab at 6 inches?</h2>
+      <p>About 72&nbsp;cu&nbsp;ft or 2.67&nbsp;cu&nbsp;yd before waste. With 10% waste (79.2&nbsp;cu&nbsp;ft), expect roughly 132 bags of 80&nbsp;lb mix or 176 bags of 60&nbsp;lb mix. At that bag count, price a short-load ready-mix truck against all-day mixing if a chute can reach the pad. Most crews stop bagging somewhere past one cubic yard when access is decent.</p>
+
+      <h2>12×12 slab chart (with 10% waste)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>12×12 ft slab volume and approximate bags with 10% waste</caption>
+        <thead><tr><th>Thickness</th><th>Cu ft</th><th>Cu yd</th><th>80 lb bags (+10%)</th><th>60 lb bags (+10%)</th></tr></thead>
+        <tbody>
+          <tr><td>4&quot;</td><td>48.0</td><td>1.78</td><td>~89</td><td>~118</td></tr>
+          <tr><td>5&quot;</td><td>60.0</td><td>2.22</td><td>~110</td><td>~147</td></tr>
+          <tr><td>6&quot;</td><td>72.0</td><td>2.67</td><td>~132</td><td>~176</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>5&quot; row: 12 × 12 × (5÷12) = 60&nbsp;cu&nbsp;ft before waste → 66&nbsp;cu&nbsp;ft with 10% → ceil(66÷0.60)=110 of the 80&nbsp;lb bags. Same math as the calculator.</p>
+
+      <h2>Materials vs installed cost for a 12×12 slab (planning bands only)</h2>
+      <p>A 12×12 pad is 144&nbsp;sq&nbsp;ft. <strong>These dollar bands are labeled planning ranges—not local bids and not YardTally market research.</strong> Paste your plant ticket and contractor quote into the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>; that tool uses the prices you enter.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>12×12 (144 sq ft) — labeled planning cost bands (not bids)</caption>
+        <thead><tr><th>Scope</th><th>Planning $/sq ft</th><th>Rough total band</th><th>What it usually covers</th></tr></thead>
+        <tbody>
+          <tr><td>Materials-only</td><td>~$2.50–$4.50</td><td>~$360–$650</td><td>Concrete (and sometimes base/steel if you fold those quotes in)</td></tr>
+          <tr><td>Installed (contractor)</td><td>~$7–$13</td><td>~$1,000–$1,870</td><td>Labor + finish + typical job overhead; site and market move this hard</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Short-load fees, pumping, excavation, and thickened edges can push a “small” patio ticket past the materials band fast. I’d call two plants for today’s $/yd and minimum load before deciding bags vs truck.</p>
+
+      <h2>How do I order concrete for a 12×12 pad?</h2>
+      <p>Measure the formed length and width, lock the slab thickness, convert to cubic feet, add about 10% waste, then divide by bag yield or call for ready-mix yards. Order gravel as a second line item. Forms, joints, and any thickened edges aren’t free volume.</p>
+      <ol>
+        <li>Confirm finished slab size and thickness (many patios and shed pads use about 4&nbsp;inches over compacted base; heavier loads may call for thicker—confirm locally).</li>
+        <li>Build and brace forms so they don’t belly out when you place concrete.</li>
+        <li>Compute volume: length × width × (thickness ÷ 12). For 12×12×4&quot;, that is 48&nbsp;cu&nbsp;ft.</li>
+        <li>Multiply by 1.10 for waste, then divide by 0.60 (80&nbsp;lb) or 0.45 (60&nbsp;lb) and round up, or quote ready-mix in yards (~1.96&nbsp;cu&nbsp;yd after 10% at 4&quot;).</li>
+        <li>Order gravel base separately. Keep water, tools, and helpers staged before the first bag opens.</li>
+      </ol>
+
+      <h2>Worked example: 12×12×4&quot; with base</h2>
+      <p>Concrete: 48&nbsp;cu&nbsp;ft (1.78&nbsp;cu&nbsp;yd) before waste → 52.8&nbsp;cu&nbsp;ft with 10% → eighty-nine 80&nbsp;lb bags. If you also place 4&nbsp;inches of compacted gravel under the slab, gravel volume before waste is also 48&nbsp;cu&nbsp;ft (1.78&nbsp;cu&nbsp;yd). With a 10% compaction allowance ≈ 1.96&nbsp;cu&nbsp;yd. Confirm density with your yard when converting to tons—use the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
+
+      <h2>Bags or a short-load truck?</h2>
+      <p>A 12×12 at 4&nbsp;inches with waste is already past one and a half cubic yards. That’s a long day with a wheelbarrow and bags if you’re working alone. Call the plant about short-load fees before you assume a truck is automatically more expensive. Access matters: if the chute can’t reach, bags or a trailer mixer may still win.</p>
+      <p>Either way, gravel base is a separate order. Don’t fold base depth into the concrete thickness field on the calculator or you’ll buy the wrong thing twice.</p>
+
+      <h2>Should I thicken the edges?</h2>
+      <p>Many patio and shed pads keep a 4-inch field and thicken the perimeter a few inches where the load sits on frost-prone ground. That edge detail adds volume the flat L×W×D math misses. Measure the thickened strip separately (or treat the whole pad as the thicker depth if you want a simple overbuy), then convert with the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Local frost depth and soil still set the real detail—this is planning math, not a footing design.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Form carefully. Bowed forms steal concrete and ruin edges.</li>
+        <li>Plan control joints. Local practice varies; don’t invent a spacing rule from this volume chart.</li>
+        <li>Dampening the subgrade helps in hot weather. Avoid standing puddles.</li>
+        <li>Order extra bags for steps or thickened edges. They aren’t in the flat 12×12 chart.</li>
+      </ul>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Forgetting waste and finishing one corner short.</li>
+        <li>Including gravel depth inside the concrete thickness input.</li>
+        <li>Using post-hole bag charts for a rectangular patio.</li>
+        <li>Pouring on uncompacted fill that later settles and cracks the slab.</li>
+        <li>Treating the $2.50–$4.50 / $7–$13 bands as a contractor bid for your address.</li>
+      </ul>
+
+      <p>Round up a little. Running short on a patio corner costs more than the spare bag. Thickness norms: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Coverage planning (“how far does a yard go?”): <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf" rel="noopener noreferrer">QUIKRETE Concrete Mix (No. 1101) data sheet – bag yields</a></li>
+        <li><a href="https://www.sakrete.com/wp-content/uploads/2024/01/Sakrete-High-Strength-Concrete-Mix-TDS.pdf" rel="noopener noreferrer">Sakrete High Strength Concrete Mix TDS – bag yields</a></li>
+      </ul>
+  `,
+  'concrete-for-20x20-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A 20×20&nbsp;ft slab at 4&nbsp;inches is about 4.94&nbsp;cu&nbsp;yd (133.3&nbsp;cu&nbsp;ft) before waste. With YardTally’s 10% waste factor, plan on roughly 245 bags of 80&nbsp;lb mix or 326 bags of 60&nbsp;lb mix—ready-mix for almost every crew. At 6&nbsp;inches you’re near 7.41&nbsp;cu&nbsp;yd before waste (~367 / 489 bags).</div>
+
+      <p>This page owns the 20×20 footprint. Live takeoffs: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Pricing with your quotes: <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Sibling size charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>.</p>
+      <figure class="diagram">
+        <img src="/diagrams/slab-dimensions.svg" width="960" height="540" alt="Diagram of a rectangular concrete slab showing length, width and thickness" loading="lazy" />
+      </figure>
+
+      <h2>How much concrete for a 20×20 slab at 4 inches?</h2>
+      <p>Volume = 20 × 20 × (4÷12) = 133.33&nbsp;cu&nbsp;ft ≈ 4.94&nbsp;cu&nbsp;yd before waste. With 10% waste you’re at 146.67&nbsp;cu&nbsp;ft. That’s ceil(146.67 ÷ 0.60) = 245 bags of 80&nbsp;lb mix or ceil(146.67 ÷ 0.45) = 326 bags of 60&nbsp;lb. QUIKRETE 1101 / Sakrete standard-mix yields of about 0.60 and 0.45&nbsp;cu&nbsp;ft per bag drive those counts—confirm the bag you buy.</p>
+      <p>Bagging a 20×20 at 4&nbsp;inches is a multi-day ordeal and a cold-joint risk if you can’t place continuous concrete. Call the plant about short-load vs full-load fees and whether a pump or wheelbarrow run fits the site.</p>
+
+      <h2>How much concrete for a 20×20 slab at 6 inches?</h2>
+      <p>About 200&nbsp;cu&nbsp;ft or 7.41&nbsp;cu&nbsp;yd before waste. With 10% waste (220&nbsp;cu&nbsp;ft), expect roughly 367 bags of 80&nbsp;lb mix or 489 bags of 60&nbsp;lb mix. That’s a truck (or two) conversation, not a weekend bag marathon. Round the ready-mix order up to the next quarter yard when the plant bills that way—shorting a garage or large patio corner is expensive.</p>
+
+      <h2>20×20 slab chart (with 10% waste)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>20×20 ft slab volume and approximate bags with 10% waste</caption>
+        <thead><tr><th>Thickness</th><th>Cu ft</th><th>Cu yd</th><th>80 lb bags (+10%)</th><th>60 lb bags (+10%)</th></tr></thead>
+        <tbody>
+          <tr><td>4&quot;</td><td>133.3</td><td>4.94</td><td>~245</td><td>~326</td></tr>
+          <tr><td>5&quot;</td><td>166.7</td><td>6.17</td><td>~306</td><td>~408</td></tr>
+          <tr><td>6&quot;</td><td>200.0</td><td>7.41</td><td>~367</td><td>~489</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Materials vs installed cost for a 20×20 slab (planning bands only)</h2>
+      <p>A 20×20 pad is 400&nbsp;sq&nbsp;ft. <strong>Dollar figures below are labeled planning ranges—not bids.</strong> The <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a> multiplies volume by the $/yd or $/bag <em>you</em> type in.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>20×20 (400 sq ft) — labeled planning cost bands (not bids)</caption>
+        <thead><tr><th>Scope</th><th>Planning $/sq ft</th><th>Rough total band</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Materials-only</td><td>~$2.50–$4.50</td><td>~$1,000–$1,800</td><td>Concrete-heavy; base/steel/forms are extra unless you paste those quotes in</td></tr>
+          <tr><td>Installed (contractor)</td><td>~$7–$13</td><td>~$2,800–$5,200</td><td>Access, finish, and reinforcement move this hard—get written quotes</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Pumping around a fence, poor truck access, or a stamped finish can sit above the installed band. Site prep (excavation, haul-off, gravel) often rivals the concrete line on a large pad—don’t bury those costs inside “$/sq ft folklore.”</p>
+
+      <h2>How do I order concrete for a 20×20 pad?</h2>
+      <ol>
+        <li>Lock length, width, and thickness on the formed pad—not the rough excavation.</li>
+        <li>Compute cu&nbsp;ft = L × W × (thickness_in ÷ 12); yards = cu&nbsp;ft ÷ 27.</li>
+        <li>Add ~10% waste (YardTally default) for spillage and uneven subgrade.</li>
+        <li>Call two batch plants for today’s $/yd, minimum load, and short-load/pump fees; paste the better ticket into the slab cost calculator.</li>
+        <li>Order gravel base as a separate takeoff with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</li>
+      </ol>
+      <p>At 4&nbsp;inches with 10% waste you’re ordering about 5.43&nbsp;cu&nbsp;yd of concrete (146.67÷27). At 6&nbsp;inches with 10% waste you’re near 8.15&nbsp;cu&nbsp;yd. Tell the dispatcher the pour is continuous so they don’t split loads without a plan for cold joints.</p>
+
+      <h2>Worked example: 20×20×4&quot;</h2>
+      <p>Raw volume 133.33&nbsp;cu&nbsp;ft (4.94&nbsp;cu&nbsp;yd). ×1.10 → 146.67&nbsp;cu&nbsp;ft → 245 × 80&nbsp;lb bags if you stayed on bags (you won’t). Ready-mix path: ~5.43&nbsp;cu&nbsp;yd after waste. If your plant quote is $180/yd materials-only with $0 add-ons in the calculator, materials ≈ $977 before you add base, steel, forms, or labor—replace $180 with your real ticket.</p>
+
+      <h2>Control joints and pour logistics</h2>
+      <p>Large pads need a joint plan before the truck shows up. Local practice and slab use drive spacing—this volume page won’t invent a spacing rule. Stage screeds, bull floats, and finishers so you’re not chasing a truck with two people on a 400&nbsp;sq&nbsp;ft field. Hot weather shortens working time; cold weather slows set—plan accordingly.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Compact the base in lifts. Soft spots telegraph through a big slab.</li>
+        <li>Brace forms harder than you think. A belly on a 20&nbsp;ft run shows forever.</li>
+        <li>Thickened edges and steps are extra volume—sketch them before you order.</li>
+        <li>Rebar or mesh takeoffs belong on the <a href="/calculators/rebar-calculator/">rebar calculator</a> when the detail calls for steel.</li>
+      </ul>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Assuming bags are “cheaper” without pricing labor and cold-joint risk.</li>
+        <li>Ordering exact yards with 0% waste on an uneven grade.</li>
+        <li>Mixing gravel depth into the concrete thickness field.</li>
+        <li>Treating $7–$13/sq ft as a guaranteed installed price for your city.</li>
+      </ul>
+
+      <p>Thickness guide: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Yard coverage tables: <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a> and <a href="/guides/how-many-sq-ft-10-yards-concrete/">how many sq ft 10 yards covers</a>.</p>
+
+      
+      <h2>How does a 20×20 compare to smaller pads?</h2>
+      <p>A 20×20 at 4&nbsp;inches (~4.94&nbsp;cu&nbsp;yd before waste) is roughly four times a 10×10 (~1.23&nbsp;cu&nbsp;yd) and about 2.8× a 12×12 (~1.78&nbsp;cu&nbsp;yd). Bag counts scale the same way after waste. Sister charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, and <a href="/guides/concrete-for-12x20-slab/">12×20</a>. Price any of them with the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a> once you have a plant ticket.</p>
+      <p>At this footprint I would not plan an all-bag pour unless access blocks a truck. Call two plants for short-load fees, then compare bag mode vs ready-mix mode with your real shelf prices. Rebar or mesh, if required, still comes from the drawings—estimate sticks with the <a href="/calculators/rebar-calculator/">rebar calculator</a> after spacing is known.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf" rel="noopener noreferrer">QUIKRETE Concrete Mix (No. 1101) data sheet – bag yields</a></li>
+        <li><a href="https://www.sakrete.com/wp-content/uploads/2024/01/Sakrete-High-Strength-Concrete-Mix-TDS.pdf" rel="noopener noreferrer">Sakrete High Strength Concrete Mix TDS – bag yields</a></li>
+      </ul>
+  `,
+  'concrete-for-12x20-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×20&nbsp;ft slab at 4&nbsp;inches is about 2.96&nbsp;cu&nbsp;yd (80&nbsp;cu&nbsp;ft) before waste. With YardTally’s 10% waste factor, plan on roughly 147 bags of 80&nbsp;lb mix or 196 bags of 60&nbsp;lb mix. At 6&nbsp;inches you’re near 4.44&nbsp;cu&nbsp;yd before waste (~220 / 294 bags). That’s usually a short-load truck conversation.</div>
+
+      <p>This page owns the 12×20 rectangle (240&nbsp;sq&nbsp;ft). Live calculator: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Cost with your quotes: <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Nearby size charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
+      <figure class="diagram">
+        <img src="/diagrams/slab-dimensions.svg" width="960" height="540" alt="Diagram of a rectangular concrete slab showing length, width and thickness" loading="lazy" />
+      </figure>
+
+      <h2>How much concrete for a 12×20 slab at 4 inches?</h2>
+      <p>Volume = 12 × 20 × (4÷12) = 80&nbsp;cu&nbsp;ft ≈ 2.96&nbsp;cu&nbsp;yd before waste. With 10% waste you’re at 88&nbsp;cu&nbsp;ft. That’s ceil(88 ÷ 0.60) = 147 bags of 80&nbsp;lb mix or ceil(88 ÷ 0.45) = 196 bags of 60&nbsp;lb. Yields follow QUIKRETE 1101 / Sakrete planning numbers of about 0.60 and 0.45&nbsp;cu&nbsp;ft—read the bag you actually buy.</p>
+      <p>A 12×20 is a common patio and small garage-bay size. You’re past two cubic yards with waste, so ready-mix usually wins on labor if the truck can reach. Bags still work when access is terrible—just price the labor honestly.</p>
+
+      <h2>How much concrete for a 12×20 slab at 6 inches?</h2>
+      <p>About 120&nbsp;cu&nbsp;ft or 4.44&nbsp;cu&nbsp;yd before waste. With 10% waste (132&nbsp;cu&nbsp;ft), expect roughly 220 bags of 80&nbsp;lb mix or 294 bags of 60&nbsp;lb mix. After waste you’re near 4.89&nbsp;cu&nbsp;yd of ready-mix. Ask about short-load fees before you assume bags are cheaper.</p>
+
+      <h2>12×20 slab chart (with 10% waste)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>12×20 ft slab volume and approximate bags with 10% waste</caption>
+        <thead><tr><th>Thickness</th><th>Cu ft</th><th>Cu yd</th><th>80 lb bags (+10%)</th><th>60 lb bags (+10%)</th></tr></thead>
+        <tbody>
+          <tr><td>4&quot;</td><td>80.0</td><td>2.96</td><td>~147</td><td>~196</td></tr>
+          <tr><td>5&quot;</td><td>100.0</td><td>3.70</td><td>~184</td><td>~245</td></tr>
+          <tr><td>6&quot;</td><td>120.0</td><td>4.44</td><td>~220</td><td>~294</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Materials vs installed cost for a 12×20 slab (planning bands only)</h2>
+      <p>A 12×20 pad is 240&nbsp;sq&nbsp;ft. <strong>These are labeled planning ranges—not bids.</strong> Run your numbers on the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>.</p>
+      <div class="table-scroll">
+      <table>
+        <caption>12×20 (240 sq ft) — labeled planning cost bands (not bids)</caption>
+        <thead><tr><th>Scope</th><th>Planning $/sq ft</th><th>Rough total band</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Materials-only</td><td>~$2.50–$4.50</td><td>~$600–$1,080</td><td>Concrete line; add base/steel/forms from real quotes</td></tr>
+          <tr><td>Installed (contractor)</td><td>~$7–$13</td><td>~$1,680–$3,120</td><td>Finish, access, and site prep move this—get written numbers</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Short-load premiums hit this size hard because you’re often above a minimum yardage but still “small” to the plant. Pumping around a house can cost more than the extra concrete on the ticket. Paste those fees into the calculator’s delivery/add-on fields.</p>
+
+      <h2>How do I order concrete for a 12×20 pad?</h2>
+      <ol>
+        <li>Confirm formed 12×20 (or measure the actual form—don’t trust the sketch if forms moved).</li>
+        <li>Pick thickness; many patios use ~4&nbsp;inches over compacted base—local use and code still win.</li>
+        <li>Compute 12 × 20 × (thickness_in ÷ 12), add 10% waste, convert to yards or bags.</li>
+        <li>Order gravel separately; estimate with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</li>
+        <li>Stage tools and helpers before the truck or first bag arrives.</li>
+      </ol>
+
+      <h2>Worked example: 12×20×4&quot;</h2>
+      <p>Raw volume 80&nbsp;cu&nbsp;ft (2.96&nbsp;cu&nbsp;yd). ×1.10 → 88&nbsp;cu&nbsp;ft → 147 × 80&nbsp;lb bags. Ready-mix after waste ≈ 3.26&nbsp;cu&nbsp;yd. If your plant quotes $170/yd materials-only with $75 short-load fee and $0 other add-ons, paste those into the cost calculator rather than multiplying folklore $/sq ft by 240.</p>
+      <p>Same footprint at 6&nbsp;inches: 120&nbsp;cu&nbsp;ft → 132&nbsp;cu&nbsp;ft with waste → 220 × 80&nbsp;lb bags or ~4.89&nbsp;cu&nbsp;yd ready-mix. The thickness jump costs real yards—compare both on the volume tool before you lock a quote.</p>
+
+      <h2>Orientation and access tips</h2>
+      <p>A 12×20 can sit as a patio off a door, a shed pad, or a single-car bay stub. The long dimension decides chute reach. Walk the path the truck or wheelbarrows will take before you order. Soft lawn + loaded barrows = ruts and angry neighbors; plywood paths help.</p>
+      <p>If you’re comparing this rectangle to a square 12×12 or a big 20×20, the formula doesn’t change—only L×W. Keep sibling charts bookmarked so you don’t re-derive bag counts from scratch every weekend.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Form the long sides straight. A 20&nbsp;ft bow shows in the finished edge.</li>
+        <li>Plan control joints on a large patio before the pour—local practice, not a forum default.</li>
+        <li>Thickened edges add volume the flat chart misses.</li>
+        <li>Damp subgrade in heat; no puddles.</li>
+      </ul>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Ordering 3.00&nbsp;cu&nbsp;yd exact with zero waste on an uneven dig.</li>
+        <li>Using the 12×12 bag chart for a 12×20 pad.</li>
+        <li>Folding gravel depth into concrete thickness.</li>
+        <li>Calling the $2.50–$4.50 / $7–$13 bands a contractor price.</li>
+      </ul>
+
+      <p>More thickness context: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Coverage: <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>.</p>
+
+      
+      <h2>Orientation and thickened edges on a 12×20</h2>
+      <p>Length and width only matter for volume when thickness is uniform—12×20 and 20×12 are the same 240&nbsp;sq&nbsp;ft pad. Orientation still matters for forms, joints, and chute reach. If one long edge sits against a house, plan how the truck or pump will place without walking through the pour.</p>
+      <p>Compare sister size pages for <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, and <a href="/guides/concrete-for-20x20-slab/">20×20</a>. Live any-size math: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Dollars from your quotes: <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>. Thickness norms: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf" rel="noopener noreferrer">QUIKRETE Concrete Mix (No. 1101) data sheet – bag yields</a></li>
+        <li><a href="https://www.sakrete.com/wp-content/uploads/2024/01/Sakrete-High-Strength-Concrete-Mix-TDS.pdf" rel="noopener noreferrer">Sakrete High Strength Concrete Mix TDS – bag yields</a></li>
+      </ul>
+  `,
+  'paint-for-12x12-room': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×12×8&nbsp;ft room needs about <strong>334&nbsp;sq&nbsp;ft</strong> of wall paint after one door and two windows—roughly <strong>0.95&nbsp;gal for one coat</strong> or <strong>1.91&nbsp;gal for two coats</strong> at 350&nbsp;sq&nbsp;ft/gal. Ceiling is a separate 144&nbsp;sq&nbsp;ft line (~0.41 / 0.82&nbsp;gal). Behr’s published interior band is about 250–400&nbsp;sq&nbsp;ft/gal; YardTally defaults to 350.</div>
+
+      <p>This page owns the 12×12 bedroom / office takeoff. General coverage math and more room sizes live in <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>. Live inputs: <a href="/calculators/paint-calculator/">paint calculator</a>. Sibling size: <a href="/guides/paint-for-12x14-room/">paint for a 12×14 room</a>.</p>
+
+      <h2>How much wall paint for a 12×12 room?</h2>
+      <p>Wall area = 2 × (length + width) × height = 2 × (12 + 12) × 8 = <strong>384&nbsp;sq&nbsp;ft</strong> before openings. YardTally’s planning deductions are about 20&nbsp;sq&nbsp;ft per door and 15&nbsp;sq&nbsp;ft per window. One door + two windows ≈ 50&nbsp;sq&nbsp;ft → <strong>334&nbsp;sq&nbsp;ft paintable</strong>.</p>
+      <p>Gallons = paintable × coats ÷ coverage. At 350&nbsp;sq&nbsp;ft/gal: one coat ≈ 334÷350 ≈ <strong>0.95&nbsp;gal</strong>; two coats ≈ <strong>1.91&nbsp;gal</strong>. Buy <strong>two gallons</strong> of the same tint batch for walls so touch-ups match. If your can sits near 300&nbsp;sq&nbsp;ft/gal (texture or big color change), two coats need (334×2)÷300 ≈ 2.23&nbsp;gal—round up to three.</p>
+
+      <h2>Do I include the ceiling?</h2>
+      <p>Not in the wall total. Ceiling area = 12 × 12 = <strong>144&nbsp;sq&nbsp;ft</strong>. At 350&nbsp;sq&nbsp;ft/gal that’s about <strong>0.41&nbsp;gal for one coat</strong> or <strong>0.82&nbsp;gal for two</strong>. Ceiling paint is usually a different product and sheen—order it as its own line so wall gallons stay honest.</p>
+
+      <h2>12×12 paint chart @ 350 sq ft/gal</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>12×12×8 room — gallons at 350 sq ft/gal (1 door + 2 windows on walls)</caption>
+        <thead><tr><th>Surface</th><th>Sq ft</th><th>1 coat</th><th>2 coats</th><th>Buy (same tint)</th></tr></thead>
+        <tbody>
+          <tr><td>Walls (paintable)</td><td>334</td><td>~0.95</td><td>~1.91</td><td>2 gal</td></tr>
+          <tr><td>Ceiling</td><td>144</td><td>~0.41</td><td>~0.82</td><td>1 gal</td></tr>
+          <tr><td>Walls + ceiling (same paint)</td><td>478</td><td>~1.37</td><td>~2.73</td><td>3 gal</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Most people don’t use the same can on walls and ceiling. Keep the rows separate unless you truly bought one product for both.</p>
+
+      <h2>What if coverage isn’t 350?</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>334 sq ft paintable walls — gallons by label coverage and coats</caption>
+        <thead><tr><th>Coverage (sq ft/gal)</th><th>1 coat</th><th>2 coats</th></tr></thead>
+        <tbody>
+          <tr><td>250 (Behr low end / rough)</td><td>1.34</td><td>2.67</td></tr>
+          <tr><td>300</td><td>1.11</td><td>2.23</td></tr>
+          <tr><td>350 (YardTally default)</td><td>0.95</td><td>1.91</td></tr>
+          <tr><td>400 (smooth, primed)</td><td>0.84</td><td>1.67</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Behr lists about <strong>250–400&nbsp;sq&nbsp;ft per gallon per coat</strong> for several ULTRA and PREMIUM PLUS interior products. Smooth, primed drywall lands toward the high end; porous or dramatic color changes sit low. Override the calculator coverage field with the number on <em>your</em> can.</p>
+
+      <h2>Step-by-step for a 12×12</h2>
+      <ol>
+        <li>Measure length, width, and ceiling height (use actual height if it’s not 8&nbsp;ft).</li>
+        <li>Count doors and windows; measure odd openings (patio doors, picture windows).</li>
+        <li>Wall area = 2×(L+W)×H; subtract openings; multiply by coats; divide by coverage.</li>
+        <li>Ceiling = L×W × coats ÷ coverage as a separate line.</li>
+        <li>Round up to whole containers from one tint batch; add primer if the label calls for it.</li>
+      </ol>
+      <p>Run the same numbers in the <a href="/calculators/paint-calculator/">paint calculator</a> to match Vitest math. More room sizes and bathroom notes: <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>.</p>
+
+      <h2>Worked example: dark-to-light refresh</h2>
+      <p>Same 334&nbsp;sq&nbsp;ft walls, two finish coats, but the can’s realistic coverage for a big hue swing is closer to 300&nbsp;sq&nbsp;ft/gal. Gallons ≈ (334×2)÷300 ≈ 2.23. Buy three gallons of wall color plus the primer the label wants. Skipping primer to “save a gallon” usually costs a third finish coat instead.</p>
+
+      <h2>Trim and doors</h2>
+      <p>Don’t dump trim into the wall total. Count door faces and linear feet of trim, then use an enamel product with its own coverage. A 12×12 with one hollow-core door and typical base/case is often a quart-to-gallon enamel budget—measure rather than guess from the wall chart.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Buy wall paint from one tint batch. Mid-wall color shifts are ugly.</li>
+        <li>Sample pots test color; they don’t replace gallon math.</li>
+        <li>Textured ceilings drink more than smooth drywall—use the low end of the label range.</li>
+        <li>Closets: measure if the color differs; skip if you’re leaving them alone.</li>
+      </ul>
+
+      <h2>9 ft ceilings and closets</h2>
+      <p>If the room is 12×12 with 9&nbsp;ft walls, wall area before openings becomes 2×(12+12)×9 = 432&nbsp;sq&nbsp;ft. After the same 50&nbsp;sq&nbsp;ft of openings you’re at 382&nbsp;sq&nbsp;ft paintable—about 1.09&nbsp;gal / 2.18&nbsp;gal at 350. Don’t keep the 8&nbsp;ft chart when the tape says nine. Walk-in closets sharing the bedroom color should get their own perimeter pass so you don’t under-tint the batch.</p>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Ordering “one gallon for the room” without coats or openings.</li>
+        <li>Subtracting cabinets you plan to paint.</li>
+        <li>Mixing ceiling sq ft into the wall calculator.</li>
+        <li>Ignoring the coverage printed on the can you actually bought.</li>
+      </ul>
+
+      
+      <h2>Ceiling, trim, and accent walls on a 12×12</h2>
+      <p>Ceiling paint is length × width = 144&nbsp;sq&nbsp;ft for this room—buy that as a separate product. At 350&nbsp;sq&nbsp;ft/gal, one coat of ceiling is about 0.41&nbsp;gal; two coats about 0.82&nbsp;gal. Trim and doors are usually measured later in linear feet or as a small enamel budget once walls are ordered.</p>
+      <p>An accent wall on the 12&nbsp;ft side (no openings) is 12 × 8 = 96&nbsp;sq&nbsp;ft. Two coats at 350 need about 0.55&nbsp;gal—one gallon of the accent tint usually covers it with touch-up left. Full room method and brand coverage bands live on <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>. Sister size: <a href="/guides/paint-for-12x14-room/">12×14 room paint</a>.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.behr.com/consumer/how-to/interior/how-to-determine-paint-and-primer-quantity" rel="noopener noreferrer">BEHR – How to determine how much paint to buy (250–400 sq ft/gal band)</a></li>
+        <li><a href="https://www.behr.com/how-to/interior/determine-how-much-interior-paint-to-buy" rel="noopener noreferrer">BEHR – Determine how much interior paint to buy</a></li>
+      </ul>
+  `,
+  'paint-for-12x14-room': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×14×8&nbsp;ft room needs about <strong>366&nbsp;sq&nbsp;ft</strong> of wall paint after one door and two windows—roughly <strong>1.05&nbsp;gal for one coat</strong> or <strong>2.09&nbsp;gal for two coats</strong> at 350&nbsp;sq&nbsp;ft/gal. Ceiling is <strong>168&nbsp;sq&nbsp;ft</strong> (~0.48 / 0.96&nbsp;gal). Behr’s published band is about 250–400&nbsp;sq&nbsp;ft/gal; YardTally defaults to 350.</div>
+
+      <p>This page owns the 12×14 bedroom takeoff (matches YardTally’s paint calculator default footprint). Broader coverage rules: <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>. Live tool: <a href="/calculators/paint-calculator/">paint calculator</a>. Smaller sibling: <a href="/guides/paint-for-12x12-room/">paint for a 12×12 room</a>.</p>
+
+      <h2>How much wall paint for a 12×14 room?</h2>
+      <p>Wall area = 2 × (12 + 14) × 8 = <strong>416&nbsp;sq&nbsp;ft</strong> before openings. Subtract one door (~20) and two windows (~30) → <strong>366&nbsp;sq&nbsp;ft paintable</strong>.</p>
+      <p>At 350&nbsp;sq&nbsp;ft/gal: one coat ≈ <strong>1.05&nbsp;gal</strong>; two coats ≈ <strong>2.09&nbsp;gal</strong>. Buy two gallons plus a quart when the store can match, or <strong>three gallons</strong> from one tint batch if you want leftover touch-up. These figures match the paint calculator for the same inputs.</p>
+
+      <h2>Ceiling gallons for 12×14</h2>
+      <p>Ceiling = 12 × 14 = <strong>168&nbsp;sq&nbsp;ft</strong>. At 350&nbsp;sq&nbsp;ft/gal: one coat ≈ <strong>0.48&nbsp;gal</strong>; two coats ≈ <strong>0.96&nbsp;gal</strong>. One gallon of ceiling paint usually covers two coats on a smooth 12×14 with a little left—texture or repairs can eat the spare.</p>
+
+      <h2>12×14 paint chart @ 350 sq ft/gal</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>12×14×8 room — gallons at 350 sq ft/gal (1 door + 2 windows on walls)</caption>
+        <thead><tr><th>Surface</th><th>Sq ft</th><th>1 coat</th><th>2 coats</th><th>Buy (same tint)</th></tr></thead>
+        <tbody>
+          <tr><td>Walls (paintable)</td><td>366</td><td>~1.05</td><td>~2.09</td><td>2–3 gal</td></tr>
+          <tr><td>Ceiling</td><td>168</td><td>~0.48</td><td>~0.96</td><td>1 gal</td></tr>
+          <tr><td>Walls + ceiling (same paint)</td><td>534</td><td>~1.53</td><td>~3.05</td><td>4 gal</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Coverage sensitivity (366 sq ft walls)</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>366 sq ft paintable walls — gallons by coverage and coats</caption>
+        <thead><tr><th>Coverage (sq ft/gal)</th><th>1 coat</th><th>2 coats</th></tr></thead>
+        <tbody>
+          <tr><td>250</td><td>1.46</td><td>2.93</td></tr>
+          <tr><td>300</td><td>1.22</td><td>2.44</td></tr>
+          <tr><td>350</td><td>1.05</td><td>2.09</td></tr>
+          <tr><td>400</td><td>0.92</td><td>1.83</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Stay inside the product data sheet. Behr’s how-to notes about 250–400&nbsp;sq&nbsp;ft per gallon for several ULTRA / PREMIUM PLUS interior lines. A “paint and primer” label doesn’t erase surface prep when the can still calls for primer on bare drywall or stains.</p>
+
+      <h2>Step-by-step</h2>
+      <ol>
+        <li>Measure 12×14 (or the real room—closets and bump-outs change the perimeter).</li>
+        <li>Confirm ceiling height; vaults need plane-by-plane area, not 8&nbsp;ft assumed.</li>
+        <li>Compute 2×(L+W)×H, subtract openings, apply coats ÷ coverage.</li>
+        <li>Add ceiling L×W separately.</li>
+        <li>Round up; keep one tint batch for all wall gallons.</li>
+      </ol>
+      <p>Verify with the <a href="/calculators/paint-calculator/">paint calculator</a>. Method narrative: <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>.</p>
+
+      <h2>Worked example: two coats + primer</h2>
+      <p>Walls: 2.09&nbsp;gal finish at 350. Primer as its own pass on new drywall—treat primer coverage from that can (often similar band). Don’t subtract primer gallons from the finish total; they’re additive. I’d rather dump a partial gallon of leftover primer later than flash new drywall through a thin finish coat.</p>
+
+      <h2>Openings that break the defaults</h2>
+      <p>YardTally’s 20 / 15&nbsp;sq&nbsp;ft door / window defaults are shopping estimates. A 12×14 with a patio door and sidelights can lose 40–60&nbsp;sq&nbsp;ft on one wall alone—measure that glass and override. French doors and picture windows are the usual underbuy traps.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Same-color refresh can sit near the high end of coverage; dark-to-light sits low.</li>
+        <li>Eggshell/satin in bedrooms cleans better than flat in kid traffic—coverage math doesn’t change.</li>
+        <li>Accent wall: width × height only; don’t run the full perimeter formula.</li>
+        <li>Hall returns sharing the bedroom color: add that wall plane so you don’t under-tint.</li>
+      </ul>
+
+      <h2>Comparing 12×14 to 12×12</h2>
+      <p>The 12×12 sibling has about 334&nbsp;sq&nbsp;ft paintable walls; this 12×14 has 366. That’s roughly 0.18&nbsp;gal more per coat at 350—enough to tip a tight two-gallon plan into a third gallon when you also want touch-up stock. Keep the charts separate so you don’t underbuy the longer bedroom.</p>
+      <p>If one wall is shared with a hall you’ll paint the same color, add that plane’s width × height (minus the doorway already counted) so the tint desk mixes enough in one batch. Open-concept rooms that “feel like 12×14” but open into a living area need the full measured perimeter, not the bedroom label on the floor plan.</p>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Buying exactly 2.00&nbsp;gal with zero leftover on a 2.09 estimate.</li>
+        <li>Using the 12×12 chart for a 12×14 room.</li>
+        <li>Forgetting the second coat after a dramatic color change.</li>
+        <li>Mixing trim enamel into wall latex totals.</li>
+      </ul>
+
+      
+      <h2>Ceiling and openings on a 12×14</h2>
+      <p>Ceiling area is 12 × 14 = 168&nbsp;sq&nbsp;ft. At 350&nbsp;sq&nbsp;ft/gal, one coat ≈ 0.48&nbsp;gal and two coats ≈ 0.96&nbsp;gal—often one gallon of ceiling paint for two light coats on smooth drywall, or two gallons when texture eats paint. Keep wall and ceiling products separate so the wall gallons above stay honest.</p>
+      <p>If you have a wide patio door (~40&nbsp;sq&nbsp;ft) instead of two small windows, paintable walls drop and you may finish walls with two gallons instead of three. Override openings in the <a href="/calculators/paint-calculator/">paint calculator</a>. Coverage bands and the general formula: <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>. Square sister room: <a href="/guides/paint-for-12x12-room/">12×12 room paint</a>.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.behr.com/consumer/how-to/interior/how-to-determine-paint-and-primer-quantity" rel="noopener noreferrer">BEHR – How to determine how much paint to buy (250–400 sq ft/gal band)</a></li>
+        <li><a href="https://www.behr.com/how-to/interior/determine-how-much-interior-paint-to-buy" rel="noopener noreferrer">BEHR – Determine how much interior paint to buy</a></li>
+      </ul>
+  `,
+  'how-many-sq-ft-10-yards-concrete': `      <div class="takeaway"><strong>Key takeaway:</strong> <strong>10 cubic yards</strong> cover about <strong>810&nbsp;sq&nbsp;ft at 4&nbsp;inches</strong> or <strong>540&nbsp;sq&nbsp;ft at 6&nbsp;inches</strong>. Use <strong>sq&nbsp;ft = 270 ÷ (thickness_inches ÷ 12)</strong>. At 3&quot; → 1,080&nbsp;sq&nbsp;ft; at 8&quot; → 405; at 12&quot; → 270. Add waste when you order—coverage tables assume full yield with no spillage.</div>
+
+      <p><strong>Intent split:</strong> This page answers “how far do <em>10 yards</em> go?” For “how much concrete do I need?” (1&nbsp;yard / 3&nbsp;yards coverage, bags vs truck), use <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>. For a sized pad (10×10, 12×12, …), use the size guides or the <a href="/calculators/concrete-calculator/">concrete calculator</a>.</p>
+
+      <h2>How many square feet will 10 yards of concrete cover?</h2>
+      <p>One cubic yard = 27&nbsp;cu&nbsp;ft. Ten yards = 270&nbsp;cu&nbsp;ft of concrete. Spread that volume at a uniform thickness:</p>
+      <p><strong>Coverage (sq&nbsp;ft) = 270 ÷ (thickness_inches ÷ 12) = 270 × 12 ÷ thickness_inches.</strong></p>
+      <p>Same idea as “yards × 27 ÷ depth_in_feet.” Thinner slabs stretch farther; driveway-depth slabs cover less area per yard.</p>
+
+      <h2>10 yards coverage table</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Area covered by 10 cubic yards at uniform thickness (0% waste)</caption>
+        <thead><tr><th>Thickness</th><th>Sq ft covered</th><th>Example footprint</th></tr></thead>
+        <tbody>
+          <tr><td>3&quot;</td><td><strong>1,080</strong></td><td>~32.9 × 32.9 ft square</td></tr>
+          <tr><td>4&quot;</td><td><strong>810</strong></td><td>~28.5 × 28.5 ft, or ~20×40.5</td></tr>
+          <tr><td>5&quot;</td><td><strong>648</strong></td><td>~25.5 × 25.5 ft</td></tr>
+          <tr><td>6&quot;</td><td><strong>540</strong></td><td>~23.2 × 23.2 ft, or ~18×30</td></tr>
+          <tr><td>8&quot;</td><td><strong>405</strong></td><td>~20.1 × 20.1 ft</td></tr>
+          <tr><td>10&quot;</td><td><strong>324</strong></td><td>~18.0 × 18.0 ft</td></tr>
+          <tr><td>12&quot;</td><td><strong>270</strong></td><td>~16.4 × 16.4 ft</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>These rows assume you place every cubic foot at the listed thickness. Real pours need waste allowance (YardTally often uses 10% on slabs)—order more than the bare coverage math when the grade is uneven.</p>
+
+      <h2>Worked example: 10 yards at 4 inches</h2>
+      <p>Depth in feet = 4÷12 = 0.333…&nbsp;ft. Area = 270 ÷ 0.333… = <strong>810&nbsp;sq&nbsp;ft</strong>. A 20×40.5 patio is about 810&nbsp;sq&nbsp;ft; a 27×30 is 810. Flip it: if you already know the footprint, yards = area × (thickness_in÷12) ÷ 27. An 810&nbsp;sq&nbsp;ft pad at 4&quot; is exactly 10&nbsp;yards before waste.</p>
+
+      <h2>Worked example: 10 yards at 6 inches</h2>
+      <p>Depth = 0.5&nbsp;ft. Area = 270 ÷ 0.5 = <strong>540&nbsp;sq&nbsp;ft</strong>. That’s a 20×27 rectangle or roughly a 23.2&nbsp;ft square. Garage slabs and heavier pads often sit at 5–6&nbsp;inches—confirm thickness with local practice and the <a href="/guides/concrete-slab-thickness/">slab thickness guide</a>, then size yards with the calculator.</p>
+
+      <h2>What about waste?</h2>
+      <p>If you need 810&nbsp;sq&nbsp;ft at 4&quot; <em>finished</em>, ordering exactly 10&nbsp;yards leaves no cushion. With 10% waste you’d order 11&nbsp;yards for the same coverage target—or accept a slightly smaller pour. Coverage tables answer “how far does this load go?”; order tickets answer “how much should I buy?” Run the footprint through the <a href="/calculators/concrete-calculator/">concrete calculator</a> when you have L×W×thickness.</p>
+
+      <h2>Quick mental math</h2>
+      <ul>
+        <li>At 4&quot;: ~81&nbsp;sq&nbsp;ft per yard → ×10 = 810.</li>
+        <li>At 6&quot;: ~54&nbsp;sq&nbsp;ft per yard → ×10 = 540.</li>
+        <li>At 3&quot;: ~108&nbsp;sq&nbsp;ft per yard → ×10 = 1,080.</li>
+      </ul>
+      <p>Those per-yard figures match the 1-yard rows on <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>. This page just scales them to a 10-yard truck.</p>
+
+      <h2>Bags vs 10 yards</h2>
+      <p>Ten yards is about 270&nbsp;cu&nbsp;ft. At 0.60&nbsp;cu&nbsp;ft per 80&nbsp;lb bag (QUIKRETE 1101 planning yield), that’s 270÷0.60 = 450 bags <em>before</em> waste—nobody hand-mixes that for a continuous slab. Use bags for small pads; use ready-mix when you’re talking truck yards. Price either path with your quotes on the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>.</p>
+
+      <h2>Related size checks</h2>
+      <p>Curious whether your patio fits inside a 10-yard load? A 20×20 at 4&quot; needs ~4.94&nbsp;yd before waste (~5.43 with 10%)—well under 10. A 20×40 at 4&quot; is ~9.88&nbsp;yd before waste—basically a full 10-yard pour before you add waste. Charts: <a href="/guides/concrete-for-20x20-slab/">20×20 slab</a>, <a href="/guides/concrete-for-12x20-slab/">12×20 slab</a>, <a href="/guides/concrete-for-12x12-slab/">12×12 slab</a>.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Thickness must be uniform for the table to hold. Crowns and thickened edges change volume.</li>
+        <li>Tell the plant the pour size so they don’t split a 10-yard order awkwardly.</li>
+        <li>Hot weather and long chute runs increase waste—don’t cut the cushion.</li>
+        <li>Base gravel is separate volume; don’t subtract it from the 10-yard concrete coverage.</li>
+      </ul>
+
+      <h2>Flip the question: yards from area</h2>
+      <p>If you know square footage and thickness, yards = area × (thickness_in÷12) ÷ 27. Example: 600&nbsp;sq&nbsp;ft at 5&quot; → 600 × (5÷12) ÷ 27 ≈ 9.26&nbsp;cu&nbsp;yd before waste. You’re shy of a full 10-yard load; with 10% waste you’d order about 10.2&nbsp;yards. That’s when coverage tables and order tickets meet—use the table to sanity-check, then lock the ticket from L×W×D on the <a href="/calculators/concrete-calculator/">concrete calculator</a>.</p>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Using 10× thickness_in as square feet (wrong units).</li>
+        <li>Assuming 10 yards covers 1,000&nbsp;sq&nbsp;ft at any thickness.</li>
+        <li>Ordering 10 yards for an 810&nbsp;sq&nbsp;ft × 4&quot; pad with zero waste on a rough dig.</li>
+        <li>Mixing this coverage question with fence-post bag charts.</li>
+      </ul>
+
+      
+      <h2>How this differs from “how much concrete do I need?”</h2>
+      <p>The <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a> guide starts from a job size and works toward yards and bags. This page starts from a fixed <strong>10 cubic yards</strong> and answers coverage by thickness—useful when a plant quotes a 10-yard load or you’re splitting a truck across pads. For any custom footprint, still run the <a href="/calculators/concrete-calculator/">concrete calculator</a>.</p>
+      <p>Price that 10-yard ticket with your $/yd on the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a> (enter length/width/thickness that match the coverage you need, or reason from yards × price directly on the quote). Size charts for common pads: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf" rel="noopener noreferrer">QUIKRETE Concrete Mix (No. 1101) data sheet – bag yields (for bags-vs-yards note)</a></li>
+        <li><a href="https://www.sakrete.com/wp-content/uploads/2024/01/Sakrete-High-Strength-Concrete-Mix-TDS.pdf" rel="noopener noreferrer">Sakrete High Strength Concrete Mix TDS – bag yields</a></li>
+      </ul>
+  `,
+  'pressure-treated-lumber-weight': `      <div class="takeaway"><strong>Key takeaway:</strong> Wet PT southern pine plans near <strong>~53&nbsp;lb/cu&nbsp;ft</strong>; dried PT often sits near <strong>~35–40&nbsp;lb/cu&nbsp;ft</strong> (southern pine KD-ish band from USDA Wood Handbook green vs KD densities). A wet 2×4 is about <strong>1.93&nbsp;lb/ft</strong> (~15.5&nbsp;lb × 8&nbsp;ft); dried mid-band (~37.5) ≈ <strong>1.37&nbsp;lb/ft</strong>. Use dressed sizes, not nominal stamps.</div>
+
+      <p><strong>Intent split:</strong> This page owns <em>pressure-treated wet vs dry</em> weights. General SPF / Doug fir / southern pine KD charts live on the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>. Live mixed lists: <a href="/calculators/lumber-calculator/">lumber calculator</a>.</p>
+
+      <h2>How do you calculate PT lumber weight?</h2>
+      <p>Weight cares about the wood that’s actually there—dressed section × density × length.</p>
+      <ul>
+        <li><strong>Volume (cu&nbsp;ft)</strong> = (actual thickness_in × actual width_in × length_ft × 12) ÷ 1728</li>
+        <li><strong>Weight (lb)</strong> = volume × density_lb_per_cu_ft</li>
+        <li><strong>lb per linear foot</strong> = (actual T × actual W ÷ 144) × density</li>
+      </ul>
+      <p>Dressed sizes YardTally uses: 2×4 = 1½×3½, 2×6 = 1½×5½, 2×8 = 1½×7¼, 2×10 = 1½×9¼, 2×12 = 1½×11¼, 4×4 = 3½×3½, 6×6 = 5½×5½.</p>
+
+      <h2>Wet vs dry PT densities (planning only)</h2>
+      <p>USDA Wood Handbook green loblolly / southern pine densities land near the wet-treated planning number YardTally uses (~53&nbsp;lb/cu&nbsp;ft). Kiln-dried southern pine planning density is roughly the mid-30s (YardTally’s SP KD preset ≈ 35.6&nbsp;lb/cu&nbsp;ft from SG × 62.4 × 1.12). Fresh off the treating plant, boards are heavy; after months of drying they lighten toward the KD band. <strong>These are planning estimates—not certified scale weights.</strong></p>
+      <p>Tables below use <strong>wet = 53&nbsp;lb/cu&nbsp;ft</strong> and <strong>dry mid = 37.5&nbsp;lb/cu&nbsp;ft</strong> (middle of a 35–40 planning band). If your sticks still drip, use wet. If they’ve air-dried for months, use dry—or enter a custom density on the calculator.</p>
+
+      <h2>PT weight per linear foot</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Pressure-treated planning weight per linear foot (lb/ft)</caption>
+        <thead><tr><th>Size (dressed)</th><th>Wet PT (~53 pcf)</th><th>Dry PT mid (~37.5 pcf)</th></tr></thead>
+        <tbody>
+          <tr><td>2×4 (1½×3½)</td><td>1.93</td><td>1.37</td></tr>
+          <tr><td>2×6 (1½×5½)</td><td>3.04</td><td>2.15</td></tr>
+          <tr><td>2×8 (1½×7¼)</td><td>4.00</td><td>2.83</td></tr>
+          <tr><td>2×10 (1½×9¼)</td><td>5.11</td><td>3.61</td></tr>
+          <tr><td>2×12 (1½×11¼)</td><td>6.21</td><td>4.39</td></tr>
+          <tr><td>4×4 (3½×3½)</td><td>4.51</td><td>3.19</td></tr>
+          <tr><td>6×6 (5½×5½)</td><td>11.13</td><td>7.88</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>PT stick weights: 8 / 10 / 12 / 16 ft</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Wet PT (~53 pcf) — approximate lb per stick</caption>
+        <thead><tr><th>Size</th><th>8 ft</th><th>10 ft</th><th>12 ft</th><th>16 ft</th></tr></thead>
+        <tbody>
+          <tr><td>2×4</td><td>15.5</td><td>19.3</td><td>23.2</td><td>30.9</td></tr>
+          <tr><td>2×6</td><td>24.3</td><td>30.4</td><td>36.4</td><td>48.6</td></tr>
+          <tr><td>2×8</td><td>32.0</td><td>40.0</td><td>48.0</td><td>64.0</td></tr>
+          <tr><td>2×10</td><td>40.9</td><td>51.1</td><td>61.3</td><td>81.7</td></tr>
+          <tr><td>2×12</td><td>49.7</td><td>62.1</td><td>74.5</td><td>99.4</td></tr>
+          <tr><td>4×4</td><td>36.1</td><td>45.1</td><td>54.1</td><td>72.1</td></tr>
+          <tr><td>6×6</td><td>89.1</td><td>111.3</td><td>133.6</td><td>178.1</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="table-scroll">
+      <table>
+        <caption>Dry PT mid (~37.5 pcf) — approximate lb per stick</caption>
+        <thead><tr><th>Size</th><th>8 ft</th><th>10 ft</th><th>12 ft</th><th>16 ft</th></tr></thead>
+        <tbody>
+          <tr><td>2×4</td><td>10.9</td><td>13.7</td><td>16.4</td><td>21.9</td></tr>
+          <tr><td>2×6</td><td>17.2</td><td>21.5</td><td>25.8</td><td>34.4</td></tr>
+          <tr><td>2×8</td><td>22.7</td><td>28.3</td><td>34.0</td><td>45.3</td></tr>
+          <tr><td>2×10</td><td>28.9</td><td>36.1</td><td>43.4</td><td>57.8</td></tr>
+          <tr><td>2×12</td><td>35.2</td><td>43.9</td><td>52.7</td><td>70.3</td></tr>
+          <tr><td>4×4</td><td>25.5</td><td>31.9</td><td>38.3</td><td>51.0</td></tr>
+          <tr><td>6×6</td><td>63.0</td><td>78.8</td><td>94.5</td><td>126.0</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Worked example: wet PT 2×6×12</h2>
+      <p>Volume = (1.5 × 5.5 × 12 × 12) ÷ 1728 ≈ 0.688&nbsp;cu&nbsp;ft. ×53 ≈ <strong>36.4&nbsp;lb</strong> (matches 3.04&nbsp;lb/ft × 12). Same stick dried at 37.5&nbsp;pcf ≈ <strong>25.8&nbsp;lb</strong>. Ten wet 2×6×12s are roughly 364&nbsp;lb before you add the rest of the deck package—plan truck payload with wet numbers on delivery day.</p>
+
+      <h2>Worked example: wet PT 6×6×8 post</h2>
+      <p>Volume = (5.5 × 5.5 × 8 × 12) ÷ 1728 ≈ 1.681&nbsp;cu&nbsp;ft. ×53 ≈ <strong>89&nbsp;lb</strong>. Dried mid-band ≈ <strong>63&nbsp;lb</strong>. A bundle of four wet 6×6×8s is ~356&nbsp;lb—two-person lift territory even before you add hardware.</p>
+
+      <h2>Why treated wood feels heavier</h2>
+      <p>Treatment forces preservative solution into the wood. Right after treatment, moisture content is high, so the stick behaves closer to green density. As free water leaves, weight drops toward kiln-dried planning numbers. Species mix, retention level, and how the bundle was stored all move the needle—hence “planning estimate,” not a shipping certificate.</p>
+
+      <h2>Board feet vs weight</h2>
+      <p>Yards still sell softwood by the board foot using <em>nominal</em> sizes. A dressed 2×4 tallies as 2×4 for price, but weighs like 1½×3½. Don’t use board-foot volume for truck weight. Convert with the <a href="/calculators/lumber-calculator/">lumber calculator</a> (pick the wet PT / green southern pine density preset) or the species tables on the <a href="/guides/lumber-weight-chart/">lumber weight chart</a>.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Use wet numbers for delivery day; dry numbers for long-term dead-load ballparks after seasoning.</li>
+        <li>Ground-contact vs above-ground tags change retention—not always density enough to rewrite this chart.</li>
+        <li>Keep PT out of potable-water contact and follow label/disposal rules for scraps.</li>
+        <li>6×6 posts dominate pier weight estimates—don’t forget them when sizing a trailer.</li>
+      </ul>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Using nominal 2×4 volume for weight (overstates).</li>
+        <li>Mixing SPF KD lb/ft with wet PT on the same takeoff.</li>
+        <li>Treating these tables as engineered dead loads for a sealed structural calc.</li>
+        <li>Ignoring 6×6s because the softwood chart stopped at 4×4.</li>
+      </ul>
+
+      
+      <h2>How this chart relates to the softwood weight guide</h2>
+      <p>The <a href="/guides/lumber-weight-chart/">lumber weight chart</a> owns kiln-dried SPF / Douglas fir / southern pine planning tables. This page owns <strong>pressure-treated wet vs dry</strong> stick weights for truck loading and deck/fence takeoffs. Live piece counts and board feet still run on the <a href="/calculators/lumber-calculator/">lumber calculator</a>—flip the density preset to green / wet treated when the stock is fresh off the treating plant.</p>
+      <p>Deck shopping lists that feed into these weights: <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Fence post counts belong on the <a href="/calculators/fence-calculator/">fence calculator</a>; post-hole concrete is a separate takeoff.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.fpl.fs.usda.gov/documnts/fplgtr/fpl_gtr282.pdf" rel="noopener noreferrer">USDA Forest Products Laboratory – Wood Handbook (FPL-GTR-282) – densities / specific gravity</a></li>
+        <li><a href="https://www.fpl.fs.usda.gov/products/publications/specificpubs.php?topic=Wood%20Handbook" rel="noopener noreferrer">USDA FPL – Wood Handbook publication hub</a></li>
+      </ul>
+  `,
+  'sonotube-bell-spread-footing': `      <div class="takeaway"><strong>Key takeaway:</strong> A bell / Bigfoot-style flare under a Sonotube adds concrete the straight tube math misses. Planning volume for a frustum bell is <strong>V = (πh ÷ 3)(R² + R·r + r²)</strong> with r = tube radius and R = base radius. Example: 12&quot; tube → 24&quot; base × 12&quot; tall adds about <strong>1.83&nbsp;cu&nbsp;ft</strong> before waste. This page does <em>not</em> pick structural sizes—code and plans do.</div>
+
+      <p><strong>Where to go next:</strong> Frost depth, tube diameter, and “do I need a footing under the tube?” → <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>. Live πr²h + optional bell/pad bags → <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>. Pier count from deck size → <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>. Rectangular strip/pad footings → <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>.</p>
+
+      <h2>What is a Sonotube bell or Bigfoot-style base?</h2>
+      <p>A Sonotube is a cardboard cylinder form. Many deck piers pour that cylinder alone—the concrete column <em>is</em> the footing when diameter and depth meet the permit. When soil is weak or the detail wants more bearing area, crews add a wider base: a hand-dug bell, a flared plastic form (Bigfoot-style), or a round pad poured under the tube.</p>
+      <p>Building departments care about bearing area and frost depth, not the brand printed on the form. QUIKRETE’s deck-footing guidance says footings typically must extend below frost. Pull the local deck footing sheet before you dig a grid from a product brochure.</p>
+
+      <h2>How much extra concrete does a bell add?</h2>
+      <p>YardTally’s Sonotube calculator treats a bell as a <strong>frustum</strong> (truncated cone) under the tube:</p>
+      <p><strong>V_bell = (π × h ÷ 3) × (R² + R·r + r²)</strong></p>
+      <p>where r is the tube inside radius, R is the bell base radius, and h is bell height (all in feet for cu&nbsp;ft). A circular pad under the tube is simpler: πR²h as a cylinder. Enter those dimensions on the calculator—this page shows the planning math only.</p>
+
+      <h2>Worked example: 12″ tube with 24″ × 12″ bell</h2>
+      <p>Tube radius r = 6÷12 = 0.5&nbsp;ft. Base radius R = 12÷12 = 1.0&nbsp;ft. Bell height h = 1.0&nbsp;ft.</p>
+      <p>V_bell = (π × 1 ÷ 3) × (1² + 1×0.5 + 0.5²) = (π/3) × 1.75 ≈ <strong>1.83&nbsp;cu&nbsp;ft</strong> added per pier.</p>
+      <p>A 12&quot; × 4&nbsp;ft tube alone is about 3.14&nbsp;cu&nbsp;ft. Tube + this bell ≈ 4.97&nbsp;cu&nbsp;ft before waste (~0.18&nbsp;cu&nbsp;yd). With the calculator’s default 5% waste ≈ 5.22&nbsp;cu&nbsp;ft → about nine 80&nbsp;lb bags at 0.60&nbsp;cu&nbsp;ft yield (ceil(5.22÷0.60)), versus six bags for the tube alone. Multiply by pier count.</p>
+      <p><strong>That 24&quot; base is an example geometry for volume math—not a recommended structural size.</strong> Use the diameter and height on your plan or Bigfoot/form product sheet.</p>
+
+      <h2>Pad vs bell vs tube-only</h2>
+      <div class="table-scroll">
+      <table>
+        <caption>Planning shapes (volume only—not a design table)</caption>
+        <thead><tr><th>Base type</th><th>What you model</th><th>When it shows up</th></tr></thead>
+        <tbody>
+          <tr><td>None (tube only)</td><td>πr²h cylinder</td><td>Permit accepts the tube diameter as bearing area</td></tr>
+          <tr><td>Bell / flared form</td><td>Frustum under tube</td><td>Wider bearing without a full rectangular footing</td></tr>
+          <tr><td>Round pad</td><td>Cylinder under tube</td><td>Poured pad first; tube set into plastic concrete</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Rectangular continuous footings under walls are a different shape—use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>, not a Sonotube bell.</p>
+
+      <h2>Frost heave and why depth still wins</h2>
+      <p>A fancy flare doesn’t replace frost depth. If the bottom of the footing sits in the freeze zone, ice lenses can lift the pier—bell or not. The <a href="https://codes.iccsafe.org/s/IRC2024P2/chapter-3-building-planning/IRC2024P2-Pt03-Ch03-SecR301.2" rel="noopener noreferrer">2024 IRC Table R301.2</a> does not publish a national frost depth; each jurisdiction fills that column. IRC also keeps a minimum depth below undisturbed ground for exterior footings (commonly discussed with the 12-inch floor—whichever is deeper with frost wins).</p>
+      <p>Regional planning bands and bags-per-foot charts live on <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>. Confirm the written number with your building department before you cut tubes.</p>
+
+      <h2>How to estimate bags with a bell (step-by-step)</h2>
+      <ol>
+        <li>Read the permit for pier diameter, depth, and whether a wider base is required.</li>
+        <li>If a flared form is specified, copy <em>its</em> base diameter and height—don’t invent inches from a blog.</li>
+        <li>Enter tube diameter × height × count on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>.</li>
+        <li>Choose bell or pad base and enter those dimensions so volume includes the flare.</li>
+        <li>Add the calculator’s waste factor; convert with QUIKRETE 1101 yields (about 0.60&nbsp;cu&nbsp;ft per 80&nbsp;lb bag).</li>
+      </ol>
+
+      <h2>Deck grid → piers → bells</h2>
+      <p>Need pier count first? Run deck size and spacing through the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>, then drop each pier into the Sonotube tool with the same base detail. Lumber above grade is a separate takeoff—deck material lists don’t size footings.</p>
+
+      <h2>Field notes</h2>
+      <ul>
+        <li>Brace tubes plumb before you place; a tilted bell wastes bearing area.</li>
+        <li>Don’t vibrate cardboard forms if the form maker forbids it—hand rod instead.</li>
+        <li>Place post bases/hardware before the mix sets hard.</li>
+        <li>Leave cardboard in place when the manufacturer allows; stripping early scars green concrete.</li>
+      </ul>
+
+      <h2>Skip these</h2>
+      <ul>
+        <li>Pouring a bell “just because” when the permit already accepts tube diameter.</li>
+        <li>Stopping above frost because the plastic form looked deep enough in the photo.</li>
+        <li>Using outside tube diameter for volume.</li>
+        <li>Inventing rebar cages from this volume page.</li>
+      </ul>
+
+      <p>Depth and diameter narrative: <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>. Quantity tool: <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>.</p>
+
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li><a href="https://www.quikrete.com/athome/video-deck-footings.asp" rel="noopener noreferrer">QUIKRETE – Building deck footings (frost depth, QUIK-Tube steps)</a></li>
+        <li><a href="https://codes.iccsafe.org/s/IRC2024P2/chapter-3-building-planning/IRC2024P2-Pt03-Ch03-SecR301.2" rel="noopener noreferrer">ICC – 2024 IRC R301.2 / Table R301.2 (jurisdiction fills frost line depth)</a></li>
+        <li><a href="https://www.quikrete.com/pdfs/data_sheet-concrete%20mix%201101.pdf" rel="noopener noreferrer">QUIKRETE Concrete Mix (No. 1101) data sheet – bag yields</a></li>
+        <li><a href="https://www.sonotube.com/sonotube-concrete-forms" rel="noopener noreferrer">Sonotube – Concrete forms product sizing</a></li>
       </ul>
   `,
 };

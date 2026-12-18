@@ -14,9 +14,9 @@ Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWT
 
 ### Done (as of 2026-12-18)
 
-- **GSC “Some fixes failed” + study soil 404 (this PR):** Confirmed redirect/noindex GSC buckets are intentional (www/http aliases, merged guide 301s, embed/privacy/cookies/terms `noindex`); sitemap/internal links already use final 200 URLs — **do not Validate fix** on those buckets. Study page no longer emits dead competitor URLs (Calculator.net soil → Inch Calculator replacement link only); outbound audit also checks `<code>` URLs. Policy brief stay-current 2026-12-18.
+- **SEO / long-tail expansion (this PR):** AdSense script gated by repo kill switch `DEFAULT_ADSENSE_SCRIPT_ALLOWED=false` (stays off until post-approval flip even if Workers Builds has `PUBLIC_ADSENSE_ENABLED=true`). Striking-distance upgrades: Sonotube depth title/H1/meta + frost/4×4–6×6 tables; slab-cost 2026 cost-by-size table; paint gallon-coverage title + brand table; lumber dimensional weight table (incl. 6×6 / wet vs dry PT). New guides: `12x12` / `12x20` / `20x20` slabs, `12x12` / `12x14` paint rooms, 10-yards coverage, PT lumber weight, Sonotube bell/spread footing. Stronger inbound + KEYWORD-MAP / llms sync. **Did not touch** `/studies/concrete-calculators-compared/` CalculateBuild row. **No IndexNow pre-deploy.**
+- **Prior (same day):** GSC “Some fixes failed” + study soil 404 hygiene; policy brief stay-current.
 - **Prior (2026-12-14):** Under-indexed inbound; Sonotube title restore; Fazier PotD; Directree verify; `check:outbound`.
-- **Round 2 / Round 1:** JSON-LD `@id`, new tools, CTR titles, `calculator_first_use`.
 
 ## Embed this calculator
 
@@ -33,11 +33,12 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (this PR — do not run IndexNow from agents pre-deploy):** `npm run indexnow` **and** GSC → **Request indexing** for fertilizer / sod / circular+tree-ring mulch / N-per-1000 / Sonotube footing + calculator / grass-seed / mulch calculator / study page; **Inspect** `/guides/how-much-concrete-in-a-sonotube/` so Google records the live 301. **Do not** Validate fix on intentional redirect/noindex buckets. Full list in `docs/GROWTH-STATUS.md`.
+- **After deploy (this PR — do not run IndexNow from agents pre-deploy):** `npm run indexnow` **and** GSC → **Request indexing** for upgraded Sonotube / slab-cost / paint / lumber pages plus new long-tail guides (`concrete-for-12x12-slab`, `12x20`, `20x20`, paint room sizes, 10-yards coverage, PT weight, Sonotube bell). Also prior under-indexed URLs in `docs/GROWTH-STATUS.md`.
+- **AdSense:** keep `DEFAULT_ADSENSE_SCRIPT_ALLOWED=false` until approval; then flip + keep `PUBLIC_ADSENSE_ENABLED=true` + pub id in a dedicated PR.
 - **Follow-up:** yard square-footage calculator only if deep-links into area tools can ship (else skip).
 - After deploy: confirm Agathox ownership; GA4 mark `calculator_first_use` as key event (not `calculation_run`).
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; editorial backlinks still essentially none.
-- AdSense still in “Getting ready”; directory/embed outreach still open.
+- Directory/embed outreach still open.
 
 ---
 

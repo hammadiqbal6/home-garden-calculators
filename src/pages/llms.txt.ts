@@ -33,17 +33,26 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - How much will 1 yard of concrete cover at 4 inches? → ${origin}/guides/how-much-concrete-do-i-need/
 - How thick should a concrete slab be? → ${origin}/guides/concrete-slab-thickness/
 - How much concrete for a 10x10 slab? → ${origin}/guides/concrete-for-10x10-slab/
+- How much concrete for a 12x12 slab? → ${origin}/guides/concrete-for-12x12-slab/
+- How much concrete for a 12x20 slab? → ${origin}/guides/concrete-for-12x20-slab/
+- How much concrete for a 20x20 slab? → ${origin}/guides/concrete-for-20x20-slab/
+- How many square feet does 10 yards of concrete cover? → ${origin}/guides/how-many-sq-ft-10-yards-concrete/
+- Concrete slab cost calculator (yards, bags, $/sq ft)? → ${origin}/calculators/concrete-slab-cost-calculator/
 - Concrete calculator yards and bags? → ${origin}/calculators/concrete-calculator/
 - How much concrete for poured steps? → ${origin}/calculators/concrete-steps-calculator/
 - How much concrete for a strip footing? → ${origin}/calculators/concrete-footing-calculator/
 - Concrete footing calculator (strip and pad)? → ${origin}/calculators/concrete-footing-calculator/
 - How much concrete in a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
+- How deep should a Sonotube be? → ${origin}/guides/sonotube-footing-and-depth/
 - Do I need a footing under a Sonotube? → ${origin}/guides/sonotube-footing-and-depth/
 - How many bags of concrete per foot of Sonotube? → ${origin}/guides/sonotube-footing-and-depth/
+- Sonotube bell / Bigfoot / spread footing volume? → ${origin}/guides/sonotube-bell-spread-footing/
 - How many bags of concrete for a Sonotube? → ${origin}/calculators/sonotube-concrete-calculator/
 - Sonotube concrete calculator (bags by diameter)? → ${origin}/calculators/sonotube-concrete-calculator/
+- How much does a gallon of paint cover? → ${origin}/guides/how-much-paint-for-a-room/
 - How many gallons of paint do I need? → ${origin}/guides/how-much-paint-for-a-room/
-- How much area will one gallon of paint cover? → ${origin}/guides/how-much-paint-for-a-room/
+- How much paint for a 12x12 room? → ${origin}/guides/paint-for-12x12-room/
+- How much paint for a 12x14 room? → ${origin}/guides/paint-for-12x14-room/
 - Fence, deck, or room paint gallons? → ${origin}/calculators/paint-calculator/
 - How deep should mulch be? → ${origin}/guides/mulch-depth-guide/
 - How much mulch do I need (bags vs bulk)? → ${origin}/calculators/mulch-calculator/
@@ -61,7 +70,8 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - How many board feet in lumber? → ${origin}/calculators/lumber-calculator/
 - How much does a 2x4 weigh? → ${origin}/guides/lumber-weight-chart/
 - Lumber weight per foot (2x4, 2x6, 2x8)? → ${origin}/guides/lumber-weight-chart/
-- Lumber board feet and weight calculator? → ${origin}/calculators/lumber-calculator/
+- Pressure-treated lumber weight (wet vs dry)? → ${origin}/guides/pressure-treated-lumber-weight/
+- Dimensional lumber weight and board feet calculator? → ${origin}/calculators/lumber-calculator/
 - How much rebar for a slab? → ${origin}/calculators/rebar-calculator/
 - How many boards for a 10x10 deck? → ${origin}/guides/deck-material-list-10x10/
 - How many boards for a 12x12 deck? → ${origin}/guides/deck-material-list-12x12/

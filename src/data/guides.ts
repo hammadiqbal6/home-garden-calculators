@@ -129,7 +129,7 @@ export const guides: GuideDefinition[] = [
     slug: 'concrete-for-10x10-slab',
     title: 'How Much Concrete for a 10×10 Slab?',
     description:
-      'How much concrete for a 10×10 slab at 4–6 inches, plus 12×12 and 20×20 charts. Yards, bags, and waste—with a free slab calculator link.',
+      'How much concrete for a 10×10 slab at 4–6 inches: yards, 60/80 lb bags with waste, and links to 12×12, 12×20, and 20×20 size guides.',
     h1: 'How Much Concrete for a 10×10 Slab?',
     primaryKeyword: 'how much concrete for a 10x10 slab',
     secondaryKeywords: ['10x10 concrete slab bags', 'concrete for patio slab'],
@@ -142,13 +142,16 @@ export const guides: GuideDefinition[] = [
       'gravel-calculator',
     ],
     relatedGuideSlugs: [
+      'concrete-for-12x12-slab',
+      'concrete-for-12x20-slab',
+      'concrete-for-20x20-slab',
       'concrete-slab-thickness',
       'how-much-concrete-do-i-need',
       'how-many-bags-of-concrete',
-      'how-much-concrete-for-fence-posts',
+      'how-many-sq-ft-10-yards-concrete',
     ],
     datePublished: '2026-10-20',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-18',
   }),
   g({
     slug: 'mulch-for-common-garden-beds',
@@ -360,12 +363,13 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'how-much-paint-for-a-room',
-    title: 'How Many Gallons of Paint? Coverage per Gallon',
+    title: 'How Much Does a Gallon of Paint Cover?',
     description:
-      'How many gallons of paint do I need by room size. Typical coverage is ~250–400 sq ft per gallon; YardTally defaults to 350. Room table + free calculator.',
-    h1: 'How Many Gallons of Paint? Coverage per Gallon',
-    primaryKeyword: 'how many gallons of paint do I need',
+      'How much does a gallon of paint cover? About 350–400 sq ft on smooth primed walls; brand table, room gallons, and a free paint calculator.',
+    h1: 'How Much Does a Gallon of Paint Cover? Gallons per Room',
+    primaryKeyword: 'how much does a gallon of paint cover',
     secondaryKeywords: [
+      'how many gallons of paint do I need',
       'how much paint for a room',
       'how many square feet does a gallon of paint cover',
       'paint gallons for a room',
@@ -374,11 +378,16 @@ export const guides: GuideDefinition[] = [
       'paint coverage per gallon',
     ],
     answerFirst:
-      'One gallon of interior wall paint typically covers about 250–400 sq ft per coat (BEHR ULTRA / PREMIUM PLUS band); YardTally plans at 350. Gallons ≈ paintable wall area × coats ÷ coverage. A 12×12×8 room after one door and two windows needs about two gallons for two coats—confirm the can and run the paint calculator.',
+      'One gallon covers roughly 350–400 sq ft on smooth, primed interior walls (high end of common label bands). Behr publishes about 250–400 sq ft/gal for several ULTRA / PREMIUM PLUS interiors; YardTally defaults to 350. Gallons ≈ paintable area × coats ÷ coverage—confirm the can, then run the paint calculator.',
     relatedToolSlugs: ['paint-calculator', 'fence-calculator', 'deck-material-calculator'],
-    relatedGuideSlugs: ['deck-material-list-12x16', 'retaining-wall-blocks-and-base'],
+    relatedGuideSlugs: [
+      'paint-for-12x12-room',
+      'paint-for-12x14-room',
+      'deck-material-list-12x16',
+      'retaining-wall-blocks-and-base',
+    ],
     datePublished: '2026-10-23',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-18',
   }),
   g({
     slug: 'paver-base-gravel-and-sand-depth',
@@ -705,8 +714,12 @@ export const guides: GuideDefinition[] = [
     ],
     relatedGuideSlugs: [
       'how-many-bags-of-concrete',
+      'how-many-sq-ft-10-yards-concrete',
       'concrete-slab-thickness',
       'concrete-for-10x10-slab',
+      'concrete-for-12x12-slab',
+      'concrete-for-12x20-slab',
+      'concrete-for-20x20-slab',
       'sonotube-footing-and-depth',
     ],
     datePublished: '2026-11-19',
@@ -714,20 +727,21 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'sonotube-footing-and-depth',
-    title: 'Sonotube Footing Size & Depth: Frost Rules',
+    title: 'How Deep Should a Sonotube Be?',
     description:
-      'Sonotube footing size & depth: frost bands by US region (confirm code), diameter, bags per foot, and free calculator.',
-    h1: 'Sonotube Footing Size & Depth: Frost Rules',
-    primaryKeyword: 'sonotube footing',
+      'Sonotube depth below the frost line, diameter for 4x4 and 6x6 posts, and bags per foot. Free calculator.',
+    h1: 'How Deep Should a Sonotube Be? Footing Size & Frost',
+    primaryKeyword: 'how deep should a Sonotube be',
     secondaryKeywords: [
+      'sonotube footing',
       'do I need a footing under a Sonotube',
-      'how deep should a Sonotube be',
       'do I need rebar in a Sonotube',
       'how many bags of concrete for a 4 foot sonotube',
       'frost depth for deck footings',
+      'sonotube size for 4x4 post',
     ],
     answerFirst:
-      'A Sonotube is a cardboard form; the pier poured inside is often the footing—local frost and soil still set diameter and depth. QUIKRETE says footings typically must extend below frost. A 12″ tube needs about two 80 lb bags per foot before waste (~six for 4 ft after 5% waste). Live bags: Sonotube calculator.',
+      'Dig a Sonotube to local frost depth (your AHJ’s IRC Table R301.2 entry)—not a catalog tube length. Footings typically must extend below frost; many warm sites still keep a 12 in minimum. A 12″ tube needs about two 80 lb bags per foot before waste. Confirm depth and diameter with the building department, then run bags on the Sonotube calculator.',
     relatedToolSlugs: [
       'sonotube-concrete-calculator',
       'deck-footing-calculator',
@@ -737,6 +751,7 @@ export const guides: GuideDefinition[] = [
       'rebar-calculator',
     ],
     relatedGuideSlugs: [
+      'sonotube-bell-spread-footing',
       'how-much-concrete-do-i-need',
       'how-much-concrete-for-fence-posts',
       'deck-material-list-12x16',
@@ -744,7 +759,7 @@ export const guides: GuideDefinition[] = [
       'deck-material-list-16x24',
     ],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-18',
   }),
   g({
     slug: 'lumber-weight-chart',
@@ -759,7 +774,6 @@ export const guides: GuideDefinition[] = [
       'how much does a 2x4x8 weigh',
       'lumber weight per foot',
       'dimensional lumber weight',
-      'pressure treated lumber weight',
     ],
     answerFirst:
       'A kiln-dried SPF 2×4 weighs about 1.05 lb per linear foot—roughly 8.4 lb for an 8 ft stick—using the dressed 1½×3½ in section and USDA Wood Handbook density (~28.7 lb/cu ft). Douglas fir-larch KD is closer to 9.8 lb; wet treated southern pine can hit ~15 lb. Treat these as planning estimates.',
@@ -769,11 +783,231 @@ export const guides: GuideDefinition[] = [
       'fence-calculator',
     ],
     relatedGuideSlugs: [
+      'pressure-treated-lumber-weight',
       'deck-material-list-12x16',
       'deck-material-list-16x24',
     ],
     datePublished: '2026-11-22',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'concrete-for-12x12-slab',
+    title: "How Much Concrete for a 12\u00d712 Slab?",
+    description:
+      "How much concrete for a 12\u00d712 slab at 4\u2033 and 6\u2033: yards, 60/80 lb bags with 10% waste, plus labeled materials vs installed cost planning bands.",
+    h1: "How Much Concrete for a 12\u00d712 Slab?",
+    primaryKeyword: "how much concrete for a 12x12 slab",
+    secondaryKeywords: [
+      '12x12 concrete slab bags',
+      '12x12 patio concrete yards',
+      'how many bags for 12x12 slab',
+    ],
+    answerFirst:
+      "A 12\u00d712 slab at 4 inches needs about 1.78 cu yd (48 cu ft) before waste\u2014roughly 89 of the 80 lb bags or 118 of 60 lb after 10% waste. At 6 inches, about 2.67 cu yd (~132 / 176 bags). Materials often ~$2.50\u2013$4.50/sq ft; installed ~$7\u2013$13/sq ft\u2014bands, not bids.",
+    relatedToolSlugs: [
+      'concrete-calculator',
+      'concrete-slab-cost-calculator',
+      'rebar-calculator',
+      'gravel-calculator',
+    ],
+    relatedGuideSlugs: [
+      'concrete-for-10x10-slab',
+      'concrete-for-20x20-slab',
+      'concrete-for-12x20-slab',
+      'concrete-slab-thickness',
+      'how-many-bags-of-concrete',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'concrete-for-20x20-slab',
+    title: "How Much Concrete for a 20\u00d720 Slab?",
+    description:
+      "How much concrete for a 20\u00d720 slab at 4\u2033 and 6\u2033: cubic yards, bag counts with 10% waste, and labeled materials vs installed cost planning bands.",
+    h1: "How Much Concrete for a 20\u00d720 Slab?",
+    primaryKeyword: "how much concrete for a 20x20 slab",
+    secondaryKeywords: [
+      '20x20 concrete slab bags',
+      '20x20 patio concrete yards',
+      'how many yards for 20x20 slab',
+    ],
+    answerFirst:
+      "A 20\u00d720 slab at 4 inches needs about 4.94 cu yd before waste\u2014roughly 245 of the 80 lb bags or 326 of 60 lb after 10% waste. At 6 inches, about 7.41 cu yd (~367 / 489 bags). Ready-mix for most crews. Materials ~$2.50\u2013$4.50/sq ft; installed ~$7\u2013$13\u2014bands, not bids.",
+    relatedToolSlugs: [
+      'concrete-calculator',
+      'concrete-slab-cost-calculator',
+      'rebar-calculator',
+      'gravel-calculator',
+    ],
+    relatedGuideSlugs: [
+      'concrete-for-10x10-slab',
+      'concrete-for-12x12-slab',
+      'concrete-for-12x20-slab',
+      'concrete-slab-thickness',
+      'how-many-bags-of-concrete',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'concrete-for-12x20-slab',
+    title: "How Much Concrete for a 12\u00d720 Slab?",
+    description:
+      "How much concrete for a 12\u00d720 slab at 4\u2033 and 6\u2033: yards, 60/80 lb bag counts with 10% waste, and labeled materials vs installed cost ranges.",
+    h1: "How Much Concrete for a 12\u00d720 Slab?",
+    primaryKeyword: "how much concrete for a 12x20 slab",
+    secondaryKeywords: [
+      '12x20 concrete slab bags',
+      '12x20 patio concrete',
+      'how many bags for 12x20 slab',
+    ],
+    answerFirst:
+      "A 12\u00d720 ft slab at 4 inches needs about 2.96 cu yd (80 cu ft) before waste\u2014roughly 147 bags of 80 lb mix or 196 of 60 lb after 10% waste. At 6 inches, about 4.44 cu yd (~220 / 294 bags). Materials ~$2.50\u2013$4.50/sq ft; installed ~$7\u2013$13/sq ft\u2014bands, not bids.",
+    relatedToolSlugs: [
+      'concrete-calculator',
+      'concrete-slab-cost-calculator',
+      'rebar-calculator',
+      'gravel-calculator',
+    ],
+    relatedGuideSlugs: [
+      'concrete-for-10x10-slab',
+      'concrete-for-12x12-slab',
+      'concrete-for-20x20-slab',
+      'concrete-slab-thickness',
+      'how-many-bags-of-concrete',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'paint-for-12x12-room',
+    title: "How Much Paint for a 12\u00d712 Room?",
+    description:
+      "How much paint for a 12\u00d712 room: wall and ceiling sq ft, gallons for 1 vs 2 coats at 350 sq ft/gal, with door/window deductions.",
+    h1: "How Much Paint for a 12\u00d712 Room?",
+    primaryKeyword: "how much paint for a 12x12 room",
+    secondaryKeywords: [
+      'how much paint for a 12x12 room',
+      '12x12 room paint gallons',
+      'paint for 12x12 bedroom',
+    ],
+    answerFirst:
+      "A 12\u00d712\u00d78 room has about 384 sq ft of wall before openings. After one door and two windows (~50 sq ft), plan on ~334 sq ft paintable\u2014about 0.95 gal for one coat or 1.91 gal for two at 350 sq ft/gal. Ceiling is 144 sq ft (~0.41 / 0.82 gal). Buy two gallons.",
+    relatedToolSlugs: [
+      'paint-calculator',
+    ],
+    relatedGuideSlugs: [
+      'how-much-paint-for-a-room',
+      'paint-for-12x14-room',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'paint-for-12x14-room',
+    title: "How Much Paint for a 12\u00d714 Room?",
+    description:
+      "How much paint for a 12\u00d714 room: wall and ceiling square footage, gallons for 1 vs 2 coats at 350 sq ft/gal, openings deducted.",
+    h1: "How Much Paint for a 12\u00d714 Room?",
+    primaryKeyword: "how much paint for a 12x14 room",
+    secondaryKeywords: [
+      'how much paint for a 12x14 room',
+      '12x14 room paint gallons',
+      'paint for 12x14 bedroom',
+    ],
+    answerFirst:
+      "A 12\u00d714\u00d78 room has about 416 sq ft of wall before openings. After one door and two windows (~50 sq ft), ~366 sq ft paintable\u2014about 1.05 gal for one coat or 2.09 gal for two at 350 sq ft/gal. Ceiling is 168 sq ft (~0.48 / 0.96 gal). Buy two to three gallons.",
+    relatedToolSlugs: [
+      'paint-calculator',
+    ],
+    relatedGuideSlugs: [
+      'how-much-paint-for-a-room',
+      'paint-for-12x12-room',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'how-many-sq-ft-10-yards-concrete',
+    title: "How Many Sq Ft Will 10 Yards Cover?",
+    description:
+      "How many sq ft 10 yards of concrete covers at 3\u201312 inches thick\u2014coverage table, formula, and worked examples. Free concrete calculator link.",
+    h1: "How Many Square Feet Will 10 Yards of Concrete Cover?",
+    primaryKeyword: "how many square feet will 10 yards of concrete cover",
+    secondaryKeywords: [
+      'how many square feet does 10 yards of concrete cover',
+      '10 yards of concrete coverage',
+      '10 cubic yards concrete sq ft',
+    ],
+    answerFirst:
+      "Ten cubic yards cover about 810 sq ft at 4 inches thick, or 540 sq ft at 6 inches. Formula: sq ft = 10 \u00d7 27 \u00f7 (thickness_in \u00f7 12) = 270 \u00f7 (t/12). At 3 inches that\u2019s 1,080 sq ft; at 12 inches, 270. This page owns \u201c10 yards covers how many sq ft.\u201d",
+    relatedToolSlugs: [
+      'concrete-calculator',
+      'concrete-slab-cost-calculator',
+    ],
+    relatedGuideSlugs: [
+      'how-much-concrete-do-i-need',
+      'how-many-bags-of-concrete',
+      'concrete-slab-thickness',
+      'concrete-for-10x10-slab',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'pressure-treated-lumber-weight',
+    title: "Pressure-Treated Lumber Weight Chart",
+    description:
+      "Pressure-treated lumber weight per foot and per 8/10/12/16 ft stick for 2x4\u20132x12, 4x4, and 6x6\u2014wet vs dry PT planning estimates.",
+    h1: "Pressure-Treated Lumber Weight (Wet vs Dry)",
+    primaryKeyword: "pressure treated lumber weight",
+    secondaryKeywords: [
+      'pressure treated lumber weight',
+      'wet vs dry treated lumber weight',
+      'how much does pressure treated 2x4 weigh',
+    ],
+    answerFirst:
+      "Wet PT southern pine plans near ~53 lb/cu ft; dried PT often ~35\u201340 lb/cu ft. A wet PT 2\u00d74 is about 1.93 lb/ft (~15.5 lb \u00d7 8 ft); dried mid-band ~1.37 lb/ft. USDA Wood Handbook planning estimates\u2014not scale tickets. This page owns PT wet/dry; softwood species charts live elsewhere.",
+    relatedToolSlugs: [
+      'lumber-calculator',
+      'deck-material-calculator',
+      'fence-calculator',
+    ],
+    relatedGuideSlugs: [
+      'lumber-weight-chart',
+      'deck-material-list-12x12',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+  }),
+  g({
+    slug: 'sonotube-bell-spread-footing',
+    title: "Sonotube Bell & Spread Footing Volume",
+    description:
+      "Sonotube bell and Bigfoot-style flared bases: planning concrete volume added, frost heave notes, and links to Sonotube and footing calculators.",
+    h1: "Sonotube Bell, Bigfoot & Spread Footing Volume",
+    primaryKeyword: "sonotube bell footing",
+    secondaryKeywords: [
+      'sonotube bell footing',
+      'bigfoot footing volume',
+      'flared sonotube base',
+      'spread footing under sonotube',
+    ],
+    answerFirst:
+      "A flared bell or Bigfoot-style base under a Sonotube adds concrete beyond the straight tube. YardTally models a bell as a frustum: V = (\u03c0h/3)(R\u00b2 + Rr + r\u00b2)\u2014planning volume only, not a structural size. Frost heave still wants the footing bottom below local frost depth. Confirm diameter and depth with your permit.",
+    relatedToolSlugs: [
+      'sonotube-concrete-calculator',
+      'deck-footing-calculator',
+      'concrete-footing-calculator',
+    ],
+    relatedGuideSlugs: [
+      'sonotube-footing-and-depth',
+      'how-much-concrete-for-fence-posts',
+      'deck-material-list-12x16',
+    ],
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
   }),
 ];
 

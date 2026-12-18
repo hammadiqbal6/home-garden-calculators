@@ -634,5 +634,148 @@ export const guideFaqs: Record<string, GuideFaq[]> = {
       "answer": "Use the lumber calculator (board feet and weight on the same page). Pick a species/condition preset or enter a custom density, then enter thickness, width, length, and piece count."
     },
   ],
-
+  "concrete-for-12x12-slab": [
+  {
+    "question": "How much concrete do I need for a 12\u00d712 slab at 4 inches?",
+    "answer": "About 48 cu ft or 1.78 cu yd before waste. With a 10% waste factor (YardTally default), that is 52.8 cu ft\u2014roughly 89 bags of 80 lb mix or 118 bags of 60 lb mix at standard 0.60 and 0.45 cu ft yields."
+  },
+  {
+    "question": "How much for a 12\u00d712 slab at 6 inches?",
+    "answer": "About 72 cu ft or 2.67 cu yd before waste. With 10% waste (79.2 cu ft), expect roughly 132 bags of 80 lb mix or 176 bags of 60 lb mix. At that size, ready-mix is often more practical if a truck can reach the pad."
+  },
+  {
+    "question": "How much does a 12\u00d712 concrete slab cost?",
+    "answer": "Use labeled planning bands only: materials-only often near $2.50\u2013$4.50 per sq ft (~$360\u2013$650 for 144 sq ft) and installed quotes commonly about $7\u2013$13 per sq ft (~$1,000\u2013$1,870). These are not bids\u2014paste your plant and contractor quotes into the concrete slab cost calculator."
+  },
+  {
+    "question": "Does the slab volume include the gravel base?",
+    "answer": "No. Concrete volume is only the slab thickness. Compacted gravel or crushed-stone base is a separate order. Estimate it with a gravel calculator using base depth, not slab thickness, and compact the base in lifts before you form and pour the pad."
+  }
+],
+  "concrete-for-20x20-slab": [
+  {
+    "question": "How much concrete do I need for a 20\u00d720 slab at 4 inches?",
+    "answer": "About 133.3 cu ft or 4.94 cu yd before waste. With 10% waste (146.67 cu ft), plan on roughly 245 bags of 80 lb mix or 326 bags of 60 lb mix\u2014or about 5.43 cu yd of ready-mix. Most crews use a truck at this size."
+  },
+  {
+    "question": "How much for a 20\u00d720 slab at 6 inches?",
+    "answer": "About 200 cu ft or 7.41 cu yd before waste. With 10% waste (220 cu ft), expect roughly 367 bags of 80 lb mix or 489 bags of 60 lb mix\u2014about 8.15 cu yd ready-mix after waste."
+  },
+  {
+    "question": "How much does a 20\u00d720 concrete slab cost?",
+    "answer": "Labeled planning bands only: materials-only often near $2.50\u2013$4.50 per sq ft (~$1,000\u2013$1,800 for 400 sq ft) and installed quotes commonly about $7\u2013$13 per sq ft (~$2,800\u2013$5,200). Not bids\u2014use the slab cost calculator with your plant and contractor numbers."
+  },
+  {
+    "question": "Should I bag a 20\u00d720 slab?",
+    "answer": "Usually no if a truck can reach the pad. You\u2019re past five cubic yards with waste at 4 inches\u2014continuous placement matters. Compare short-load/pump fees against bag labor before you decide."
+  }
+],
+  "concrete-for-12x20-slab": [
+  {
+    "question": "How much concrete do I need for a 12\u00d720 slab at 4 inches?",
+    "answer": "About 80 cu ft or 2.96 cu yd before waste. With 10% waste (88 cu ft), plan on roughly 147 bags of 80 lb mix or 196 bags of 60 lb mix\u2014or about 3.26 cu yd of ready-mix."
+  },
+  {
+    "question": "How much for a 12\u00d720 slab at 6 inches?",
+    "answer": "About 120 cu ft or 4.44 cu yd before waste. With 10% waste (132 cu ft), expect roughly 220 bags of 80 lb mix or 294 bags of 60 lb mix\u2014about 4.89 cu yd ready-mix after waste."
+  },
+  {
+    "question": "How much does a 12\u00d720 concrete slab cost?",
+    "answer": "Labeled planning bands only: materials-only often near $2.50\u2013$4.50 per sq ft (~$600\u2013$1,080 for 240 sq ft) and installed quotes commonly about $7\u2013$13 per sq ft (~$1,680\u2013$3,120). Paste real quotes into the concrete slab cost calculator."
+  },
+  {
+    "question": "Is a 12\u00d720 slab better as bags or ready-mix?",
+    "answer": "With waste you\u2019re past three cubic yards at 4 inches\u2014ready-mix usually wins if a truck or pump can reach. Compare short-load fees to bag labor before you decide."
+  }
+],
+  "paint-for-12x12-room": [
+  {
+    "question": "How much paint for a 12\u00d712 room with 8 ft ceilings?",
+    "answer": "About 334 sq ft of paintable wall after one door and two windows. At 350 sq ft/gal that\u2019s roughly 0.95 gal for one coat or 1.91 gal for two coats\u2014buy two gallons of the same tint. Ceiling is 144 sq ft (~0.41 / 0.82 gal) as a separate line."
+  },
+  {
+    "question": "How many gallons for two coats in a 12\u00d712 bedroom?",
+    "answer": "About 1.91 gallons of wall paint at 350 sq ft/gal on 334 sq ft paintable. Round up to two gallons from one batch. Use ~2.2\u20132.7 gallons if coverage is closer to 250\u2013300 sq ft/gal."
+  },
+  {
+    "question": "Does one gallon cover a 12\u00d712 room?",
+    "answer": "One gallon can cover one coat on ~334 sq ft at 350 sq ft/gal, but two coats need about two gallons. Texture, primer needs, and color changes can push you higher\u2014read the can."
+  },
+  {
+    "question": "Should I include the ceiling in the wall gallons?",
+    "answer": "No. Calculate ceiling as length \u00d7 width with the ceiling product\u2019s coverage. Mixing ceiling into wall math under-orders walls or over-orders the wrong sheen."
+  }
+],
+  "paint-for-12x14-room": [
+  {
+    "question": "How much paint for a 12\u00d714 room with 8 ft ceilings?",
+    "answer": "About 366 sq ft of paintable wall after one door and two windows. At 350 sq ft/gal that\u2019s roughly 1.05 gal for one coat or 2.09 gal for two coats. Ceiling is 168 sq ft (~0.48 / 0.96 gal) separately."
+  },
+  {
+    "question": "How many gallons for two coats in a 12\u00d714 bedroom?",
+    "answer": "About 2.09 gallons of wall paint at 350 sq ft/gal. Buy two gallons plus a quart, or three gallons from one tint batch for touch-up. At 300 sq ft/gal, two coats need about 2.44 gallons."
+  },
+  {
+    "question": "Is the 12\u00d714 example the paint calculator default?",
+    "answer": "Yes\u2014YardTally\u2019s paint calculator default room is a 14\u00d712\u00d78 layout with the same wall math (416 sq ft before openings). Change openings or coverage and the totals update with the same formula."
+  },
+  {
+    "question": "How much ceiling paint for a 12\u00d714 room?",
+    "answer": "168 sq ft. At 350 sq ft/gal that\u2019s about 0.48 gal for one coat or 0.96 gal for two\u2014usually one gallon of ceiling paint covers two smooth coats with a little spare."
+  }
+],
+  "how-many-sq-ft-10-yards-concrete": [
+  {
+    "question": "How many square feet will 10 yards of concrete cover at 4 inches?",
+    "answer": "About 810 sq ft at a uniform 4-inch thickness with 0% waste. Formula: 10 \u00d7 27 \u00f7 (4\u00f712) = 810. Add waste when you order for a real pad."
+  },
+  {
+    "question": "How many sq ft does 10 yards cover at 6 inches?",
+    "answer": "About 540 sq ft. At 3 inches it\u2019s 1,080 sq ft; at 8 inches, 405; at 12 inches, 270."
+  },
+  {
+    "question": "What is the formula for 10 yards of concrete coverage?",
+    "answer": "Sq ft = 10 \u00d7 27 \u00f7 (thickness_inches \u00f7 12), which simplifies to 270 \u00f7 (t/12) or 3,240 \u00f7 thickness_inches."
+  },
+  {
+    "question": "Is this the same as the \u201chow much concrete do I need\u201d guide?",
+    "answer": "No. That guide owns 1-yard / 3-yard coverage and bags-vs-truck planning. This page owns the 10-yards \u2192 square-feet table. Use the concrete calculator when you already know length \u00d7 width \u00d7 thickness."
+  }
+],
+  "pressure-treated-lumber-weight": [
+  {
+    "question": "How much does a pressure-treated 2\u00d74 weigh?",
+    "answer": "Wet PT planning weight is about 1.93 lb per foot\u2014roughly 15.5 lb for an 8-footer, 19.3 lb for 10 ft, 23.2 lb for 12 ft, and 30.9 lb for 16 ft at ~53 lb/cu ft. Dried mid-band (~37.5 pcf) is about 1.37 lb/ft (~11 lb for an 8-footer)."
+  },
+  {
+    "question": "How much does a pressure-treated 6\u00d76 weigh?",
+    "answer": "Wet PT ~11.13 lb/ft\u2014about 89 lb for an 8-footer, 111 lb for 10 ft, 134 lb for 12 ft, and 178 lb for 16 ft. Dried mid-band is ~7.88 lb/ft (~63 lb \u00d7 8 ft). Planning estimates from Wood Handbook densities."
+  },
+  {
+    "question": "Why is wet PT heavier than dry?",
+    "answer": "Fresh treated lumber holds more water (and preservative solution). Green southern pine handbook densities near ~53 lb/cu ft; KD southern pine planning densities sit near the mid-30s to ~40. Weight drops as the stick seasons."
+  },
+  {
+    "question": "Is this the same as the lumber weight chart?",
+    "answer": "No. The lumber weight chart owns general softwood species (SPF, Doug fir, southern pine KD). This page owns pressure-treated wet vs dry tables including 6\u00d76. Use the lumber calculator for mixed lengths."
+  }
+],
+  "sonotube-bell-spread-footing": [
+  {
+    "question": "How much extra concrete does a Sonotube bell add?",
+    "answer": "Model the flare as a frustum: V = (\u03c0h/3)(R\u00b2 + Rr + r\u00b2). Example geometry only: a 12\u2033 tube with a 24\u2033-diameter \u00d7 12\u2033-tall bell adds about 1.83 cu ft per pier before waste. Enter your plan\u2019s dimensions in the Sonotube calculator\u2014do not treat the example as a required size."
+  },
+  {
+    "question": "Do I need a Bigfoot or bell under every Sonotube?",
+    "answer": "No. Often the poured pier inside the tube is the footing when diameter and depth meet the permit. Weak soils, large tributary loads, or local details may still require a wider base. Check the permit and soil bearing\u2014not forum defaults."
+  },
+  {
+    "question": "Does a bell footing stop frost heave?",
+    "answer": "No. Frost protection depends on footing depth below the local frost line (and minimum code depth), not on whether the base is flared. Confirm depth with your AHJ\u2019s Table R301.2 entry."
+  },
+  {
+    "question": "Which calculator should I use for bell volume?",
+    "answer": "Use the Sonotube concrete calculator with base type set to bell or pad. For pier count from deck size, start with the deck footing calculator. Rectangular strip footings use the concrete footing calculator instead."
+  }
+],
 };

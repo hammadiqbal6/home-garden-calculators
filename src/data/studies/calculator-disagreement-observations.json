@@ -399,43 +399,52 @@
       "calculatorId": "homedepot",
       "name": "Home Depot concrete / mulch / soil calculators",
       "url": "https://www.homedepot.com/c/concrete_calculator",
-      "reason": "HTTP 403 \"Access Denied\" (bot protection) from headless Chromium, headed Google Chrome, and the Playwright connector browser on 2026-11-29. Also /c/mulch_calculator and /c/soil_calculator returned 403."
+      "deadUrl": true,
+      "reason": "HTTP 403 \"Access Denied\" (bot protection) from headless Chromium, headed Google Chrome, and the Playwright connector browser on 2026-11-29. Also mulch and soil calculator paths returned 403."
     },
     {
       "calculatorId": "lowes",
       "name": "Lowe's concrete / mulch calculators",
       "url": "https://www.lowes.com/n/how-to/concrete-calculator",
-      "reason": "HTTP 403 \"Access Denied\" from headless Chromium, headed Chrome and the Playwright connector; /n/calculators/concrete-calculator and mulch-calculator also 403."
+      "deadUrl": true,
+      "reason": "HTTP 403 \"Access Denied\" from headless Chromium, headed Chrome and the Playwright connector; concrete and mulch calculator paths also 403."
     },
     {
       "calculatorId": "vigoro",
       "name": "Vigoro mulch calculator",
       "url": "https://www.vigoro.com/mulch-calculator",
+      "deadUrl": true,
       "reason": "TLS error ERR_CERT_COMMON_NAME_INVALID; page not loadable."
     },
     {
       "calculatorId": "scotts-mulch-calculator",
       "name": "Scotts interactive mulch calculator",
       "url": "https://scottsmiraclegro.com/en-us/mulch-calculator.html",
-      "reason": "URL returned 404; used Scotts published coverage chart instead (see scotts-chart observation)."
+      "deadUrl": true,
+      "reason": "Interactive mulch calculator URL returned 404; used Scotts published coverage chart instead (see scotts-chart observation)."
     },
     {
       "calculatorId": "miraclegro-soil-calculator",
       "name": "Miracle-Gro soil calculator",
       "url": "https://www.miraclegro.com/en-us/soil-calculator.html",
+      "deadUrl": true,
       "reason": "Loaded a blank \"Technical Page\" with no calculator; used Scotts Miracle-Gro published raised-bed chart instead."
     },
     {
       "calculatorId": "gardeners-supply",
       "name": "Gardener's Supply raised bed soil calculator",
       "url": "https://www.gardeners.com/how-to/raised-bed-soil-calculator/9019.html",
-      "reason": "URL tried returned 404; not located further in this pass."
+      "deadUrl": true,
+      "reason": "Raised-bed soil calculator URL returned 404; not located further in this pass."
     },
     {
       "calculatorId": "calculator-net-soil",
       "name": "Calculator.net soil calculator",
       "url": "https://www.calculator.net/soil-calculator.html",
-      "reason": "404 – no soil calculator on calculator.net. Raised-bed soil comparison used the working Inch Calculator soil tool instead (https://www.inchcalculator.com/soil-calculator/, recorded above)."
+      "deadUrl": true,
+      "reason": "Calculator.net has no soil calculator (historical path returns 404). Raised-bed soil comparison used the working Inch Calculator soil tool instead (recorded above).",
+      "replacementUrl": "https://www.inchcalculator.com/soil-calculator/",
+      "replacementLabel": "Inch Calculator soil tool"
     },
     {
       "calculatorId": "quikrete-sakrete-other-scenarios",

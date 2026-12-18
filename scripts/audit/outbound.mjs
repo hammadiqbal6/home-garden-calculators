@@ -45,11 +45,19 @@ function collectUrls() {
   for (const file of walkHtml()) {
     const html = fs.readFileSync(file, 'utf8');
     const page = relUrl(file);
+    // Attribute links (href/src).
     for (const m of html.matchAll(/\b(?:href|src)=["'](https?:\/\/[^"']+)["']/gi)) {
       const url = m[1].replace(/&amp;/g, '&');
       if (shouldSkip(url)) continue;
       if (!map.has(url)) map.set(url, new Set());
       map.get(url).add(page);
+    }
+    // Bare absolute URLs in <code> (link checkers / outreach tools treat these as links).
+    for (const m of html.matchAll(/<code[^>]*>\s*(https?:\/\/[^<\s]+)\s*<\/code>/gi)) {
+      const url = m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '');
+      if (shouldSkip(url)) continue;
+      if (!map.has(url)) map.set(url, new Set());
+      map.get(url).add(`${page}#code`);
     }
   }
   return map;

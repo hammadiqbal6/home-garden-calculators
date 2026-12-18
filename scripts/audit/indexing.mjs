@@ -415,10 +415,10 @@ console.log(
 
 console.log('\n—— GSC bucket mapping (code audit) ——');
 console.log(
-  'Page with redirect: intentional 301 aliases (about-us, contact-us, privacy-policy, terms-of-service, sitemap.xml, authors, old guide slug, /calculators/*/embed/). Not in sitemap; validate in GSC after crawl.',
+  'Page with redirect: intentional (www→apex, http→https, about-us/contact-us/privacy-policy/terms-of-service/authors, /sitemap.xml, old guide 301s, /calculators/*/embed/). Not bugs — do NOT click Validate fix (it will fail while redirects remain).',
 );
 console.log(
-  'Excluded by noindex: /embed/*/ (+ /404.html, /privacy/, /cookies/, /terms/). Intentional; privacy/cookies/terms match sister-site noindex,follow and stay out of the sitemap; embeds canonicalize to the tool page.',
+  'Excluded by noindex: /embed/*/ (+ /404.html, /privacy/, /cookies/, /terms/). Intentional; not in sitemap. Do NOT Validate fix — pages correctly stay noindex.',
 );
 console.log(
   'Alternate page with proper canonical: embed URLs that canonicalize to /calculators/<slug>/. Intentional.',

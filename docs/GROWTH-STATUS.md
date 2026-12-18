@@ -1,6 +1,6 @@
 # Growth / SEO status (living)
 
-**Last updated:** 2026-12-14 (GSC Page indexing report fixes: under-indexed inbound, Sonotube title restore, outbound/Fazier)
+**Last updated:** 2026-12-18 (GSC redirect/noindex “fixes failed” root-cause + study soil 404 cleanup)
 
 Read this before planning growth, SEO, or content work. Update it in the **same PR** when you complete, start, or add an item. Do **not** invent metrics, directory confirmations, or off-repo actions — only record owner-confirmed facts.
 
@@ -28,6 +28,7 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 
 ## Done
 
+- **2026-12-18 — GSC “Some fixes failed” (redirect + noindex) + CalculateBuild soil 404:** Live GSC URL Inspection confirms **Page with redirect** = intentional host/path aliases (`www`/`http` → apex HTTPS, `/guides/how-much-mulch-do-i-need/` → mulch calculator, `/sitemap.xml` → index, about-us/contact-us/…); **Excluded by noindex** = intentional `/privacy/`, `/terms/`, `/cookies/`, `/embed/*/` (not in sitemap; indexable tools/guides have no robots noindex). Sitemap + internal hrefs already use final trailing-slash 200 URLs — no alias leaks. **Do not click Validate fix** on those buckets (Google re-checks and still finds redirects/noindex → “fixes failed” email). `/guides/how-much-concrete-in-a-sonotube/` still shows a **pre-301** crawl (2026-11-17, “Crawled - not indexed”); live **301** → Sonotube calculator — after deploy, URL Inspection the **redirect source** to refresh Google’s record (and Request indexing on the calculator target). Study page: stop emitting dead competitor URLs (even as `<code>`); Calculator.net soil exclusion now links only the working **Inch Calculator** soil tool; `check:outbound` also audits bare URLs inside `<code>`. Policy brief stay-current **2026-12-18** (Dec 2026 core update completed ~23d19h; **January 2027 core update** Information/preannounced Dec 16; spam policies still 2026-11-23). **No IndexNow / ads.txt / AdSense / FAQ schema chase.**
 - **2026-12-14 — GSC Page indexing report (Dec 11 notes) + Fazier PotD + Directree verify:** Inspected live GSC. **Discovered-not-indexed** fertilizer / circular mulch / tree-ring mulch / fertilizer-N guide still only (or mostly) referred from homepage; **sod** was **URL unknown**. Kept all five as distinct tools/guides (unique formulas—not consolidated). Strengthened contextual inbound from indexed mulch calculator + grass-seed guide + homepage popular/prose (tree rings + fertilizer N). **Crawled-not-indexed** `/guides/how-much-concrete-in-a-sonotube/` still shows pre-301 crawl (2026-11-17); live **301 → Sonotube calculator** confirmed; clarified calculator owns quantity vs footing guide owns size/frost; restored pre–PR #62 title/H1 **Sonotube Footing Size & Depth: Frost Rules** (PR #62 had shortened to “Depth: Frost & Bags”). Redirect aliases / no query-param internal hrefs verified; embed “Open preview” is a button (not a crawlable `/embed/` href); study exclusions + excluded competitor rows render dead URLs as `<code>` (not links); dead calculator.net soil noted with Inch Calculator equivalent; replaced other 404 source hrefs (PSU mulch, Iowa 4210, UMN establishing-lawn); added `npm run check:outbound`. Fazier footer → Product of the Day badge (`launch_id=17397`, lazy-loaded; CSP `img-src https:` already OK). **Directree** ownership meta site-wide via `BaseLayout`: `<meta name="directree-verify" content="directree-verify=966931b8fe806bff8dfdc57bb9509f1c">` — free listing claim with a **nofollow** link and **no reciprocal badge**. Policy brief stay-current **2026-12-14** (Dec spam update completed; spam policies still 2026-11-23). **No IndexNow / ads.txt / AdSense / FAQ schema for ranking.**
 - **2026-12-09 — Round 2 SEO/growth:** JSON-LD `toolPageGraph` / collection / webPage graphs now include on-page Organization + WebSite (+ Person on tools) so publisher/`isPartOf` `@id` refs resolve; WebApplication dates use full ISO with offset. Differentiated raised-bed size guides `3x6` / `4x4` / `4x8` / `4x12` (unique angles, depth/bag tables, top-off vs first fill—no deletes/redirects). New calculators: `/calculators/stair-stringer-calculator/`, `/calculators/fill-dirt-calculator/`, `/calculators/rafter-length-calculator/` (math + Vitest + SSR defaults + bodies/HowTo + hub/home/related inbound + OG). GSC cluster additive H2/tables (paint + concrete title tests; fence-post bag discrepancy; lumber board weight; roofing square footage; roof pitch; gravel/asphalt/French drain; topsoil; grass per-acre; 50 lb bags; slab thickness-by-use; brick/rebar; slab-cost) + internal links L1–L12. **Yard square-footage calculator deferred** (follow-up below). **No FAQ schema chase / IndexNow / ads.txt / AdSense.**
 - **2026-12-09 — GSC SEO/growth fixes (Round 1 on branch):** Verified GSC “Page with redirect” / “Excluded by noindex” match intentional aliases (`www`/trailing-slash/http, `/guides/how-much-mulch-do-i-need/` → mulch calculator, `/guides/how-much-concrete-in-a-sonotube/` → Sonotube calculator) plus embeds/privacy/cookies/terms `noindex`. Added those guide aliases to `scripts/audit/indexing.mjs` `REDIRECT_ALIAS_PATHS` so sitemap/internal-link leaks fail CI. CTR title/meta rewrites for brick, asphalt, post-hole calculators (impressions, 0 clicks). Strengthened near-page-1 `/guides/sonotube-footing-and-depth/` (pos ~13) + mulch-depth; differentiated `/guides/deck-material-list-12x16/` (192 sq ft rectangle) vs `/guides/deck-material-list-16x16/` (256 sq ft square) titles/intent + reciprocal links from deck-material/deck-footing/Sonotube footing. Long-tail **1,000 sq ft lawn** sections on grass-seed + fertilizer calculators (no new thin URLs). GA4: added `calculator_first_use` (once per calculator mount after first user-driven calc); keep `calculation_run` for volume only. Policy brief stay-current: Dec 8 **December 2026 spam update** noted; spam policies last updated still 2026-11-23. **No IndexNow / ads.txt / AdSense edits.**
@@ -79,14 +80,14 @@ As of **2026-11-25** (GSC `sc-domain:getyardtally.com`, last **3 months** unless
 - **2026-11-18 — Reddit:** `r/SideProject` YardTally launch post by `u/ihammadiqbal117` — https://www.reddit.com/r/SideProject/comments/1xz9yzs/ (do **not** mark removed unless verified). Advice-only comments (no links) in `r/landscaping` and `r/gardening`.
 - Earlier technical SEO baseline (IndexNow, GSC/Bing verification, sitemap 301, embed noindex, trust/embed widgets, GSC-impression content PRs #28–#30): see [AGENTS.md — SEO state](../AGENTS.md#seo-state-as-of-2026-11-15). Do not re-implement those.
 
-### GSC exclusion buckets (code audit 2026-11-19)
+### GSC exclusion buckets (re-verified 2026-12-18)
 
 | GSC reason | What it is in this codebase | Action |
 |---|---|---|
-| Page with redirect (~4+) | Intentional 301 aliases (`/about-us/`, `/contact-us/`, `/privacy-policy/`, `/terms-of-service/`, `/sitemap.xml`, `/authors/`, old guide slugs incl. `/guides/how-much-mulch-do-i-need/` → mulch calculator, `/calculators/*/embed/`) | Keep redirects; sitemap + internal links already use final 200 URLs. Request GSC validation after next crawl. |
-| Excluded by noindex (~2+) | `/embed/<slug>/` (`noindex,follow`), `/404.html`, `/privacy/`, `/cookies/`, `/terms/` | Intentional. Not in sitemap. |
+| Page with redirect | Intentional: `www`→apex, `http`→https, `/about-us/` `/contact-us/` `/privacy-policy/` `/terms-of-service/` `/authors/`, `/sitemap.xml`→index, `/guides/how-much-mulch-do-i-need/`→mulch calculator, `/guides/how-much-concrete-in-a-sonotube/`→Sonotube calculator (live 301; Google’s last crawl of that path is still pre-301), `/calculators/*/embed/`→`/embed/` | **Keep.** Not in sitemap; no internal hrefs to aliases. **Do not Validate fix** (will fail while redirects remain). After deploy: Inspect redirect sources so Google records the 301; Request indexing on **targets**. |
+| Excluded by noindex | Intentional: `/embed/<slug>/` (`noindex,follow` + X-Robots-Tag), `/privacy/`, `/cookies/`, `/terms/` (`noindex,follow`), `/404/` | **Keep.** Not in sitemap. Footer links for legal/CMP are required. **Do not Validate fix.** |
 | Alternate page with proper canonical | Embed pages canonicalize to `/calculators/<slug>/` | Intentional widget pattern. |
-| Discovered - currently not indexed (~13) | Weak internal linking historically | PR #33 + this PR (home/hub/related inbound to GSC impression pages); request indexing after deploy. |
+| Discovered - currently not indexed | Weak internal linking / crawl deferral on young site | Strengthen inbound; Request indexing after deploy (see Remaining). |
 
 ## GA4 key events (owner Admin action)
 
@@ -104,17 +105,18 @@ Measurement ID `G-N4VRDDEVLP`. Mark in GA4 Admin → Data display → Events →
 
 ## Remaining / risks
 
-1. **After deploy (2026-12-14 GSC indexing PR — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for:
+1. **After deploy (2026-12-18 GSC + study soil PR — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for:
    1. `/calculators/fertilizer-calculator/`
-   2. `/calculators/sod-calculator/` *(was unknown to Google)*
+   2. `/calculators/sod-calculator/`
    3. `/calculators/mulch-calculator-circular-beds/`
    4. `/calculators/mulch-calculator-tree-rings/`
    5. `/guides/fertilizer-nitrogen-per-1000-sq-ft/`
-   6. `/guides/sonotube-footing-and-depth/` *(title/H1 restored)*
-   7. `/calculators/sonotube-concrete-calculator/`
-   8. `/guides/grass-seed-per-sq-ft/` *(inbound strengthened)*
+   6. `/guides/sonotube-footing-and-depth/`
+   7. `/calculators/sonotube-concrete-calculator/` *(also Inspect `/guides/how-much-concrete-in-a-sonotube/` so Google refreshes the live 301)*
+   8. `/guides/grass-seed-per-sq-ft/`
    9. `/calculators/mulch-calculator/`
-   Also **Validate fix** for: `/guides/how-much-concrete-in-a-sonotube/` → Sonotube calculator 301; `/guides/how-much-mulch-do-i-need/` → mulch calculator 301; Excluded-by-noindex embeds + `/privacy/` `/terms/` `/cookies/`. Prior Round 2 tools/guides still worth Request indexing if not yet submitted. In GA4 Admin, mark `calculator_first_use` (and optionally copy/share/print) as key events; do **not** mark `calculation_run`.
+   10. `/studies/concrete-calculators-compared/` *(soil exclusion / dead-URL HTML cleanup)*
+   **Do not** click Validate fix on intentional **Page with redirect** or **Excluded by noindex** buckets (that produced the Dec 17 “Some fixes failed” email). In GA4 Admin, mark `calculator_first_use` (and optionally copy/share/print) as key events; do **not** mark `calculation_run`.
 1b. **Follow-up (not in this PR):** optional `/calculators/yard-square-footage-calculator/` only if deep-links/prefill into area-based tools can be built; otherwise skip (thin generic area calc).
 2. **After deploy (prior GSC indexing PR — do not run IndexNow pre-deploy):** `npm run indexnow` (key unchanged) **and** GSC URL Inspection → **Request indexing** for these live URLs (unknown first, then discovered; validate Sonotube guide **301** instead of re-requesting the old guide):
    1. `/calculators/deck-material-calculator/` *(unknown)*

@@ -17,6 +17,7 @@ Copy into PR thinking before shipping content/SEO:
 6. [ ] **Structured data mismatch** — BreadcrumbList ≠ visible trail; FAQ/HowTo schema without on-page content; invented ratings (never).
 7. [ ] **Ads / AdSense risk** — ads near inputs/buttons; ads on thin/noindex surfaces; ads.txt / tag edits without owner ask.
 8. [ ] **Hidden-page hygiene** — noindex pages still linked or still in sitemap; or Disallow’d in robots.txt (wrong).
+9. [ ] **GSC Validate fix misuse** — intentional **Page with redirect** / **Excluded by noindex** buckets must **not** be “validated”; Google re-crawls, still sees redirects/noindex, and emails “Some fixes failed”.
 
 ---
 
@@ -95,5 +96,5 @@ Copy into PR thinking before shipping content/SEO:
 ## Owner TODOs (not inventable in-repo)
 
 - Add richer real author bio / optional professional profiles to About when available (do **not** invent credentials).
-- After deploy: IndexNow (hook) + GSC Request indexing for changed URLs; validate hidden/redirect buckets.
+- After deploy: IndexNow (hook) + GSC Request indexing for changed **indexable** URLs; Inspect redirect **sources** only to refresh Google’s 301 record — **do not** Validate fix on intentional redirect/noindex buckets.
 - Paste full GSC indexing-status CSV when available to refine hide vs fix list.

@@ -12,11 +12,11 @@ Production-ready **static** website of free DIY / landscaping material calculato
 
 Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWTH-STATUS.md`](docs/GROWTH-STATUS.md).
 
-### Done (as of 2026-12-14)
+### Done (as of 2026-12-18)
 
-- **GSC Page indexing fixes (this PR):** Strengthened inbound links for discovered-not-indexed fertilizer / sod / circular+tree-ring mulch / N-per-1000 guide; restored Sonotube footing **Size & Depth** title/H1 after PR #62 rename; kept `/guides/how-much-concrete-in-a-sonotube/` → calculator **301** (quantity vs frost intent split); embed preview is a button (no crawlable `/embed/` href); study exclusions no longer hyperlink 404 URLs; Fazier **Product of the Day** footer badge; Directree ownership verify meta (nofollow listing claim, no badge); `npm run check:outbound`. **No IndexNow / ads.txt / AdSense / FAQ schema chase.**
-- **Round 2 SEO/growth:** JSON-LD `@id` fix; raised-bed differentiation; stair-stringer / fill-dirt / rafter calculators; GSC cluster H2s.
-- **Round 1:** Redirect/noindex buckets; CTR titles; deck 12×16 vs 16×16; `calculator_first_use`.
+- **GSC “Some fixes failed” + study soil 404 (this PR):** Confirmed redirect/noindex GSC buckets are intentional (www/http aliases, merged guide 301s, embed/privacy/cookies/terms `noindex`); sitemap/internal links already use final 200 URLs — **do not Validate fix** on those buckets. Study page no longer emits dead competitor URLs (Calculator.net soil → Inch Calculator replacement link only); outbound audit also checks `<code>` URLs. Policy brief stay-current 2026-12-18.
+- **Prior (2026-12-14):** Under-indexed inbound; Sonotube title restore; Fazier PotD; Directree verify; `check:outbound`.
+- **Round 2 / Round 1:** JSON-LD `@id`, new tools, CTR titles, `calculator_first_use`.
 
 ## Embed this calculator
 
@@ -33,7 +33,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (this PR — do not run IndexNow from agents pre-deploy):** `npm run indexnow` **and** GSC → **Request indexing** for `/calculators/fertilizer-calculator/`, `/calculators/sod-calculator/`, `/calculators/mulch-calculator-circular-beds/`, `/calculators/mulch-calculator-tree-rings/`, `/guides/fertilizer-nitrogen-per-1000-sq-ft/`, `/guides/sonotube-footing-and-depth/`, `/calculators/sonotube-concrete-calculator/`, plus **Validate fix** on redirect/noindex buckets (`/guides/how-much-concrete-in-a-sonotube/`, `/guides/how-much-mulch-do-i-need/`, embeds/privacy/cookies/terms). Full list in `docs/GROWTH-STATUS.md`.
+- **After deploy (this PR — do not run IndexNow from agents pre-deploy):** `npm run indexnow` **and** GSC → **Request indexing** for fertilizer / sod / circular+tree-ring mulch / N-per-1000 / Sonotube footing + calculator / grass-seed / mulch calculator / study page; **Inspect** `/guides/how-much-concrete-in-a-sonotube/` so Google records the live 301. **Do not** Validate fix on intentional redirect/noindex buckets. Full list in `docs/GROWTH-STATUS.md`.
 - **Follow-up:** yard square-footage calculator only if deep-links into area tools can ship (else skip).
 - After deploy: confirm Agathox ownership; GA4 mark `calculator_first_use` as key event (not `calculation_run`).
 - Optional real LinkedIn/X/Product Hunt `sameAs` via env only; editorial backlinks still essentially none.

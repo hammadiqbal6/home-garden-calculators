@@ -68,8 +68,8 @@ Use `null` when the tool does not show that unit. Prefer numbers parsed from the
 |---|---|---|
 | `quikrete` | QUIKRETE | https://www.quikrete.com/calculator/main.asp |
 | `sakrete` | Sakrete | https://www.sakrete.com/concrete-calculators/?calculator=slab-pour |
-| `calculator-net` | Calculator.net | https://www.calculator.net/concrete-calculator.html |
-| `inch-calculator` | Inch Calculator | https://www.inchcalculator.com/concrete-calculator/ (also gravel + mulch tools on same site) |
+| `calculator-net` | Calculator.net | https://www.calculator.net/concrete-calculator.html (concrete/gravel/mulch only — **no** soil tool; do not link a soil path) |
+| `inch-calculator` | Inch Calculator | https://www.inchcalculator.com/concrete-calculator/ (also gravel, mulch, and [soil](https://www.inchcalculator.com/soil-calculator/) tools on same site) |
 | `omnicalculator` | Omni Calculator | https://www.omnicalculator.com/construction/concrete-slab |
 | `homedepot` | The Home Depot | https://www.homedepot.com/calculator/mulch (+ concrete project calculator if present) |
 | `lowes` | Lowe's | https://www.lowes.com/n/calculators/concrete-slabs-calculator (+ mulch/soil calculator) |

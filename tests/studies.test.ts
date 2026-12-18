@@ -43,6 +43,10 @@ describe('studies registry', () => {
     );
     expect(study.calculators.find((c) => c.id === 'homedepot')?.status).toBe('excluded');
     expect(study.calculators.find((c) => c.id === 'scotts-chart')?.sourceKind).toBe('chart');
+    const soilExcl = study.excluded.find((e) => e.calculatorId === 'calculator-net-soil');
+    expect(soilExcl?.deadUrl).toBe(true);
+    expect(soilExcl?.replacementUrl).toBe('https://www.inchcalculator.com/soil-calculator/');
+    expect(soilExcl?.reason).not.toMatch(/calculator\.net\/soil-calculator/i);
   });
 
   it('uses trailing-slash study paths and FAQ for schema', () => {

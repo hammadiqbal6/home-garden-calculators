@@ -81,6 +81,10 @@ export const PATH_ALIAS_REDIRECTS: Readonly<Record<string, string>> = {
   '/guides/16x24-deck-material-list': '/guides/deck-material-list-16x24/',
   '/guides/how-much-mulch-do-i-need': '/calculators/mulch-calculator/',
   '/guides/how-much-concrete-in-a-sonotube': '/calculators/sonotube-concrete-calculator/',
+  // Overlapping size-specific guides consolidated into multi-size pages (2026-12-28).
+  '/guides/deck-material-list-12x12': '/guides/deck-material-list-10x10/',
+  '/guides/concrete-for-12x12-slab': '/guides/concrete-for-10x10-slab/',
+  '/guides/concrete-for-12x20-slab': '/guides/concrete-for-10x10-slab/',
 };
 
 /** /calculators/:slug/embed[/] → /embed/:slug/ */
@@ -112,9 +116,41 @@ export function pathAliasRedirectLocation(requestUrl: string): string | null {
 }
 
 /**
+ * Collapse `/index.html` (and nested `…/index.html`) to the directory URL with
+ * a trailing slash. Returns null when the path is not an index.html variant.
+ */
+export function indexHtmlCanonicalPath(pathname: string): string | null {
+  if (pathname === '/index.html') return '/';
+  if (pathname.endsWith('/index.html')) {
+    return `${pathname.slice(0, -'index.html'.length)}`;
+  }
+  return null;
+}
+
+/**
+ * Resolve path aliases and `/index.html` → directory URL for a pathname,
+ * then apply trailing-slash policy. Used so www and apex redirects stay single-hop.
+ */
+export function canonicalizePathname(pathname: string): string {
+  const indexPath = indexHtmlCanonicalPath(pathname);
+  let path = indexPath ?? pathname;
+
+  const key = path.length > 1 && path.endsWith('/') ? path.slice(0, -1) : path;
+  const exact = PATH_ALIAS_REDIRECTS[key];
+  if (exact) {
+    path = exact;
+  } else {
+    const embed = CALCULATOR_EMBED_ALIAS.exec(path);
+    if (embed) path = `/embed/${embed[1]}/`;
+  }
+
+  return withTrailingSlashPath(path);
+}
+
+/**
  * If the request Host is in the legacy redirect list, return the single-hop 301
- * Location on the canonical origin (path + query preserved, trailing slash
- * applied in the same hop). Otherwise null.
+ * Location on the canonical origin (path aliases + /index.html + trailing slash
+ * resolved in the same hop). Otherwise null.
  */
 export function legacyHostRedirectLocation(
   requestUrl: string,
@@ -124,6 +160,18 @@ export function legacyHostRedirectLocation(
   const url = new URL(requestUrl);
   if (!isLegacyRedirectHost(url.host, legacyHosts)) return null;
   const origin = normalizeCanonicalOrigin(canonicalOrigin || DEFAULT_SITE_URL);
-  const path = withTrailingSlashPath(url.pathname);
+  const path = canonicalizePathname(url.pathname);
   return `${origin}${path}${url.search}`;
+}
+
+/**
+ * Apex-host `/index.html` → directory URL (301). Returns absolute Location or null.
+ * Applied after legacy-host handling so www+/index.html is already single-hop.
+ */
+export function indexHtmlRedirectLocation(requestUrl: string): string | null {
+  const url = new URL(requestUrl);
+  const next = indexHtmlCanonicalPath(url.pathname);
+  if (!next) return null;
+  url.pathname = withTrailingSlashPath(next);
+  return url.toString();
 }

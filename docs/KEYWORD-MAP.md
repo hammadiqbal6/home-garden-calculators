@@ -19,6 +19,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/calculators/stair-stringer-calculator/` | stair stringer calculator | stair calculator, stair rise and run calculator, how many steps do I need |
 | `/calculators/fill-dirt-calculator/` | fill dirt calculator | how much fill dirt do i need, fill dirt calculator with compaction, fill dirt calculator tons, fill dirt calculator yards, fill dirt calculator slope |
 | `/calculators/rafter-length-calculator/` | rafter length calculator | how to calculate rafter length, rafter length with overhang, shed rafter length |
+| `/calculators/salt-brine-calculator/` | salt brine calculator | brine sprayer calculator, rock salt brine ratio, driveway brine spray, how to make salt brine for driveway |
 | `/calculators/concrete-footing-calculator/` | concrete footing calculator | strip footing calculator, pad footing calculator, continuous footing calculator, how much concrete for a footing |
 | `/calculators/concrete-slab-cost-calculator/` | concrete slab cost calculator | concrete slab cost, cost of concrete slab, concrete patio cost calculator, ready mix concrete cost calculator |
 | `/calculators/concrete-calculator-post-holes/` | concrete calculator for post holes | fence post concrete calculator, how much concrete per fence post |
@@ -55,8 +56,8 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/guides/mulch-depth-guide/` | mulch depth | how deep should mulch be, mulch depth for gardens |
 | `/guides/how-many-bags-of-concrete/` | how many bags of concrete do I need | 80 lb bags of concrete per yard |
 | `/guides/concrete-for-10x10-slab/` | how much concrete for a 10x10 slab | 10x10 concrete slab bags |
-| `/guides/concrete-for-12x12-slab/` | how much concrete for a 12x12 slab | 12x12 concrete slab bags, 12x12 patio concrete yards |
-| `/guides/concrete-for-12x20-slab/` | how much concrete for a 12x20 slab | 12x20 concrete slab bags, 12x20 patio concrete |
+| `/guides/concrete-for-10x10-slab/` | how much concrete for a 12x12 slab | 12x12 concrete slab bags, 12x12 patio concrete yards |
+| `/guides/concrete-for-10x10-slab/` | how much concrete for a 12x20 slab | 12x20 concrete slab bags, 12x20 patio concrete |
 | `/guides/concrete-for-20x20-slab/` | how much concrete for a 20x20 slab | 20x20 concrete slab bags, 20x20 patio concrete yards |
 | `/guides/how-many-sq-ft-10-yards-concrete/` | how many square feet does 10 yards of concrete cover | 10 yards of concrete coverage, 10 cubic yards concrete sq ft |
 | `/guides/mulch-for-common-garden-beds/` | mulch for garden bed sizes | how much mulch for a 4x8 garden bed, mulch bags vs bulk |
@@ -80,7 +81,7 @@ Governing research: [MARKET-RESEARCH.md](./MARKET-RESEARCH.md), [SEO-PLAYBOOK.md
 | `/guides/deck-material-list-12x16/` | deck material list 12x16 | 12x16 deck boards, how many joists for 12x16 deck, 12x16 deck plan vs material list, 12 x 16 deck material list |
 | `/guides/deck-material-list-16x24/` | 16x24 deck material list | 16x24 deck boards, how many joists for 16x24 deck, is 16x24 deck list same as 12x16 scaled |
 | `/guides/deck-material-list-10x10/` | deck material list 10x10 | 10x10 deck boards, how many joists for 10x10 deck, 10x10 deck plan vs material list |
-| `/guides/deck-material-list-12x12/` | deck material list 12x12 | 12x12 deck boards, how many joists for 12x12 deck, 12x12 deck lumber list |
+| `/guides/deck-material-list-10x10/` | deck material list 12x12 | 12x12 deck boards, how many joists for 12x12 deck, 12x12 deck lumber list |
 | `/guides/deck-material-list-12x20/` | deck material list 12x20 | 12x20 deck boards, how many joists for 12x20 deck, 12 by 20 deck lumber list |
 | `/guides/deck-material-list-16x16/` | deck material list 16x16 | 16x16 deck boards, how many joists for 16x16 deck, 16 by 16 deck lumber list, 16 x 16 deck |
 | `/guides/retaining-wall-blocks-and-base/` | retaining wall blocks and base | how many retaining wall blocks, retaining wall gravel base, can I use paver base under a retaining wall, typical retaining wall block dimensions |

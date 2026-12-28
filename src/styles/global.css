@@ -591,6 +591,11 @@ a:hover {
   max-width: 100%;
 }
 
+.table-scroll:focus {
+  outline: 2px solid var(--color-brand, #1f6b4a);
+  outline-offset: 2px;
+}
+
 .prose {
   min-width: 0;
   overflow-wrap: break-word;

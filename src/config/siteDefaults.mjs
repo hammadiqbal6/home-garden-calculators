@@ -77,8 +77,14 @@ export const DEFAULT_BACKGROUND_COLOR = '#f3f6f2';
 export const DEFAULT_LOCALE = 'en-US';
 
 /** Sitewide content stamp / published baselines. */
-export const DEFAULT_CONTENT_UPDATED = '2026-11-07';
+export const DEFAULT_CONTENT_UPDATED = '2026-12-28';
 export const DEFAULT_DATE_CREATED = '2026-10-19';
+
+/**
+ * Organization / WebSite JSON-LD alternateName list (deduplicated brand aliases).
+ * Keep name as YardTally; do not invent extra brands beyond these known aliases.
+ */
+export const DEFAULT_ORG_ALTERNATE_NAMES = ['GetYardTally', 'getyardtally.com', 'YardCalc'];
 
 /** Default Open Graph image path (no domain). */
 export const DEFAULT_OG_IMAGE_PATH = '/og-default.png';

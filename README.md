@@ -12,11 +12,11 @@ Production-ready **static** website of free DIY / landscaping material calculato
 
 Refresh this section whenever you ship a PR. Full detail + metrics: [`docs/GROWTH-STATUS.md`](docs/GROWTH-STATUS.md).
 
-### Done (as of 2026-12-18)
+### Done (as of 2026-12-28)
 
-- **SEO / long-tail expansion (this PR):** AdSense script gated by repo kill switch `DEFAULT_ADSENSE_SCRIPT_ALLOWED=false` (stays off until post-approval flip even if Workers Builds has `PUBLIC_ADSENSE_ENABLED=true`). Striking-distance upgrades: Sonotube depth title/H1/meta + frost/4×4–6×6 tables; slab-cost 2026 cost-by-size table; paint gallon-coverage title + brand table; lumber dimensional weight table (incl. 6×6 / wet vs dry PT). New guides: `12x12` / `12x20` / `20x20` slabs, `12x12` / `12x14` paint rooms, 10-yards coverage, PT lumber weight, Sonotube bell/spread footing. Stronger inbound + KEYWORD-MAP / llms sync. **Did not touch** `/studies/concrete-calculators-compared/` CalculateBuild row. **No IndexNow pre-deploy.**
-- **Prior (same day):** GSC “Some fixes failed” + study soil 404 hygiene; policy brief stay-current.
-- **Prior (2026-12-14):** Under-indexed inbound; Sonotube title restore; Fazier PotD; Directree verify; `check:outbound`.
+- **Salt brine + consent/CSP/a11y + SEO + badges (this PR):** New `/calculators/salt-brine-calculator/` (23.3% NaCl spray mix). Consent Mode opt-in everywhere (site banner when CMP not loaded; GPC; Cookie settings; expire `_ga`). Privacy/about/contact/terms updates. CSP `object-src` / `frame-ancestors`; table-scroll a11y; embed `<main>`. Brand/domain clarity + schema `alternateName`; homepage concrete calculator island; Featured-on directory badges. Consolidated overlapping guides (12×12/12×20 slab + 12×12 deck → 10×10; 20×20 kept as garage); single-hop www/alias/`/index.html` 301s. **Why:** brine visitor inquiries; AdSense Low value content; GSC indexing; `yardtally.net` ranking comparison; compliance audit; dofollow badge backlinks. Full detail: [`docs/GROWTH-STATUS.md`](docs/GROWTH-STATUS.md).
+- **Prior (2026-12-18):** AdSense kill switch + striking-distance SEO + long-tail guides (later partially consolidated 2026-12-28).
+- **Prior (2026-12-14):** Under-indexed inbound; Fazier PotD; Directree verify; `check:outbound`.
 
 ## Embed this calculator
 
@@ -33,7 +33,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 
 ### Remaining
 
-- **After deploy (this PR — do not run IndexNow from agents pre-deploy):** `npm run indexnow` **and** GSC → **Request indexing** for upgraded Sonotube / slab-cost / paint / lumber pages plus new long-tail guides (`concrete-for-12x12-slab`, `12x20`, `20x20`, paint room sizes, 10-yards coverage, PT weight, Sonotube bell). Also prior under-indexed URLs in `docs/GROWTH-STATUS.md`.
+- **After deploy / merge (this PR — owner):** AdSense re-review request; GSC sitemap resubmit + Request indexing for salt brine, homepage, consolidated 10×10 targets, 20×20 garage guide; verify Featured-on badges; `npm run indexnow` after deploy (agents must not run IndexNow pre-deploy).
 - **AdSense:** keep `DEFAULT_ADSENSE_SCRIPT_ALLOWED=false` until approval; then flip + keep `PUBLIC_ADSENSE_ENABLED=true` + pub id in a dedicated PR.
 - **Follow-up:** yard square-footage calculator only if deep-links into area tools can ship (else skip).
 - After deploy: confirm Agathox ownership; GA4 mark `calculator_first_use` as key event (not `calculation_run`).
@@ -79,6 +79,7 @@ Replace `concrete-calculator` with any embeddable slug (see the tool list below)
 | Fertilizer | `/calculators/fertilizer-calculator/` | fertilizer calculator |
 | Raised bed soil | `/calculators/raised-bed-soil-calculator/` | raised bed soil calculator |
 | Asphalt | `/calculators/asphalt-calculator/` | asphalt calculator |
+| Salt brine | `/calculators/salt-brine-calculator/` | salt brine calculator |
 | Brick / CMU | `/calculators/brick-calculator/` | brick calculator |
 | Lumber / board feet | `/calculators/lumber-calculator/` | lumber calculator |
 | Rebar | `/calculators/rebar-calculator/` | rebar calculator |

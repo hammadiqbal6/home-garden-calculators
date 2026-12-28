@@ -21,11 +21,13 @@ const jsonLd = [
     ],
   },
 ];
+
+const host = siteConfig.siteUrl.replace(/^https?:\/\//, '');
 ---
 
 <BaseLayout
   title="About the Calculators"
-  description={`${siteConfig.name} is a free home and garden calculator site built by ${siteConfig.author.name}. Honest methodology, cited sources, and private in-browser math.`}
+  description={`${siteConfig.name} at ${host} is a free home and garden calculator site built by ${siteConfig.author.name}. Honest methodology, cited sources, and private in-browser math.`}
   canonicalPath="/about/"
   jsonLd={jsonLd}
 >
@@ -33,8 +35,8 @@ const jsonLd = [
   <article class="container prose panel" style="margin:1rem auto 3rem;max-width:800px">
     <h1>About {siteConfig.name}</h1>
     <p class="answer-first">
-      {siteConfig.name} (formerly {siteConfig.formerName}) is a free set of home and garden material
-      calculators, built and maintained by one person: me, {siteConfig.author.name}.
+      <strong>{siteConfig.name} at {host}</strong> (formerly {siteConfig.formerName}) is a free set of home
+      and garden material calculators, built and maintained by {siteConfig.author.name}.
     </p>
 
     <h2>Why I built it</h2>
@@ -42,8 +44,8 @@ const jsonLd = [
       When I planned patio, fence, and landscaping projects, I kept bouncing between manufacturer bag charts,
       extension articles, and half-finished online widgets that hid their formulas. I wanted one place that
       showed the math, cited the bag yields and depth guidance it used, and never uploaded my measurements.
-      {siteConfig.name} is that toolkit: concrete, mulch, gravel, fencing, decking, roofing, paint, and lawn
-      estimators that run entirely in your browser.
+      {siteConfig.name} is that toolkit: concrete, mulch, gravel, fencing, decking, roofing, paint, lawn, and
+      winter driveway estimators that run entirely in your browser.
     </p>
 
     <h2 id="maintainer">Who builds {siteConfig.name}</h2>
@@ -65,27 +67,15 @@ const jsonLd = [
           </>
         ))
       }.
-    </p>
-
-    <h2 id="personal-bio">Personal bio</h2>
-    <p>
-      I’m {siteConfig.author.name}, the sole maintainer of {siteConfig.name} (launched publicly around
-      {siteConfig.dateCreated} as {siteConfig.formerName}, then rebranded). I also maintain the sibling free
-      tool sites listed below—same GitHub profile (
-      <a href={siteConfig.author.canonicalPersonUrl} rel="me noopener noreferrer"
-        >{siteConfig.author.canonicalPersonUrl.replace(/^https?:\/\//, '')}</a
-      >), same “show the formula and cite the source” approach. Contact for this site is
-      <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> (forwarded via the domain’s
-      email routing). I am not a licensed contractor, engineer, or landscaper; these pages are planning
-      estimators only.
+      Contact: <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a>.
     </p>
 
     <h2>How the calculators work</h2>
     <p>
-      Each calculator is pure client-side math (TypeScript unit-tested in this repo). You enter dimensions; the
-      page converts units, applies the documented formula, and shows volume, bags, or piece counts. Inputs stay
-      in your browser—nothing is uploaded to size a pour or bed. SSR pages also print the formula, a worked
-      example, and tables so the numbers are readable without running JavaScript.
+      Each calculator runs as client-side math in your browser. You enter dimensions; the page converts units,
+      applies the documented formula, and shows volume, bags, or piece counts. Nothing is uploaded to size a
+      pour or bed. Pages also print the formula, a worked example, and tables so the numbers are readable
+      without running JavaScript.
     </p>
     <p>
       Every tool lists its formula and its sources at the bottom of the page. Sources are manufacturer
@@ -96,9 +86,8 @@ const jsonLd = [
       <a href="/methodology/">Methodology</a>.
     </p>
     <p>
-      Publisher: <strong>{siteConfig.name}</strong> ({siteConfig.siteUrl}). Maintainer identity is listed above;
-      there is no separate editorial board. If a richer professional bio or additional public profiles are added
-      later, they will appear here and in Person/Organization <code>sameAs</code> only when real.
+      Publisher: <strong>{siteConfig.name}</strong> at <strong>{host}</strong>. Maintainer identity is listed
+      above; there is no separate editorial board.
     </p>
 
     <h2>What this site doesn’t do</h2>
@@ -108,10 +97,9 @@ const jsonLd = [
         thickness, frost depth, and reinforcement with local codes and a licensed professional when required.
       </li>
       <li>
-        Your inputs stay in your browser. Analytics (GA4) uses Consent Mode v2 with region defaults (EEA/UK/CH denied until CMP; elsewhere analytics granted with Reject / Do not sell or share opt-out).
-        Outside the EEA/UK/Switzerland a first-party cookie notice collects that choice; in those regions
-        Google’s certified CMP message applies when AdSense is enabled. Ads stay off until AdSense is
-        explicitly enabled.
+        Your inputs stay in your browser. Analytics (GA4) stays off until you Accept cookies (or Google’s CMP
+        when AdSense is enabled in the EEA/UK/Switzerland). Use Cookie settings or Reject / Do not sell or
+        share anytime. See the <a href="/privacy/">privacy policy</a>.
       </li>
       <li>
         It isn’t affiliated with QUIKRETE, Sakrete, Sonoco/Sonotube, or any brand named in the sources.
@@ -125,8 +113,8 @@ const jsonLd = [
         : 'Right now the site is free to use with no ads enabled. If AdSense is approved later, that will be disclosed here and in the privacy policy.'}
     </p>
 
-    <h2>Other free tool sites I maintain</h2>
-    <p>Same maintainer, different niches—listed here only, not in every footer:</p>
+    <h2>Other free tool sites</h2>
+    <p>Same maintainer, different niches:</p>
     <ul>
       {
         siblingSitesForAbout.map((s) => (

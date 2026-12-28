@@ -305,28 +305,28 @@ export const guideBodies: Record<string, string> = {
       </table>
       </div>
 
-      <h2>Other common patio sizes (link out for full charts)</h2>
-      <p>This page owns the <strong>10×10</strong> footprint. Full yards, bags, and labeled cost bands for larger pads live on their own guides:</p>
-      <ul>
-        <li><a href="/guides/concrete-for-12x12-slab/">How much concrete for a 12×12 slab</a> (~1.78 cu yd at 4&quot; before waste)</li>
-        <li><a href="/guides/concrete-for-12x20-slab/">How much concrete for a 12×20 slab</a> (~2.96 cu yd at 4&quot;)</li>
-        <li><a href="/guides/concrete-for-20x20-slab/">How much concrete for a 20×20 slab</a> (~4.94 cu yd at 4&quot;)</li>
-      </ul>
-      <p>Price any size with your plant or shelf quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Live any-size math: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Compact a gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
+      <h2>How much concrete for a 12×12 slab?</h2>
+      <p>A 12×12 at 4 inches is 48 cu ft ≈ <strong>1.78 cu yd</strong> before waste. With 10% waste (52.8 cu ft): about <strong>89 × 80 lb</strong> or <strong>118 × 60 lb</strong> bags. At 6 inches: 72 cu ft ≈ 2.67 cu yd before waste (~132 / 176 bags after 10%).</p>
+
+      <h2>How much concrete for a 12×20 slab?</h2>
+      <p>A 12×20 rectangle (240 sq ft) at 4 inches is 80 cu ft ≈ <strong>2.96 cu yd</strong> before waste. With 10% waste (88 cu ft): about <strong>147 × 80 lb</strong> or <strong>196 × 60 lb</strong> bags. At 6 inches: 120 cu ft ≈ 4.44 cu yd before waste (~220 / 294 bags after 10%). That’s usually a short-load ready-mix conversation.</p>
+
+      <h2>Multi-size patio chart (4 inches, with 10% waste)</h2>
       <div class="table-scroll">
       <table>
-        <caption>Quick compare — cu yd before waste at 4 inches (detail pages linked above)</caption>
-        <thead><tr><th>Size</th><th>Cu ft</th><th>Cu yd</th></tr></thead>
+        <caption>Common patio/shed pads at 4 inches — yards before waste and bags after 10%</caption>
+        <thead><tr><th>Size</th><th>Cu ft</th><th>Cu yd</th><th>80 lb bags (+10%)</th><th>60 lb bags (+10%)</th></tr></thead>
         <tbody>
-          <tr><td>8×8</td><td>21.3</td><td>0.79</td></tr>
-          <tr><td>10×10 (this page)</td><td>33.3</td><td>1.23</td></tr>
-          <tr><td>10×12</td><td>40.0</td><td>1.48</td></tr>
-          <tr><td>12×12</td><td>48.0</td><td>1.78</td></tr>
-          <tr><td>12×20</td><td>80.0</td><td>2.96</td></tr>
-          <tr><td>20×20</td><td>133.3</td><td>4.94</td></tr>
+          <tr><td>8×8</td><td>21.3</td><td>0.79</td><td>~39</td><td>~52</td></tr>
+          <tr><td>10×10</td><td>33.3</td><td>1.23</td><td>~62</td><td>~82</td></tr>
+          <tr><td>10×12</td><td>40.0</td><td>1.48</td><td>~74</td><td>~98</td></tr>
+          <tr><td>12×12</td><td>48.0</td><td>1.78</td><td>~89</td><td>~118</td></tr>
+          <tr><td>12×20</td><td>80.0</td><td>2.96</td><td>~147</td><td>~196</td></tr>
+          <tr><td>20×20 garage</td><td>133.3</td><td>4.94</td><td>~245</td><td>~326</td></tr>
         </tbody>
       </table>
       </div>
+      <p>Price any size with your plant or shelf quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Live any-size math: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Two-car garage pours (thickened edge, rebar, truck logistics): <a href="/guides/concrete-for-20x20-slab/">20×20 garage slab</a>. Compact gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
       <p>Near or above one cubic yard, ready-mix often wins on labor if a truck can access the site.</p>
 
       <h2>How do I order concrete for a 10×10 pad?</h2>
@@ -1384,7 +1384,7 @@ export const guideBodies: Record<string, string> = {
       <h2>Is this a 12×16 deck plan or a material list?</h2>
       <p>It's a material-list starting point for shopping, not construction plans and not a priced BOM. Board, joist, and fastener counts help you order lumber. Verify joist and beam sizes against current AWC or DCA span tables, the decking brand, and local permits before you build.</p>
       <p>The <a href="/calculators/deck-material-calculator/">deck material calculator</a> encodes that simplified model with defaults of 5.5 in board width (dimensional 6 in decking allowance for gap), 12 ft board length, 16 in joist spacing, and about two screws per board-foot. Real decks also need beams, posts, footings, ledger details, flashing, railings, and lateral bracing. None of those are fully designed here.</p>
-      <p>Sister takeoffs: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16 square</a>, and the larger <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> when estimating footing mix. Low retaining edges beside a patio-to-deck transition are a different system; compare with the <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> guide if you're holding soil, not framing lumber.</p>
+      <p>Sister takeoffs: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16 square</a>, and the larger <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a>. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a> and the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a> when estimating footing mix. Low retaining edges beside a patio-to-deck transition are a different system; compare with the <a href="/guides/retaining-wall-blocks-and-base/">retaining wall blocks and base</a> guide if you're holding soil, not framing lumber.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>For a rectangular deck with boards running along the length dimension:</p>
@@ -1450,7 +1450,7 @@ export const guideBodies: Record<string, string> = {
         <li>Flash ledgers properly; deck ledger failures are a known safety issue when details are skipped.</li>
         <li>Account for stair stringers and landing framing as extra takeoffs.</li>
         <li>Stain or seal according to product instructions after moisture targets are met.</li>
-        <li>Compare counts with the <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or larger <a href="/guides/deck-material-list-16x24/">16×24</a> lists if you're changing footprint later.</li>
+        <li>Compare counts with the <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or larger <a href="/guides/deck-material-list-16x24/">16×24</a> lists if you're changing footprint later.</li>
       </ul>
 
       <h2>Mistakes I see a lot</h2>
@@ -1480,7 +1480,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Is a 16×24 list the same as 12×16 scaled?</h2>
       <p>No. Same takeoff method, but you can't multiply the 12×16 counts by area and call it done. Orientation, stock splices, and joist span direction change the math, and a 16×24 usually needs a larger footing and beam plan. Use these numbers or set length = 24 and width = 16 in the deck calculator.</p>
-      <p>Compare sister takeoffs for <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, and <a href="/guides/deck-material-list-16x16/">16×16</a> to sanity-check orientation logic, not to scale counts. Run the live tool in the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your board width or joist spacing differs from YardTally defaults.</p>
+      <p>Compare sister takeoffs for <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, and <a href="/guides/deck-material-list-16x16/">16×16</a> to sanity-check orientation logic, not to scale counts. Run the live tool in the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your board width or joist spacing differs from YardTally defaults.</p>
 
       <h2>Clear assumptions for this material list</h2>
       <ul>
@@ -1590,12 +1590,12 @@ export const guideBodies: Record<string, string> = {
         <li>Check current American Wood Council (AWC) / DCA deck span tables and your decking brand’s installation guide for joist spacing and allowable spans. YardTally’s 5.5 in face width and 16 in O.C. joist figures are calculator planning defaults, not engineered design.</li>
       </ul>
   `,
-  'deck-material-list-10x10': `      <div class="takeaway"><strong>Key takeaway:</strong> A 10×10 ft deck is 100 sq&nbsp;ft. With YardTally defaults (5.5&nbsp;in face width, 12&nbsp;ft stock, 16&nbsp;in O.C. joists), plan about <strong>22</strong> twelve-foot deck boards and <strong>8</strong> field joists before waste. Square footprint, so board count is the same either way. This is a shopping takeoff, not construction plans.</div>
+  'deck-material-list-10x10': `      <div class="takeaway"><strong>Key takeaway:</strong> A 10×10 ft deck (100 sq&nbsp;ft) needs about <strong>22</strong> twelve-foot boards and <strong>8</strong> field joists with YardTally defaults. A 12×12 (144 sq&nbsp;ft) needs about <strong>27</strong> boards and <strong>10</strong> joists. Square footprints—shopping takeoffs, not construction plans.</div>
 
       <h2>Is this a 10×10 deck plan or a material list?</h2>
       <p>It's a material-list starting point for shopping, not construction plans and not a priced BOM. Board, joist, and fastener counts help you order lumber. Verify joist and beam sizes against current AWC or DCA span tables, the decking brand, and local permits before you build.</p>
       <p>The <a href="/calculators/deck-material-calculator/">deck material calculator</a> encodes that simplified model with defaults of 5.5 in board width (dimensional 6 in decking allowance for gap), 12 ft board length, 16 in joist spacing, and about two screws per board-foot. Real decks also need beams, posts, footings, ledger details, flashing, railings, and lateral bracing. None of those are fully designed here.</p>
-      <p>Compare sister takeoffs for a <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck when you're sizing up or down. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>, and <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a> for frost depth and tube diameter when estimating footing mix.</p>
+      <p>This page covers <strong>square</strong> 10×10 and 12×12 takeoffs. Rectangle lists: <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Ground-level pads and stairs often need concrete; see <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, the <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>, and <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>For a rectangular deck with boards running along the length dimension:</p>
@@ -1620,15 +1620,19 @@ export const guideBodies: Record<string, string> = {
       <p>At YardTally’s 16 in on-center planning default, field joists = floor(10 ÷ 16/12) + 1 = <strong>8 joists</strong>. Rim joists are counted separately as 2 in the tool. Check current AWC or DCA tables and your decking brand—some composites require 12 in O.C.</p>
       <p>A 10×10 sits toward the small end of backyard decks, but ledger flashing, post bases, and guards still matter when the walking surface is more than about 30 inches above grade. Don't skip those details because the board count looks simple.</p>
 
-      <h2>Planning table (YardTally defaults)</h2>
+      <h2>How many boards for a 12×12 deck?</h2>
+      <p>A 12×12 is 144 sq ft. With the same defaults, rows = ceil(12 ÷ 5.5/12) = <strong>27 board rows</strong>; boards per row = 1 → <strong>27 twelve-foot boards</strong> (324 lin ft; ~648 screws). Field joists at 16 in O.C. = floor(12 ÷ 16/12) + 1 = <strong>10 joists</strong>.</p>
+
+      <h2>Planning table — square decks (YardTally defaults)</h2>
       <div class="table-scroll">
       <table>
-        <caption>Illustrative decking counts for a 10×10 ft square (5.5 in face, 12 ft boards, 16 in O.C.)</caption>
+        <caption>10×10 vs 12×12 square decks (5.5 in face, 12 ft boards, 16 in O.C.)</caption>
         <thead>
-          <tr><th>Board run direction</th><th>Deck boards</th><th>Joists (field)</th><th>Board lin ft</th><th>Screws (est.)</th></tr>
+          <tr><th>Footprint</th><th>Sq ft</th><th>Deck boards</th><th>Joists (field)</th><th>Board lin ft</th><th>Screws (est.)</th></tr>
         </thead>
         <tbody>
-          <tr><td>Along either 10 ft side</td><td>22</td><td>8</td><td>264</td><td>528</td></tr>
+          <tr><td>10×10</td><td>100</td><td>22</td><td>8</td><td>264</td><td>528</td></tr>
+          <tr><td>12×12</td><td>144</td><td>27</td><td>10</td><td>324</td><td>648</td></tr>
         </tbody>
       </table>
       </div>
@@ -1654,7 +1658,7 @@ export const guideBodies: Record<string, string> = {
         <li>Crown joists up; align fastener rows for a cleaner look.</li>
         <li>Flash ledgers properly; deck ledger failures are a known safety issue when details are skipped.</li>
         <li>Account for stair stringers and landing framing as extra takeoffs.</li>
-        <li>Compare counts with the <a href="/guides/deck-material-list-12x12/">12×12</a> or <a href="/guides/deck-material-list-12x16/">12×16</a> lists if you're sizing up later.</li>
+        <li>Compare rectangle counts with the <a href="/guides/deck-material-list-12x16/">12×16</a> list if you're leaving a square footprint.</li>
       </ul>
 
       <h2>Mistakes I see a lot</h2>
@@ -1776,7 +1780,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Is a 12×20 list just a 12×16 scaled up?</h2>
       <p>No. Same takeoff method, but you can't multiply the <a href="/guides/deck-material-list-12x16/">12×16</a> counts by area and call it done. Orientation, stock splices on a 20 ft run, and joist span direction change the math. Use these numbers or set length = 20 and width = 12 in the <a href="/calculators/deck-material-calculator/">deck material calculator</a>.</p>
-      <p>Also compare <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> when you're weighing footprints. Pier concrete still lives on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>; frost line and diameter sizing: <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>.</p>
+      <p>Also compare <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> when you're weighing footprints. Pier concrete still lives on the <a href="/calculators/sonotube-concrete-calculator/">Sonotube calculator</a>; frost line and diameter sizing: <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>.</p>
 
       <h2>Clear assumptions for this material list</h2>
       <ul>
@@ -1868,7 +1872,7 @@ export const guideBodies: Record<string, string> = {
 
       <h2>Is this a 16×16 deck plan or a material list?</h2>
       <p>Material-list starting point only. Board and joist counts help you shop. Beam, post, footing, ledger, railing, and bracing design still need current AWC or DCA span tables, the decking brand, and local permits.</p>
-      <p>Use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your face width or spacing differs from YardTally defaults. Sister lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16 rectangle</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
+      <p>Use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> when your face width or spacing differs from YardTally defaults. Sister lists: <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16 rectangle</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
 
       <h2>How a basic deck takeoff works</h2>
       <p>For boards along length:</p>
@@ -2689,7 +2693,7 @@ export const guideBodies: Record<string, string> = {
   `,
   'concrete-for-12x12-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×12&nbsp;ft slab at 4&nbsp;inches is about 1.78&nbsp;cu&nbsp;yd (48&nbsp;cu&nbsp;ft) before waste. With YardTally’s 10% waste factor, plan on roughly 89 bags of 80&nbsp;lb mix or 118 bags of 60&nbsp;lb mix. At 6&nbsp;inches you’re near 2.67&nbsp;cu&nbsp;yd before waste (~132 / 176 bags). Gravel base is a separate order.</div>
 
-      <p>This page owns the 12×12 footprint chart. For live yards and bags on any size, open the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Price the pour with your plant or shelf quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Smaller 10×10 pads: <a href="/guides/concrete-for-10x10-slab/">concrete for a 10×10 slab</a>. Related sizes: <a href="/guides/concrete-for-20x20-slab/">20×20</a> and <a href="/guides/concrete-for-12x20-slab/">12×20</a>.</p>
+      <p>This page owns the 12×12 footprint chart. For live yards and bags on any size, open the <a href="/calculators/concrete-calculator/">concrete calculator</a>. Price the pour with your plant or shelf quotes on the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Smaller 10×10 pads: <a href="/guides/concrete-for-10x10-slab/">concrete for a 10×10 slab</a>. Related sizes: <a href="/guides/concrete-for-20x20-slab/">20×20</a> and <a href="/guides/concrete-for-10x10-slab/">12×20</a>.</p>
       <figure class="diagram">
         <img src="/diagrams/slab-dimensions.svg" width="960" height="540" alt="Diagram of a rectangular concrete slab showing length, width and thickness" loading="lazy" />
       </figure>
@@ -2774,12 +2778,22 @@ export const guideBodies: Record<string, string> = {
         <li><a href="https://www.sakrete.com/wp-content/uploads/2024/01/Sakrete-High-Strength-Concrete-Mix-TDS.pdf" rel="noopener noreferrer">Sakrete High Strength Concrete Mix TDS – bag yields</a></li>
       </ul>
   `,
-  'concrete-for-20x20-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A 20×20&nbsp;ft slab at 4&nbsp;inches is about 4.94&nbsp;cu&nbsp;yd (133.3&nbsp;cu&nbsp;ft) before waste. With YardTally’s 10% waste factor, plan on roughly 245 bags of 80&nbsp;lb mix or 326 bags of 60&nbsp;lb mix—ready-mix for almost every crew. At 6&nbsp;inches you’re near 7.41&nbsp;cu&nbsp;yd before waste (~367 / 489 bags).</div>
+  'concrete-for-20x20-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A flat 20×20 at 4&nbsp;inches is about 4.94&nbsp;cu&nbsp;yd before waste (~245 × 80&nbsp;lb bags after 10%). A <strong>two-car garage</strong> pour usually adds a thickened perimeter and steel—plan ready-mix. Smaller patio charts (10×10 / 12×12 / 12×20) live on the <a href="/guides/concrete-for-10x10-slab/">multi-size slab guide</a>.</div>
 
-      <p>This page owns the 20×20 footprint. Live takeoffs: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Pricing with your quotes: <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Sibling size charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>.</p>
+      <p>This page is the garage-scale 20×20 takeoff: yards, thickened-edge allowance, rebar stick estimate, and labeled cost bands. Live any-size math: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Paste your plant ticket into the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>.</p>
       <figure class="diagram">
         <img src="/diagrams/slab-dimensions.svg" width="960" height="540" alt="Diagram of a rectangular concrete slab showing length, width and thickness" loading="lazy" />
       </figure>
+
+      <h2>Worked example: two-car garage slab (20×20)</h2>
+      <p>Assume a 20×20 ft garage floor at 4&nbsp;inches over compacted gravel, with a <strong>12 in wide × 12 in deep thickened edge</strong> around the perimeter (common DIY garage detail—confirm with local code / drawings; this is planning math only).</p>
+      <ul>
+        <li><strong>Flat field:</strong> 20 × 20 × (4÷12) = 133.33 cu ft ≈ 4.94 cu yd.</li>
+        <li><strong>Thickened edge extra:</strong> perimeter ≈ 80 ft; cross-section beyond the 4&nbsp;in field ≈ 12 in × 8 in = 0.667 sq ft → 80 × 0.667 ≈ 53.3 cu ft ≈ 1.98 cu yd.</li>
+        <li><strong>Combined before waste:</strong> ≈ 6.92 cu yd. With 10% waste ≈ <strong>7.61 cu yd</strong> ready-mix.</li>
+        <li><strong>Rebar (planning):</strong> at 18 in O.C. both ways on a 20×20 mat, the <a href="/calculators/rebar-calculator/">rebar calculator</a> shows about 31 × 20 ft sticks after 10% waste for #4—replace spacing with your engineer’s note.</li>
+      </ul>
+      <p>Cost sketch with <em>your</em> quotes only: if ready-mix is $180/yd and you order 7.75 cu yd (rounded), concrete ≈ $1,395 before short-load, pump, base stone, steel, forms, or labor. Replace every dollar figure with your tickets in the slab cost calculator.</p>
 
       <h2>How much concrete for a 20×20 slab at 4 inches?</h2>
       <p>Volume = 20 × 20 × (4÷12) = 133.33&nbsp;cu&nbsp;ft ≈ 4.94&nbsp;cu&nbsp;yd before waste. With 10% waste you’re at 146.67&nbsp;cu&nbsp;ft. That’s ceil(146.67 ÷ 0.60) = 245 bags of 80&nbsp;lb mix or ceil(146.67 ÷ 0.45) = 326 bags of 60&nbsp;lb. QUIKRETE 1101 / Sakrete standard-mix yields of about 0.60 and 0.45&nbsp;cu&nbsp;ft per bag drive those counts—confirm the bag you buy.</p>
@@ -2850,8 +2864,8 @@ export const guideBodies: Record<string, string> = {
       <p>Thickness guide: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Yard coverage tables: <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a> and <a href="/guides/how-many-sq-ft-10-yards-concrete/">how many sq ft 10 yards covers</a>.</p>
 
       
-      <h2>How does a 20×20 compare to smaller pads?</h2>
-      <p>A 20×20 at 4&nbsp;inches (~4.94&nbsp;cu&nbsp;yd before waste) is roughly four times a 10×10 (~1.23&nbsp;cu&nbsp;yd) and about 2.8× a 12×12 (~1.78&nbsp;cu&nbsp;yd). Bag counts scale the same way after waste. Sister charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, and <a href="/guides/concrete-for-12x20-slab/">12×20</a>. Price any of them with the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a> once you have a plant ticket.</p>
+      <h2>How does a 20×20 garage compare to patio pads?</h2>
+      <p>A flat 20×20 at 4&nbsp;inches (~4.94&nbsp;cu&nbsp;yd) is roughly four times a 10×10 (~1.23&nbsp;cu&nbsp;yd) and about 2.8× a 12×12 (~1.78&nbsp;cu&nbsp;yd). Patio/shed multi-size charts: <a href="/guides/concrete-for-10x10-slab/">10×10, 12×12 &amp; 12×20</a>. Garage pours usually add edge thickening and steel the smaller patio charts skip—price the full ticket with the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>.</p>
       <p>At this footprint I would not plan an all-bag pour unless access blocks a truck. Call two plants for short-load fees, then compare bag mode vs ready-mix mode with your real shelf prices. Rebar or mesh, if required, still comes from the drawings—estimate sticks with the <a href="/calculators/rebar-calculator/">rebar calculator</a> after spacing is known.</p>
 
       <h2>Sources</h2>
@@ -2862,7 +2876,7 @@ export const guideBodies: Record<string, string> = {
   `,
   'concrete-for-12x20-slab': `      <div class="takeaway"><strong>Key takeaway:</strong> A 12×20&nbsp;ft slab at 4&nbsp;inches is about 2.96&nbsp;cu&nbsp;yd (80&nbsp;cu&nbsp;ft) before waste. With YardTally’s 10% waste factor, plan on roughly 147 bags of 80&nbsp;lb mix or 196 bags of 60&nbsp;lb mix. At 6&nbsp;inches you’re near 4.44&nbsp;cu&nbsp;yd before waste (~220 / 294 bags). That’s usually a short-load truck conversation.</div>
 
-      <p>This page owns the 12×20 rectangle (240&nbsp;sq&nbsp;ft). Live calculator: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Cost with your quotes: <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Nearby size charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
+      <p>This page owns the 12×20 rectangle (240&nbsp;sq&nbsp;ft). Live calculator: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Cost with your quotes: <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>. Nearby size charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-10x10-slab/">12×12</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
       <figure class="diagram">
         <img src="/diagrams/slab-dimensions.svg" width="960" height="540" alt="Diagram of a rectangular concrete slab showing length, width and thickness" loading="lazy" />
       </figure>
@@ -2939,7 +2953,7 @@ export const guideBodies: Record<string, string> = {
       
       <h2>Orientation and thickened edges on a 12×20</h2>
       <p>Length and width only matter for volume when thickness is uniform—12×20 and 20×12 are the same 240&nbsp;sq&nbsp;ft pad. Orientation still matters for forms, joints, and chute reach. If one long edge sits against a house, plan how the truck or pump will place without walking through the pour.</p>
-      <p>Compare sister size pages for <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, and <a href="/guides/concrete-for-20x20-slab/">20×20</a>. Live any-size math: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Dollars from your quotes: <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>. Thickness norms: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>.</p>
+      <p>Compare sister size pages for <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-10x10-slab/">12×12</a>, and <a href="/guides/concrete-for-20x20-slab/">20×20</a>. Live any-size math: <a href="/calculators/concrete-calculator/">concrete calculator</a>. Dollars from your quotes: <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>. Thickness norms: <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>.</p>
 
       <h2>Sources</h2>
       <ul class="sources">
@@ -3167,7 +3181,7 @@ export const guideBodies: Record<string, string> = {
       <p>Ten yards is about 270&nbsp;cu&nbsp;ft. At 0.60&nbsp;cu&nbsp;ft per 80&nbsp;lb bag (QUIKRETE 1101 planning yield), that’s 270÷0.60 = 450 bags <em>before</em> waste—nobody hand-mixes that for a continuous slab. Use bags for small pads; use ready-mix when you’re talking truck yards. Price either path with your quotes on the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a>.</p>
 
       <h2>Related size checks</h2>
-      <p>Curious whether your patio fits inside a 10-yard load? A 20×20 at 4&quot; needs ~4.94&nbsp;yd before waste (~5.43 with 10%)—well under 10. A 20×40 at 4&quot; is ~9.88&nbsp;yd before waste—basically a full 10-yard pour before you add waste. Charts: <a href="/guides/concrete-for-20x20-slab/">20×20 slab</a>, <a href="/guides/concrete-for-12x20-slab/">12×20 slab</a>, <a href="/guides/concrete-for-12x12-slab/">12×12 slab</a>.</p>
+      <p>Curious whether your patio fits inside a 10-yard load? A 20×20 at 4&quot; needs ~4.94&nbsp;yd before waste (~5.43 with 10%)—well under 10. A 20×40 at 4&quot; is ~9.88&nbsp;yd before waste—basically a full 10-yard pour before you add waste. Charts: <a href="/guides/concrete-for-20x20-slab/">20×20 slab</a>, <a href="/guides/concrete-for-10x10-slab/">12×20 slab</a>, <a href="/guides/concrete-for-10x10-slab/">12×12 slab</a>.</p>
 
       <h2>Field notes</h2>
       <ul>
@@ -3191,7 +3205,7 @@ export const guideBodies: Record<string, string> = {
       
       <h2>How this differs from “how much concrete do I need?”</h2>
       <p>The <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a> guide starts from a job size and works toward yards and bags. This page starts from a fixed <strong>10 cubic yards</strong> and answers coverage by thickness—useful when a plant quotes a 10-yard load or you’re splitting a truck across pads. For any custom footprint, still run the <a href="/calculators/concrete-calculator/">concrete calculator</a>.</p>
-      <p>Price that 10-yard ticket with your $/yd on the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a> (enter length/width/thickness that match the coverage you need, or reason from yards × price directly on the quote). Size charts for common pads: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
+      <p>Price that 10-yard ticket with your $/yd on the <a href="/calculators/concrete-slab-cost-calculator/">slab cost calculator</a> (enter length/width/thickness that match the coverage you need, or reason from yards × price directly on the quote). Size charts for common pads: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-10x10-slab/">12×12</a>, <a href="/guides/concrete-for-10x10-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
 
       <h2>Sources</h2>
       <ul class="sources">
@@ -3296,7 +3310,7 @@ export const guideBodies: Record<string, string> = {
       
       <h2>How this chart relates to the softwood weight guide</h2>
       <p>The <a href="/guides/lumber-weight-chart/">lumber weight chart</a> owns kiln-dried SPF / Douglas fir / southern pine planning tables. This page owns <strong>pressure-treated wet vs dry</strong> stick weights for truck loading and deck/fence takeoffs. Live piece counts and board feet still run on the <a href="/calculators/lumber-calculator/">lumber calculator</a>—flip the density preset to green / wet treated when the stock is fresh off the treating plant.</p>
-      <p>Deck shopping lists that feed into these weights: <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Fence post counts belong on the <a href="/calculators/fence-calculator/">fence calculator</a>; post-hole concrete is a separate takeoff.</p>
+      <p>Deck shopping lists that feed into these weights: <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a>. Fence post counts belong on the <a href="/calculators/fence-calculator/">fence calculator</a>; post-hole concrete is a separate takeoff.</p>
 
       <h2>Sources</h2>
       <ul class="sources">

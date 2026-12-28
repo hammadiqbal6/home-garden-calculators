@@ -58,6 +58,7 @@ Read the snapshot below before rediscovering search setup. Do **not** rediscover
 
 ### Done (verified in repo unless noted)
 
+- **2026-12-28 — salt brine + consent/CSP/a11y + SEO vs yardtally.net + badges (this PR):** See [docs/GROWTH-STATUS.md](docs/GROWTH-STATUS.md) Done entry for full detail. Highlights: `/calculators/salt-brine-calculator/` (23.3% NaCl mix + spray rates); Consent Mode **opt-in** defaults (analytics+ads denied until Accept/CMP; site banner when CMP not loaded; GPC + Cookie settings + `_ga` expire); privacy/about/contact/terms; CSP `object-src 'none'` / `frame-ancestors` (site `'self'`, embed `*`); table-scroll a11y + embed `<main>`; brand/domain clarity + Organization `alternateName`; homepage working concrete calculator + Featured-on directory badges; guide consolidate (12×12/12×20 slab + 12×12 deck → 10×10; 20×20 kept as garage); single-hop www/alias/`/index.html` 301s. **Why:** visitor brine-ratio inquiries; AdSense “Low value content”; GSC indexing audit; `yardtally.net` ranking comparison; compliance audit; free dofollow badge backlinks. **Post-merge (owner):** AdSense re-review request; GSC sitemap resubmit + Request indexing; verify badge hrefs/imgs live; IndexNow after deploy (do not run from agents pre-deploy).
 - **IndexNow (Bing/Yandex):** Key file `public/c2a68b8b8e7e6ba2253b408fa0fe2c4c.txt` (body = key; matches `DEFAULT_INDEXNOW_KEY` in `src/config/siteDefaults.mjs`). Ping script `scripts/indexnow.mjs` (idempotent; always exits `0`). Runs after production deploy via Workers Builds: `npx wrangler deploy && node scripts/indexnow.mjs` (also `npm run indexnow` / `deploy:indexnow`). **Do not add a second submitter.** Owner note: Bing Webmaster shows IndexNow active (~336 URLs submitted 2026-11-13, source “Self”).
 - **Search consoles (owner-confirmed):** Bing Webmaster Tools verified; sitemap `https://getyardtally.com/sitemap-index.xml` submitted. Google Search Console verified (`PUBLIC_GSC_VERIFICATION` in `.env.example` / Workers Builds). GSC impressions started **2026-11-11**.
 - **Sitemap / trailing slash:** Astro `trailingSlash: 'always'`; `/sitemap.xml` → `/sitemap-index.xml` **301** (`public/_redirects`, Worker). jev-seo trailing-slash **308** findings (R08/R25/R44) and “duplicate schema” counts are **known false alarms** — do not “fix” them. Real jev-seo fixes shipped in **PR #28**.
@@ -74,9 +75,11 @@ Read the snapshot below before rediscovering search setup. Do **not** rediscover
 - **Branded titles ≤ 60 characters** (owner policy; CI audit still allows 25–65 — prefer ≤60 when writing titles).
 - **Don’t re-ping IndexNow from a second path** or re-open “missing IndexNow” work.
 - **Don’t chase jev-seo R08/R25/R44 trailing-slash 308s or duplicate-schema counts.**
+- **Don’t revert Consent Mode to analytics-granted-by-default** outside EEA (flipped 2026-12-28 to opt-in everywhere; see `.cursor/rules/consent-csp.mdc`).
 
 ### Open / off-page (not code)
 
+- **After 2026-12-28 deploy:** AdSense re-review request (Low value content remediation); GSC sitemap resubmit + URL Inspection → Request indexing (salt brine + consolidated targets + homepage); verify Featured-on badge images/links; IndexNow via deploy hook.
 - Directory submissions (Agathox, SaaSHub, others) and the existing Maker Launches listing.
 - Embed outreach, Product Hunt launch, and editorial backlinks — site has essentially **no** editorial backlinks yet. Thread Reader App unrolls from `@hammadiqbal44` are minor.
 
@@ -177,7 +180,7 @@ Keep the allowlist narrow; every host needs a comment + product reason.
 Do **not** loosen to `*` or broad CDNs. CSP changes are careful, dedicated PRs.
 
 ### Consent
-- **Consent Mode v2 (region defaults, owner policy 2026-11-27):** EEA/UK/CH default `denied` for ad + analytics until CMP updates; **elsewhere** default `analytics_storage: granted` with ad storage still `denied` until Accept (`BaseLayout.astro`, `gdprRegions.ts`). Reject / Do not sell or share denies analytics + ads and remembers `yc_cookie_ok=0`. Preference UI: `/cookies/`.
+- **Consent Mode v2 (opt-in, owner policy 2026-12-28):** default `denied` for ad + analytics everywhere until Accept (or Google CMP when AdSense is on in EEA/UK/CH). When CMP is not loaded, show the site cookie bar in every region. Reject / Do not sell or share + Global Privacy Control deny analytics/ads, remember `yc_cookie_ok=0`, and expire `_ga` cookies. Footer Cookie settings + `/cookies/`.
 - **EEA / UK / CH:** Google AdSense Privacy & messaging / Funding Choices is the **only** CMP UI; suppress the site cookie bar.
 - **Elsewhere:** site Accept + Reject / Do not sell or share bar (and `/cookies/`).
 - Geo: Worker injects `<meta name="yt-geo-country">` from `request.cf.country` / `CF-IPCountry`. Details: [docs/ADSENSE.md](docs/ADSENSE.md).

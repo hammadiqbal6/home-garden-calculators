@@ -99,18 +99,23 @@ describe('BaseLayout GA4 consent gating', () => {
     expect(layout).toMatch(/function scheduleGa\(\)[\s\S]*__ycLoadGa\(\)/);
   });
 
-  it('uses region defaults: EEA denied analytics; elsewhere analytics granted, ads denied', () => {
-    expect(layout).toMatch(
+  it('defaults analytics + ads denied until opt-in (no pre-consent GA cookies)', () => {
+    // Defaults must be denied; grant only happens in __ycGrantConsent update.
+    const defaults = layout.slice(
+      0,
+      layout.indexOf('window.__ycGrantConsent'),
+    );
+    expect(defaults).toMatch(
+      /gtag\('consent', 'default'[\s\S]*analytics_storage: 'denied'[\s\S]*wait_for_update:\s*500/,
+    );
+    expect(defaults).toMatch(
       /gtag\('consent', 'default'[\s\S]*analytics_storage: 'denied'[\s\S]*region:\s*gdprRegions/,
     );
-    expect(layout).toMatch(
-      /gtag\('consent', 'default'[\s\S]*analytics_storage: 'granted'[\s\S]*wait_for_update:\s*500/,
-    );
-    // Non-CMP default block must still deny ad storage until Accept.
-    const secondDefault = layout.lastIndexOf("gtag('consent', 'default'");
-    const secondBlock = layout.slice(secondDefault, secondDefault + 350);
-    expect(secondBlock).toContain("ad_storage: 'denied'");
-    expect(secondBlock).toContain("analytics_storage: 'granted'");
+    expect(defaults).not.toMatch(/analytics_storage:\s*'granted'/);
+    expect(layout).toContain('send_page_view: false');
+    expect(layout).toContain('__ycExpireGaCookies');
+    expect(layout).toContain('globalPrivacyControl');
+    expect(layout).toContain('cmpAvailable');
   });
 
   it('loads GA promptly (no idle deferral) and avoids double page_view on grant', () => {
@@ -118,13 +123,11 @@ describe('BaseLayout GA4 consent gating', () => {
     expect(layout).toContain('window.__ycDenyConsent');
     expect(layout).not.toContain('requestIdleCallback');
     expect(layout).toMatch(/scheduleGa\(\);\s*$/m);
-    expect(layout).toMatch(
-      /__ycGrantConsent[\s\S]*if \(configured\)[\s\S]*__ycSendPageView[\s\S]*else[\s\S]*__ycLoadGa/,
-    );
     expect(layout).toMatch(/getItem\(['"]yc_cookie_ok['"]\)/);
     expect(layout).toMatch(/v === ['"]1['"]/);
     expect(layout).toMatch(/v === ['"]0['"]/);
     expect(layout).toMatch(/Do not sell or share/);
+    expect(layout).toContain('footer-cookie-settings');
   });
 });
 

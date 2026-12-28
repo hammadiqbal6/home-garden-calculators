@@ -130,6 +130,7 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
     stairStringer,
     fillDirtVolume,
     rafterLength,
+    saltBrine,
     topsoilVolume,
     treeRingMulch,
     type BagSizeLb,
@@ -1905,6 +1906,72 @@ const resultPlaceholders = defaultResultRows[calculatorId] ?? [
           rows.push(['Total rafters (both sides)', String(r.totalRafters)]);
         }
         return rows;
+      },
+    },
+    brine: {
+      fields: [
+        {
+          name: 'mode',
+          label: 'Estimate by',
+          type: 'select',
+          options: [
+            { value: 'area', label: 'Driveway / walkway area' },
+            { value: 'volume', label: 'Target finished brine volume' },
+          ],
+          imperialDefault: 'area',
+          metricDefault: 'area',
+        },
+        {
+          name: 'area',
+          label: 'Area',
+          imperialDefault: '1000',
+          metricDefault: '93',
+          imperialHint: 'sq ft',
+          metricHint: 'sq m',
+        },
+        {
+          name: 'rate',
+          label: 'Application rate',
+          imperialDefault: '0.625',
+          metricDefault: '0.625',
+          imperialHint: 'gal per 1,000 sq ft (typical 0.5–0.75)',
+          metricHint: 'gal per 1,000 sq ft (typical 0.5–0.75)',
+        },
+        {
+          name: 'targetGal',
+          label: 'Target finished brine',
+          imperialDefault: '0',
+          metricDefault: '0',
+          imperialHint: 'US gal — used when mode is volume (0 = use area×rate)',
+          metricHint: 'US gal — used when mode is volume (0 = use area×rate)',
+          optional: true,
+        },
+      ],
+      compute(v, u) {
+        const mode = v.selectValues?.mode ?? 'area';
+        const r = saltBrine({
+          area: v.area,
+          areaUnit: u === 'metric' ? 'sqm' : 'sqft',
+          rateGalPer1000SqFt: v.rate > 0 ? v.rate : 0.625,
+          targetFinishedGal:
+            mode === 'volume' && v.targetGal > 0 ? v.targetGal : undefined,
+        });
+        const batchLines = r.batches
+          .map(
+            (b) =>
+              `${b.sprayerGal} gal sprayer × ${b.batches} fill(s) (${b.saltLbPerBatch} lb salt + ${b.waterGalPerBatch} gal water each)`,
+          )
+          .join('; ');
+        return [
+          ['Area', `${r.areaSqFt} sq ft (${r.areaSqM} m²)`],
+          ['Rate', `${r.rateGalPer1000SqFt} gal / 1,000 sq ft`],
+          ['Finished brine', `${r.brineGal} gal (${r.brineL} L)`],
+          ['Water to mix', `${r.waterGal} gal (${r.waterL} L)`],
+          ['Rock salt', `${r.saltLb} lb (${r.saltKg} kg)`],
+          ['40 lb bags', String(r.bags40)],
+          ['50 lb bags', String(r.bags50)],
+          ['Sprayer batches', batchLines],
+        ];
       },
     },
     shed: {

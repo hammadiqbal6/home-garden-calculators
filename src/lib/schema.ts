@@ -15,12 +15,21 @@ export function personRef(extra: Record<string, unknown> = {}) {
   };
 }
 
+export function siteAlternateNames(): string[] {
+  const names = [
+    ...(siteConfig.alternateNames ?? []),
+    siteConfig.shortName,
+    siteConfig.formerName,
+  ].filter((n): n is string => Boolean(n));
+  return [...new Set(names)].filter((n) => n !== siteConfig.name);
+}
+
 export function organizationNode() {
   const node: Record<string, unknown> = {
     '@type': 'Organization',
     '@id': orgId(),
     name: siteConfig.name,
-    alternateName: siteConfig.formerName,
+    alternateName: siteAlternateNames(),
     url: `${siteConfig.siteUrl}/`,
     email: siteConfig.contactEmail,
     logo: {
@@ -49,27 +58,58 @@ export function personNode() {
   return node;
 }
 
-/** Home page @graph: WebSite + Organization + Person */
-export function homeGraph() {
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'WebSite',
-        '@id': websiteId(),
-        name: siteConfig.name,
-        alternateName: [siteConfig.shortName, siteConfig.formerName].filter(
-          (n, i, arr) => n && arr.indexOf(n) === i,
-        ),
-        url: `${siteConfig.siteUrl}/`,
+/** Home page @graph: WebSite + Organization + Person (+ optional CollectionPage/ItemList). */
+export function homeGraph(opts?: {
+  collectionName?: string;
+  collectionDescription?: string;
+  items?: { name: string; path: string }[];
+}) {
+  const pageUrl = absoluteUrl('/');
+  const graph: Record<string, unknown>[] = [
+    {
+      '@type': 'WebSite',
+      '@id': websiteId(),
+      name: siteConfig.name,
+      alternateName: siteAlternateNames(),
+      url: `${siteConfig.siteUrl}/`,
+      inLanguage: 'en',
+      description: siteConfig.tagline,
+      publisher: { '@id': orgId() },
+    },
+    organizationNode(),
+    personNode(),
+  ];
 
-        inLanguage: 'en',
-        description: siteConfig.tagline,
+  if (opts?.items?.length) {
+    const listId = `${pageUrl}#itemlist`;
+    graph.push(
+      {
+        '@type': 'CollectionPage',
+        '@id': `${pageUrl}#webpage`,
+        name: opts.collectionName ?? siteConfig.name,
+        description: opts.collectionDescription ?? siteConfig.tagline,
+        url: pageUrl,
+        isPartOf: { '@id': websiteId() },
+        mainEntity: { '@id': listId },
         publisher: { '@id': orgId() },
       },
-      organizationNode(),
-      personNode(),
-    ],
+      {
+        '@type': 'ItemList',
+        '@id': listId,
+        numberOfItems: opts.items.length,
+        itemListElement: opts.items.map((item, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: item.name,
+          url: absoluteUrl(item.path),
+        })),
+      },
+    );
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': graph,
   };
 }
 
@@ -237,6 +277,7 @@ export function collectionPageJsonLd(opts: {
         '@type': 'WebSite',
         '@id': websiteId(),
         name: siteConfig.name,
+        alternateName: siteAlternateNames(),
         url: `${siteConfig.siteUrl}/`,
         publisher: { '@id': orgId() },
       },

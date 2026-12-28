@@ -62,8 +62,11 @@ const gaId = siteConfig.analytics.ga4MeasurementId;
 const gsc = siteConfig.analytics.searchConsoleVerification;
 const bing = siteConfig.analytics.bingVerification;
 const brand = siteConfig.brandColor;
-/** EEA + UK + CH — Consent Mode region defaults + site banner suppression. */
+/** EEA + UK + CH — Consent Mode region list (banner suppression only when Google CMP loads). */
 const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
+/** Google Funding Choices CMP only loads with AdSense; otherwise the site banner applies everywhere. */
+const cmpAvailable = siteConfig.adsense.enabled;
+const contactEmail = siteConfig.contactEmail;
 ---
 
 <!doctype html>
@@ -116,14 +119,20 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
         (siteConfig.adsense.enabled &&
           siteConfig.adsense.publisherId.startsWith('ca-pub-') &&
           !siteConfig.adsense.publisherId.includes('XXXX'))) && (
-        <script is:inline define:vars={{ gaId, gdprRegions }}>
+        <script is:inline define:vars={{ gaId, gdprRegions, cmpAvailable }}>
           window.dataLayer = window.dataLayer || [];
           function gtag() {
             dataLayer.push(arguments);
           }
           window.gtag = window.gtag || gtag;
+          window.__ytCmpAvailable = !!cmpAvailable;
 
           function __ytIsCmpRegion() {
+            // Google CMP only applies when AdSense (Funding Choices) is actually loaded.
+            if (!window.__ytCmpAvailable) {
+              window.__ytCmpRegion = false;
+              return false;
+            }
             if (window.__ytCmpRegion) return true;
             var meta = document.querySelector('meta[name="yt-geo-country"]');
             var cc = meta ? String(meta.getAttribute('content') || '').toUpperCase() : '';
@@ -136,7 +145,16 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
           window.__ytIsCmpRegion = __ytIsCmpRegion;
           __ytIsCmpRegion();
 
-          // Consent Mode v2 — EEA/UK/CH: analytics + ads denied until Google's certified CMP updates.
+          // Consent Mode v2 — deny analytics + ads by default everywhere until explicit opt-in
+          // (or Google CMP when AdSense is loaded in EEA/UK/CH). Prevents _ga cookies before choice.
+          gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            analytics_storage: 'denied',
+            wait_for_update: 500,
+          });
+          // EEA/UK/CH still get a longer wait when Google CMP may update via TCF.
           gtag('consent', 'default', {
             ad_storage: 'denied',
             ad_user_data: 'denied',
@@ -145,22 +163,29 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
             wait_for_update: 2000,
             region: gdprRegions,
           });
-          // Everywhere else (owner policy 2026-11-27): analytics granted by default so GA4
-          // counts users; ad storage stays denied until Accept (AdSense-safe). Opt-out via
-          // Reject / Do not sell or share updates analytics to denied and remembers choice.
-          gtag('consent', 'default', {
-            ad_storage: 'denied',
-            ad_user_data: 'denied',
-            ad_personalization: 'denied',
-            analytics_storage: 'granted',
-            wait_for_update: 500,
-          });
 
           if (gaId) {
             gtag('js', new Date());
             gtag('set', 'anonymize_ip', true);
 
             var configured = false;
+
+            window.__ycExpireGaCookies = function () {
+              try {
+                var parts = document.cookie ? document.cookie.split(';') : [];
+                var host = location.hostname;
+                var root =
+                  host.indexOf('.') > -1 ? '.' + host.split('.').slice(-2).join('.') : host;
+                for (var i = 0; i < parts.length; i++) {
+                  var name = parts[i].split('=')[0].trim();
+                  if (name !== '_ga' && name.indexOf('_ga_') !== 0) continue;
+                  var expire = '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
+                  document.cookie = name + expire;
+                  document.cookie = name + expire + '; domain=' + host;
+                  document.cookie = name + expire + '; domain=' + root;
+                }
+              } catch (e) {}
+            };
 
             window.__ycLoadGa = function () {
               if (!window.__ycGaLoaded) {
@@ -172,13 +197,11 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
               }
               if (!configured) {
                 configured = true;
-                // Advanced Consent Mode: config under current region defaults / updates.
-                // Report clean paths (no calculator query strings). Shareable
-                // ?units=&length=… links still work for users; GA4 should not
-                // treat each input combo as a separate landing page.
+                // Advanced Consent Mode: config under denied defaults until grant/CMP.
+                // Report clean paths (no calculator query strings).
                 gtag('config', gaId, {
                   anonymize_ip: true,
-                  send_page_view: true,
+                  send_page_view: false,
                   page_path: location.pathname,
                   page_location: location.origin + location.pathname,
                 });
@@ -194,7 +217,7 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
             }
 
             window.__ycGrantConsent = function () {
-              // Site banner grant — not used in Google CMP regions.
+              // Site banner grant — not used when Google CMP owns the region.
               if (__ytIsCmpRegion()) return;
               gtag('consent', 'update', {
                 ad_storage: 'granted',
@@ -202,12 +225,11 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
                 ad_personalization: 'granted',
                 analytics_storage: 'granted',
               });
-              // Avoid double page_view: config sends one when first loaded after grant;
-              // if config already ran (e.g. under denied ad storage), send an explicit page_view once.
               if (configured) {
                 __ycSendPageView();
               } else {
                 window.__ycLoadGa();
+                __ycSendPageView();
               }
             };
 
@@ -219,18 +241,26 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
                 ad_personalization: 'denied',
                 analytics_storage: 'denied',
               });
+              if (typeof window.__ycExpireGaCookies === 'function') window.__ycExpireGaCookies();
             };
 
             /**
-             * Geo consent policy (2026-11-27) + prompt GA load (no idle deferral):
-             * - EEA/UK/CH: load with denied defaults; Google CMP updates via TCF.
-             * - Elsewhere: analytics granted by default; honor prior Reject (yc_cookie_ok=0)
-             *   or prior Accept (yc_cookie_ok=1 grants ads + analytics).
+             * Consent policy (2026-12-28):
+             * - Analytics + ads denied until Accept (or Google CMP when AdSense is on in EEA/UK/CH).
+             * - Global Privacy Control (navigator.globalPrivacyControl) → automatic opt-out.
+             * - Honor prior yc_cookie_ok (1 grant / 0 deny) when the site banner applies.
              */
             function scheduleGa() {
               try {
                 window.__ycLoadGa();
                 if (__ytIsCmpRegion()) return;
+                if (navigator.globalPrivacyControl === true) {
+                  try {
+                    localStorage.setItem('yc_cookie_ok', '0');
+                  } catch (e) {}
+                  window.__ycDenyConsent();
+                  return;
+                }
                 var v = localStorage.getItem('yc_cookie_ok');
                 if (v === '1') {
                   window.__ycGrantConsent();
@@ -241,7 +271,6 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
                 window.__ycLoadGa();
               }
             }
-            // Load immediately — idle deferral delayed/missed hits on short visits.
             scheduleGa();
           }
         </script>
@@ -329,10 +358,16 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
             <li><a href="/methodology/">Methodology</a></li>
             <li><a href="/studies/">Studies</a></li>
             <li><a href="/privacy/">Privacy</a></li>
-            <li><a href="/cookies/">Cookies</a></li>
+            <li><a href="/cookies/">Cookie settings</a></li>
             <li><a href="/terms/">Terms</a></li>
             <li><a href="/contact/">Contact</a></li>
+            <li><a href={`mailto:${contactEmail}`}>{contactEmail}</a></li>
           </ul>
+          <p style="margin-top:0.75rem">
+            <button type="button" class="btn btn-secondary" id="footer-cookie-settings" style="font-size:0.875rem">
+              Cookie settings
+            </button>
+          </p>
         </div>
       </div>
       <div class="container footer-bottom">
@@ -343,7 +378,7 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
         <DirectoryBadges />
       </div>
     </footer>
-    <div class="cookie-notice" id="cookie-notice" role="dialog" aria-label="Cookie notice" hidden>
+    <div class="cookie-notice" id="cookie-notice" role="dialog" aria-label="Cookie notice" tabindex="-1" hidden>
       <p>
         Analytics cookies help us improve the calculators{siteConfig.adsense.enabled ? '; ads use separate consent' : ''}.
         <a href="/cookies/">Cookie choices</a>
@@ -355,7 +390,7 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
         <button type="button" class="btn btn-primary" id="cookie-accept">Accept</button>
       </div>
     </div>
-    <script is:inline define:vars={{ gdprRegions }}>
+    <script is:inline define:vars={{ gdprRegions, cmpAvailable }}>
       (function () {
         var toggle = document.querySelector('.nav-toggle');
         var nav = document.getElementById('site-nav');
@@ -380,6 +415,7 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
         var notice = document.getElementById('cookie-notice');
         var accept = document.getElementById('cookie-accept');
         var reject = document.getElementById('cookie-reject');
+        var footerCookie = document.getElementById('footer-cookie-settings');
         var gdprSet = {};
         for (var i = 0; i < gdprRegions.length; i++) gdprSet[gdprRegions[i]] = true;
 
@@ -403,26 +439,48 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
           return !cc || cc === 'XX' || cc === 'T1';
         }
 
-        /** Prefer Cloudflare country; also honor __tcfapi gdprApplies when present. */
+        /** Google CMP region only when AdSense CMP is available. */
         function enterCmpRegion() {
+          if (!cmpAvailable) {
+            window.__ytCmpRegion = false;
+            showSiteBannerIfNeeded(true);
+            return;
+          }
           window.__ytCmpRegion = true;
           dismissCookieNotice();
-          // Advanced Consent Mode: load with denied defaults once CMP region is confirmed
-          // (including late TCF detection for unknown geo). Site Accept does not apply here.
           if (typeof window.__ycLoadGa === 'function') window.__ycLoadGa();
         }
 
-        function showSiteBannerIfNeeded() {
+        function showSiteBannerIfNeeded(force) {
           try {
-            if (window.__ytCmpRegion) return;
-            if (!notice || localStorage.getItem('yc_cookie_ok') != null) return;
+            if (window.__ytCmpRegion && cmpAvailable) return;
+            if (!notice) return;
+            if (!force && localStorage.getItem('yc_cookie_ok') != null) return;
+            if (!force && navigator.globalPrivacyControl === true) return;
             notice.hidden = false;
             notice.classList.add('show');
             document.body.classList.add('cookie-visible');
           } catch (e) {}
         }
 
+        function reopenCookieSettings() {
+          try {
+            if (window.__ytCmpRegion && cmpAvailable) {
+              window.location.href = '/cookies/';
+              return;
+            }
+            showSiteBannerIfNeeded(true);
+            if (notice) notice.focus();
+          } catch (e) {
+            window.location.href = '/cookies/';
+          }
+        }
+
         function pingTcf(cb) {
+          if (!cmpAvailable) {
+            cb(false);
+            return;
+          }
           var tries = 0;
           function attempt() {
             if (typeof window.__tcfapi === 'function') {
@@ -443,24 +501,28 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
         }
 
         function decideBanner() {
+          // When Google CMP is not loaded (ads off), always use the site banner —
+          // including EEA/UK/CH — so /cookies/ Accept/Reject stay functional.
+          if (!cmpAvailable) {
+            window.__ytCmpRegion = false;
+            showSiteBannerIfNeeded(false);
+            return;
+          }
           var cc = readCfCountry();
           if (isGdprCountry(cc)) {
             enterCmpRegion();
             return;
           }
-          // Known non-GDPR country: keep the existing site banner behaviour.
           if (!isUnknownCountry(cc)) {
-            showSiteBannerIfNeeded();
-            // Still watch TCF in case geo and CMP disagree (rare).
+            showSiteBannerIfNeeded(false);
             pingTcf(function (applies) {
               if (applies) enterCmpRegion();
             });
             return;
           }
-          // Unknown / Tor: wait briefly for Funding Choices TCF before showing ours.
           pingTcf(function (applies) {
             if (applies) enterCmpRegion();
-            else showSiteBannerIfNeeded();
+            else showSiteBannerIfNeeded(false);
           });
         }
 
@@ -468,7 +530,7 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
           decideBanner();
           accept &&
             accept.addEventListener('click', function () {
-              if (window.__ytCmpRegion) {
+              if (window.__ytCmpRegion && cmpAvailable) {
                 dismissCookieNotice();
                 return;
               }
@@ -478,7 +540,7 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
             });
           reject &&
             reject.addEventListener('click', function () {
-              if (window.__ytCmpRegion) {
+              if (window.__ytCmpRegion && cmpAvailable) {
                 dismissCookieNotice();
                 return;
               }
@@ -486,6 +548,7 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
               dismissCookieNotice();
               if (typeof window.__ycDenyConsent === 'function') window.__ycDenyConsent();
             });
+          footerCookie && footerCookie.addEventListener('click', reopenCookieSettings);
         } catch (e) {}
 
         // Track outbound reference clicks for GA4 (after consent / when gtag exists).
@@ -508,6 +571,19 @@ const gdprRegions = [...GDPR_CONSENT_REGION_CODES];
           },
           true,
         );
+
+        // Keyboard access for horizontally scrollable tables.
+        document.querySelectorAll('.table-scroll').forEach(function (el) {
+          if (!el.getAttribute('role')) el.setAttribute('role', 'region');
+          if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '0');
+          if (!el.getAttribute('aria-label')) {
+            var caption = el.querySelector('caption');
+            var label = caption
+              ? 'Scrollable table: ' + (caption.textContent || '').trim()
+              : 'Scrollable data table';
+            el.setAttribute('aria-label', label);
+          }
+        });
       })();
     </script>
   </body>

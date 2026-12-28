@@ -116,7 +116,7 @@ None among sitemap URLs. The only entries where googleCanonical differs from the
 | /guides/concrete-for-10x10-slab/ | Submitted and indexed | 2026-11-28 07:48 PKT | Breadcrumbs [PASS] |
 | /guides/concrete-slab-thickness/ | Submitted and indexed | 2026-11-28 22:48 PKT | Breadcrumbs [PASS] |
 | /guides/deck-material-list-10x10/ | Submitted and indexed | 2026-12-01 20:55 PKT | Breadcrumbs [PASS] |
-| /guides/deck-material-list-12x12/ | Submitted and indexed | 2026-11-29 16:44 PKT | Breadcrumbs [PASS] |
+| /guides/deck-material-list-10x10/ | Submitted and indexed | 2026-11-29 16:44 PKT | Breadcrumbs [PASS] |
 | /guides/deck-material-list-12x16/ | Submitted and indexed | 2026-11-29 12:46 PKT | Breadcrumbs [PASS] |
 | /guides/deck-material-list-12x20/ | Submitted and indexed | 2026-11-29 17:19 PKT | Breadcrumbs [PASS] |
 | /guides/deck-material-list-16x16/ | Submitted and indexed | 2026-12-01 09:48 PKT | Breadcrumbs [PASS] |

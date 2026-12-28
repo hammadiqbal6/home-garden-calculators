@@ -39,6 +39,18 @@
 /guides/how-much-concrete-in-a-sonotube /calculators/sonotube-concrete-calculator/ 301
 /guides/how-much-concrete-in-a-sonotube/ /calculators/sonotube-concrete-calculator/ 301
 
+# Consolidated overlapping size guides (2026-12-28)
+/guides/deck-material-list-12x12 /guides/deck-material-list-10x10/ 301
+/guides/deck-material-list-12x12/ /guides/deck-material-list-10x10/ 301
+/guides/concrete-for-12x12-slab /guides/concrete-for-10x10-slab/ 301
+/guides/concrete-for-12x12-slab/ /guides/concrete-for-10x10-slab/ 301
+/guides/concrete-for-12x20-slab /guides/concrete-for-10x10-slab/ 301
+/guides/concrete-for-12x20-slab/ /guides/concrete-for-10x10-slab/ 301
+
+# /index.html → directory (301; Worker also handles this for single-hop www)
+/index.html / 301
+/*/index.html /:splat/ 301
+
 # —— Dynamic aliases ——
 /calculators/:slug/embed /embed/:slug/ 301
 /calculators/:slug/embed/ /embed/:slug/ 301

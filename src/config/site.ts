@@ -26,6 +26,7 @@ import {
   DEFAULT_MANIFEST_DESCRIPTION,
   DEFAULT_OG_IMAGE_ALT,
   DEFAULT_OG_IMAGE_PATH,
+  DEFAULT_ORG_ALTERNATE_NAMES,
   DEFAULT_ORG_SAME_AS,
   DEFAULT_SITE_NAME,
   DEFAULT_SITE_SHORT_NAME,
@@ -183,6 +184,8 @@ export const siteConfig = {
   shortName,
   /** Previous brand (About copy + schema alternateName) */
   formerName: FORMER_SITE_NAME,
+  /** Deduplicated Organization/WebSite alternateName list */
+  alternateNames: DEFAULT_ORG_ALTERNATE_NAMES,
   /** Short tagline for home/hero and Organization description */
   tagline,
   /** Manifest / PWA description */

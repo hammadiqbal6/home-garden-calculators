@@ -1,17 +1,20 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Calculator from '../components/Calculator.astro';
 import { siteConfig } from '../config/site';
 import { categories, indexableTools } from '../data/tools';
 import { indexableGuides } from '../data/guides';
-import { homeGraph, collectionPageJsonLd } from '../lib/schema';
+import { homeGraph } from '../lib/schema';
 
 const tools = indexableTools();
 const guides = indexableGuides();
+const host = siteConfig.siteUrl.replace(/^https?:\/\//, '');
 
 const popularTools = [
   { name: 'Concrete calculator', path: '/calculators/concrete-calculator/' },
   { name: 'Mulch calculator', path: '/calculators/mulch-calculator/' },
   { name: 'Gravel calculator', path: '/calculators/gravel-calculator/' },
+  { name: 'Salt brine calculator', path: '/calculators/salt-brine-calculator/' },
   { name: 'Topsoil calculator', path: '/calculators/topsoil-calculator/' },
   { name: 'Fence calculator', path: '/calculators/fence-calculator/' },
   { name: 'Deck material calculator', path: '/calculators/deck-material-calculator/' },
@@ -21,24 +24,20 @@ const popularTools = [
   { name: 'Concrete steps calculator', path: '/calculators/concrete-steps-calculator/' },
   { name: 'Sod calculator', path: '/calculators/sod-calculator/' },
   { name: 'Lawn fertilizer calculator', path: '/calculators/fertilizer-calculator/' },
-  { name: 'Tree ring mulch calculator', path: '/calculators/mulch-calculator-tree-rings/' },
 ];
 
 const jsonLd = [
-  homeGraph(),
-  collectionPageJsonLd({
-    name: 'Free Home & Garden Calculators (Concrete, Mulch)',
-    description:
-      'Popular YardTally calculators for concrete, mulch, gravel, pavers, fence, and deck materials—yards, bags, and piece counts from simple dimensions.',
-    path: '/',
+  homeGraph({
+    collectionName: `YardTally (${host}) – Free Home & Garden Calculators`,
+    collectionDescription: `Free concrete, mulch, gravel, fence, deck, and landscape calculators at ${host}. US & metric units, bag counts, and guides—no signup.`,
     items: popularTools,
   }),
 ];
 ---
 
 <BaseLayout
-  title="Free Home & Garden Calculators (Concrete, Mulch)"
-  description="Free concrete, mulch, gravel, fence, deck, roof pitch, paint, and landscape calculators. US & metric units, bag counts, and guides—no signup."
+  title={`Home & Garden Calculators (${host})`}
+  description={`YardTally at ${host}: free concrete, mulch, gravel, fence, deck, and landscape calculators with US/metric units, bag counts, and guides—no signup.`}
   canonicalPath="/"
   jsonLd={jsonLd}
   ogImagePath="/og/home.png"
@@ -50,65 +49,109 @@ const jsonLd = [
     </p>
     <h1>Free home &amp; garden material calculators</h1>
     <p class="lede answer-first">
-      {siteConfig.name} estimates
+      <strong>{siteConfig.name} at {host}</strong> estimates
       <a href="/calculators/concrete-calculator/">concrete</a> bags,
       <a href="/calculators/mulch-calculator/">mulch</a> yards,
       <a href="/calculators/gravel-calculator/">gravel</a> tons,
-      <a href="/calculators/paver-calculator/">paver</a> counts,
       <a href="/calculators/fence-calculator/">fence</a> posts, and
       <a href="/calculators/deck-material-calculator/">deck</a> boards from simple dimensions.
-      Enter length, width, and depth (or area and rate) for cubic yards, bags, or product pounds in US or metric
-      units. Math runs privately in your browser—confirm bag yields, local codes, and product labels before you buy.
+      Math runs privately in your browser—confirm bag yields, local codes, and product labels before you buy.
     </p>
     <p class="meta-row" style="margin-top:0.5rem">Updated {siteConfig.contentUpdated}</p>
     <div class="btn-row">
-      <a class="btn btn-primary" href="/calculators/concrete-calculator/">Concrete calculator (yards &amp; bags)</a>
-      <a class="btn btn-secondary" href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator</a>
+      <a class="btn btn-primary" href="/calculators/concrete-calculator/">Concrete calculator</a>
+      <a class="btn btn-secondary" href="/calculators/salt-brine-calculator/">Salt brine calculator</a>
       <a class="btn btn-secondary" href="/calculators/">Browse all tools</a>
     </div>
   </section>
 
-  <section class="container" style="padding-bottom:2rem">
+  <section class="container" style="padding-bottom:2rem" aria-label="Try a calculator">
+    <h2 style="font-size:1.25rem;margin:0 0 0.75rem">Try the concrete calculator</h2>
+    <p style="margin:0 0 1rem;max-width:40rem">
+      Enter a slab size for cubic yards and 40/60/80&nbsp;lb bag counts. Full page with formula and FAQ:
+      <a href="/calculators/concrete-calculator/">concrete calculator</a>.
+    </p>
+    <Calculator calculatorId="concrete" />
+  </section>
+
+  <section class="container" style="padding-bottom:2rem" aria-label="Featured on">
+    <h2 style="font-size:1.15rem;margin:0 0 0.75rem">Featured on</h2>
+    <div
+      class="directory-badges"
+      style="display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center"
+    >
+      <a href="https://launchsaga.com/p/yardtally?ref=badge" target="_blank" rel="noopener"
+        ><img
+          src="https://launchsaga.com/main/badge/yardtally"
+          alt="YardTally is featured on LaunchSaga"
+          height="44"
+          style="height:44px;width:auto"
+          loading="lazy"
+        /></a
+      >
+      <a href="https://ranksyou.com/tool/yardtally" target="_blank" rel="noopener" title="Ranked on RanksYou"
+        ><img
+          src="https://ranksyou.com/badge/ranked-light.svg"
+          alt="Ranked on RanksYou"
+          width="174"
+          height="56"
+          loading="lazy"
+        /></a
+      >
+      <a href="https://submitsyou.com/tool/yardtally" target="_blank" rel="noopener" title="Ranked on SubmitsYou"
+        ><img
+          src="https://submitsyou.com/badge/ranked-light.svg"
+          alt="Ranked on SubmitsYou"
+          width="200"
+          height="56"
+          loading="lazy"
+        /></a
+      >
+      <a href="https://www.directree.io" target="_blank" rel="noopener"
+        ><img
+          src="https://www.directree.io/badge/directree-badge-lightmode.svg"
+          alt="Verified on directree"
+          width="200"
+          height="37"
+          loading="lazy"
+        /></a
+      >
+      <a href="https://mybzz.com/brands/yardtally" target="_blank" rel="noopener"
+        ><img
+          src="https://admin.mybzz.com/api/katalog/marki/yardtally/odznaka.svg?theme=light&amp;lang=en"
+          alt="Vote for YardTally on Mybzz"
+          width="250"
+          height="54"
+          loading="lazy"
+        /></a
+      >
+      <a href="https://toollaunches.com/tool/yardtally" target="_blank" rel="noopener" title="Featured on ToolLaunches"
+        ><img
+          src="https://toollaunches.com/badge/featured-light.svg"
+          alt="Featured on ToolLaunches"
+          width="214"
+          height="56"
+          loading="lazy"
+        /></a
+      >
+      <a
+        href="https://yourhack.ai/directory/getyardtally"
+        data-yh-badge="getyardtally"
+        target="_blank"
+        rel="noopener">Listed on yourhack</a
+      >
+    </div>
+  </section>
+
+  <section class="container" style="padding-bottom:1.5rem">
     <h2>All {tools.length} calculators</h2>
     <p style="margin-top:0.5rem;max-width:42rem">
-      Every tool is linked below by project type. Popular concrete starters:
-      <a href="/calculators/concrete-calculator/">concrete calculator for slabs in yards and bags</a>,
-      <a href="/calculators/concrete-steps-calculator/">concrete steps calculator</a>,
-      <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>,
-      <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>,
-      <a href="/calculators/sonotube-concrete-calculator/">Sonotube concrete calculator (bags by diameter)</a>,
-      <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>,
-      <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>,
-      <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>,
-      <a href="/guides/sonotube-footing-and-depth/">Sonotube footing and depth</a>,
-      <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>,
-      and the <a href="/hubs/concrete/">concrete calculators hub</a>.
-      Landscape: <a href="/calculators/mulch-calculator/">how much mulch do I need</a>,
-      <a href="/calculators/mulch-calculator-circular-beds/">circular bed mulch calculator</a>,
-      <a href="/calculators/mulch-calculator-tree-rings/">tree ring mulch calculator</a>,
-      <a href="/calculators/paver-base-calculator/">paver base calculator</a>,
-      <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a>,
-      and the <a href="/hubs/landscape/">landscape calculators hub</a>.
-      Lawn: <a href="/calculators/grass-seed-calculator/">grass seed calculator</a>,
-      <a href="/calculators/sod-calculator/">sod calculator</a>,
-      <a href="/calculators/fertilizer-calculator/">lawn fertilizer calculator</a>,
-      <a href="/guides/fertilizer-nitrogen-per-1000-sq-ft/">fertilizer nitrogen per 1,000 sq ft</a>,
-      <a href="/guides/grass-seed-per-sq-ft/">grass seed density / rates</a>,
-      and the <a href="/hubs/lawn/">lawn calculators hub</a>.
-      Outdoor framing: <a href="/calculators/lumber-calculator/">dimensional lumber weight calculator</a>,
-      <a href="/guides/lumber-weight-chart/">lumber weight per foot chart</a>,
-      <a href="/calculators/brick-calculator/">brick estimator</a>,
-      and <a href="/guides/how-much-paint-for-a-room/">how much paint for a room</a>.
-      Driveways: <a href="/calculators/asphalt-calculator/">asphalt / blacktop calculator</a>,
-      <a href="/guides/gravel-types-for-driveways/">gravel types for driveways</a>.
-      Fence posts: <a href="/guides/how-much-concrete-for-fence-posts/">how much concrete for each fence post</a>.
-    </p>
-    <p style="margin-top:0.75rem;max-width:42rem">
-      Each calculator shows the formula, a worked example with bag or piece counts, and cited sources (manufacturer
-      TDS or university extension). Math runs in your browser—shareable URLs keep inputs in the query string while
-      the canonical tag stays on the clean page path. Start from a hub if you are not sure which shape or material
-      tool fits the job. For a locked-scenario comparison of popular concrete, gravel, and mulch calculators, see the{' '}
-      <a href="/studies/concrete-calculators-compared/">calculator disagreement study</a>.
+      Browse by project type below, or jump to
+      <a href="/hubs/concrete/">concrete</a>,
+      <a href="/hubs/landscape/">landscape</a> (including
+      <a href="/calculators/salt-brine-calculator/">salt brine</a>),
+      <a href="/hubs/outdoor-structures/">outdoor</a>, or
+      <a href="/hubs/lawn/">lawn</a>. Each tool shows the formula, a worked example, and cited sources.
     </p>
   </section>
 

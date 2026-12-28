@@ -541,7 +541,7 @@ export const tools: ToolDefinition[] = [
       'Free concrete footing calculator for strip and pad footings. Enter length, width, and depth for cubic yards, waste, and 40/60/80 lb bag counts.',
     h1: 'Concrete Footing Calculator: Strip & Pad',
     answerFirst:
-      'Strip and pad footings use length × width × depth × count. A 40 ft run 16 in wide by 8 in deep is about 35.6 cu ft (1.32 cu yd) before waste—about 66 × 80 lb bags after 10%. Bag yields follow QUIKRETE/Sakrete (~0.30/0.45/0.60 cu ft). Optional rebar is a planning takeoff, not a design.',
+      'Strip and pad footings use length × width × depth × count. A 40 ft run 16 in wide by 8 in deep is about 35.6 cu ft (1.32 cu yd) before waste—about 66 × 80 lb bags after 10%. Convert inches to feet first. Bag yields ~0.30/0.45/0.60 cu ft; optional rebar is planning only, not a design.',
     summary: 'Strip and pad footing yards, bags, and optional rebar.',
     calculatorId: 'footing',
     relatedSlugs: [
@@ -608,7 +608,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-footing-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-28',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -631,7 +631,7 @@ export const tools: ToolDefinition[] = [
       'Free mulch calculator for cubic yards and 2 or 3 cu ft bags. Enter bed area and depth to compare bag vs bulk before you order.',
     h1: 'Mulch Calculator: Cubic Yards & Bags',
     answerFirst:
-      'Mulch volume equals area × depth. At 3 inches, one cubic yard covers about 108 sq ft (UF/IFAS). A 10×10 bed at 3 inches needs 25 cu ft—about thirteen 2 cu ft bags. Bags suit small beds; bulk usually costs less near a yard. UVM’s 3-3-3 tree tip: 3 inches deep, 3 inches off the trunk, ~3 feet wide.',
+      'Mulch volume = area × depth. At 3 inches, one cubic yard covers about 108 sq ft (UF/IFAS). A 10×10 bed at 3 inches needs 25 cu ft—about thirteen 2 cu ft bags. Under ~1 cu yd, bags win on haul; above that, order bulk. Keep mulch off trunks (UVM 3-3-3).',
     summary: 'Bed mulch in cubic yards and bag counts.',
     calculatorId: 'mulch',
     relatedSlugs: [
@@ -711,7 +711,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['mulch-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-28',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -788,7 +788,7 @@ export const tools: ToolDefinition[] = [
       'Free gravel calculator for tons and cubic yards from area and depth. Plan driveway base, patio base, and walkways with compaction waste.',
     h1: 'Gravel Calculator: Tons & Cubic Yards',
     answerFirst:
-      'Gravel needed equals length × width × depth, converted to cubic yards (÷27). Many crushed-stone products weigh about 1.3–1.4 tons per cubic yard; this tool uses ~2,700 lb/yd³ as a mid estimate and converts tons↔yards both ways. Optional prices compare bulk yards/tons vs 0.5 cu ft bags. Add ~10% for compaction on driveways and paths.',
+      'Gravel = length × width × depth ÷ 27 for cubic yards. Mid crushed-stone density ~2,700 lb/yd³ (~1.35 ton/yd); this tool converts tons↔yards both ways. Add ~10% for driveway compaction. Order in the unit your quarry invoices, then check the other column.',
     summary: 'Driveway and path gravel in yards and tons.',
     calculatorId: 'gravel',
     relatedSlugs: [
@@ -845,7 +845,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['gravel-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-28',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2189,7 +2189,7 @@ export const tools: ToolDefinition[] = [
       'Estimate slab cost from size: cubic yards, bags, $/sq ft and materials vs installed ranges, with a cost-by-size table.',
     h1: 'Concrete Slab Cost Calculator: Yards & Bags',
     answerFirst:
-      'Estimate slab cost from size: yards or bags × your ready-mix or bag price. A 10×10×4″ patio is ~1.23 cu yd before waste (~1.36 cu yd / ~62 × 80 lb bags after 10%). Planning bands often cite ~$2.50–$4.50/sq ft materials-only vs ~$7–$13 installed—paste your plant quote into the fields below.',
+      'Estimate slab cost from size: yards or bags × your ready-mix or bag price. A 10×10×4″ patio is ~1.23 cu yd before waste (~1.36 cu yd / ~62 × 80 lb bags after 10%). Materials ~$2.50–$4.50/sq ft vs ~$7–$13 installed—paste your quote. Ask about short-load fees before bagging 2+ yd.',
     summary: 'Slab volume priced with your ready-mix or bag quotes plus optional add-ons.',
     calculatorId: 'concrete-slab-cost',
     relatedSlugs: [
@@ -2270,7 +2270,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-slab-cost-calculator'],
     datePublished: '2026-11-19',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-28',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -2804,7 +2804,7 @@ export const tools: ToolDefinition[] = [
       'Rafter length calculator from span, roof pitch and overhang. Get rafter length, plumb-cut angle and a rafter count at 16 or 24 inch spacing.',
     h1: 'Rafter Length Calculator',
     answerFirst:
-      'Run is half the building span. Slope factor s = √(1 + (pitch/12)²). Rafter stock ≈ run × s − half-ridge × s + overhang × s. A 12 ft span at 6/12 with a 12 in overhang and 1.5 in ridge is about 7.76 ft of stock (~26.57° plumb cut). Birdsmouth and span tables are out of scope.',
+      'Run is half the building span. Slope factor s = √(1+(pitch/12)²). Stock ≈ run×s − half-ridge×s + overhang×s. A 12 ft span at 6/12 with 12 in overhang and 1.5 in ridge is ~7.76 ft (~26.57°). Buy the next common stock length up. Birdsmouth/span tables out of scope.',
     summary: 'Common rafter length from span, pitch, overhang, and spacing.',
     calculatorId: 'rafter',
     relatedSlugs: [
@@ -2846,7 +2846,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['rafter-length-calculator'],
     datePublished: '2026-12-09',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-28',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },

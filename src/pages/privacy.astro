@@ -4,6 +4,8 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { siteConfig } from '../config/site';
 import { absoluteUrl } from '../data/tools';
 
+const lastUpdated = '2026-12-28';
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -17,17 +19,17 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: 'Privacy Policy',
-    description: `${siteConfig.name} privacy policy: calculators run in your browser; cookies, Google AdSense and GA4 disclosures, and how to opt out of personalized ads.`,
+    description: `${siteConfig.name} privacy policy: data controller, cookies, GA4, Cloudflare, GDPR rights, CCPA disclosures, and how to opt out.`,
     url: absoluteUrl('/privacy/'),
     isPartOf: { '@id': `${absoluteUrl('/')}#website` },
-    dateModified: siteConfig.contentUpdated,
+    dateModified: lastUpdated,
   },
 ];
 ---
 
 <BaseLayout
   title="Privacy Policy: Cookies & Ads"
-  description={`${siteConfig.name} privacy policy: calculators run in your browser; cookies, Google AdSense and GA4 disclosures, and how to opt out of personalized ads.`}
+  description={`${siteConfig.name} privacy policy: data controller, cookies, GA4, Cloudflare, GDPR rights, CCPA disclosures, and how to opt out.`}
   canonicalPath="/privacy/"
   robots="noindex, follow"
   jsonLd={jsonLd}
@@ -37,9 +39,19 @@ const jsonLd = [
     <h1>Privacy Policy</h1>
     <p class="answer-first">
       {siteConfig.name} calculator inputs are processed in your browser and are not uploaded to our servers as part
-      of the static site. This policy explains cookies, analytics, and advertising disclosures.
+      of the static site. This policy explains who controls the site, what we process, cookies, analytics,
+      advertising, and your privacy rights.
     </p>
-    <p>Last updated 2026-11-27</p>
+    <p>Last updated {lastUpdated}</p>
+
+    <h2>Data controller</h2>
+    <p>
+      The data controller is <strong>{siteConfig.author.name}</strong>, operating {siteConfig.name} at{' '}
+      <strong>{siteConfig.siteUrl.replace(/^https?:\/\//, '')}</strong>. Contact:{' '}
+      <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> or the{' '}
+      <a href="/contact/">contact page</a>.
+    </p>
+
     <h2>Information we process</h2>
     <ul>
       <li>
@@ -48,80 +60,123 @@ const jsonLd = [
       </li>
       <li>
         <strong>Contact:</strong> if you email {siteConfig.contactEmail} or use the optional contact
-        form (EmailJS when configured), we receive your message to respond. The form sends name,
-        email, and message via EmailJS’s API; see their privacy policy. We do not sell contact data.
+        form (EmailJS when configured), we receive your name, email, and message to respond. We do not sell
+        contact data. Legal basis: legitimate interest in answering support requests, and consent where you
+        choose to submit the form.
       </li>
       <li>
-        <strong>Logs:</strong> hosting providers may log standard request metadata (IP, user agent) for
-        security and reliability.
+        <strong>Hosting logs:</strong> the site is hosted on <strong>Cloudflare</strong>. Cloudflare may log
+        standard request metadata (IP address, user agent, country, URL) for security, reliability, and
+        performance. Legal basis: legitimate interest in operating and securing the site.
+      </li>
+      <li>
+        <strong>Analytics (optional):</strong> Google Analytics 4 (measurement ID{' '}
+        <code>{siteConfig.analytics.ga4MeasurementId}</code>) runs only after you Accept analytics cookies
+        (or after Google’s CMP grants consent when AdSense is enabled in the EEA/UK/Switzerland). Global
+        Privacy Control (<code>navigator.globalPrivacyControl</code>) is treated as an automatic opt-out.
+        Legal basis: consent.
+      </li>
+      <li>
+        <strong>Cloudflare Web Analytics:</strong> may load from{' '}
+        <code>static.cloudflareinsights.com</code> for privacy-oriented traffic measurement. It is designed
+        not to use client-side cookies for that product; see Cloudflare’s documentation.
+      </li>
+      <li>
+        <strong>Directory badges:</strong> the homepage may load third-party badge images from listing
+        directories (for example LaunchSaga, RanksYou, SubmitsYou, directree, Mybzz, ToolLaunches). Those
+        requests go to the badge hosts; we do not control their cookies.
       </li>
     </ul>
+
     <h2>Cookies, analytics, and advertising</h2>
     <p>
-      We may use Google Analytics 4 to understand aggregate traffic. Consent Mode v2 uses
-      <strong>region-specific defaults</strong> (owner policy 2026-11-27): in the EEA, UK, and Switzerland,
-      <code>analytics_storage</code> and ad-related storage stay denied until Google’s certified CMP updates
-      consent; elsewhere, <code>analytics_storage</code> starts <strong>granted</strong> so measurement can
-      count visits, while ad storage (<code>ad_storage</code>, <code>ad_user_data</code>,
-      <code>ad_personalization</code>) stays denied until you Accept. The GA <code>gtag.js</code> tag loads
-      under Advanced Consent Mode. Use Reject / Do not sell or share (or the
-      <a href="/cookies/">cookie choices</a> page) to deny analytics and ads and remember that choice.
-      Third-party vendors, including Google, may use cookies to serve ads based on a user’s prior visits to
-      this or other websites when Google AdSense is enabled.
+      Consent Mode v2 defaults keep <code>analytics_storage</code> and ad-related storage (
+      <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code>){' '}
+      <strong>denied</strong> until you opt in. The GA <code>gtag.js</code> tag may load under Advanced
+      Consent Mode so Google can honor the denied state without setting <code>_ga</code> /{' '}
+      <code>_ga_*</code> cookies before consent. Accept grants analytics and ad signals; Reject / Do not sell
+      or share denies them, remembers <code>yc_cookie_ok=0</code>, and expires existing{' '}
+      <code>_ga</code> / <code>_ga_*</code> cookies when possible. Change your mind anytime via{' '}
+      <strong>Cookie settings</strong> in the footer or on <a href="/cookies/">/cookies/</a>.
     </p>
     <h2>Which consent tool applies</h2>
     <p>
-      <strong>EEA, United Kingdom, and Switzerland:</strong> when AdSense is enabled, Google’s certified
-      consent message (Funding Choices / Privacy &amp; messaging, IAB TCF v2.2 via
-      <code>adsbygoogle.js</code> and <code>fundingchoicesmessages.google.com</code>) collects consent for
-      personalized ads and related purposes. The site’s own cookie bar is not shown in those regions so you
-      only see Google’s message. Consent Mode stays denied for those regions until Google’s CMP records a
-      choice.
+      <strong>When Google AdSense is enabled</strong> in the EEA, UK, and Switzerland, Google’s certified
+      consent message (Funding Choices / Privacy &amp; messaging, IAB TCF v2.2) collects consent for
+      personalized ads and related purposes. The site’s own cookie bar is then suppressed in those regions so
+      you only see Google’s message.
     </p>
     <p>
-      <strong>Other regions:</strong> the site shows a first-party notice with Accept and Do not sell or
-      share / Reject. Analytics starts granted; Accept also grants ad-storage signals and sends a page view.
-      Reject / Do not sell or share denies analytics and ad storage and stores that preference. Manage the
-      same choices anytime on <a href="/cookies/">/cookies/</a>. Google’s European regulations CMP message is
-      not used outside the EEA, UK, and Switzerland.
+      <strong>When AdSense / Google CMP is not loaded</strong> (including while ads stay off), the site’s own
+      cookie banner and <a href="/cookies/">/cookies/</a> Accept / Reject controls apply in every region,
+      including the EEA, UK, and Switzerland.
     </p>
     <p>
       Google’s use of advertising cookies enables it and its partners to serve ads based on your visits to
-      this site and/or other sites on the Internet. You may opt out of personalized advertising by visiting
-      <a href="https://www.google.com/settings/ads" rel="noopener">Ads Settings</a>. Alternatively, you can
-      opt out of some third-party vendors’ use of cookies for personalized advertising by visiting
-      <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>.
-    </p>
-    <p>
-      Learn more about how Google uses data:
+      this site and/or other sites on the Internet when AdSense is active. You may opt out of personalized
+      advertising at{' '}
+      <a href="https://www.google.com/settings/ads" rel="noopener">Ads Settings</a> or{' '}
+      <a href="https://www.aboutads.info/choices/" rel="noopener">www.aboutads.info</a>. Learn more:{' '}
       <a href="https://policies.google.com/technologies/partner-sites" rel="noopener"
         >How Google uses information from sites or apps that use our services</a
       >.
     </p>
-    <h2>DoubleClick / personalized ads</h2>
+
+    <h2>Legal bases (GDPR / UK GDPR)</h2>
+    <ul>
+      <li><strong>Consent</strong> — analytics cookies, personalized ads (when enabled), and optional contact-form submission.</li>
+      <li><strong>Legitimate interests</strong> — operating the static site, security logs, answering email support, preventing abuse.</li>
+      <li><strong>Contract / pre-contract steps</strong> — responding to partnership or embed requests you initiate.</li>
+    </ul>
+
+    <h2>Your rights</h2>
     <p>
-      When AdSense is active, Google may use the DoubleClick cookie for ad serving and measurement. Use the
-      opt-out links above to manage personalized ads. In the EEA, UK, and Switzerland, personalized ads
-      depend on the Google-certified CMP described above (IAB TCF v2.2).
+      Depending on where you live, you may have the right to access, rectify, erase, restrict, or port your
+      personal data; to object to processing based on legitimate interests; to withdraw consent at any time
+      (without affecting prior lawful processing); and to lodge a complaint with a supervisory authority
+      (for example your local EU/EEA data protection authority or the UK ICO). Email{' '}
+      {siteConfig.contactEmail} to exercise these rights. We will respond within applicable legal timelines.
     </p>
-    <h2>Data retention</h2>
+
+    <h2>Retention</h2>
+    <ul>
+      <li><strong>Calculator inputs:</strong> not stored on {siteConfig.name} servers.</li>
+      <li><strong>Contact messages:</strong> kept up to 24 months after the last reply (or longer if needed for an active correction log entry), then deleted or anonymized.</li>
+      <li><strong>GA4:</strong> Google Analytics data retention follows the property setting (typically 2–14 months of event-level data); aggregate reports may persist longer inside Google’s systems.</li>
+      <li><strong>Hosting logs:</strong> follow Cloudflare’s log retention for the plan in use (commonly days to weeks for edge request logs).</li>
+      <li><strong>Consent choice:</strong> <code>yc_cookie_ok</code> stays in your browser’s localStorage until you clear it or change the choice.</li>
+    </ul>
+
+    <h2>International transfers</h2>
     <p>
-      Calculator inputs are not stored on {siteConfig.name} servers. Contact emails are kept only as long as needed
-      to respond and maintain the public correction log when a fix is documented. Hosting access logs follow
-      the retention policy of the hosting provider and are used for security and reliability, not for
-      building marketing profiles.
+      Service providers (Cloudflare, Google, EmailJS when configured) may process data in the United States
+      and other countries. Where GDPR/UK GDPR applies, transfers rely on the provider’s appropriate
+      safeguards (for example Standard Contractual Clauses) as described in their privacy documentation.
     </p>
+
+    <h2>California / CCPA</h2>
+    <p>
+      We do not sell personal information for money. Analytics and advertising partners may collect identifiers
+      for cross-context behavioral advertising when you Accept (or when Google’s CMP grants consent). California
+      residents can opt out of sale/sharing via <strong>Do not sell or share</strong> on the cookie notice,
+      Cookie settings, or <a href="/cookies/">/cookies/</a>, and via Global Privacy Control. To request access or
+      deletion of contact data we hold, email {siteConfig.contactEmail}. We will not discriminate for exercising
+      CCPA rights.
+    </p>
+
     <h2>Children’s privacy</h2>
     <p>
       The site is a general-audience planning tool and is not directed at children under 13. We do not
       knowingly collect personal information from children. If you believe a child has sent us personal
       information, contact {siteConfig.contactEmail} and we will delete it.
     </p>
+
     <h2>Changes to this policy</h2>
     <p>
       When this policy changes, the “Last updated” date at the top of the page will change. Material changes
-      to advertising or analytics practices will be described here before personalized ads are enabled.
+      to advertising or analytics practices will be described here.
     </p>
+
     <h2>Contact</h2>
     <p>
       Privacy questions: <a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a> or the

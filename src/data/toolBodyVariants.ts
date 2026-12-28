@@ -375,4 +375,45 @@ export const toolBodyVariants: Record<string, string> = {
       <p><strong>Planning estimate only.</strong> Common rafters to a ridge. No hip/valley, gambrel, or truss design. Spacing count assumes a simple rectangular plan.</p>
       <p class="meta-row">Formulas are unit-tested TypeScript—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
   `,
+  'salt-brine-calculator': `
+      <h2>What salt-to-water ratio makes 23.3% brine?</h2>
+      <p><strong>2.5 lb rock salt per US gallon of water</strong> (~304 g/L) is the common eutectic NaCl mix. Finished brine holds about <strong>2.3 lb salt per finished gallon</strong> because dissolving salt raises volume a little. Toggle US/metric above for area in sq ft or m².</p>
+
+      <h2>How much brine for a driveway or walk?</h2>
+      <p>Many anti-icing plans spray about <strong>0.5–0.75 gal finished brine per 1,000 sq ft</strong>. Default here is 0.625. Example: 1,000 sq ft → 0.625 gal brine ≈ 0.575 gal water + 1.44 lb salt. Or switch the mode to a target finished volume and fill 1, 2, or 4 gal pump sprayers.</p>
+
+      <div class="table-scroll">
+      <table>
+        <caption>23.3% NaCl brine — salt and water per finished gallon</caption>
+        <thead><tr><th>Finished brine</th><th>Water</th><th>Rock salt</th><th>Typical use</th></tr></thead>
+        <tbody>
+          <tr><td>1 gal</td><td>0.92 gal</td><td>2.3 lb</td><td>One pump-sprayer fill</td></tr>
+          <tr><td>2 gal</td><td>1.84 gal</td><td>4.6 lb</td><td>Small walk + steps</td></tr>
+          <tr><td>4 gal</td><td>3.68 gal</td><td>9.2 lb</td><td>Short driveway pass</td></tr>
+          <tr><td>0.625 gal / 1,000 sq ft</td><td>0.575 gal</td><td>1.44 lb</td><td>Default anti-icing rate</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>When does brine work—and when should you stop?</h2>
+      <p>NaCl brine’s eutectic freeze point is about <strong>−6°F (−21°C)</strong>. Anti-icing works best above roughly <strong>15–20°F</strong>. Below that, brine alone often underperforms—use traction sand or a product labeled for colder temps (for example CMA). Pre-treat before a storm when pavement is still above the practical band.</p>
+
+      <h2>Concrete, plants, pets, and sprayers</h2>
+      <p>Do <strong>not</strong> spray salt brine on new or unsealed concrete less than about one year old—chlorides worsen scaling. Keep overspray off beds and lawn edges. Rinse pump sprayers with clean water after each batch so salt crystals do not clog nozzles. Limit pet paw exposure and rinse paws after walks on treated walks.</p>
+
+      <h2>Worked example: 40×20 driveway</h2>
+      <p>Area = 800 sq ft. At 0.625 gal/1,000 sq ft → 0.5 gal finished brine. Water ≈ 0.46 gal; salt ≈ 1.15 lb. One 1 gal sprayer fill covers it with room to spare. Size asphalt resurfacing separately with the <a href="/calculators/asphalt-calculator/">asphalt calculator</a> and base stone with the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
+
+      <h2>Shopping and safety checklist</h2>
+      <ul>
+        <li>Clean rock salt (NaCl) bag with a readable SDS—not calcium chloride unless you intend that chemistry.</li>
+        <li>Clean water, labeled mixing bucket, and a rinsed pump sprayer (1–4 gal).</li>
+        <li>Optional: sand bag for traction when temps drop below ~15°F.</li>
+        <li>Eye protection when mixing; never drink brine; store away from kids and pets.</li>
+      </ul>
+
+      <h2>Assumptions and limits</h2>
+      <p><strong>Planning estimate only.</strong> Confirm local DOT / municipal anti-icing rates. Does not size liquid calcium chloride, CMA, or heated systems. Concrete durability and plant damage depend on age, sealing, and dose—when in doubt, skip chlorides on new slabs.</p>
+      <p class="meta-row">Formulas are unit-tested—see <a href="/methodology/">methodology</a> for sources, limits, and the correction log.</p>
+  `,
 };

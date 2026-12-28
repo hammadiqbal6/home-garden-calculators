@@ -908,7 +908,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
 
       <h2>Assumptions and limits</h2>
       <p><strong>Planning estimate only.</strong> This tool does not size beams, posts, joists, lateral bracing, or footing bells. It does not replace IRC tables, AWC DCA 6 guidance, manufacturer hardware instructions, or a permit review. Check local code for frost depth, pier diameter, and embedment before you dig or pour.</p>
-      <p>Pair framing takeoffs with the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and size lists such as <a href="/guides/deck-material-list-12x12/">12×12 deck list</a>, <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
+      <p>Pair framing takeoffs with the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and size lists such as <a href="/guides/deck-material-list-10x10/">12×12 deck list</a>, <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a>.</p>
 
       <h2>Shopping checklist</h2>
       <ul>
@@ -929,7 +929,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
         <thead><tr><th>Footprint</th><th>Sq ft</th><th>~Deck boards</th><th>~Field joists</th><th>Size list</th></tr></thead>
         <tbody>
           <tr><td>10×10</td><td>100</td><td>22</td><td>8</td><td><a href="/guides/deck-material-list-10x10/">10×10 list</a></td></tr>
-          <tr><td>12×12</td><td>144</td><td>27</td><td>10</td><td><a href="/guides/deck-material-list-12x12/">12×12 list</a></td></tr>
+          <tr><td>12×12</td><td>144</td><td>27</td><td>10</td><td><a href="/guides/deck-material-list-10x10/">12×12 list</a></td></tr>
           <tr><td>12×16 (boards along 12)</td><td>192</td><td>35</td><td>10</td><td><a href="/guides/deck-material-list-12x16/">12×16 list</a></td></tr>
           <tr><td>16×16 square</td><td>256</td><td>70</td><td>13</td><td><a href="/guides/deck-material-list-16x16/">16×16 list</a></td></tr>
           <tr><td>12×20 (boards along 20)</td><td>240</td><td>54</td><td>16</td><td><a href="/guides/deck-material-list-12x20/">12×20 list</a></td></tr>
@@ -1028,7 +1028,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
         </tbody>
       </table>
       </div>
-      <p>Buy common stock lengths that minimize joints. Size lists for <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> decks expand on this rectangle model.</p>
+      <p>Buy common stock lengths that minimize joints. Size lists for <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, and <a href="/guides/deck-material-list-16x24/">16×24</a> decks expand on this rectangle model.</p>
 
       <h2>Stairs and multi-level extras</h2>
       <p>Stair stringers, treads, and railings are outside this rectangle takeoff. Budget them as a separate list—or a second pass with the lumber calculator for board feet—after you sketch rise and run. Multi-level decks need another board and joist takeoff per level plus beam hardware the model does not count.</p>
@@ -2023,7 +2023,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
       <p>Multiply lb/ft by stick length for one piece (SPF KD 2×4×8 ≈ 8.4&nbsp;lb; wet PT 2×4×8 ≈ 15.5&nbsp;lb; wet PT 6×6×8 ≈ 89&nbsp;lb). Dry PT mid (~37.5&nbsp;lb/cu&nbsp;ft) is a planning midpoint inside a ~35–40 band for seasoned treated southern pine; wet / green uses handbook ~53&nbsp;lb/cu&nbsp;ft. Full wet-vs-dry stick charts: <a href="/guides/pressure-treated-lumber-weight/">pressure-treated lumber weight</a>. Softwood species tables: <a href="/guides/lumber-weight-chart/">lumber weight chart</a>.</p>
       <div class="takeaway"><strong>Key takeaway:</strong> Board feet price the wood; actual section × density estimates what you'll lift. Use the fields above for live numbers, the <a href="/guides/lumber-weight-chart/">weight chart</a> for SPF / Doug fir / southern pine, and the <a href="/guides/pressure-treated-lumber-weight/">PT wet vs dry chart</a> for treated stock.</div>
       <h2>Deck projects vs general takeoffs</h2>
-      <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-12x12/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
+      <p>This tool is the general board-foot / piece / weight converter. For a rectangular deck with joist spacing and board face width, use the <a href="/calculators/deck-material-calculator/">deck material calculator</a> and the size lists for a <a href="/guides/deck-material-list-10x10/">10×10</a>, <a href="/guides/deck-material-list-10x10/">12×12</a>, <a href="/guides/deck-material-list-12x16/">12×16</a>, <a href="/guides/deck-material-list-12x20/">12×20</a>, <a href="/guides/deck-material-list-16x16/">16×16</a>, or <a href="/guides/deck-material-list-16x24/">16×24</a> deck. Then convert odd leftover sizes here if the yard prices them by the board foot.</p>
       <h2>Common mistakes</h2>
       <ul>
         <li>Using dressed 1½ × 3½ inches for a 2×4 board-foot tally (undercounts).</li>
@@ -2173,7 +2173,7 @@ bags = ceil(volume_total × (1 + waste) ÷ bag_yield)</code></pre>
         <li><strong>Pumping</strong> around a fence or house can cost more than the extra concrete on the load.</li>
         <li><strong>Site prep</strong> (excavation, haul-off, compacted gravel base) is usually a separate line—estimate base with the <a href="/calculators/gravel-calculator/">gravel calculator</a>, then paste the quote into add-ons.</li>
       </ul>
-      <p>Size-specific bag charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
+      <p>Size-specific bag charts: <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-10x10-slab/">12×12</a>, <a href="/guides/concrete-for-10x10-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>.</p>
 
       <h2>What this slab cost calculator does</h2>
       <p>It prices a rectangular slab from dimensions you already trust. Volume comes first—same length × width × thickness math as the <a href="/calculators/concrete-calculator/">concrete calculator</a>—then the tool multiplies by the ready-mix or bag price <em>you</em> type in. Optional add-ons (gravel base, rebar or mesh, forms, delivery / short-load fee, labor per sq ft) are blank dollar fields so you can paste quotes without pretending YardTally knows your market.</p>

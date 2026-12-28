@@ -1,12 +1,13 @@
 /**
  * Cloudflare Worker entry (runs before static assets):
  * 1. Hosts in LEGACY_REDIRECT_HOSTS → single-hop 301 to CANONICAL_ORIGIN
- *    (path + query preserved; trailing slash applied in the same response)
+ *    (path aliases + /index.html + trailing slash resolved in the same hop)
  * 2. Path aliases (legacy URLs / common misspellings) → canonical paths (301)
- * 3. /sitemap.xml → /sitemap-index.xml (301)
- * 4. Otherwise permanent trailing-slash redirects (308)
- * 5. HTML responses: inject yt-geo-country meta from request.cf.country so the
- *    client can hide the site cookie banner in EEA/UK/CH (Google CMP only)
+ * 3. /index.html → directory URL (301)
+ * 4. /sitemap.xml → /sitemap-index.xml (301)
+ * 5. Otherwise permanent trailing-slash redirects (308)
+ * 6. HTML responses: inject yt-geo-country meta from request.cf.country so the
+ *    client can choose site banner vs Google CMP when AdSense CMP is loaded
  *
  * Built-in assets html_handling uses temporary 307; this worker upgrades slash
  * consolidation to 308. The retired workers.dev subdomain is disabled in
@@ -23,6 +24,7 @@
 import {
   DEFAULT_CANONICAL_ORIGIN,
   DEFAULT_LEGACY_REDIRECT_HOSTS,
+  indexHtmlRedirectLocation,
   legacyHostRedirectLocation,
   needsTrailingSlashRedirect,
   parseLegacyRedirectHosts,
@@ -85,6 +87,12 @@ export default {
     const aliasLocation = pathAliasRedirectLocation(request.url);
     if (aliasLocation) {
       return Response.redirect(aliasLocation, 301);
+    }
+
+    // /index.html → directory URL (301; Cloudflare assets otherwise use 307).
+    const indexHtmlLocation = indexHtmlRedirectLocation(request.url);
+    if (indexHtmlLocation) {
+      return Response.redirect(indexHtmlLocation, 301);
     }
 
     // Canonical sitemap URL is Astro's sitemap-index.xml (301, not a 200 copy).

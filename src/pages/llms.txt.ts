@@ -33,8 +33,8 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - How much will 1 yard of concrete cover at 4 inches? → ${origin}/guides/how-much-concrete-do-i-need/
 - How thick should a concrete slab be? → ${origin}/guides/concrete-slab-thickness/
 - How much concrete for a 10x10 slab? → ${origin}/guides/concrete-for-10x10-slab/
-- How much concrete for a 12x12 slab? → ${origin}/guides/concrete-for-12x12-slab/
-- How much concrete for a 12x20 slab? → ${origin}/guides/concrete-for-12x20-slab/
+- How much concrete for a 12x12 slab? → ${origin}/guides/concrete-for-10x10-slab/
+- How much concrete for a 12x20 slab? → ${origin}/guides/concrete-for-10x10-slab/
 - How much concrete for a 20x20 slab? → ${origin}/guides/concrete-for-20x20-slab/
 - How many square feet does 10 yards of concrete cover? → ${origin}/guides/how-many-sq-ft-10-yards-concrete/
 - Concrete slab cost calculator (yards, bags, $/sq ft)? → ${origin}/calculators/concrete-slab-cost-calculator/
@@ -65,6 +65,8 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - How do I measure roof pitch? → ${origin}/guides/how-to-measure-roof-pitch/
 - What is a roofing square? → ${origin}/guides/how-to-estimate-roofing-shingles/
 - How much asphalt for a driveway? → ${origin}/calculators/asphalt-calculator/
+- How to mix salt brine for a driveway? → ${origin}/calculators/salt-brine-calculator/
+- Salt brine calculator (23.3% NaCl spray)? → ${origin}/calculators/salt-brine-calculator/
 - How much gravel for a French drain? → ${origin}/calculators/french-drain-gravel-calculator/
 - How many bricks for a wall? → ${origin}/calculators/brick-calculator/
 - How many board feet in lumber? → ${origin}/calculators/lumber-calculator/
@@ -74,7 +76,7 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - Dimensional lumber weight and board feet calculator? → ${origin}/calculators/lumber-calculator/
 - How much rebar for a slab? → ${origin}/calculators/rebar-calculator/
 - How many boards for a 10x10 deck? → ${origin}/guides/deck-material-list-10x10/
-- How many boards for a 12x12 deck? → ${origin}/guides/deck-material-list-12x12/
+- How many boards for a 12x12 deck? → ${origin}/guides/deck-material-list-10x10/
 - How many boards for a 12x20 deck? → ${origin}/guides/deck-material-list-12x20/
 - How many boards for a 16x16 deck? → ${origin}/guides/deck-material-list-16x16/
 - How much soil for a 4x4 raised bed? → ${origin}/guides/raised-bed-soil-mix-4x4/

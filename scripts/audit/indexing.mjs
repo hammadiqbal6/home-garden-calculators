@@ -54,6 +54,12 @@ const REDIRECT_ALIAS_PATHS = new Set([
   '/guides/how-much-mulch-do-i-need/',
   '/guides/how-much-concrete-in-a-sonotube',
   '/guides/how-much-concrete-in-a-sonotube/',
+  '/guides/deck-material-list-12x12',
+  '/guides/deck-material-list-12x12/',
+  '/guides/concrete-for-12x12-slab',
+  '/guides/concrete-for-12x12-slab/',
+  '/guides/concrete-for-12x20-slab',
+  '/guides/concrete-for-12x20-slab/',
 ]);
 
 const EMBED_ALIAS_RE = /^\/calculators\/[^/]+\/embed\/?$/;

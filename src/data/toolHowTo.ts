@@ -727,4 +727,25 @@ export const toolHowTo: Record<string, ToolHowTo> = {
       },
     ],
   },
+  'salt-brine-calculator': {
+    name: 'How to mix and dose driveway salt brine',
+    steps: [
+      {
+        name: 'Measure driveway or walk area',
+        text: 'Enter sq ft (or sq m) of pavement you will spray, or switch to a target finished brine volume for a known sprayer fill.',
+      },
+      {
+        name: 'Set the application rate',
+        text: 'Use 0.5–0.75 gal finished brine per 1,000 sq ft unless your local guidance says otherwise (default 0.625).',
+      },
+      {
+        name: 'Mix 23.3% NaCl brine',
+        text: 'Add 2.5 lb rock salt per US gallon of water (~304 g/L). Dissolved mix yields about 2.3 lb salt per finished gallon.',
+      },
+      {
+        name: 'Fill sprayers and apply safely',
+        text: 'Use the batch breakdown for 1, 2, or 4 gal pump sprayers. Avoid new unsealed concrete, rinse the sprayer, and skip brine below about 15–20°F when sand or CMA is better.',
+      },
+    ],
+  },
 };

@@ -13,6 +13,7 @@ import {
   fenceMaterials,
   fertilizerNeeded,
   fillDirtVolume,
+  saltBrine,
   footingVolume,
   formatUsd,
   frenchDrainMaterials,
@@ -203,6 +204,31 @@ export const ssrFields: Record<string, SsrField[]> = {
         { value: '19.2', label: '19.2 in O.C.' },
       ],
       value: '16',
+    },
+  ],
+  brine: [
+    {
+      name: 'mode',
+      label: 'Estimate by',
+      type: 'select',
+      options: [
+        { value: 'area', label: 'Driveway / walkway area' },
+        { value: 'volume', label: 'Target finished brine volume' },
+      ],
+      value: 'area',
+    },
+    { name: 'area', label: 'Area', value: '1000', hint: 'sq ft' },
+    {
+      name: 'rate',
+      label: 'Application rate',
+      value: '0.625',
+      hint: 'gal per 1,000 sq ft (typical 0.5–0.75)',
+    },
+    {
+      name: 'targetGal',
+      label: 'Target finished brine',
+      value: '0',
+      hint: 'US gal — used when mode is volume (0 = use area×rate)',
     },
   ],
   'post-holes': [
@@ -839,6 +865,11 @@ const rafterDefault = rafterLength({
   buildingLength: 20,
   spacingIn: 16,
 });
+const brineDefault = saltBrine({
+  area: 1000,
+  areaUnit: 'sqft',
+  rateGalPer1000SqFt: 0.625,
+});
 const asphaltDefault = asphaltTons({
   length: 40,
   width: 12,
@@ -1160,5 +1191,23 @@ export const defaultResultRows: Record<string, [string, string][]> = {
     ['Plumb-cut angle', `${rafterDefault.plumbCutDegrees}°`],
     ['Rafters per side', String(rafterDefault.raftersPerSide)],
     ['Total rafters (both sides)', String(rafterDefault.totalRafters)],
+  ],
+  brine: [
+    ['Area', `${brineDefault.areaSqFt} sq ft (${brineDefault.areaSqM} m²)`],
+    ['Rate', `${brineDefault.rateGalPer1000SqFt} gal / 1,000 sq ft`],
+    ['Finished brine', `${brineDefault.brineGal} gal (${brineDefault.brineL} L)`],
+    ['Water to mix', `${brineDefault.waterGal} gal (${brineDefault.waterL} L)`],
+    ['Rock salt', `${brineDefault.saltLb} lb (${brineDefault.saltKg} kg)`],
+    ['40 lb bags', String(brineDefault.bags40)],
+    ['50 lb bags', String(brineDefault.bags50)],
+    [
+      'Sprayer batches',
+      brineDefault.batches
+        .map(
+          (b) =>
+            `${b.sprayerGal} gal × ${b.batches} (${b.saltLbPerBatch} lb salt + ${b.waterGalPerBatch} gal water)`,
+        )
+        .join('; '),
+    ],
   ],
 };

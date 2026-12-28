@@ -16,6 +16,7 @@ export * from './roof';
 export * from './rafter';
 export * from './stairStringer';
 export * from './fillDirt';
+export * from './brine';
 export * from './paint';
 export * from './retainingWall';
 export * from './lawn';

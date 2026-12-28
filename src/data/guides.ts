@@ -127,14 +127,19 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'concrete-for-10x10-slab',
-    title: 'How Much Concrete for a 10×10 Slab?',
+    title: 'Concrete for 10x10, 12x12 & 12x20 Slabs',
     description:
-      'How much concrete for a 10×10 slab at 4–6 inches: yards, 60/80 lb bags with waste, and links to 12×12, 12×20, and 20×20 size guides.',
-    h1: 'How Much Concrete for a 10×10 Slab?',
+      'How much concrete for 10×10, 12×12, and 12×20 slabs at 4–6 inches: yards, 60/80 lb bags with 10% waste, plus cost bands and calculator links.',
+    h1: 'How Much Concrete for 10×10, 12×12 & 12×20 Slabs?',
     primaryKeyword: 'how much concrete for a 10x10 slab',
-    secondaryKeywords: ['10x10 concrete slab bags', 'concrete for patio slab'],
+    secondaryKeywords: [
+      '10x10 concrete slab bags',
+      'how much concrete for a 12x12 slab',
+      'how much concrete for a 12x20 slab',
+      'concrete for patio slab',
+    ],
     answerFirst:
-      'A 10×10 ft slab at 4 inches needs about 1.23 cubic yards (33.3 cu ft) before waste—roughly 62 bags of 80 lb mix or 82 bags of 60 lb mix after 10% waste. At 6 inches the same footprint is about 1.85 cu yd. Use these figures as planning estimates and confirm bag yields on the label.',
+      'A 10×10 at 4 inches needs about 1.23 cu yd before waste (~62 × 80 lb bags after 10%). A 12×12 is about 1.78 cu yd (~89 bags); a 12×20 is about 2.96 cu yd (~147 bags). Use the multi-size chart below, then confirm yields on the bag label.',
     relatedToolSlugs: [
       'concrete-calculator',
       'concrete-slab-cost-calculator',
@@ -142,8 +147,6 @@ export const guides: GuideDefinition[] = [
       'gravel-calculator',
     ],
     relatedGuideSlugs: [
-      'concrete-for-12x12-slab',
-      'concrete-for-12x20-slab',
       'concrete-for-20x20-slab',
       'concrete-slab-thickness',
       'how-much-concrete-do-i-need',
@@ -151,7 +154,7 @@ export const guides: GuideDefinition[] = [
       'how-many-sq-ft-10-yards-concrete',
     ],
     datePublished: '2026-10-20',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-28',
   }),
   g({
     slug: 'mulch-for-common-garden-beds',
@@ -435,7 +438,6 @@ export const guides: GuideDefinition[] = [
     ],
     relatedGuideSlugs: [
       'deck-material-list-10x10',
-      'deck-material-list-12x12',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
       'deck-material-list-16x24',
@@ -464,7 +466,6 @@ export const guides: GuideDefinition[] = [
     relatedToolSlugs: ['deck-material-calculator', 'lumber-calculator', 'sonotube-concrete-calculator'],
     relatedGuideSlugs: [
       'deck-material-list-10x10',
-      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
@@ -476,53 +477,28 @@ export const guides: GuideDefinition[] = [
   }),
   g({
     slug: 'deck-material-list-10x10',
-    title: '10x10 Deck Material List: Boards & Joists',
+    title: '10x10 & 12x12 Deck Material Lists',
     description:
-      '10×10 deck material list for deck boards, joists, posts, and hardware. Planning takeoff with YardTally defaults—confirm spans with local code.',
-    h1: '10x10 Deck Material List: Boards & Joists',
+      'Square deck material lists for 10×10 and 12×12: deck boards, joists, and screws with YardTally defaults—confirm spans with local code.',
+    h1: '10×10 & 12×12 Deck Material Lists: Boards & Joists',
     primaryKeyword: 'deck material list 10x10',
     secondaryKeywords: [
       '10x10 deck boards',
+      'deck material list 12x12',
       'how many joists for 10x10 deck',
-      '10x10 deck plan vs material list',
+      '12x12 deck boards',
     ],
     answerFirst:
-      'A 10×10 ft deck is 100 sq ft. With YardTally defaults (5.5 in face, 12 ft boards, 16 in O.C. joists), plan about 22 twelve-foot deck boards and 8 field joists before waste. This is a shopping takeoff, not construction plans—verify spans with current AWC or DCA tables and your decking brand.',
+      'A 10×10 deck (100 sq ft) needs about 22 twelve-foot boards and 8 field joists with YardTally defaults. A 12×12 (144 sq ft) needs about 27 boards and 10 joists. Shopping takeoff only—verify spans with current AWC or DCA tables and your decking brand.',
     relatedToolSlugs: ['deck-material-calculator', 'lumber-calculator', 'sonotube-concrete-calculator'],
     relatedGuideSlugs: [
-      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-16x16',
       'lumber-weight-chart',
       'how-much-concrete-for-fence-posts',
     ],
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
-  }),
-  g({
-    slug: 'deck-material-list-12x12',
-    title: '12x12 Deck Material List: Boards & Joists',
-    description:
-      '12×12 deck material list for deck boards, joists, posts, and hardware. Planning takeoff with YardTally defaults—confirm spans with local code.',
-    h1: '12x12 Deck Material List: Boards & Joists',
-    primaryKeyword: 'deck material list 12x12',
-    secondaryKeywords: [
-      '12x12 deck boards',
-      'how many joists for 12x12 deck',
-      '12x12 deck lumber list',
-    ],
-    answerFirst:
-      'A 12×12 ft deck is 144 sq ft. With YardTally defaults (5.5 in face, 12 ft boards, 16 in O.C. joists), plan about 27 twelve-foot deck boards and 10 field joists before waste. This is a shopping takeoff, not construction plans—verify spans with current AWC or DCA tables and your decking brand.',
-    relatedToolSlugs: ['deck-material-calculator', 'lumber-calculator', 'sonotube-concrete-calculator'],
-    relatedGuideSlugs: [
-      'deck-material-list-10x10',
-      'deck-material-list-12x16',
-      'deck-material-list-12x20',
-      'lumber-weight-chart',
-      'how-much-concrete-for-fence-posts',
-    ],
-    datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-28',
   }),
   g({
     slug: 'deck-material-list-12x20',
@@ -717,8 +693,6 @@ export const guides: GuideDefinition[] = [
       'how-many-sq-ft-10-yards-concrete',
       'concrete-slab-thickness',
       'concrete-for-10x10-slab',
-      'concrete-for-12x12-slab',
-      'concrete-for-12x20-slab',
       'concrete-for-20x20-slab',
       'sonotube-footing-and-depth',
     ],
@@ -791,49 +765,20 @@ export const guides: GuideDefinition[] = [
     dateModified: '2026-12-18',
   }),
   g({
-    slug: 'concrete-for-12x12-slab',
-    title: "How Much Concrete for a 12\u00d712 Slab?",
-    description:
-      "How much concrete for a 12\u00d712 slab at 4\u2033 and 6\u2033: yards, 60/80 lb bags with 10% waste, plus labeled materials vs installed cost planning bands.",
-    h1: "How Much Concrete for a 12\u00d712 Slab?",
-    primaryKeyword: "how much concrete for a 12x12 slab",
-    secondaryKeywords: [
-      '12x12 concrete slab bags',
-      '12x12 patio concrete yards',
-      'how many bags for 12x12 slab',
-    ],
-    answerFirst:
-      "A 12\u00d712 slab at 4 inches needs about 1.78 cu yd (48 cu ft) before waste\u2014roughly 89 of the 80 lb bags or 118 of 60 lb after 10% waste. At 6 inches, about 2.67 cu yd (~132 / 176 bags). Materials often ~$2.50\u2013$4.50/sq ft; installed ~$7\u2013$13/sq ft\u2014bands, not bids.",
-    relatedToolSlugs: [
-      'concrete-calculator',
-      'concrete-slab-cost-calculator',
-      'rebar-calculator',
-      'gravel-calculator',
-    ],
-    relatedGuideSlugs: [
-      'concrete-for-10x10-slab',
-      'concrete-for-20x20-slab',
-      'concrete-for-12x20-slab',
-      'concrete-slab-thickness',
-      'how-many-bags-of-concrete',
-    ],
-    datePublished: '2026-12-18',
-    dateModified: '2026-12-18',
-  }),
-  g({
     slug: 'concrete-for-20x20-slab',
-    title: "How Much Concrete for a 20\u00d720 Slab?",
+    title: '20x20 Garage Slab: Yards, Rebar & Cost',
     description:
-      "How much concrete for a 20\u00d720 slab at 4\u2033 and 6\u2033: cubic yards, bag counts with 10% waste, and labeled materials vs installed cost planning bands.",
-    h1: "How Much Concrete for a 20\u00d720 Slab?",
-    primaryKeyword: "how much concrete for a 20x20 slab",
+      'Two-car garage 20×20 slab takeoff: 4–6 inch yards and bags, thickened-edge volume, rebar stick estimate, and materials vs installed cost bands.',
+    h1: 'How Much Concrete for a 20×20 Garage Slab?',
+    primaryKeyword: 'how much concrete for a 20x20 slab',
     secondaryKeywords: [
       '20x20 concrete slab bags',
-      '20x20 patio concrete yards',
+      '20x20 garage slab yards',
       'how many yards for 20x20 slab',
+      'two car garage concrete slab',
     ],
     answerFirst:
-      "A 20\u00d720 slab at 4 inches needs about 4.94 cu yd before waste\u2014roughly 245 of the 80 lb bags or 326 of 60 lb after 10% waste. At 6 inches, about 7.41 cu yd (~367 / 489 bags). Ready-mix for most crews. Materials ~$2.50\u2013$4.50/sq ft; installed ~$7\u2013$13\u2014bands, not bids.",
+      'A flat 20×20 at 4 inches needs about 4.94 cu yd before waste (~245 × 80 lb bags after 10%). A two-car garage pour often adds a thickened edge and steel—plan ready-mix, not bags. Materials ~$2.50–$4.50/sq ft; installed ~$7–$13—bands, not bids.',
     relatedToolSlugs: [
       'concrete-calculator',
       'concrete-slab-cost-calculator',
@@ -842,43 +787,11 @@ export const guides: GuideDefinition[] = [
     ],
     relatedGuideSlugs: [
       'concrete-for-10x10-slab',
-      'concrete-for-12x12-slab',
-      'concrete-for-12x20-slab',
       'concrete-slab-thickness',
       'how-many-bags-of-concrete',
     ],
     datePublished: '2026-12-18',
-    dateModified: '2026-12-18',
-  }),
-  g({
-    slug: 'concrete-for-12x20-slab',
-    title: "How Much Concrete for a 12\u00d720 Slab?",
-    description:
-      "How much concrete for a 12\u00d720 slab at 4\u2033 and 6\u2033: yards, 60/80 lb bag counts with 10% waste, and labeled materials vs installed cost ranges.",
-    h1: "How Much Concrete for a 12\u00d720 Slab?",
-    primaryKeyword: "how much concrete for a 12x20 slab",
-    secondaryKeywords: [
-      '12x20 concrete slab bags',
-      '12x20 patio concrete',
-      'how many bags for 12x20 slab',
-    ],
-    answerFirst:
-      "A 12\u00d720 ft slab at 4 inches needs about 2.96 cu yd (80 cu ft) before waste\u2014roughly 147 bags of 80 lb mix or 196 of 60 lb after 10% waste. At 6 inches, about 4.44 cu yd (~220 / 294 bags). Materials ~$2.50\u2013$4.50/sq ft; installed ~$7\u2013$13/sq ft\u2014bands, not bids.",
-    relatedToolSlugs: [
-      'concrete-calculator',
-      'concrete-slab-cost-calculator',
-      'rebar-calculator',
-      'gravel-calculator',
-    ],
-    relatedGuideSlugs: [
-      'concrete-for-10x10-slab',
-      'concrete-for-12x12-slab',
-      'concrete-for-20x20-slab',
-      'concrete-slab-thickness',
-      'how-many-bags-of-concrete',
-    ],
-    datePublished: '2026-12-18',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-28',
   }),
   g({
     slug: 'paint-for-12x12-room',
@@ -976,7 +889,6 @@ export const guides: GuideDefinition[] = [
     ],
     relatedGuideSlugs: [
       'lumber-weight-chart',
-      'deck-material-list-12x12',
     ],
     datePublished: '2026-12-18',
     dateModified: '2026-12-18',

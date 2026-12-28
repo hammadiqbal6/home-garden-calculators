@@ -45,8 +45,8 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - Does a 4-inch concrete slab need rebar? → ${origin}/guides/concrete-slab-thickness/
 - How many yards for a 30x40 slab at 4 inches? → ${origin}/guides/concrete-slab-thickness/
 - How much concrete for a 10x10 slab at 4 inches? → ${origin}/guides/concrete-for-10x10-slab/
-- How much concrete for a 12x12 slab? → ${origin}/guides/concrete-for-12x12-slab/
-- How much concrete for a 12x20 slab? → ${origin}/guides/concrete-for-12x20-slab/
+- How much concrete for a 12x12 slab? → ${origin}/guides/concrete-for-10x10-slab/
+- How much concrete for a 12x20 slab? → ${origin}/guides/concrete-for-10x10-slab/
 - How much concrete for a 20x20 slab? → ${origin}/guides/concrete-for-20x20-slab/
 - How many square feet does 10 yards of concrete cover? → ${origin}/guides/how-many-sq-ft-10-yards-concrete/
 - Concrete slab cost calculator? → ${origin}/calculators/concrete-slab-cost-calculator/
@@ -88,7 +88,7 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - Is a 12x16 deck material list the same as plans? → ${origin}/guides/deck-material-list-12x16/
 - How many boards for a 16x24 deck? → ${origin}/guides/deck-material-list-16x24/
 - How many boards for a 10x10 deck? → ${origin}/guides/deck-material-list-10x10/
-- How many boards for a 12x12 deck? → ${origin}/guides/deck-material-list-12x12/
+- How many boards for a 12x12 deck? → ${origin}/guides/deck-material-list-10x10/
 - How many boards for a 12x20 deck (along 20 ft)? → ${origin}/guides/deck-material-list-12x20/
 - How many boards for a 16x16 deck? → ${origin}/guides/deck-material-list-16x16/
 - How much lumber for a 12x10 shed (studs & sheets)? → ${origin}/calculators/shed-materials-calculator/
@@ -97,6 +97,9 @@ Well-known alias: ${origin}/.well-known/llms.txt
 - How much soil for a 4x12 raised bed (12 in)? → ${origin}/guides/raised-bed-soil-mix-4x12/
 - How much asphalt do I need for a driveway? → ${origin}/calculators/asphalt-calculator/
 - How many tons of asphalt per square foot? → ${origin}/calculators/asphalt-calculator/
+- How to mix salt brine for a driveway? → ${origin}/calculators/salt-brine-calculator/
+- Salt brine calculator (23.3% NaCl spray mix)? → ${origin}/calculators/salt-brine-calculator/
+- How much rock salt for anti-icing brine? → ${origin}/calculators/salt-brine-calculator/
 - How many bricks do I need for a wall? → ${origin}/calculators/brick-calculator/
 - How many concrete blocks (CMU) for a wall? → ${origin}/calculators/brick-calculator/
 - What is a board foot? → ${origin}/calculators/lumber-calculator/

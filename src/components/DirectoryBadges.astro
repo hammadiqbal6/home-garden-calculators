@@ -18,7 +18,7 @@ const badges = siteConfig.directoryBadges;
             class="directory-badge"
             href={badge.href}
             target="_blank"
-            rel={badge.rel || undefined}
+            rel={[badge.rel, 'noopener'].filter(Boolean).join(' ') || 'noopener'}
           >
             {
               badge.imgDark ? (

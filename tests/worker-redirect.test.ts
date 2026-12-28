@@ -4,6 +4,7 @@ import {
   DEFAULT_LEGACY_REDIRECT_HOSTS,
   LEGACY_WORKERS_DEV_HOST,
   PATH_ALIAS_REDIRECTS,
+  indexHtmlRedirectLocation,
   isLegacyRedirectHost,
   legacyHostRedirectLocation,
   needsTrailingSlashRedirect,
@@ -29,6 +30,29 @@ describe('legacy host → canonical 301', () => {
     expect(location).toBe(
       'https://getyardtally.com/calculators/concrete-calculator/?a=1',
     );
+  });
+
+  it('resolves path aliases on www in a single hop', () => {
+    expect(legacyHostRedirectLocation('https://www.getyardtally.com/about-us')).toBe(
+      'https://getyardtally.com/about/',
+    );
+    expect(
+      legacyHostRedirectLocation('https://www.getyardtally.com/guides/how-much-mulch-do-i-need/?x=1'),
+    ).toBe('https://getyardtally.com/calculators/mulch-calculator/?x=1');
+    expect(
+      legacyHostRedirectLocation(
+        'https://www.getyardtally.com/guides/concrete-for-12x12-slab/',
+      ),
+    ).toBe('https://getyardtally.com/guides/concrete-for-10x10-slab/');
+  });
+
+  it('resolves /index.html on www in a single hop', () => {
+    expect(legacyHostRedirectLocation('https://www.getyardtally.com/index.html')).toBe(
+      'https://getyardtally.com/',
+    );
+    expect(
+      legacyHostRedirectLocation('https://www.getyardtally.com/about/index.html?utm=1'),
+    ).toBe('https://getyardtally.com/about/?utm=1');
   });
 
   it('preserves root path and query on www', () => {
@@ -193,5 +217,26 @@ describe('path alias redirects (live 404 cleanup)', () => {
     expect(pathAliasRedirectLocation('https://getyardtally.com/authors/')).toBe(
       'https://getyardtally.com/about/',
     );
+  });
+
+  it('maps consolidated size guides to multi-size pages', () => {
+    expect(
+      pathAliasRedirectLocation('https://getyardtally.com/guides/deck-material-list-12x12/'),
+    ).toBe('https://getyardtally.com/guides/deck-material-list-10x10/');
+    expect(
+      pathAliasRedirectLocation('https://getyardtally.com/guides/concrete-for-12x20-slab'),
+    ).toBe('https://getyardtally.com/guides/concrete-for-10x10-slab/');
+  });
+});
+
+describe('index.html → directory 301', () => {
+  it('redirects /index.html and nested index.html with 301 targets', () => {
+    expect(indexHtmlRedirectLocation('https://getyardtally.com/index.html')).toBe(
+      'https://getyardtally.com/',
+    );
+    expect(indexHtmlRedirectLocation('https://getyardtally.com/guides/index.html')).toBe(
+      'https://getyardtally.com/guides/',
+    );
+    expect(indexHtmlRedirectLocation('https://getyardtally.com/about/')).toBeNull();
   });
 });

@@ -48,6 +48,9 @@ import {
   fillDirtVolume,
   FILL_LOOSE_FACTOR,
   rafterLength,
+  saltBrine,
+  BRINE_SALT_LB_PER_GAL_WATER,
+  BRINE_SALT_LB_PER_FINISHED_GAL,
 } from '../src/lib/calculators';
 import { cuFtToCuYd, toFeet } from '../src/lib/units';
 
@@ -990,5 +993,34 @@ describe('rafter length', () => {
     expect(r.rafterToRidgeFt).toBeCloseTo(6 * r.slopeFactor, 2);
     expect(r.overhangAlongSlopeFt).toBeCloseTo(1 * r.slopeFactor, 2);
     expect(r.plumbCutDegrees).toBeCloseTo(26.57, 1);
+  });
+});
+
+describe('salt brine', () => {
+  it('uses 2.5 lb salt per gallon water and ~2.3 lb per finished gallon', () => {
+    expect(BRINE_SALT_LB_PER_GAL_WATER).toBe(2.5);
+    expect(BRINE_SALT_LB_PER_FINISHED_GAL).toBe(2.3);
+  });
+
+  it('sizes 1,000 sq ft at 0.625 gal/1,000', () => {
+    // 0.625 gal brine → salt 0.625×2.3=1.4375 lb; water 0.625×2.3/2.5=0.575 gal
+    const r = saltBrine({
+      area: 1000,
+      areaUnit: 'sqft',
+      rateGalPer1000SqFt: 0.625,
+    });
+    expect(r.brineGal).toBeCloseTo(0.625, 3);
+    expect(r.saltLb).toBeCloseTo(1.44, 2);
+    expect(r.waterGal).toBeCloseTo(0.575, 3);
+    expect(r.bags40).toBe(1);
+    expect(r.batches[0].sprayerGal).toBe(1);
+    expect(r.batches[0].batches).toBe(1);
+  });
+
+  it('sizes direct finished volume for a 4 gal sprayer', () => {
+    const r = saltBrine({ targetFinishedGal: 4 });
+    expect(r.saltLb).toBeCloseTo(9.2, 2);
+    expect(r.waterGal).toBeCloseTo(3.68, 2);
+    expect(r.batches.find((b) => b.sprayerGal === 4)?.batches).toBe(1);
   });
 });

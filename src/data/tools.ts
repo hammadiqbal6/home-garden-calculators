@@ -101,7 +101,7 @@ export const categories: Record<
       <h2>How to choose bag mix vs ready-mix</h2>
       <p>Bagged QUIKRETE / Sakrete-style mixes suit posts, small pads, and repairs you can place in batches. Past about one cubic yard—or any pour that must be continuous across a large slab—compare the cost and labor of ready-mix delivery with the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a> (your prices only). YardTally bag counts use published standard-mix yields of about 0.30 / 0.45 / 0.60 cu ft for 40 / 60 / 80 lb bags; lightweight and high-yield products differ, so read the label. Coverage planning (“how much will one yard cover?”) lives in <a href="/guides/how-much-concrete-do-i-need/">how much concrete do I need</a>.</p>
       <h2>Worked example: 10×10 patio</h2>
-      <p>Volume = 10 × 10 × (4÷12) = 33.33 cu ft ≈ 1.23 cu yd. With the default 10% waste factor that becomes 36.7 cu ft → 62 bags of 80 lb mix or 82 bags of 60 lb mix. Order gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>. Strip and pad runs use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Thickness norms (about 4 inches for many patios) are in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Full charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-12x12-slab/">12×12</a>, <a href="/guides/concrete-for-12x20-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>, <a href="/guides/how-many-sq-ft-10-yards-concrete/">how many sq ft 10 yards cover</a>, <a href="/guides/how-much-concrete-for-fence-posts/">fence posts</a>, <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags</a>, <a href="/guides/sonotube-footing-and-depth/">Sonotube depth &amp; frost</a>, and price the pour with the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>.</p>
+      <p>Volume = 10 × 10 × (4÷12) = 33.33 cu ft ≈ 1.23 cu yd. With the default 10% waste factor that becomes 36.7 cu ft → 62 bags of 80 lb mix or 82 bags of 60 lb mix. Order gravel base separately with the <a href="/calculators/gravel-calculator/">gravel calculator</a>. Strip and pad runs use the <a href="/calculators/concrete-footing-calculator/">concrete footing calculator</a>. Thickness norms (about 4 inches for many patios) are in <a href="/guides/concrete-slab-thickness/">concrete slab thickness</a>. Full charts: <a href="/guides/how-many-bags-of-concrete/">how many bags of concrete</a>, <a href="/guides/concrete-for-10x10-slab/">10×10</a>, <a href="/guides/concrete-for-10x10-slab/">12×12</a>, <a href="/guides/concrete-for-10x10-slab/">12×20</a>, <a href="/guides/concrete-for-20x20-slab/">20×20</a>, <a href="/guides/how-many-sq-ft-10-yards-concrete/">how many sq ft 10 yards cover</a>, <a href="/guides/how-much-concrete-for-fence-posts/">fence posts</a>, <a href="/calculators/sonotube-concrete-calculator/">Sonotube bags</a>, <a href="/guides/sonotube-footing-and-depth/">Sonotube depth &amp; frost</a>, and price the pour with the <a href="/calculators/concrete-slab-cost-calculator/">concrete slab cost calculator</a>.</p>
       <h2>Waste, frost, and regional caveats</h2>
       <p>Uneven subgrade and spillage routinely consume 5–10% extra on DIY bag mixes. Frost-line depth, soil type, and local code control hole depth and slab thickness—this hub estimates volume only. Confirm reinforcement, joints, and base with local practice before you pour. Deck pier grids that still need a footing count belong on the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>.</p>
       <h2>Related materials outside this hub</h2>
@@ -135,7 +135,7 @@ export const categories: Record<
       <p>Bulk yards usually win on price once you need more than about a cubic yard and have truck access. Bags win for small beds, tree rings, and sites where a dump truck cannot reach. YardTally ton estimates use mid densities (gravel/sand ≈ 2,700 lb/yd³, topsoil ≈ 2,200 lb/yd³)—moisture and rock type move those numbers, so confirm with your stone yard ticket.</p>
       <h2>Worked example: 20×10 path at 4 inches</h2>
       <p>Area = 200 sq ft. Depth = 4÷12 = 0.333 ft. Volume = 66.7 cu ft ≈ 2.47 cu yd before waste; with 10% compaction allowance ≈ 2.72 cu yd ≈ 3.67 tons at 2,700 lb/yd³. Run the same dimensions in the <a href="/calculators/gravel-calculator/">gravel calculator</a>.</p>
-      <p>Use the <a href="/calculators/mulch-calculator/">mulch calculator</a> (how much mulch do I need for beds), the <a href="/calculators/mulch-calculator-circular-beds/">circular bed mulch calculator</a> for round beds, and the <a href="/calculators/mulch-calculator-tree-rings/">tree ring calculator</a> for donut volumes. Depth guidance: <a href="/guides/mulch-depth-guide/">mulch depth guide</a> (typically 2–3&nbsp;inches for beds). For a perforated-pipe trench, size rock with the <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a> (trench volume minus pipe, plus fabric wrap)—not the flat-pad gravel tool. Size patio or retaining-wall base stone with the <a href="/calculators/paver-base-calculator/">paver base calculator</a>. Pair pavers with <a href="/calculators/sand-calculator/">sand</a> and gravel; see <a href="/guides/paver-base-gravel-and-sand-depth/">paver base depth</a> and <a href="/guides/gravel-types-for-driveways/">driveway gravel types</a>. For asphalt driveways, estimate tons with the <a href="/calculators/asphalt-calculator/">asphalt calculator</a> (planning density ~145 lb/cu ft compacted). Leveling low spots or building grade with compaction allowance? Use the <a href="/calculators/fill-dirt-calculator/">fill dirt calculator</a> (not screened topsoil).</p>
+      <p>Use the <a href="/calculators/mulch-calculator/">mulch calculator</a> (how much mulch do I need for beds), the <a href="/calculators/mulch-calculator-circular-beds/">circular bed mulch calculator</a> for round beds, and the <a href="/calculators/mulch-calculator-tree-rings/">tree ring calculator</a> for donut volumes. Depth guidance: <a href="/guides/mulch-depth-guide/">mulch depth guide</a> (typically 2–3&nbsp;inches for beds). For a perforated-pipe trench, size rock with the <a href="/calculators/french-drain-gravel-calculator/">French drain gravel calculator</a> (trench volume minus pipe, plus fabric wrap)—not the flat-pad gravel tool. Size patio or retaining-wall base stone with the <a href="/calculators/paver-base-calculator/">paver base calculator</a>. Pair pavers with <a href="/calculators/sand-calculator/">sand</a> and gravel; see <a href="/guides/paver-base-gravel-and-sand-depth/">paver base depth</a> and <a href="/guides/gravel-types-for-driveways/">driveway gravel types</a>. For asphalt driveways, estimate tons with the <a href="/calculators/asphalt-calculator/">asphalt calculator</a> (planning density ~145 lb/cu ft compacted). Winter anti-icing: mix and dose 23.3% NaCl spray with the <a href="/calculators/salt-brine-calculator/">salt brine calculator</a>. Leveling low spots or building grade with compaction allowance? Use the <a href="/calculators/fill-dirt-calculator/">fill dirt calculator</a> (not screened topsoil).</p>
     `,
   },
   outdoor: {
@@ -171,7 +171,7 @@ export const categories: Record<
       <h2>Worked examples</h2>
       <ul>
         <li><strong>48 ft fence at 8 ft spacing:</strong> 6 sections, 7 posts, 18 rails (3 per bay). For 10&quot; × 2.5 ft holes filled solid, plan ~15 × 80 lb bags after 10% waste—use the post-hole tool, not a flat “one bag per post” rule for cylinder fills.</li>
-        <li><strong>10×10 / 12×12 deck:</strong> square takeoffs in the <a href="/guides/deck-material-list-10x10/">10×10</a> and <a href="/guides/deck-material-list-12x12/">12×12</a> deck material lists.</li>
+        <li><strong>10×10 / 12×12 deck:</strong> square takeoffs in the <a href="/guides/deck-material-list-10x10/">10×10</a> and <a href="/guides/deck-material-list-10x10/">12×12</a> deck material lists.</li>
         <li><strong>12×16 deck:</strong> board and joist takeoff in the <a href="/guides/deck-material-list-12x16/">12×16 deck material list</a>; footing count and bags via the <a href="/calculators/deck-footing-calculator/">deck footing calculator</a>, then pier concrete via Sonotube diameter × height—confirm frost depth in <a href="/guides/sonotube-footing-and-depth/">how deep should a Sonotube be</a>.</li>
         <li><strong>12×20 / 16×16 deck:</strong> orientation-aware lists for <a href="/guides/deck-material-list-12x20/">12×20</a> and <a href="/guides/deck-material-list-16x16/">16×16</a>.</li>
         <li><strong>16×24 deck:</strong> larger rectangular takeoff in the <a href="/guides/deck-material-list-16x24/">16×24 deck material list</a> (boards, joists, beams, posts, footings).</li>
@@ -244,12 +244,12 @@ export const tools: ToolDefinition[] = [
       'concrete calculator yards',
       'concrete calculator bags',
     ],
-    title: 'Concrete Slab Calculator: Yards & Bags',
+    title: 'Concrete Calculator: Slabs, Yards & Bags',
     description:
-      'Free concrete slab calculator for yards and 40/60/80 lb bags. Size 10×10, 12×12, and 20×20 at 4–6 inches, add waste, and see when a ready-mix truck makes sense.',
-    h1: 'Concrete Calculator',
+      'Free concrete calculator for slabs in yards and 40/60/80 lb bags. Size 10×10–20×20 at 4–6 inches, add waste, and compare bags vs ready-mix.',
+    h1: 'Concrete Calculator: Slabs, Yards & Bags',
     answerFirst:
-      'This concrete slab calculator turns length × width × thickness into cubic yards and 40/60/80 lb bags. A 10×10 slab at 4 inches is about 1.23 cu yd (≈62 × 80 lb bags after 10% waste). Add waste, compare bag vs ready-mix, and open the size table below for 12×12 and 20×20.',
+      'This concrete calculator turns length × width × thickness into cubic yards and 40/60/80 lb bags. A 10×10 slab at 4 inches is about 1.23 cu yd (≈62 × 80 lb bags after 10% waste). Add waste, compare bag vs ready-mix, and open the size table below for 12×12 and 20×20.',
     summary: 'Concrete slab calculator for yards, bags, and common patio sizes.',
     calculatorId: 'concrete',
     relatedSlugs: [
@@ -268,8 +268,6 @@ export const tools: ToolDefinition[] = [
       'how-many-sq-ft-10-yards-concrete',
       'concrete-slab-thickness',
       'concrete-for-10x10-slab',
-      'concrete-for-12x12-slab',
-      'concrete-for-12x20-slab',
       'concrete-for-20x20-slab',
       'how-much-concrete-for-fence-posts',
       'sonotube-footing-and-depth',
@@ -339,7 +337,7 @@ export const tools: ToolDefinition[] = [
     ],
     sectionsHtml: toolBodies['concrete-calculator'],
     datePublished: '2026-10-19',
-    dateModified: '2026-12-09',
+    dateModified: '2026-12-28',
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
@@ -798,6 +796,7 @@ export const tools: ToolDefinition[] = [
       'sand-calculator',
       'paver-calculator',
       'asphalt-calculator',
+      'salt-brine-calculator',
       'concrete-calculator',
       'retaining-wall-calculator',
       'paver-base-calculator',
@@ -1205,7 +1204,6 @@ export const tools: ToolDefinition[] = [
     relatedGuideSlugs: [
       'sonotube-footing-and-depth',
       'how-many-bags-of-concrete',
-      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
@@ -1296,7 +1294,6 @@ export const tools: ToolDefinition[] = [
     ],
     relatedGuideSlugs: [
       'deck-material-list-10x10',
-      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
@@ -1855,6 +1852,7 @@ export const tools: ToolDefinition[] = [
     calculatorId: 'asphalt',
     relatedSlugs: [
       'gravel-calculator',
+      'salt-brine-calculator',
       'paver-calculator',
       'concrete-calculator',
       'sand-calculator',
@@ -2030,7 +2028,6 @@ export const tools: ToolDefinition[] = [
     relatedGuideSlugs: [
       'lumber-weight-chart',
       'pressure-treated-lumber-weight',
-      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-12x20',
       'deck-material-list-16x16',
@@ -2187,10 +2184,10 @@ export const tools: ToolDefinition[] = [
       'concrete patio cost calculator',
       'ready mix concrete cost calculator',
     ],
-    title: 'Concrete Slab Cost: Yards & Bags',
+    title: 'Concrete Slab Cost Calculator: Yards & Bags',
     description:
       'Estimate slab cost from size: cubic yards, bags, $/sq ft and materials vs installed ranges, with a cost-by-size table.',
-    h1: 'Concrete Slab Cost Calculator: Price, Yards & Bags (2026)',
+    h1: 'Concrete Slab Cost Calculator: Yards & Bags',
     answerFirst:
       'Estimate slab cost from size: yards or bags × your ready-mix or bag price. A 10×10×4″ patio is ~1.23 cu yd before waste (~1.36 cu yd / ~62 × 80 lb bags after 10%). Planning bands often cite ~$2.50–$4.50/sq ft materials-only vs ~$7–$13 installed—paste your plant quote into the fields below.',
     summary: 'Slab volume priced with your ready-mix or bag quotes plus optional add-ons.',
@@ -2209,8 +2206,6 @@ export const tools: ToolDefinition[] = [
       'how-many-sq-ft-10-yards-concrete',
       'concrete-slab-thickness',
       'concrete-for-10x10-slab',
-      'concrete-for-12x12-slab',
-      'concrete-for-12x20-slab',
       'concrete-for-20x20-slab',
       'how-many-bags-of-concrete',
     ],
@@ -2679,7 +2674,6 @@ export const tools: ToolDefinition[] = [
       'lumber-calculator',
     ],
     relatedGuideSlugs: [
-      'deck-material-list-12x12',
       'deck-material-list-12x16',
       'deck-material-list-16x16',
     ],
@@ -2856,8 +2850,76 @@ export const tools: ToolDefinition[] = [
     applicationCategory: 'UtilitiesApplication',
     embeddable: true,
   },
-
-
+  {
+    slug: 'salt-brine-calculator',
+    name: 'Salt Brine Calculator',
+    shortName: 'Salt brine',
+    category: 'landscape',
+    primaryKeyword: 'salt brine calculator',
+    secondaryKeywords: [
+      'brine sprayer calculator',
+      'rock salt brine ratio',
+      'driveway brine spray',
+      'how to make salt brine for driveway',
+    ],
+    title: 'Salt Brine Calculator: Driveway Spray Mix',
+    description:
+      'Salt brine calculator for 23.3% NaCl driveway spray: rock salt, water, finished gallons, and 1–4 gal sprayer batches from area or target volume.',
+    h1: 'Salt Brine Calculator: Driveway Spray Guide',
+    answerFirst:
+      'Standard 23.3% NaCl brine uses 2.5 lb rock salt per US gallon of water (~304 g/L), about 2.3 lb salt per finished gallon. At 0.625 gal per 1,000 sq ft, a 1,000 sq ft drive needs ~0.625 gal finished brine (~0.58 gal water + 1.44 lb salt). Best anti-icing above about 15–20°F; eutectic freeze point is about −6°F (−21°C).',
+    summary: '23.3% salt brine mix and driveway spray rates with sprayer batch breakdown.',
+    calculatorId: 'brine',
+    relatedSlugs: [
+      'asphalt-calculator',
+      'gravel-calculator',
+      'concrete-calculator',
+      'paver-calculator',
+      'sand-calculator',
+    ],
+    relatedGuideSlugs: ['gravel-types-for-driveways', 'concrete-slab-thickness'],
+    faq: [
+      {
+        question: 'What is the salt-to-water ratio for driveway brine?',
+        answer:
+          'A common 23.3% NaCl (eutectic) mix is 2.5 lb rock salt per US gallon of water (~304 g/L). Finished brine carries about 2.3 lb salt per gallon because dissolved salt raises the liquid volume slightly.',
+      },
+      {
+        question: 'How much brine per 1,000 sq ft?',
+        answer:
+          'Many anti-icing plans use about 0.5–0.75 gal of finished brine per 1,000 sq ft. This calculator defaults to 0.625 gal/1,000 sq ft; raise or lower the rate for your agency guidance or product label.',
+      },
+      {
+        question: 'When does salt brine stop working?',
+        answer:
+          'NaCl brine’s eutectic (lowest) freeze point is about −6°F (−21°C). Practical anti-icing performance is strongest above roughly 15–20°F. Below that, switch to traction sand or calcium magnesium acetate (CMA) products labeled for colder use.',
+      },
+      {
+        question: 'Is brine safe on concrete, plants, and pets?',
+        answer:
+          'Avoid salt brine on new or unsealed concrete less than about one year old. Keep spray off beds and rinse tools after use. Limit pet paw exposure; rinse paws after walks on treated surfaces. Always follow your salt product’s SDS.',
+      },
+    ],
+    sources: [
+      {
+        label: 'Clear Roads — anti-icing and brine research',
+        href: 'https://clearroads.org/',
+        usedFor: 'Eutectic / anti-icing temperature context for NaCl brine (planning; confirm local DOT rates)',
+        checked: '2026-12-28',
+      },
+      {
+        label: 'FHWA — Road Weather Management / anti-icing overview',
+        href: 'https://ops.fhwa.dot.gov/weather/best_practices/icaselibrary/index.htm',
+        usedFor: 'Anti-icing practice context; application rates vary by agency—override with local guidance',
+        checked: '2026-12-28',
+      },
+    ],
+    sectionsHtml: toolBodies['salt-brine-calculator'],
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    applicationCategory: 'UtilitiesApplication',
+    embeddable: true,
+  },
 ];
 
 export function getTool(slug: string): ToolDefinition | undefined {
